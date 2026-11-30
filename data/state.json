@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T23:07:48.162Z",
-  "searchCursor": 48,
-  "employerCursor": 4,
+  "updatedAt": "2026-11-30T06:52:32.788Z",
+  "searchCursor": 60,
+  "hiringCafeCursor": 1,
+  "employerCursor": 16,
   "sources": [
     {
       "name": "Cermati",
@@ -119,6 +120,17 @@
       "kind": "greenhouse",
       "board": "remotecom",
       "url": "https://job-boards.greenhouse.io/remotecom"
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/api/chatgpt/mcp",
+      "kind": "hiringcafe",
+      "market": "Indonesia"
+    },
+    {
+      "name": "Remotejobify",
+      "url": "https://remotejobify.app/remote-jobs/indonesia/qa-testing/",
+      "kind": "remotejobify"
     }
   ],
   "jobs": {
@@ -133,7 +145,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Cermati"
       ],
@@ -168,7 +180,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Cermati"
       ],
@@ -202,7 +214,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Cermati"
       ],
@@ -231,7 +243,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Cermati"
       ],
@@ -268,7 +280,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "PayPay"
       ],
@@ -297,13 +309,13 @@
       "title": "Full Stack QA Engineer / フルスタックQAエンジニア",
       "company": "PayPay",
       "location": "Hybrid",
-      "description": "<p><span style=\"text-decoration: underline;\"><strong><img style=\"max-width: 100%;\" src=\"https://i.imgur.com/GF7HrSj.jpg\" alt=\"\" width=\"300\"></strong></span></p> <div class=\"col-sm-9 col-12 content\"> <h2 class=\"col-sm-9 col-12 content\"><strong>About PayPay</strong></h2> <div class=\"col-sm-9 col-12 content\"> <p>PayPay is a FinTech company that has grown to over 76M (as of November 2026) users since its launch in 2018. Our team is hugely diverse with members from over 50 different countries.</p> <p><strong>OUR VISION IS UNLIMITED_ </strong></p> <p>We dare to believe that we do not need a clear vision to create a future beyond our imagination. PayPay will always stay true to our roots and realize a vision (future) that no one else can imagine by constantly taking risks and challenging ourselves. With this mindset, you will be presented with new and exciting opportunities on a daily basis and have the opportunity to grow and reach new dimensions that you could never have imagined. We are looking for people who can embrace this challenge, refresh the product at breakneck speed and promote PayPay with professionalism and passion.<br>※ Please note that you cannot apply or be selected in parallel with PayPay Corporation, PayPay Card Corporation and PayPay Securities Corporation.</p> <p>2018年にサービスを開始してから約8年でユーザー数7600万人を突破したフィンテック企業であるPayPayは約50か国の国と地域から集まった多様なメンバーで構成されています。</p> <p><strong>OUR VISION IS UNLIMITED_</strong></p> <div class=\"col-sm-9 col-12 content\"> <p>我々は自分たちの想像を超える未来を創るためにあえて明確なビジョンは必要ないと考えています。常にDay1であるスタンスを忘れずに、誰もが想像できないようなビジョン（未来）を実現していくのがPayPayです。<br>この壮大なビジョンに前向きに取り組み、他社に真似できない圧倒的なスピードでプロダクトを磨き上げ、日本のキャッシュレス決済、またそれを使用した金融ライフプラットフォームとしての普及を一気に推進することにプロフェッショナルとして情熱を持って取り組み、自ら課題発見し、周囲と協力して新しい価値創出を共に推進する仲間を募集します。</p> <p>※ PayPay株式会社へご応募いただく際にはPayPayカード株式会社、PayPay証券株式会社へ併願応募はご遠慮いただいております。ご了承ください。</p> </div> </div> <div class=\"col-sm-9 col-12 content\">&nbsp;</div> <div class=\"col-sm-9 col-12 content\"><iframe src=\"https://www.youtube.com/embed/hwHBs9V_a4I?si=p-tFLv6DVVsnjCKv\" width=\"301\" height=\"169\"></iframe><iframe src=\"https://www.youtube.com/embed/DxDjFTeyYaU\" width=\"301\" height=\"169\"></iframe></div> </div> <div class=\"col-sm-9 col-12 content\">&nbsp;</div> <h2><span style=\"text-decoration: underline;\"><strong>Job Description</strong></span></h2> <h3>About the Organization/Team・組織/チームについて</h3> <p>The team you will join primarily leads projects related to the renewal of our banking systems. Our in-house engineers take the lead in driving initiatives from scratch — from initial planning and design through to hands-on coding. As a newly established team, you will have the unique opportunity to help shape our development standards and build the engineering environment together from the ground up.<br><br><strong>※ After joining the company, you are expected to be seconded to PayPay Bank as a member of the above project.</strong></p> <p>配属先組織は、銀行システムリニューアルに関わるプロジェクトをメインに進めています。<br>自社エンジニアが中心となって、イチから企画・設計、さらにコーディングまで行います。新しい組織なため自分たちで開発ルールや環境を一緒に作り出すことができます。<br><strong><br>※入社後に上記プロジェクトメンバーとしてPayPay銀行への出向を予定しています。</strong></p> <h3>&nbsp;</h3> <h3>Team Missions・私たちのミッション</h3> <p>Serving as an autonomous QA organization in Product Group</p> <ul> <li>To improve the overall quality of PayPay products and services</li> <li>To develop PayPay quality standards and best practices</li> <li>To gain trust in quality from PayPay Users and Merchants</li> </ul> <p>プロダクトグループにおける独立したQA組織としての役割を担う</p> <ul> <li>PayPayのプロダクトおよびサービス全体の品質向上を推進する</li> <li>PayPayの品質基準およびベストプラクティスを策定・確立する</li> <li>PayPayユーザーおよび加盟店から品質に対する信頼を獲得する</li> </ul> <p>&nbsp;</p> <h3>Job Responsibilities・役割と責任</h3> <ul> <li>Analyze testing requirements to develop comprehensive test scenarios for various test levels</li> <li>Design and create detailed test cases that validate conformance to functional and non-functional requirements</li> <li>Prepare and manage essential test data, tools, and environments for test execution</li> <li>Execute test cases and scripts, meticulously documenting results</li> <li>Drive quality improvement with a strong focus on test automation, while also taking ownership of comprehensive validation activities that include manual testing</li> <li>Log, track, and verify defects, ensuring accurate documentation and timely resolution</li> <li>Collect, organize, and analyze test results to provide thorough reports on all QA activities</li> <li>Analyze testing outcomes and recommend effective solutions for identified issues</li> <li>Maintain and update comprehensive test documentation, ensuring coverage for new features and robust regression testing</li> <li>Support knowledge management and foster collaboration by actively participating in testing discussions and contributing to continuous improvement through lessons learned</li> <li>Act as a Subject Matter Expert (SME) for designated modules, providing critical domain knowledge and support to the QA team</li> <li>Provide guidance and support to junior QA engineers, including onboarding and training</li> <li>Leverage AI tools such as NotebookLM, Gemini, Cursor AI, GitHub Copilot, and OpenAI APIs to accelerate test case design, automation, and exploratory testing</li> <li>Apply prompt engineering and RAG (Retrieval-Augmented Generation) techniques to validate LLM-driven applications, ensuring accuracy, reliability, and robustness</li> <li>Work with OpenAI keys, LLM models, and MCP server integrations, automating API-based interactions and securing AI workflows</li> <li>Test and monitor AI/ML systems for issues such as bias, drift, hallucinations, and performance deviations<br><br></li> <li>各テストレベルに応じた包括的なテストシナリオを策定するため、テスト要件の分析を行います</li> <li>機能要件および非機能要件への適合性を検証する詳細なテストケースの設計・作成を行います</li> <li>テスト実行に必要なテストデータ、ツール、環境の準備および管理を行います</li> <li>テストケースおよびテストスクリプトを実行し、結果を正確に記録します</li> <li>自動化を中心に品質向上を推進しつつ、手動テストも含めた包括的な検証活動を担います</li> <li>不具合の記録・追跡・検証を行い、正確なドキュメント化と迅速な解決を確実にします</li> <li>テスト結果を収集・整理・分析し、QA活動全体に関する包括的なレポートを作成します</li> <li>テスト結果を分析し、特定された課題に対する効果的な解決策を提案します</li> <li>新機能への対応および堅牢な回帰テストを担保するため、テストドキュメントの整備・更新を行います</li> <li>テストに関するディスカッションへ積極的に参加し、ナレッジ共有や振り返りを通じて継続的な改善を推進します</li> <li>担当モジュールにおけるSubject Matter Expert（SME）として、専門知識を活かしQAチームを支援します</li> <li>ジュニアQAエンジニアに対するオンボーディングやトレーニングを含め、指導・サポートを行います</li> <li>NotebookLM、Gemini、Cursor AI、GitHub Copilot、OpenAI APIなどのAIツールを活用し、テストケース設計・自動化・探索的テストを効率化します</li> <li>プロンプトエンジニアリングおよびRAG（Retrieval-Augmented Generation）手法を活用し、LLMを活用したアプリケーションの正確性・信頼性・堅牢性を検証します</li> <li>OpenAIのAPIキー管理、LLMモデル、およびMCPサーバー連携を扱い、APIベースのインタラクションの自動化とAIワークフローの安全性を確保します</li> <li>バイアス、ドリフト、ハルシネーション、性能劣化などの観点からAI／MLシステムのテストおよび監視を行います</li> </ul> <p>&nbsp;</p> <h3>Attractiveness of This Position・本ポジションの魅力</h3> <ul> <li>Gain experience from the design to the introduction of a new system renewal</li> <li>Opportunity to collaboratively build a new organization and environment</li> <li>Acquire high-level planning and proposal capabilities through supporting top management's decision-making and high-level coordination with various departments and affiliated companies, including PayPay</li> <li>Gain frontline work experience in the industry at a company aiming to provide unprecedented financial services during a transformative period in the financial industry</li> <li>Ability to leverage PayPay's service and user base<br><br></li> <li>システムリニューアルの設計から導入まで経験できる</li> <li>新しい組織・環境を一緒に作り上げることができる</li> <li>経営トップの意思決定サポートや各部門・PayPayを始めとした関係会社とのハイレベルな調整を通じ、高い視点に立った企画立案能力を獲得することができる</li> <li>金融業界の変革期のなかで、これまでにない金融サービスの提供を目指す当社において、業界の最前線にて業務経験を積むことができる</li> <li>PayPayのサービス・ユーザー基盤を活用できる</li> </ul> <p>&nbsp;</p> <h3>Project Examples・プロジェクト事例</h3> <ul> <li>Application development for new services and improvements to existing services:<br>・Account opening linked with LINE, inquiry chat<br>・PayPay mini-app integration<br>・Expansion of cardless ATM usage<br>・Improvement of account opening processes<br>・Improvement of various loan services, etc.<br><br></li> <li>新サービスから既存サービスの改善におけるアプリケーション開発を行います。<br>・LINE連携した口座開設、問い合わせチャット<br>・PayPayミニアプリ連携<br>・カードレスATMの利用拡大<br>・口座開設処理の改善<br>・各種ローンサービスの改善 など</li> </ul> <p>&nbsp;</p> <h3>Required Experience/Skills・必要な経験/スキル</h3> <ul> <li>Minimum 3+ years of experience in developing, executing, and maintaining automated test cases for mobile applications, web applications, and/or APIs</li> <li>Proven professional experience with at least one of the following automation frameworks/tools: Appium (for mobile), Playwright/Selenium (for web), or Rest-Assured (for APIs)</li> <li>Proficient in utilizing Cucumber for defining and executing test cases</li> <li>Well-versed in Continuous Integration/Continuous Deployment (CI/CD) tools such as Github actions, Bitrise, or similar platforms</li> <li>Basic understanding of microservices architecture and its associated testing challenges</li> <li>Strong ability to analyze technical requirements, design comprehensive test strategies, and create detailed, effective test cases</li> <li>Exceptional analytical and problem-solving skills, coupled with a meticulous attention to detail</li> <li>Excellent communication skills, a team-oriented mindset, and the ability to work effectively both independently and collaboratively</li> <li>Hands-on experience with AI productivity tools (NotebookLM, Gemini, Cursor AI, GitHub Copilot)</li> <li>Knowledge of OpenAI API usage, key management, embeddings, and LLM integration workflows</li> <li>Familiarity with MCP server concepts and their integration in test automation pipelines</li> <li>Understanding of AI system validation techniques, including testing for bias, hallucinations, drift, and robustness</li> <li>Business level of English<br><br></li> <li>モバイルアプリケーション、Webアプリケーション、および／またはAPIにおける自動テストケースの設計・実行・保守に関する実務経験3年以上</li> <li>以下のいずれかの自動化フレームワーク／ツールを用いた実務経験：Appium（モバイル向け）、Selenium（Web向け）、Rest-Assured（API向け）</li> <li>Cucumberを用いたテストケースの定義および実行に関する知識・経験</li> <li>Jenkins、BitriseなどのCI/CDツール、または同等のプラットフォームに関する十分な理解</li> <li>マイクロサービスアーキテクチャの基礎知識およびそれに伴うテスト上の課題への理解</li> <li>技術要件を分析し、包括的なテスト戦略を設計し、詳細かつ効果的なテストケースを作成する高い能力</li> <li>優れた分析力および問題解決能力、ならびに細部にまで注意を払う姿勢</li> <li>高いコミュニケーション能力とチーム志向を持ち、独立しても協働でも効果的に業務を遂行できる能力</li> <li>AI系生産性向上ツール（NotebookLM、Gemini、Cursor AI、GitHub Copilotなど）の実務使用経験</li> <li>OpenAI APIの利用、キー管理、Embedding、およびLLM統合ワークフローに関する知識</li> <li>MCPサーバーの概念およびテスト自動化パイプラインへの統合に関する理解</li> <li>バイアス、ハルシネーション、ドリフト、ロバストネス検証など、AIシステムのバリデーション手法に関する理解</li> <li>ビジネスレベルの英語力</li> </ul> <p>&nbsp;</p> <h3>Preferred Qualifications/Skills・あると望ましい経験/スキル</h3> <ul> <li>ISTQB or an equivalent QA certification</li> <li>Experience working in Agile or other fast-paced development environments</li> <li>Familiarity with the financial or payments domain is highly desirable</li> <li>Experience in proposing and standardizing QA processes, with a proven ability to collaborate effectively with cross-functional teams</li> <li>Experience in designing and executing performance tests using tools such as Gatling, wrk, or JMeter</li> <li>Familiarity with Docker and Kubernetes for containerization and orchestration</li> <li>Experience with bash or other command-line interface (CLI) scripting</li> <li>Coding experience in building web or mobile-based applications</li> <li>A strong sense of curiosity and a passion for continuously learning new technologies are definite plusses</li> <li>Ability to conduct business in Japanese (native-level proficiency or equivalent to JLPT N1/N2)</li> <li>Proven track record of integrating AI-assisted development into system design and delivery</li> <li>Contributions to AI-related open-source projects or automation of workflows with AI is a plus<br><br></li> <li>ISTQBまたは同等のQA関連資格</li> <li>アジャイル開発、またはその他のスピード感のある開発環境での業務経験</li> <li>金融または決済分野に関する知識・経験があれば尚可</li> <li>QAプロセスの提案および標準化の経験があり、クロスファンクショナルなチームと効果的に連携できる実績</li> <li>Gatling、wrk、JMeterなどのツールを用いたパフォーマンステストの設計および実行経験</li> <li>DockerやKubernetesを用いたコンテナ化およびオーケストレーションに関する知識・経験</li> <li>bash、またはその他のCLI（コマンドラインインターフェース）スクリプトの使用経験</li> <li>Webアプリケーションまたはモバイルアプリケーションの開発におけるコーディング経験</li> <li>新しい技術を継続的に学ぶことへの強い好奇心と情熱をお持ちの方は特に歓迎します</li> <li>日本語での業務遂行が可能な方（母国語、または日本語能力試験N1／N2相当）</li> <li>AI支援開発をシステム設計およびデリバリーに統合した実績</li> <li>AI関連のオープンソースプロジェクトへの貢献、またはAIを活用したワークフロー自動化の経験があれば尚可</li> </ul> <p>&nbsp;</p> <h3>Desired Candidate Profile・求める人物像</h3> <ul> <li>Individuals who can logically structure their thoughts and communicate effectively</li> <li>Individuals who can approach everything with a strong sense of ownership<br><br></li> <li>ものごとを論理的に組み立ててコミュニケーションが取れる方</li> <li>当事者意識をもって何事も取り組むことができる方</li> </ul> <h3>&nbsp;</h3> <h3>PayPay 5 senses</h3> <ul> <li>Please refer&nbsp;<a href=\"https://speakerdeck.com/paypaycorporation/e1f1b5f41d8b3b6f7982ed4ca7619d58\" target=\"_blank\">PayPay 5 senses&nbsp;</a>to learn what we value at work</li> </ul> <p>&nbsp;</p> <h3>Related position in PayPay Group</h3> <ul> <li>PayPay Card: <a href=\"https://grnh.se/d9ffa0e58us\">Backend Engineer</a></li> <li><a href=\"https://speakerdeck.com/paypaycorporation/backend-engineer-comparison\">What is differences with PayPay</a>&nbsp; (Please choose the position that best aligns with your career goals, as we do not allow simultaneous applications for two positions）</li> </ul> <p>&nbsp;</p> <h2><span style=\"text-decoration: underline;\"><strong>Working Conditions&nbsp;</strong></span></h2> <h4 id=\"id-求人票テンプレート一覧-EmploymentStatus\">Employment Status</h4> <ul> <li>Full Time</li> </ul> <h4 id=\"id-求人票テンプレート一覧-OfficeLocation\">Office Location</h4> <ul> <li>Hybrid Workstyle<br>※ You will be expected to work in the office, in alignment with organizational guidelines and team objectives.</li> <li> <div><a href=\"https://speakerdeck.com/paypaycorporation/life-in-japan\">LIFE in JAPAN FACTBOOK</a></div> </li> </ul> <h4 id=\"id-求人票テンプレート一覧-WorkHours\">Work Hours</h4> <ul> <li>Super Flex Time (No Core Time)</li> <li>In principle, 9:00am-5:45pm + 1h break (actual working hours: 7h45m + 1h break)</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Holidays\">Holidays</h4> <ul> <li> <p>Every Sat/Sun/National holidays (In Japan)/New Year's break/Company-designated Special days</p> </li> </ul> <p><strong>Paid leave</strong></p> <ul> <li>Annual leave (up to 14 days in the first year, granted proportionally according to the month of employment. Can be used from the date of hire)</li> <li>Personal leave (5 days each year, granted proportionally according to the month of employment）<br>＊PayPay's own special paid leave system, which can be used to attend to illnesses, injuries, hospital visits, etc., of the employee, family members, pets, etc.</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Salary\">Salary</h4> <ul> <li>Annual salary paid in 12 installments (monthly)</li> <li>Based on skills, experience, and abilities</li> <li>Reviewed once a year</li> <li>Late overtime allowance<br><br>※Payroll payment can be changed to digital salary payment “PayPay Paycheck” for an amount set by you</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Benefits\">Benefits</h4> <ul> <li>Social Insurance (health insurance, employee pension, employment insurance and compensation insurance)</li> <li>401K</li> <li>Translation/Interpretation support</li> <li>VISA sponsor + Relocation support</li> </ul> <p>&nbsp;</p> <h2><strong>待遇・条件</strong></h2> <h4 id=\"id-待遇・条件の記載方法-雇用形態\">雇用形態</h4> <ul> <li>正社員</li> </ul> <h4 id=\"id-待遇・条件の記載方法-勤務地\">勤務地</h4> <ul> <li>Hybrid Workstyle<br>※所属組織のルールおよび業務指示に応じて出社/リモート対応頂きます。</li> </ul> <h4 id=\"id-待遇・条件の記載方法-勤務時間\">勤務時間</h4> <ul> <li>スーパーフレックス制（コアタイム無し）</li> <li>原則：午前9時～午後5時45分（実働7時間45分＋休憩時間 1時間）</li> </ul> <h4 id=\"id-待遇・条件の記載方法-休日・休暇\">休日</h4> <ul> <li> <p>土日祝日、年末年始および会社指定日</p> </li> </ul> <p><strong>休暇（法定</strong><strong>休暇</strong><strong>および会社</strong><strong>福利厚生）</strong></p> <ul> <li>年次有給休暇(初年度14日間、入社月に応じて按分付与。入社日から使用可）</li> <li>パーソナル休暇（毎年度５日間付与/初年度入社月により3日間もしくは5日間付与）<br>※PayPay独自の特別有給休暇制度で、本人/家族/ペットなどの病気/ケガ/通院付き添い等にご使用頂けます。</li> </ul> <h4 id=\"id-待遇・条件の記載方法-給与\">給与</h4> <ul> <li>年俸制（一部固定残業代含む）</li> <li>経験、スキル、業績、貢献度に応じ当社規定により決定</li> <li>毎年1回見直し</li> <li>時間外勤務手当、深夜勤務手当有<br><br>※給与支給について、一部をPayPayアカウントで受け取ることが可能です（給与デジタル支払いに対応）</li> </ul> <h4 id=\"id-待遇・条件の記載方法-ベネフィット\">ベネフィット</h4> <ul> <li>社会保険（健康保険、厚生年金、雇用保険、労災保険）</li> <li>企業型確定拠出年金制度</li> <li>語学学習のサポート</li> </ul><div class=\"content-conclusion\"><hr> <p><strong>Other Information:</strong></p> <ul> <li><a href=\"https://insideout.paypay.ne.jp/\" target=\"_blank\">PayPay Inside-Out (Corporate Blog) /JP</a></li> <li><a href=\"https://insideout.paypay.ne.jp/en/\" target=\"_blank\">PayPay Inside-out (Corporate Blog) /ENG</a></li> <li><a href=\"https://blog.paypay.ne.jp/\" target=\"_blank\">PayPay Product Blog&nbsp;/JP</a></li> <li><a href=\"https://blog.paypay.ne.jp/en/\" target=\"_blank\">PayPay Product Blog /ENG</a></li> <li><a href=\"https://www.youtube.com/watch?v=IU0zLh1Qnuk\">PIVOT動画：【PayPayが仕掛ける金融革命】</a></li> </ul></div>",
+      "description": "<p><span style=\"text-decoration: underline;\"><strong><img style=\"max-width: 100%;\" src=\"https://i.imgur.com/GF7HrSj.jpg\" alt=\"\" width=\"300\"></strong></span></p> <div class=\"col-sm-9 col-12 content\"> <h2 class=\"col-sm-9 col-12 content\"><strong>About PayPay</strong></h2> <div class=\"col-sm-9 col-12 content\"> <p>PayPay is a FinTech company that has grown to over 76M (as of November 2026) users since its launch in 2018. Our team is hugely diverse with members from over 50 different countries.</p> <p><strong>OUR VISION IS UNLIMITED_ </strong></p> <p>We dare to believe that we do not need a clear vision to create a future beyond our imagination. PayPay will always stay true to our roots and realize a vision (future) that no one else can imagine by constantly taking risks and challenging ourselves. With this mindset, you will be presented with new and exciting opportunities on a daily basis and have the opportunity to grow and reach new dimensions that you could never have imagined. We are looking for people who can embrace this challenge, refresh the product at breakneck speed and promote PayPay with professionalism and passion.<br>※ Please note that you cannot apply or be selected in parallel with PayPay Corporation, PayPay Card Corporation and PayPay Securities Corporation.</p> <p>2018年にサービスを開始してから約8年でユーザー数7600万人を突破したフィンテック企業であるPayPayは約50か国の国と地域から集まった多様なメンバーで構成されています。</p> <p><strong>OUR VISION IS UNLIMITED_</strong></p> <div class=\"col-sm-9 col-12 content\"> <p>我々は自分たちの想像を超える未来を創るためにあえて明確なビジョンは必要ないと考えています。常にDay1であるスタンスを忘れずに、誰もが想像できないようなビジョン（未来）を実現していくのがPayPayです。<br>この壮大なビジョンに前向きに取り組み、他社に真似できない圧倒的なスピードでプロダクトを磨き上げ、日本のキャッシュレス決済、またそれを使用した金融ライフプラットフォームとしての普及を一気に推進することにプロフェッショナルとして情熱を持って取り組み、自ら課題発見し、周囲と協力して新しい価値創出を共に推進する仲間を募集します。</p> <p>※ PayPay株式会社へご応募いただく際にはPayPayカード株式会社、PayPay証券株式会社へ併願応募はご遠慮いただいております。ご了承ください。</p> </div> </div> <div class=\"col-sm-9 col-12 content\">&nbsp;</div> <div class=\"col-sm-9 col-12 content\"><iframe src=\"https://www.youtube.com/embed/hwHBs9V_a4I?si=p-tFLv6DVVsnjCKv\" width=\"301\" height=\"169\"></iframe><iframe src=\"https://www.youtube.com/embed/DxDjFTeyYaU\" width=\"301\" height=\"169\"></iframe></div> </div> <div class=\"col-sm-9 col-12 content\">&nbsp;</div> <h2><span style=\"text-decoration: underline;\"><strong>Job Description</strong></span></h2> <h3>About the Organization/Team・組織/チームについて</h3> <p>The team you will join primarily leads projects related to the renewal of our banking systems. Our in-house engineers take the lead in driving initiatives from scratch — from initial planning and design through to hands-on coding. As a newly established team, you will have the unique opportunity to help shape our development standards and build the engineering environment together from the ground up.<br><br><strong>※ After joining the company, you are expected to be seconded to PayPay Bank as a member of the above project.</strong></p> <p>配属先組織は、銀行システムリニューアルに関わるプロジェクトをメインに進めています。<br>自社エンジニアが中心となって、イチから企画・設計、さらにコーディングまで行います。新しい組織なため自分たちで開発ルールや環境を一緒に作り出すことができます。<br><strong><br>※入社後に上記プロジェクトメンバーとしてPayPay銀行への出向を予定しています。</strong></p> <h3>&nbsp;</h3> <h3>Team Missions・私たちのミッション</h3> <p>Serving as an autonomous QA organization in Product Group</p> <ul> <li>To improve the overall quality of PayPay products and services</li> <li>To develop PayPay quality standards and best practices</li> <li>To gain trust in quality from PayPay Users and Merchants</li> </ul> <p>プロダクトグループにおける独立したQA組織としての役割を担う</p> <ul> <li>PayPayのプロダクトおよびサービス全体の品質向上を推進する</li> <li>PayPayの品質基準およびベストプラクティスを策定・確立する</li> <li>PayPayユーザーおよび加盟店から品質に対する信頼を獲得する</li> </ul> <p>&nbsp;</p> <h3>Job Responsibilities・役割と責任</h3> <ul> <li>Analyze testing requirements to develop comprehensive test scenarios for various test levels</li> <li>Design and create detailed test cases that validate conformance to functional and non-functional requirements</li> <li>Prepare and manage essential test data, tools, and environments for test execution</li> <li>Execute test cases and scripts, meticulously documenting results</li> <li>Drive quality improvement with a strong focus on test automation, while also taking ownership of comprehensive validation activities that include manual testing</li> <li>Log, track, and verify defects, ensuring accurate documentation and timely resolution</li> <li>Collect, organize, and analyze test results to provide thorough reports on all QA activities</li> <li>Analyze testing outcomes and recommend effective solutions for identified issues</li> <li>Maintain and update comprehensive test documentation, ensuring coverage for new features and robust regression testing</li> <li>Support knowledge management and foster collaboration by actively participating in testing discussions and contributing to continuous improvement through lessons learned</li> <li>Act as a Subject Matter Expert (SME) for designated modules, providing critical domain knowledge and support to the QA team</li> <li>Provide guidance and support to junior QA engineers, including onboarding and training</li> <li>Leverage AI tools such as NotebookLM, Gemini, Cursor AI, GitHub Copilot, and OpenAI APIs to accelerate test case design, automation, and exploratory testing</li> <li>Apply prompt engineering and RAG (Retrieval-Augmented Generation) techniques to validate LLM-driven applications, ensuring accuracy, reliability, and robustness</li> <li>Work with OpenAI keys, LLM models, and MCP server integrations, automating API-based interactions and securing AI workflows</li> <li>Test and monitor AI/ML systems for issues such as bias, drift, hallucinations, and performance deviations<br><br></li> <li>各テストレベルに応じた包括的なテストシナリオを策定するため、テスト要件の分析を行います</li> <li>機能要件および非機能要件への適合性を検証する詳細なテストケースの設計・作成を行います</li> <li>テスト実行に必要なテストデータ、ツール、環境の準備および管理を行います</li> <li>テストケースおよびテストスクリプトを実行し、結果を正確に記録します</li> <li>自動化を中心に品質向上を推進しつつ、手動テストも含めた包括的な検証活動を担います</li> <li>不具合の記録・追跡・検証を行い、正確なドキュメント化と迅速な解決を確実にします</li> <li>テスト結果を収集・整理・分析し、QA活動全体に関する包括的なレポートを作成します</li> <li>テスト結果を分析し、特定された課題に対する効果的な解決策を提案します</li> <li>新機能への対応および堅牢な回帰テストを担保するため、テストドキュメントの整備・更新を行います</li> <li>テストに関するディスカッションへ積極的に参加し、ナレッジ共有や振り返りを通じて継続的な改善を推進します</li> <li>担当モジュールにおけるSubject Matter Expert（SME）として、専門知識を活かしQAチームを支援します</li> <li>ジュニアQAエンジニアに対するオンボーディングやトレーニングを含め、指導・サポートを行います</li> <li>NotebookLM、Gemini、Cursor AI、GitHub Copilot、OpenAI APIなどのAIツールを活用し、テストケース設計・自動化・探索的テストを効率化します</li> <li>プロンプトエンジニアリングおよびRAG（Retrieval-Augmented Generation）手法を活用し、LLMを活用したアプリケーションの正確性・信頼性・堅牢性を検証します</li> <li>OpenAIのAPIキー管理、LLMモデル、およびMCPサーバー連携を扱い、APIベースのインタラクションの自動化とAIワークフローの安全性を確保します</li> <li>バイアス、ドリフト、ハルシネーション、性能劣化などの観点からAI／MLシステムのテストおよび監視を行います</li> </ul> <p>&nbsp;</p> <h3>Attractiveness of This Position・本ポジションの魅力</h3> <ul> <li>Gain experience from the design to the introduction of a new system renewal</li> <li>Opportunity to collaboratively build a new organization and environment</li> <li>Acquire high-level planning and proposal capabilities through supporting top management's decision-making and high-level coordination with various departments and affiliated companies, including PayPay</li> <li>Gain frontline work experience in the industry at a company aiming to provide unprecedented financial services during a transformative period in the financial industry</li> <li>Ability to leverage PayPay's service and user base<br><br></li> <li>システムリニューアルの設計から導入まで経験できる</li> <li>新しい組織・環境を一緒に作り上げることができる</li> <li>経営トップの意思決定サポートや各部門・PayPayを始めとした関係会社とのハイレベルな調整を通じ、高い視点に立った企画立案能力を獲得することができる</li> <li>金融業界の変革期のなかで、これまでにない金融サービスの提供を目指す当社において、業界の最前線にて業務経験を積むことができる</li> <li>PayPayのサービス・ユーザー基盤を活用できる</li> </ul> <p>&nbsp;</p> <h3>Project Examples・プロジェクト事例</h3> <ul> <li>Application development for new services and improvements to existing services:<br>・Account opening linked with LINE, inquiry chat<br>・PayPay mini-app integration<br>・Expansion of cardless ATM usage<br>・Improvement of account opening processes<br>・Improvement of various loan services, etc.<br><br></li> <li>新サービスから既存サービスの改善におけるアプリケーション開発を行います。<br>・LINE連携した口座開設、問い合わせチャット<br>・PayPayミニアプリ連携<br>・カードレスATMの利用拡大<br>・口座開設処理の改善<br>・各種ローンサービスの改善 など</li> </ul> <p>&nbsp;</p> <h3>Required Experience/Skills・必要な経験/スキル</h3> <ul> <li>Minimum 3+ years of experience in developing, executing, and maintaining automated test cases for mobile applications, web applications, and/or APIs</li> <li>Proven professional experience with at least one of the following automation frameworks/tools: Appium (for mobile), Playwright/Selenium (for web), or Rest-Assured (for APIs)</li> <li>Proficient in utilizing Cucumber for defining and executing test cases</li> <li>Well-versed in Continuous Integration/Continuous Deployment (CI/CD) tools such as Github actions, Bitrise, or similar platforms</li> <li>Basic understanding of microservices architecture and its associated testing challenges</li> <li>Strong ability to analyze technical requirements, design comprehensive test strategies, and create detailed, effective test cases</li> <li>Exceptional analytical and problem-solving skills, coupled with a meticulous attention to detail</li> <li>Excellent communication skills, a team-oriented mindset, and the ability to work effectively both independently and collaboratively</li> <li>Hands-on experience with AI productivity tools (NotebookLM, Gemini, Cursor AI, GitHub Copilot)</li> <li>Knowledge of OpenAI API usage, key management, embeddings, and LLM integration workflows</li> <li>Familiarity with MCP server concepts and their integration in test automation pipelines</li> <li>Understanding of AI system validation techniques, including testing for bias, hallucinations, drift, and robustness</li> <li>Business level of English<br><br></li> <li>モバイルアプリケーション、Webアプリケーション、および／またはAPIにおける自動テストケースの設計・実行・保守に関する実務経験3年以上</li> <li>以下のいずれかの自動化フレームワーク／ツールを用いた実務経験：Appium（モバイル向け）、Selenium（Web向け）、Rest-Assured（API向け）</li> <li>Cucumberを用いたテストケースの定義および実行に関する知識・経験</li> <li>Jenkins、BitriseなどのCI/CDツール、または同等のプラットフォームに関する十分な理解</li> <li>マイクロサービスアーキテクチャの基礎知識およびそれに伴うテスト上の課題への理解</li> <li>技術要件を分析し、包括的なテスト戦略を設計し、詳細かつ効果的なテストケースを作成する高い能力</li> <li>優れた分析力および問題解決能力、ならびに細部にまで注意を払う姿勢</li> <li>高いコミュニケーション能力とチーム志向を持ち、独立しても協働でも効果的に業務を遂行できる能力</li> <li>AI系生産性向上ツール（NotebookLM、Gemini、Cursor AI、GitHub Copilotなど）の実務使用経験</li> <li>OpenAI APIの利用、キー管理、Embedding、およびLLM統合ワークフローに関する知識</li> <li>MCPサーバーの概念およびテスト自動化パイプラインへの統合に関する理解</li> <li>バイアス、ハルシネーション、ドリフト、ロバストネス検証など、AIシステムのバリデーション手法に関する理解</li> <li>ビジネスレベルの英語力</li> </ul> <p>&nbsp;</p> <h3>Preferred Qualifications/Skills・あると望ましい経験/スキル</h3> <ul> <li>ISTQB or an equivalent QA certification</li> <li>Experience working in Agile or other fast-paced development environments</li> <li>Familiarity with the financial or payments domain is highly desirable</li> <li>Experience in proposing and standardizing QA processes, with a proven ability to collaborate effectively with cross-functional teams</li> <li>Experience in designing and executing performance tests using tools such as Gatling, wrk, or JMeter</li> <li>Familiarity with Docker and Kubernetes for containerization and orchestration</li> <li>Experience with bash or other command-line interface (CLI) scripting</li> <li>Coding experience in building web or mobile-based applications</li> <li>A strong sense of curiosity and a passion for continuously learning new technologies are definite plusses</li> <li>Ability to conduct business in Japanese (native-level proficiency or equivalent to JLPT N1/N2)</li> <li>Proven track record of integrating AI-assisted development into system design and delivery</li> <li>Contributions to AI-related open-source projects or automation of workflows with AI is a plus<br><br></li> <li>ISTQBまたは同等のQA関連資格</li> <li>アジャイル開発、またはその他のスピード感のある開発環境での業務経験</li> <li>金融または決済分野に関する知識・経験があれば尚可</li> <li>QAプロセスの提案および標準化の経験があり、クロスファンクショナルなチームと効果的に連携できる実績</li> <li>Gatling、wrk、JMeterなどのツールを用いたパフォーマンステストの設計および実行経験</li> <li>DockerやKubernetesを用いたコンテナ化およびオーケストレーションに関する知識・経験</li> <li>bash、またはその他のCLI（コマンドラインインターフェース）スクリプトの使用経験</li> <li>Webアプリケーションまたはモバイルアプリケーションの開発におけるコーディング経験</li> <li>新しい技術を継続的に学ぶことへの強い好奇心と情熱をお持ちの方は特に歓迎します</li> <li>日本語での業務遂行が可能な方（母国語、または日本語能力試験N1／N2相当）</li> <li>AI支援開発をシステム設計およびデリバリーに統合した実績</li> <li>AI関連のオープンソースプロジェクトへの貢献、またはAIを活用したワークフロー自動化の経験があれば尚可</li> </ul> <p>&nbsp;</p> <h3>Desired Candidate Profile・求める人物像</h3> <ul> <li>Individuals who can logically structure their thoughts and communicate effectively</li> <li>Individuals who can approach everything with a strong sense of ownership<br><br></li> <li>ものごとを論理的に組み立ててコミュニケーションが取れる方</li> <li>当事者意識をもって何事も取り組むことができる方</li> </ul> <h3>&nbsp;</h3> <h3>PayPay 5 senses</h3> <ul> <li>Please refer&nbsp;<a href=\"https://speakerdeck.com/paypaycorporation/e1f1b5f41d8b3b6f7982ed4ca7619d58\" target=\"_blank\">PayPay 5 senses&nbsp;</a>to learn what we value at work</li> </ul> <p>&nbsp;</p> <h3>Related position in PayPay Group</h3> <ul> <li>PayPay Card: <a href=\"https://grnh.se/d9ffa0e58us\">Backend Engineer</a></li> <li><a href=\"https://speakerdeck.com/paypaycorporation/backend-engineer-comparison\">What is differences with PayPay</a>&nbsp; (Please choose the position that best aligns with your career goals, as we do not allow simultaneous applications for two positions）</li> </ul> <p>&nbsp;</p> <h2><span style=\"text-decoration: underline;\"><strong>Working Conditions&nbsp;</strong></span></h2> <h4 id=\"id-求人票テンプレート一覧-EmploymentStatus\">Employment Status</h4> <ul> <li>Full Time</li> </ul> <h4 id=\"id-求人票テンプレート一覧-OfficeLocation\">Office Location</h4> <ul> <li>Hybrid Workstyle<br>※ You will be expected to work in the office, in alignment with organizational guidelines and team objectives.</li> </ul> <h4 id=\"id-求人票テンプレート一覧-WorkHours\">Work Hours</h4> <ul> <li>Super Flex Time (No Core Time)</li> <li>In principle, 9:00am-5:45pm + 1h break (actual working hours: 7h45m + 1h break)</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Holidays\">Holidays</h4> <ul> <li> <p>Every Sat/Sun/National holidays (In Japan)/New Year's break/Company-designated Special days</p> </li> </ul> <p><strong>Paid leave</strong></p> <ul> <li>Annual leave (up to 14 days in the first year, granted proportionally according to the month of employment. Can be used from the date of hire)</li> <li>Personal leave (5 days each year, granted proportionally according to the month of employment）<br>＊PayPay's own special paid leave system, which can be used to attend to illnesses, injuries, hospital visits, etc., of the employee, family members, pets, etc.</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Salary\">Salary</h4> <ul> <li>Annual salary paid in 12 installments (monthly)</li> <li>Based on skills, experience, and abilities</li> <li>Reviewed once a year</li> <li>Late overtime allowance<br><br>※Payroll payment can be changed to digital salary payment “PayPay Paycheck” for an amount set by you</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Benefits\">Benefits</h4> <ul> <li>Social Insurance (health insurance, employee pension, employment insurance and compensation insurance)</li> <li>401K</li> <li>Translation/Interpretation support</li> <li>VISA sponsor + Relocation support</li> </ul> <p>&nbsp;</p> <h2><strong>待遇・条件</strong></h2> <h4 id=\"id-待遇・条件の記載方法-雇用形態\">雇用形態</h4> <ul> <li>正社員</li> </ul> <h4 id=\"id-待遇・条件の記載方法-勤務地\">勤務地</h4> <ul> <li>Hybrid Workstyle<br>※所属組織のルールおよび業務指示に応じて出社/リモート対応頂きます。</li> </ul> <h4 id=\"id-待遇・条件の記載方法-勤務時間\">勤務時間</h4> <ul> <li>スーパーフレックス制（コアタイム無し）</li> <li>原則：午前9時～午後5時45分（実働7時間45分＋休憩時間 1時間）</li> </ul> <h4 id=\"id-待遇・条件の記載方法-休日・休暇\">休日</h4> <ul> <li> <p>土日祝日、年末年始および会社指定日</p> </li> </ul> <p><strong>休暇（法定</strong><strong>休暇</strong><strong>および会社</strong><strong>福利厚生）</strong></p> <ul> <li>年次有給休暇(初年度14日間、入社月に応じて按分付与。入社日から使用可）</li> <li>パーソナル休暇（毎年度５日間付与/初年度入社月により3日間もしくは5日間付与）<br>※PayPay独自の特別有給休暇制度で、本人/家族/ペットなどの病気/ケガ/通院付き添い等にご使用頂けます。</li> </ul> <h4 id=\"id-待遇・条件の記載方法-給与\">給与</h4> <ul> <li>年俸制（一部固定残業代含む）</li> <li>経験、スキル、業績、貢献度に応じ当社規定により決定</li> <li>毎年1回見直し</li> <li>時間外勤務手当、深夜勤務手当有<br><br>※給与支給について、一部をPayPayアカウントで受け取ることが可能です（給与デジタル支払いに対応）</li> </ul> <h4 id=\"id-待遇・条件の記載方法-ベネフィット\">ベネフィット</h4> <ul> <li>社会保険（健康保険、厚生年金、雇用保険、労災保険）</li> <li>企業型確定拠出年金制度</li> <li>語学学習のサポート</li> </ul><div class=\"content-conclusion\"><hr> <p><strong>Other Information:</strong></p> <ul> <li><a href=\"https://insideout.paypay.ne.jp/\" target=\"_blank\">PayPay Inside-Out (Corporate Blog) /JP</a></li> <li><a href=\"https://insideout.paypay.ne.jp/en/\" target=\"_blank\">PayPay Inside-out (Corporate Blog) /ENG</a></li> <li><a href=\"https://blog.paypay.ne.jp/\" target=\"_blank\">PayPay Product Blog&nbsp;/JP</a></li> <li><a href=\"https://blog.paypay.ne.jp/en/\" target=\"_blank\">PayPay Product Blog /ENG</a></li> <li><a href=\"https://www.youtube.com/watch?v=IU0zLh1Qnuk\">PIVOT動画：【PayPayが仕掛ける金融革命】</a></li> </ul></div>",
       "url": "https://job-boards.greenhouse.io/paypay/jobs/5839071004",
       "verified": true,
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "PayPay"
       ],
@@ -338,7 +350,7 @@
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Justlife"
       ],
@@ -367,7 +379,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "YouTrip"
       ],
@@ -398,7 +410,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Brankas"
       ],
@@ -427,7 +439,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Stockbit"
       ],
@@ -461,7 +473,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Justlife"
       ],
@@ -495,7 +507,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Justlife"
       ],
@@ -531,7 +543,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Justlife"
       ],
@@ -572,7 +584,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "idataraya"
       ],
@@ -600,7 +612,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -628,7 +640,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -654,7 +666,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Wise"
       ],
@@ -682,7 +694,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Wise"
       ],
@@ -712,7 +724,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Wise"
       ],
@@ -741,7 +753,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Wise"
       ],
@@ -769,7 +781,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Wise"
       ],
@@ -798,7 +810,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-11-29T23:07:48.162Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
       "sources": [
         "Wise"
       ],
@@ -817,6 +829,505 @@
           "Outside software QA roles"
         ]
       }
+    },
+    "e3f8c27bcae9355f2e41": {
+      "title": "Sr. Software Development Engineer in Test I",
+      "company": "Ajaib",
+      "url": "https://hiringcafe.com/job/sr-software-development-engineer-in-test-i-ajaib-jakarta-jakarta-zw7hp5y4hurph2xu",
+      "verified": false,
+      "location": "Jakarta, Jakarta, Indonesia",
+      "employment": "Full Time",
+      "datePosted": "2026-11-19T06:05:09.740Z",
+      "description": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings. To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries. Role Overview As a Sr. SDET I at Ajaib, Indonesia's leading fintech platform empowering millions of retail investors, you help redefine how quality engineering is done at scale. You design automation systems, performance frameworks and shift-left quality practices for our high-growth microservices platform. Within your first 6 months, you will be driving test strategy for critical services that process millions of transactions daily and mentoring engineers on best-in-class automation practices, shaping the future of quality engineering at Ajaib. Own test strategy for assigned modules and services from requirements to deployment, ensuring zero-defect releases at scale. Design and develop robust, scalable automation frameworks for APIs, UI and end-to-end workflows supporting millions of transactions per day. Partner with backend and frontend teams to create integration, contract and resilience tests that guarantee seamless functionality across microservices. Temporarily lead frontend test automation, transitioning ownership to the frontend engineering team while maintaining high coverage. Drive shift-left quality practices: integrate automated checks into CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI) to reduce pipeline run time and flakiness. Mentor and coach junior engineers (SDET and manual QAs), upskilling them in automation, API testing and engineering productivity. Contribute to non-functional testing (performance, load, security, chaos) to harden Ajaib's platform against scale and fintech-specific risks. Champion continuous improvement by bringing new tools, metrics and methodologies to raise the bar for quality across the company. Requirements Education: Bachelor's degree in Computer Science, Software Engineering, or a related field. Experience: 4-6 years of experience in software development or test automation, owning test design and implementation for complex modules or services. Languages: Strong programming skills in Python, Java, or JavaScript/TypeScript, with a focus on maintainable test code. Automation Frameworks: Deep expertise in modern automation frameworks such as WebdriverIO, Selenium, Appium, Cypress, Playwright, or REST Assured. API & Microservices Testing: Proficiency in API and microservices testing tools and best practices (Postman/Newman, contract testing). CI/CD & Version Control: Experience with CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI, CircleCI) and Git. Database Testing: Solid database testing skills, including writing and executing complex SQL queries. Non-functional Testing: Exposure to performance or security testing (JMeter, Gatling, k6, OWASP) is a plus. Mindset: Exceptional analytical, debugging and problem-solving skills with a keen eye for detail; excellent communication and collaboration skills in a fast-paced, cross-functional environment. AI-assisted Testing: Experience with AI-assisted automation tools, or integrating AI to optimize test coverage and efficiency. Benefits Performance Bonus - Get rewarded for the impact you make Private Insurance - Comprehensive health coverage for you Paid Time Off - Take the time you need to recharge and come back stronger Learning & Development - Company-sponsored training, courses, and professional certifications Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office Career Growth - Work closely with experienced leaders and take on meaningful ownership as we scale Employee Perks - Enjoy exclusive discounts, partnerships, and lifestyle perks Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 86,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "AI-assisted QA",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
+    },
+    "bd9c7722d3df0ee06ab6": {
+      "title": "Software Engineer In Test Automation Testing (junior- senior level)",
+      "company": "Cermati Fintech Group",
+      "url": "https://hiringcafe.com/job/software-engineer-in-test-automation-testing-junior-senior-level-ilomcfnknd3ai4f2",
+      "verified": false,
+      "location": "Jakarta, Jakarta, Indonesia",
+      "employment": "Full Time",
+      "datePosted": "2026-10-22T08:01:39.649Z",
+      "description": "Job Description: Create detailed, comprehensive and well-structured test plans and test cases Design, develop and execute automation scripts using open source tools that is fast, scalable, easy to monitor and maintain Create code that's easy to read Able to perform Test Automation and set up frameworks on multiple application platforms like Web, Mobile - Android and API Work with the team to maintain, improve and clean your code Review each other's code and learn the software engineering best practices Work with deployments teams and resolve issues for the system Build and manage automated build/test/deployment environments Qualifications: A formal degree in Computer Science is preferred, but junior candidates with demonstrable skills and experience are equally valued 3 - 5 years of overall experience in software testing for Mid to Senior level, with strong focus on automation. Hands-on experience in Web, Mobile, and API automation using tools like Selenium, Appium, and REST-based tools. Strong programming skills in at least one language (Java, Python, or JavaScript) with the ability to write clean and maintainable automation code. Experience working with automation frameworks such as WebdriverIO and BDD frameworks (e.g., Cucumber), including contributing to framework improvements. Good understanding of SDLC and STLC, with experience in Agile development environments. Experience in designing test strategies, writing test cases (positive, negative, edge cases), and identifying automation opportunities. Practical exposure to CI/CD pipelines (e.g., Jenkins, GitHub Actions), including integrating and maintaining automation suites. Experience in maintaining and scaling automation suites, ensuring stability and reliability of test execution. Ability to take ownership of features/modules and collaborate with cross-functional teams",
+      "source": "HiringCafe",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 90,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "BDD / Cucumber",
+          "API testing",
+          "CI/CD",
+          "Mobile testing",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Salary undisclosed",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
+    },
+    "3d033a0df071673c921d": {
+      "title": "Software Engineer in Test - SDE III",
+      "company": "Kredivo Group",
+      "url": "https://hiringcafe.com/job/software-engineer-in-test-sde-iii-kredivo-group-jakarta-jakarta-48gwm7nhct180ull",
+      "verified": false,
+      "location": "Jakarta, Jakarta, Indonesia",
+      "employment": "Full Time",
+      "datePosted": "2026-10-13T06:51:36.813Z",
+      "description": "About The Job: Write test scripts to automate complex test cases and scenarios for mobile apps and/or web apps Analyze user stories to define test plan, including test scenarios and test cases, that will ensure the acceptance criteria of the story are being fulfilled Execute all relevant testing types for the story, including user interface testing, functionality testing, performance testing, regression testing, unit testing, system testing, or integration testing Document your analysis and test reports About You: Minimum 5+ years’ experience in test planning, design, development, execution, and management of automation tests for mobile apps(android and ios). Proficiency in Web testing and API test Automation. Should have good experience in Selenium, Serenity, Appium, Java Programming, and sufficient Knowledge of other Automation Tools. Expertise in implementing TestNG and BDD frameworks. Good Knowledge working and running automation tests on Browserstack. Establish an automated test environment for UI and non-UI testing. Define the standards for automation and Create Documentation. Train and mentor Automation Testers on best coding practices, review existing code and suggest the improvements and ensure that they have necessary skills to perform their job effectively. Clearly Understanding Business Requirements and cross collaboration with multiple teams and stakeholders. Well Versed with Test Management Tools like TestRail . Expertise with Agile, DevOps Methodologies & Continuous Testing. Expertise in using Git, BitBucket, Jenkins, Jira. Experience in implementing automation pipelines for continuous testing is added advantage Identify and establish Automation Metrics and share them with stakeholders. #LI-AF1",
+      "source": "HiringCafe",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 90,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "BDD / Cucumber",
+          "API testing",
+          "CI/CD",
+          "Mobile testing",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Salary undisclosed",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
+    },
+    "5395876c01ad22ca597c": {
+      "title": "Sr SDET",
+      "company": "tiket.com",
+      "url": "https://hiringcafe.com/job/sr-sdet-tiket-com-noida-uttar-pradesh-z1ikt7mt8o7k15ck",
+      "verified": false,
+      "location": "Noida or Jakarta",
+      "employment": "Full Time",
+      "datePosted": "2026-08-12T00:00:00.000Z",
+      "description": "We think you also hate when travel app is giving you a headache, right? A slight misinformation can ruin the trip. That is exactly what we are tackling as t-fam! Making sure that our 50+ million users have the best experience in crafting their own adventure. Relevant Exp: 2 - 4 years What will you be doing ? Analyze requirements and understand allocated tasks completely Ask all the right questions so that the task is fully groomed, Write good quality code with a certain level of stability Write a good number of test scripts and at a good speed Maintaining existing tests scripts/regression suites Take up some load from lead and mentor as well as help the junior folks in his/her team(e.g. review) Gets involved in picking up complex task Design simple standalone automation features / utilities Communicate Risks and complexities before committing estimations Timely delivery of tasks as per estimates Troubleshooting and debugging Review code for correct implementation, maintainability & optimizations What do we expect from you ? Well versed in Testing concepts Exposure to Mobile Apps (Android + iOS) Experience in JavaScript/ Typscript Experience working in an Agile/Scrum development process Comfortable working in a fast-paced, highly collaborative, dynamic work environment Proactive, self motivated, ownership attitude with good written & verbal communication skills Experience in using Postman + Postman Run Good To Have: Good hands-on experience in Java Programming language Experience in automation execution on Cloud Device farms Experience in JavaScript/ Typscript Exposure with TestNG, Maven, Jenkins, Git, Android Studio or Appium Desktop Hands-on experience in Appium or Selenium or Rest Assured Hands-on experience in setting CI CD pipeline, Dockerization Experience in using Appium (or any selenium based framework) with Javascript / Typescript In the event that you haven’t received any updates after 3 weeks, your data will be kept and we may contact you for another career destination. Meanwhile, discover more about tiket.com on Instagram , LinkedIn , or YouTube .",
+      "source": "HiringCafe",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 74,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "CI/CD",
+          "Mobile testing",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Salary undisclosed",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
+    },
+    "fd4ad04929a9e144cb29": {
+      "title": "Software Engineer in Test (SEIT) - Data Team",
+      "company": "Kredivo Group",
+      "url": "https://hiringcafe.com/job/software-engineer-in-test-seit-data-team-kredivo-group-jakarta-jakarta-bvkwwrciqawud5w5",
+      "verified": false,
+      "location": "Jakarta, Jakarta, Indonesia",
+      "employment": "Full Time",
+      "datePosted": "2026-08-03T04:38:37.792Z",
+      "description": "At Kredivo, the data behind every lending decision needs to hold up under real-world scale. As a Software Engineer in Test (Data) on our SEIT team, you'll build automated tests across business logic, APIs, and the pipelines moving data through BigQuery and Redshift. You'll sit with Product and Engineering from the moment a feature is defined, catching what could break before it reaches production. About the job : • Collaborate with the engineering team in reviews of technical specifications and program code with an emphasis on testability • Assure Clean Code Development: readability, changeability, extensibility, and maintainability • Analyze legacy code to advise and coach teams on adherence to clean code development and to build appropriate tests • Analyze requirements and help define acceptance criteria for features being developed • Work closely with the Product team to understand expectations of how a feature should function • Decompose user stories/requirements to identify what tests need to be created and automated across the full solution stack (business logic, contract, journey, accessibility, visual, performance) • Work in tandem with developers to automate tests for the full solution stack (business logic, contract, journey, accessibility, visual, performance) • Work with development and operations teams to debug testing failures • Actively monitor post-release metrics to identify any defects that may have slipped through the cracks • Write tests that expose the defect before any fix is attempted • Evaluate existing testing methodologies and suggest new techniques to help deliver high-quality features faster • Improve, maintain, and execute automated testing across the full solution stack • Maintain a solid understanding of QA workflows and test automation best practices • Maintain proficiency in the application and use of systems, tools, and processes About you : • 3-5+ years of experience in software quality engineering, test automation, or software engineering in test (SEIT), ideally with exposure to data-intensive or fintech systems • Strong understanding of data pipelines, ETL/ELT processes, and data warehousing concepts (e.g. BigQuery, Redshift, PostgreSQL) • Proficiency in SQL and at least one programming language commonly used for test automation (Python, Java, or JavaScript/TypeScript) • Experience building and maintaining automated test frameworks across business logic, API/contract, and end-to-end journey layers • Familiarity with data validation techniques such as schema validation, data lineage tracing, and statistical drift detection (e.g. Population Stability Index) • Working knowledge of CI/CD pipelines and version control systems (e.g. Git, GitLab CI, Jenkins) • Solid grasp of clean code principles and the ability to coach engineers on testability and maintainability • Strong analytical and debugging skills, with the ability to trace failures across distributed systems • Good communication skills in English and Bahasa Indonesia, with the ability to work cross-functionally with Product and Engineering Nice to Have • Experience with Google Cloud Platform (BigQuery, Dataflow, Cloud Composer) • Exposure to performance testing and accessibility/visual regression testing tools • Experience working in fintech, lending, or other regulated data environments • Familiarity with LLM-assisted testing or data-masking/replay style regression pipelines #LI-DI1",
+      "source": "HiringCafe",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 73,
+        "reasons": [
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "5c9a0bfc38bbb28b427a": {
+      "title": "QA Lead",
+      "company": "Trust Wallet",
+      "url": "https://jobs.ashbyhq.com/trust-wallet/c29f1da7-9c89-4950-bee5-ad490708ace1",
+      "location": "; Remote",
+      "employment": "FULL_TIME",
+      "description": "About the companyTrust Wallet is the secure, self-custody Web3 wallet that empowers people to own and control their digital assets. Whether you're new to crypto or an experienced user, Trust Wallet makes it easier, safer, and more convenient to explore Web3, securely access dApps, manage your crypto, and buy and sell digital assets, all in one place.Job SummaryWe are seeking an experienced and hands-on QA Lead to drive the quality strategy and execution for Trust Wallet’s products across mobile, web, backend services, and APIs.The ideal candidate combines strong technical expertise in software testing and automation with proven leadership capabilities. You will lead and develop a team of QA engineers, establish scalable quality practices, and work closely with Engineering, Product, Security, and other stakeholders to ensure the delivery of secure, reliable, and user-friendly products.As QA Lead, you will take ownership of quality throughout the software development lifecycle, identify and mitigate release risks, and foster a culture in which quality is a shared responsibility across the organization.Role & ResponsibilitiesDefine and drive the overall QA strategy, quality standards, testing methodologies, and automation roadmap across mobile, web, backend, and API productsLead, mentor, and develop a team of QA engineers, providing technical guidance, regular feedback, and support for career growthPartner with Engineering, Product, Security, and other stakeholders to define acceptance criteria, assess risks, and establish appropriate testing strategiesOwn end-to-end quality planning and execution for product releases, including functional, regression, integration, performance, compatibility, and exploratory testingEstablish scalable test automation frameworks and increase automated test coverage across critical user journeys and platform componentsIntroduce effective quality gates into CI/CD pipelines and continuously improve release confidence and engineering efficiencyReview test plans, test cases, automation code, and defect reports to ensure quality, consistency, and maintainabilityIdentify, prioritize, and communicate product and release risks, providing clear quality assessments and release recommendations to stakeholdersDefine and monitor quality metrics such as defect leakage, automation coverage, test effectiveness, release stability, and production incident trendsLead defect triage and root cause analysis, working with relevant teams to resolve issues and prevent recurrenceImprove QA processes, tools, environments, and documentation to support rapid and reliable product deliveryChampion shift-left testing and promote shared ownership of quality across engineering and product teamsStay current with developments in QA engineering, test automation, mobile technologies, blockchain systems, and cryptocurrency securityQualification & RequirementsOver 10 years of experience in software quality assurance, including significant experience in senior or technical leadership positionsProven experience leading, mentoring, and developing QA engineers in a fast-paced Agile environmentStrong hands-on experience designing and implementing test strategies for mobile applications, web applications, backend services, and APIsStrong expertise in test automation tools and frameworks such as Appium, Selenium, or equivalent technologiesExperience with API testing tools such as Postman and network debugging tools such as Charles or ProxymanProficiency in Java or another relevant programming language, with the ability to design, review, and maintain automation frameworksExperience integrating automated testing and quality gates into CI/CD pipelinesSolid knowledge of functional, regression, integration, exploratory, performance, compatibility, and security testingStrong understanding of SDLC, Agile methodologies, release management, defect management, and software testing best practicesDemonstrated ability to define quality metrics, analyze trends, and use data to drive improvementsExcellent analytical, troubleshooting, prioritization, and risk-management skillsStrong communication and stakeholder-management skills, with the ability to influence technical and non-technical partnersHigh level of ownership, attention to detail, and ability to operate effectively in a rapidly evolving environmentSolid understanding of cryptocurrency, blockchain technology, decentralized applications, or wallet security is highly advantageousPreferred QualificationsExperience testing consumer-facing fintech, cryptocurrency, blockchain, security, or high-availability productsExperience with mobile testing across iOS and Android devices, operating systems, and device configurationsFamiliarity with blockchain transactions, wallet operations, smart contracts, dApps, staking, swaps, and cross-chain functionalityExperience with performance, security, or reliability testing tools and practicesExperience building or scaling a QA function within a globally distributed organizationRelevant software testing or Agile certifications are a plusAdditional InformationThis is a global and fully remote role. You must have the right to work for the country you are based.Why work at Trust Wallet?Be a part of the world’s leading blockchain ecosystem that continues to grow.Excellent learning and career development opportunities.Work alongside diverse, world-class talent, in an environment where learning and growth opportunities are endless.Tackle fast-paced, challenging and unique projects.Work in a truly global organization, with international teams and a flat organizational structure.Work fully remotely with flexible working hours.Enjoy competitive salary and benefits.Apply today to join our team in building the world’s most trusted and secure crypto wallet and enable a decentralized future for everyone.Trust Wallet is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.*Due to the large amount of the applications, please consider your application as unsuccessful should you not be contacted within 4 weeks from your application date.",
+      "datePosted": "2026-11-24",
+      "verified": true,
+      "source": "Trust Wallet",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "Remotejobify",
+        "Trust Wallet"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 81,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      },
+      "validThrough": null,
+      "salary": null
+    },
+    "cdf569c2f64ce1c61b66": {
+      "title": "Senior QA Engineer",
+      "company": "Trust Wallet",
+      "url": "https://jobs.ashbyhq.com/trust-wallet/7891e33d-fd9b-4caf-8bb2-442dd4fc4466",
+      "location": "; Remote",
+      "employment": "CONTRACTOR",
+      "description": "About the companyTrust Wallet is the secure, self-custody Web3 wallet that empowers people to own and control their digital assets. Whether you're new to crypto or an experienced user, Trust Wallet makes it easier, safer, and more convenient to explore Web3, securely access dApps, manage your crypto, and buy and sell digital assets, all in one place. About the RoleWe're hiring a Senior QA Engineer to strengthen our release cycle across Trust Wallet's mobile apps (iOS + Android).You'll work alongside our QA team on regression testing, bug triage, and release support, helping us deliver higher-quality mobile releases on a predictable schedule. This is a hands-on, execution-focused role: no automation coding is required, but strong manual testing skills and structured bug reporting are essential. What You'll DoExecute regression test cycles on iOS and Android release candidates across our supported device matrix.File high-quality bug reports with clear reproduction steps, environment details, logs, and severity rationale.Perform exploratory testing on new features and flows, surfacing edge cases the automated suite misses.Triage incoming bugs from internal product testing, production reports, and user feedback channels.Coordinate with developers and release managers during RC cycles — confirming fixes, verifying blockers, unblocking release gates.Maintain and extend manual test documentation (checklists, test cases, regression matrices) in our test management tools.Support release-day validation including smoke tests on production builds and post-release monitoring.Must Have3–5 years hands-on manual QA experience on both iOS and Android mobile apps.A high level of proactivity and a strong desire to deliver high-quality productsStrong track record with structured bug reporting — reproduction rates, device/OS matrices, logs, severity.Experience owning or supporting full regression cycles on a scheduled release cadence.Solid exploratory testing skills — session-based, risk-prioritized, documented.Familiarity with test management and bug tracking tools (TestRail, Xray, Zephyr, Jira, Shortcut, or Notion).Experience with real-device testing via BrowserStack, Sauce Labs, or similar services.Excellent written English and async communication — contractors operate across timezones with written handoffs.Working-hours overlap with CET business hours (at least 4 hours daily).Nice to HaveExperience with Selenium, WebdriverIO, and Appium.At least basic proficiency in Java, C#, JavaScript, Python, and Go.Prior experience testing crypto wallets, DeFi, or fintech applications (or sensitive financial/user-data products).Exposure to containerised or cloud-based test infrastructure.Familiarity with browser extension testing (Chrome, Firefox, Brave).Comfort with basic log/network inspection tools (Charles Proxy, Xcode Instruments, Android Studio Logcat).Exposure to release management workflows and RC-gating processes.Additional InformationThis is a global and fully remote role. You must have the right to work for the country you are based.Why work at Trust Wallet?Be a part of the world’s leading blockchain ecosystem that continues to grow.Excellent learning and career development opportunities.Work alongside diverse, world-class talent, in an environment where learning and growth opportunities are endless.Tackle fast-paced, challenging and unique projects.Work in a truly global organization, with international teams and a flat organizational structure.Work fully remotely with flexible working hours.Enjoy competitive salary and benefits.Apply today to join our team in building the world’s most trusted and secure crypto wallet and enable a decentralized future for everyone.Trust Wallet is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.*Due to the large amount of the applications, please consider your application as unsuccessful should you not be contacted within 4 weeks from your application date.",
+      "datePosted": "2026-11-17",
+      "verified": true,
+      "source": "Trust Wallet",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "Remotejobify",
+        "Trust Wallet"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 68,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "Fintech / commerce",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      },
+      "validThrough": null,
+      "salary": null
+    },
+    "5580106f2599f25b24a9": {
+      "title": "Crux - Video and Audio QA - Indonesian (Indonesia)",
+      "company": "Welo Global",
+      "url": "https://jobs.lever.co/weloglobal/48654671-20e3-4dcf-ae24-1a339c5e8135",
+      "location": "",
+      "employment": "Contract",
+      "description": "Crux - Video and Audio QA - Indonesian (Indonesia)IndonesiaWelo Data - AI Services – AI Service General Application /RemoteApply for this job Overview We are hiring Quality Control (QC) evaluators for a project that spans both Search and Linguistic tasks. You will perform quality checks on initial ratings produced by evaluators—validating user intent assessment, query annotation, text classification, and multimedia (video, image, audio) reviews for relevance, accuracy, and guideline adherence. The ideal candidate combines strong language skills with sharp analytical judgment, excellent documentation and feedback skills, and familiarity with short-form video culture What you will do Audit samples of initial ratings for relevance, intent alignment, taxonomy compliance, and linguistic quality. Re-rate items (double-scoring) to verify labels; resolve discrepancies and document decisions. Perform linguistic quality checks (grammar, tone, clarity, local relevance) and media comprehension reviews. Classify and track errors using an agreed error taxonomy; surface trends and edge cases. Provide clear, actionable feedback to evaluators; contribute to guideline clarifications and updates. Participate in and lead calibration sessions to drive inter-rater agreement. Track and report QC metrics (e.g., agreement rates, accuracy, error trends) and meet QC SLAs. Triage escalations, handle ambiguous cases, and ensure data integrity and compliance. Use internal tools to complete, track, and submit QC tasks accurately. Project DetailsEngagement Type: Freelance Rate: USD 5.00/hour Estimated Hours: 15-30 hours/week Requirement English at C1 level or higher. Native or near-native speaker level in Indonesian language with strong reading, writing, and listening comprehension. Excellent grammar, writing, and proofreading skills. Strong video and image comprehension; good hearing ability for audio tasks. Solid understanding of search engines, user intent, and web content. High attention to detail, consistency, and guideline adherence. Ability to deliver clear written feedback and rationale. Preferred qualifications Experience in QC/QA for text classification, query annotation, data labeling, or search quality evaluation. Familiarity with short dramas and local short-drama culture/platforms. Experience with calibrations, sampling, scorecards, and root-cause analysis. Comfortable working with productivity and quality targets; proficient with spreadsheets/QA tools. Background in linguistics, communications, media studies, information science, or related field. $5 - $5 an hourWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.Apply for this jobWelo Global Home PageJobs powered by",
+      "datePosted": null,
+      "verified": true,
+      "source": "Welo Global",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "Remotejobify",
+        "Welo Global"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 40,
+        "reasons": [],
+        "flags": [
+          "Location unverified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "26564501b774c303d7dc": {
+      "title": "Senior QA Automation Engineer",
+      "company": "BTSE",
+      "url": "https://jobs.lever.co/BTSE/ed2da226-a787-493e-ace0-9890ca3d2f8a",
+      "location": "",
+      "employment": "Full-time",
+      "description": "Senior QA Automation EngineerSoutheast AsiaBTSE – Engineering /Full-time /RemoteApply for this job About BTSE: BTSE Group is a global leader in fintech and blockchain technology, anchored by three core business pillars: Exchange, Payments, and Infrastructure Development. Serving over 100 corporate clients worldwide, we provide white-label exchange and payment solutions. Our offerings encompass everything from exchange infrastructure hosting and development to custody, wallets, payments, blockchain integration, trading, and more. We are looking for talented professionals in marketing, operations, customer support, and other departments. The roles offered may be on-site, remote, or hybrid, in collaboration with our local partner. About the Opportunity: We are seeking a detail-oriented and passionate QA Automation Engineer to join our team. You will design, develop, and implement automated tests to ensure the highest quality of our software products. This role is critical in streamlining testing processes and enhancing product delivery speed and reliability.Responsibilities Design, develop, and maintain robust automation test frameworks and scripts for functional, regression, and performance testing. Collaborate with cross-functional teams, including developers, product managers, and QA team members, to identify testing needs and deliver high-quality software. Execute automated test suites and analyze results to detect software failures and defects. Identify, document, and track bugs through resolution, using appropriate tracking tools. Optimize and enhance existing automation frameworks for better coverage and reliability. Stay updated with the latest trends and tools in QA automation to implement improvements. Requirements Experienced with Application Testing/ System Testing/ Web base Testing. Able to quickly read through API spec and create automation script such as python or Robot framework. and hands-on experience on using tools such as Postman to test it and verify the result. Knowledge of testing processes and methodologies. (e.g, unit testing, integration testing, system testing). Experience in UI automation tools such as Selenium and/or knowledge in stress testing tools such as jMeter, K6, or LoadRunner Technical background with understanding and/or hands-on experience in software development lifecycle and web technologies, such as inspecting api result, etc. Experience in an agile environment. Experience with internal communication skills. Excellent written and verbal communication skills. Experienced with organizational skills including attention to detail and multi-tasking skills. Analysis skill on faults and bugs found. #LI-MC1We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.Apply for this jobBTSE Home PageJobs powered by",
+      "datePosted": null,
+      "verified": true,
+      "source": "BTSE",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "Remotejobify",
+        "BTSE"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 62,
+        "reasons": [
+          "Selenium",
+          "API testing",
+          "Fintech / commerce"
+        ],
+        "flags": [
+          "Location unverified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "6617aa0bc5312f2ae585": {
+      "title": "Senior Software QA Engineer (Manual Testing)",
+      "company": "CoverGo",
+      "url": "https://apply.workable.com/j/52497E2C29/apply",
+      "location": "Remote · Surabaya, East Java, Indonesia",
+      "employment": "Full-time",
+      "description": "",
+      "datePosted": null,
+      "verified": false,
+      "source": "Remotejobify",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "Remotejobify"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 46,
+        "reasons": [
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "2e2aa3f252a83466825e": {
+      "title": "Mobile Games QA",
+      "company": "YallaPlay",
+      "url": "https://yallaplay.breezy.hr/p/0db094911afc-mobile-games-qa",
+      "location": "",
+      "employment": "Full-time",
+      "description": "%HEADER_COMPANY_WEBSITE%Mobile Games QAWorldwide%LABEL_POSITION_TYPE_REMOTE%%LABEL_POSITION_TYPE_FULL_TIME%%BREADCRUMB_JOB_OPENINGS%Mobile Games QA%BUTTON_APPLY_TO_POSITION%%BUTTON_APPLY_USING_LINKED_IN%Who We Are At YallaPlay, We are a rapidly growing startup mobile gaming studio on a mission to bring people together through play, we create exciting mobile games that bring joy to millions of players worldwide. Founded in Austin, Texas, we’ve since expanded to Brazil and the UAE, growing our diverse and talented team of creators. We pride ourselves on a fun and collaborative work environment, with a remote-friendly culture and a dedication to producing high-quality, engaging games. Our current titles, including “Spades Masters” (iOS/Android), have been enjoyed by millions of players globally. Our passion lies in reinventing card games infusing them with fresh mechanics, beautiful design, and social features that spark connection and excitement. As we continue to scale, we’re looking for creative, driven individuals who are excited to help shape the future of multiplayer mobile gaming in a fast-paced, collaborative environment. Join us and be part of building something big from the ground up. The Opportunity We’re looking for a detail-oriented Mobile Games QA to help deliver polished, stable, and enjoyable gaming experiences to millions of players. Reporting to the QA Lead or Production team, you’ll work closely with developers, designers, artists, and producers to identify issues early, validate new features, and ensure every release meets our quality standards. This role spans the full game development lifecycle, from prototype validation to live operations, helping maintain high quality across gameplay, user experience, performance, and platform compliance. A passion for mobile games, curiosity, and a relentless attention to detail are essential for success. This position can be remote or based at our state-of-the-art offices in Yas Island, Abu Dhabi, UAE. What You’ll Be Doing Execute functional, regression, smoke, exploratory, and compatibility testing across Android and iOS devices.Test gameplay mechanics, game economy, UI/UX, live events, monetization features, and backend integrations.Identify, document, prioritize, and track bugs with clear reproduction steps using Jira.Verify bug fixes and perform regression testing before releases.Collaborate closely with developers, designers, artists, and producers to ensure features meet quality expectations.Validate game balance, player progression, rewards, and overall player experience.Perform device compatibility and performance testing across a range of mobile devices.Test localization and ensure high-quality player experiences across supported languages.Support release validation, hotfix verification, and post-release quality monitoring.Contribute to improving QA processes, test cases, checklists, and documentation.Provide feedback from a player perspective to help improve gameplay quality and usability. What We’re Looking For What you need to have: 5+ years of professional QA experience in free-to-play mobile games.Experience testing multiplayer or real-time online games.Experience testing Android and iOS applications across multiple devices.Strong understanding of software QA methodologies, bug life cycles, and testing techniques.Experience using bug tracking and project management tools such as Jira.Excellent attention to detail and ability to consistently identify edge cases.Strong analytical and problem-solving skills.Good written and verbal communication skills in English.Ability to manage multiple priorities in a fast-paced Agile environment.Genuine passion for mobile games and delivering exceptional player experiences. Nice to have: Familiarity with live operations, game economy, and monetization systems.Experience using Android Studio, Xcode, ADB, or device profiling/debugging tools.Basic understanding of client-server architecture, APIs, and networking.Experience with automated testing tools or scripting.Familiarity with Unity-based games and common Unity workflows. Why YallaPlay What You Get Real Impact – You’ll work on meaningful projects that reach a global audience.Collaborative Culture – Small team, big ambition. We keep things fun, respectful, and feedback-driven. Benefits & Perks Competitive salaryRemote-first and flexible schedule- Digital nomad friendlyGenerous paid time offPaid birthdays offUAE visa sponsorship (if applicable)Growth opportunities and access to learning resourcesA team that actually loves games—and each other Next Steps Ready to join the team? We’d love to hear from you! ApplyShare sample projects/portfolio We review every application carefully and will be in touch if there’s a fit. Good luck! %BUTTON_APPLY_TO_POSITION%%BUTTON_APPLY_USING_LINKED_IN%%FOOTER_POWERED_BY%breezy",
+      "datePosted": null,
+      "verified": true,
+      "source": "YallaPlay",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "Remotejobify",
+        "YallaPlay"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 45,
+        "reasons": [
+          "Mobile testing"
+        ],
+        "flags": [
+          "Location unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "9b6ec21a50750f89ce81": {
+      "title": "QA Specialist",
+      "company": "Fuelerate",
+      "url": "https://fuelerate.breezy.hr/p/eefcab4b54b601-qa-specialist",
+      "location": "worldwide; Remote; worldwide",
+      "employment": "FULL_TIME",
+      "description": "Spot mistakes from a mile away? We’re Fuelerate, a growth agency for Shopify brands. We help eCommerce stores scale fast through CRO, A/B testing, and conversion-focused development. We’re looking for a QA Specialist who loves making things perfect, every pixel, every click, every flow. If you can find what others miss and make sure everything works flawlessly, this is for you. About Fuelerate We build and scale Shopify brands through data, design, and performance. Our team is fast, sharp, and focused on one thing, results. We value three things: performance, creativity, and ownership. That means everyone here solves problems, takes initiative, and never hands in sloppy work .If you take pride in quality and hate mistakes, you’ll fit right in. What You’ll Do You’ll be the final gate before a website goes live. Your job is to make sure everything looks and works exactly as it should. Here’s what your day will look like: Test Shopify stores manually for design, functionality, and flowValidate responsive design across desktop, tablet, and mobileCheck every page against the Figma design and project requirementsUse DevTools to inspect and debugFlag and document bugs clearly for developersCollaborate with developers, PMs, and designers to ensure every launch is flawlessSpot patterns and suggest fixes for recurring issues What You Bring Experience testing Shopify stores or eCommerce websitesStrong attention to detail and a perfectionist mindsetBasic knowledge of HTML, CSS, JS, and FigmaFamiliar with Shopify theme structure and theme customizerComfortable using DevTools for inspection and testingProactive communicator who doesn’t wait for instructionsBONUS: experience with performance testing or A/B test QA Why You’ll Love Working at Fuelerate You’ll be part of a fast-growing team that values quality above all. You’ll work with some of the best Shopify developers, PMs, and designers in the game, and learn something new every week. We don’t micromanage. We give ownership. If you deliver great work, you’ll grow fast, there’s room to become QA Lead or move into CRO testing. Here’s what you get: Remote, flexible workTraining and mentorship from senior team membersOpportunity to grow with a fast-scaling agencyDirect impact on top Shopify brands This Role Is NOT for You If You hand in work with mistakesYou wait for others to tell you what to doYou move slow or don’t double-check your work We need someone who takes pride in flawless. Details Type: Full-timeTrial: 3 monthsReports to: Head of PM & DevelopmentCompensation: $600–$800/month, based on experience and performance. Ready to Apply? Submit your application through the official link only. Applications sent via DM or email will not be considered.",
+      "datePosted": "2026-07-22",
+      "verified": true,
+      "source": "Fuelerate",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "Remotejobify",
+        "Fuelerate"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 40,
+        "reasons": [],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      },
+      "validThrough": null,
+      "salary": null
+    },
+    "3ce26e3147fd247d143b": {
+      "title": "Senior Software Engineer, Quality Engineering",
+      "company": "Alpaca",
+      "url": "https://job-boards.greenhouse.io/alpaca/jobs/6114845004",
+      "location": "",
+      "employment": "",
+      "description": "Senior Software Engineer, Quality EngineeringGlobal AnywhereApplyWho We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more.Amongst our subsidiaries, Alpaca is a licensed financial services company, serving hundreds of financial institutions across 40 countries with our institutional-grade APIs. This includes broker-dealers, investment advisors, wealth managers, hedge funds, and crypto exchanges, totalling over 10 million brokerage accounts.Our global team is a diverse group of experienced engineers, traders, and brokerage professionals who are working to achieve our mission of opening financial services to everyone on the planet. We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust infrastructure behind it.Alpaca is proudly backed by $400 million in funding from top-tier global investors including Portage Ventures, Spark Capital, Tribe Capital, Social Leverage, Horizons Ventures, Opera Tech Ventures, SBI Group, Derayah Financial, Unbound, Peak XV, Elefund, and Y Combinator.Our Team Members: We're a dynamic team of 400+ globally distributed members who thrive working from our favorite places around the world, with teammates spanning the USA, Canada, Japan, Hungary, Nigeria, Brazil, the UK, and beyond!We're searching for passionate individuals eager to contribute to Alpaca's rapid growth. If you align with our core values—Stay Curious, Have Empathy, and Be Accountable—and are ready to make a significant impact, we encourage you to apply.Your Role As a Senior Software Engineer on the Platform team, you will build and own the frameworks, tooling, and CI/CD infrastructure that let Alpaca’s engineers ship new features quickly and reliably. This is a software engineering role at its core: you will spend most of your time writing Go, designing automated test frameworks, and digging into application code and Kubernetes when needed. Just as importantly, you will help redefine how we use AI to raise the bar on quality - leveraging LLMs and AI-driven tooling to generate tests, catch regressions before they ship, and turn every incident into durable, automated coverage. We are looking for engineers who treat quality as an engineering discipline and see AI as a force multiplier for it - people who build the systems that make testing fast, reliable, and effortless for the teams that depend on them. Things You Get To Do Design and build automated test frameworks across our REST and gRPC API surface. Leverage AI and LLM-based tooling to accelerate test generation, harden regression coverage, and turn production incidents into automated tests - embedding these practices into the frameworks the whole engineering org relies on. Build and maintain CI/CD pipelines - we use a mix of GitHub Actions and Google Cloud Build. Design and execute load, stress, and scalability tests to ensure our platform can handle growing demand. Introduce chaos engineering practices - designing fault-injection and resilience experiments that surface failure modes before our customers do. Standardize tooling and infrastructure to improve the day-to-day developer experience. Partner with other teams to raise test coverage, reliability, and speed across services. Dig into application code to root-cause failures and drive fixes to completion. Mentor and guide product engineers, fostering a culture of quality and continuous improvement. Who You Are (Must-Haves) You have 5+ years of experience as a software engineer building and maintaining production systems. You have written code in strongly typed languages and have at least 1 year of experience with Go. You are fluent with AI-assisted engineering - you actively use LLM-based tools in your workflow and have a clear point of view on where they elevate quality (and where they don’t). You have built and maintained CI pipelines before - ideally with GitHub Actions or Google Cloud Build. You have designed and built automated test frameworks, and you understand the challenges microservices pose for reliable integration and end-to-end testing. You are familiar with Kubernetes beyond the basics - you can write a Helm chart for a new service with relative ease, you understand best practices around security, and you have prior job experience or certifications to prove this. You have worked at a startup before - you understand that things don’t always go according to plan, that there is significant technical debt, that some tasks just need to be done, and that sometimes there are no processes or documentation to guide your hand. You are not afraid of taking a task from start to finish - gathering requirements, figuring out and implementing the best technical solution, then deploying and monitoring the results. Who You Might Be (Bonus Points) You have used AI/LLM tooling to build QA automation - test generation, flaky-test triage, or incident-to-regression pipelines - and can speak to what worked and what didn’t. You have written code in Python or TypeScript, and can build efficient Dockerfiles and secure container images. You have implemented load tests with k6 (REST) and ghz (gRPC) and have experience analyzing pprof/trace output. You have done IaC deployments with Argo CD or Terraform, or have used Google Cloud Platform and Google Kubernetes Engine before. You are familiar with Tilt and have written a Kubernetes Operator before. You have practiced chaos engineering - running fault-injection or resilience experiments with tools like Chaos Mesh, LitmusChaos, or Gremlin. You are familiar with testing event-driven systems using Kafka (or even better, Redpanda). How We Take Care of You: Competitive Salary & Stock Options Health Benefits New Hire Home-Office Setup: One-time USD $500 Monthly Stipend: USD $150 per month via a Brex Card Alpaca is proud to be an equal opportunity workplace dedicated to pursuing and hiring a diverse workforce. Recruitment Privacy PolicyCreate a Job AlertInterested in building your career at Alpaca ? Get future opportunities sent straight to your email.Create alertApply for this job*indicates a required fieldAutofill my applicationFirst Name*Last Name*Email*PhoneCountry*Phone*Location (City)*Locate meResume/CV*AttachAttachDropboxGoogle DriveEnter manuallyEnter manuallyAccepted file types: pdf, doc, docx, txt, rtfCover LetterAttachAttachDropboxGoogle DriveEnter manuallyEnter manuallyAccepted file types: pdf, doc, docx, txt, rtfGithub/Gitlab Profile URL *LinkedIn Profile*Which location and timezone will you be working from? *Please provide full mailing address (permanent & shipping)*Please provide your full legal birth name (as seen on government-issued ID)*Voluntary Self-Identification For government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file. As set forth in Alpaca ’s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law. GenderSelect...Are you Hispanic/Latino?Select...Race & Ethnicity Definitions If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection. As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories is as follows: A \"disabled veteran\" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability. A \"recently separated veteran\" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service. An \"active duty wartime or campaign badge veteran\" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense. An \"Armed forces service medal veteran\" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985. Veteran StatusSelect...We use Greenhouse’s AI-powered Talent Matching tool to compare your application against our job requirements.Learn moreSubmit application",
+      "datePosted": null,
+      "verified": true,
+      "source": "Alpaca",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "Remotejobify",
+        "Alpaca"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 57,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employment type unverified",
+          "Location unverified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "d34b02deed90b248dabb": {
+      "title": "QA Engineer",
+      "company": "EULER",
+      "url": "https://euler.breezy.hr/p/5cb51fc7ea8c-qa-engineer",
+      "location": "",
+      "employment": "Full-time",
+      "description": "%HEADER_COMPANY_WEBSITE%%HEADER_EMPLOYEES%QA EngineerWorldwide%LABEL_POSITION_TYPE_REMOTE%%LABEL_POSITION_TYPE_FULL_TIME%Engineering%BREADCRUMB_JOB_OPENINGS%QA Engineer%BUTTON_APPLY_TO_POSITION%%BUTTON_APPLY_USING_INDEED%%BUTTON_APPLY_USING_LINKED_IN%QA Engineer Location: Remote (Must accommodate US East Coast working hours) About Us Partnerships are the future of go-to-market. They drive 30-50% of company revenue, yet most partner teams are stuck with spreadsheets, email chains, and outdated CRMs - tools never built for partnerships at scale. The result? Wasted time, lost deals, and inefficiencies that kill growth. EULER is the AI-native PRM for modern partnership teams - built to replace manual work, eliminate partner friction, and turn partner activity into repeatable revenue and measurable ROI. Our mission: make partner revenue scalable and predictable. We grew 600% YoY in 2025 and serve industry leaders - consistently winning against legacy solutions. We move fast, build intentionally, and focus on delivering real value. If you're excited to solve big problems, work with smart teammates, and shape the future of partner tech, we'd be glad to meet you. The Role We are hiring our first dedicated QA Engineer. This is a high-impact role where you'll lay the foundation for a robust testing culture at Euler. You'll be responsible for designing and implementing a comprehensive automated testing strategy across our Bubble-based platform. Over time, this role will expand into building and leading a QA team as we scale. We need someone who thrives on writing a lot of automated tests—functional, regression, and end-to-end—using modern frameworks (e.g., Selenium, Cypress, Playwright). You'll work closely with engineering and product to catch issues early, ship faster with confidence, and ensure our product continues to meet enterprise-grade reliability and quality standards. What You'll Do Own QA at Euler as the first dedicated hire, building automated testing from scratch. Write end-to-end automated test suites for our Bubble app (UI, workflows, and APIs). Create regression test coverage to ensure stability as new features roll out. Develop scripts to handle dynamic and asynchronous elements within Bubble. Partner with engineers to identify risk areas and improve test coverage. Write clear, reproducible bug reports and work with the team to resolve them quickly. Establish testing best practices and QA documentation. Scale the QA function—hiring, mentoring, and leading a team as we grow. What We're Looking For 3+ years of experience as a QA Engineer or Software Engineer in Test. Strong experience with test automation frameworks (e.g., Selenium, Cypress, Playwright). Hands-on experience writing automated tests for web applications. Familiarity with testing no-code/low-code platforms (Bubble experience a huge plus). Solid understanding of modern web technologies (JavaScript, APIs, JSON, browser dev tools). Experience testing SaaS products in a fast-paced startup environment. Detail-oriented, organized, and relentless about product quality. Excited by the opportunity to own QA from day one and build a team around you. Why Join Us Be the first QA hire at a rapidly growing, profitable SaaS startup. Shape the future of quality engineering at Euler. Work on a product that's redefining a massive market (Partner Relationship Management). Collaborative, fast-moving, founder-led team that values impact over bureaucracy. Competitive salary, meaningful equity, and benefits. We'd love to meet you.%BUTTON_APPLY_TO_POSITION%%BUTTON_APPLY_USING_INDEED%%BUTTON_APPLY_USING_LINKED_IN%%FOOTER_POWERED_BY%breezy",
+      "datePosted": null,
+      "verified": true,
+      "source": "EULER",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "Remotejobify",
+        "EULER"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 49,
+        "reasons": [
+          "Selenium"
+        ],
+        "flags": [
+          "Location unverified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
+    },
+    "930231e5a9248fe82ba7": {
+      "title": "Web/App Test Engineer",
+      "company": "Binance",
+      "url": "https://jobs.lever.co/binance/da981b97-477a-4cd6-af88-797c6a7c0ea3",
+      "location": "",
+      "employment": "Full-time",
+      "description": "Web/App Test EngineerHong Kong / Taiwan, Taipei / AsiaEngineering – QA /Full-time: Remote /RemoteApply for this jobBinance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, Web3 features, and more. We leverage the power of digital assets and blockchain to build an inclusive financial ecosystem to advance the freedom of money and improve financial access for people around the world. Role Overview Responsible for end-to-end quality assurance across Web and App (mobile) surfaces — combining automated and exploratory testing to ensure product stability, compatibility, and interaction experience from the user's perspective. The core requirement is cross-platform testing capability (Web + App), with the ability to design and maintain an automated testing system and to think deeply about troubleshooting and user-experience-oriented quality. In one sentence: This role is the quality gatekeeper for Web/App products — someone who can write automation scripts, test interaction experiences, investigate data issues, and use engineering methods to replace manual testing with systematic automated quality coverage. Not a manual tester — a QA engineer with real coding ability. Key Responsibilities Design and maintain comprehensive Web/App test cases and test plans covering functionality, compatibility, and interaction Develop and maintain UI/API automated tests using Java, Python, or JavaScript to ensure high coverage and reliability Combine automation and manual exploratory testing to validate user scenarios and discover potential experience issues Perform root cause analysis on test failures and production issues, and drive fixes to closure Identify blind spots in test coverage and continuously improve automation effectiveness Participate in testing for new features — define expected behaviors, system impact, and risk points from a user-experience perspective Conduct App compatibility testing across devices, OS versions, and screen sizes, as well as Web cross-browser and cross-resolution testing Participate in performance testing (page load time, App cold start / warm start, etc.) and ensure stability under high-concurrency and weak-network scenarios Requirements Strong coding ability in at least one of Java, Python, or JavaScript (live coding assessment required) Extensive Web/App automation testing experience with tools such as Selenium, Appium, Playwright, etc. Solid understanding of Web/App testing methodologies and automation framework design Proficiency in SQL for data validation and issue troubleshooting Proven root cause analysis ability to solve complex quality problems Familiarity with Web front-end technologies (HTML/CSS/JS) and mobile platform fundamentals (Android/iOS architecture and characteristics) Experience building testing tools, platforms, or quality infrastructure Ideal Candidate Profile Background: 1–5 years of QA or test development experience, including at least 1 year of Web or App automation testing Strong coding skills — able to write code from scratch, not just scripts Proficient in SQL for independent data validation and troubleshooting Hands-on mobile or Web testing experience Core Competencies: Automation capability: Can design and develop automation frameworks, not just use existing tools Root cause analysis: Can trace test failures or production issues back to their root cause SQL & data validation: Can write complex SQL to verify data consistency and troubleshoot data-related bugs Cross-platform understanding: Understands Web/App architecture, including front-end/back-end interaction, network requests, cache mechanisms, and WebView UX sensitivity: Can identify experience issues from the user's perspective, not just whether functionality works Test tooling: Experience building test platforms, tools, or quality infrastructure Collaboration drive: Can push developers to fix issues rather than passively waiting Soft Skills: Rigorous and detail-oriented \"Destructive thinking\" mindset — adept at finding system weaknesses Strong communication — bridges developers and product managers Quality ownership mentality — treats quality as personal responsibility Bonus Points Payment, transaction, or financial system QA experience AI tooling usage experience Crypto / Web3 industry background Hands-on App compatibility testing experience using cloud device platforms such as Testin or WeTest Weak-network testing experience using tools such as Charles or Fiddler Why Binance• Shape the future with the world’s leading blockchain ecosystem• Collaborate with world-class talent in a user-centric global organization with a flat structure• Tackle unique, fast-paced projects with autonomy in an innovative environment• Thrive in a results-driven workplace with opportunities for career growth and continuous learning• Competitive salary and company benefits• Work-from-home arrangement (the arrangement may vary depending on the work nature of the business team)Binance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.By submitting a job application, you confirm that you have read and agree to our Candidate Privacy Notice.We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.Apply for this jobBinance Home PageJobs powered by",
+      "datePosted": null,
+      "verified": true,
+      "source": "Binance",
+      "firstSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "sources": [
+        "Remotejobify",
+        "Binance"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 75,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "Fintech / commerce",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Location unverified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -824,66 +1335,6 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
-    },
-    {
-      "source": "Airwallex",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Careem",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Delivery Hero",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Canva",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Wise",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "Monzo",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "GitLab",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Remote",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "ok",
-      "count": 1
     },
     {
       "source": "YouTrip",
@@ -921,62 +1372,132 @@
       "count": 0
     },
     {
-      "source": "Search: Japan|QA Engineer",
+      "source": "Airwallex",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|QA Automation Engineer",
+      "source": "Careem",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|SDET",
+      "source": "Delivery Hero",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Canva",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Software Tester",
+      "source": "Wise",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Test Engineer",
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Monzo",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Software Engineer in Test",
+      "source": "GitLab",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|QA Engineer",
+      "source": "Remote",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|QA Automation Engineer",
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "Search: Germany|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|SDET",
+      "source": "Search: Germany|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|Software Tester",
+      "source": "Search: Germany|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|Test Engineer",
+      "source": "Search: Germany|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|Software Engineer in Test",
+      "source": "Search: Germany|Test Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Germany|Software Engineer in Test",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Netherlands|QA Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Netherlands|QA Automation Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Netherlands|SDET",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Netherlands|Software Tester",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Netherlands|Test Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Netherlands|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -1081,6 +1602,16 @@
       "count": 0
     },
     {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
@@ -1161,12 +1692,52 @@
       "count": 1
     },
     {
-      "source": "Detail: YouTrip",
+      "source": "Detail: Trust Wallet",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: idataraya",
+      "source": "Detail: Trust Wallet",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Welo Global",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: BTSE",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: CoverGo",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "Detail: YallaPlay",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Fuelerate",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Alpaca",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: EULER",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Binance",
       "status": "ok",
       "count": 1
     }
