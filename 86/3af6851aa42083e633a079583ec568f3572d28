@@ -1,0 +1,23 @@
+src/sources.mjs
+  s_3d097ecfc394aa::t_5b25e380cf1e5a 26,60-116,118-119
+config/sources.json
+  s_3d097ecfc394aa::t_5b25e380cf1e5a 20-22
+src/run.mjs
+  s_3d097ecfc394aa::t_5b25e380cf1e5a 27,46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "863af6851aa42083e633a079583ec568f3572d28",
+  "prompts": {},
+  "sessions": {
+    "s_3d097ecfc394aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f84b-9891-7f23-bcef-413502488d79",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Alif Syafri <alif16syafri@hotmail.com>"
+    }
+  }
+}
