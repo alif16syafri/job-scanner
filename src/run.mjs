@@ -24,7 +24,7 @@ const detailQueue=new Map();
 async function check(label,fn){try{const result=await fn();health.push({source:label,status:'ok',count:result.jobs?.length??result.length??0});return result;}catch(e){health.push({source:label,status:'error',message:String(e.message).slice(0,180)});return null;}}
 for(const s of [...new Map(selected.map(s=>[canonical(s.url),s])).values()]){
  for(const url of s.jobUrls||[])detailQueue.set(url,{url,name:s.name});
- const result=await check(s.name,()=>employer(s));if(!result)continue;
+ const result=await check(s.name,()=>employer(s.kind==='hiringcafe'?{...s,market:config.markets[(old.hiringCafeCursor||0)%config.markets.length]||s.market}:s));if(!result)continue;
  incoming.push(...result.jobs.map(j=>({...j,source:s.name})));
  for(const j of result.jobs)if(!j.description)detailQueue.set(j.url,{url:j.url,name:j.company});
  for(const url of result.links)detailQueue.set(url,{url,name:s.name});
@@ -43,7 +43,7 @@ for(const item of [...detailQueue.values()].slice(0,config.maxJobDetails)){
 const jobs=mergeJobs(old.jobs,incoming,now);
 for(const job of Object.values(jobs))job.triage=triage(job);
 const allSources=mergeSources([...newSources.slice(0,config.maxNewEmployerPages),...sources],seeds);
-const next={version:1,updatedAt:now,searchCursor:plan.nextCursor,employerCursor:((old.employerCursor||0)+config.maxEmployerRefresh)%Math.max(sources.length,1),sources:allSources,jobs,health};
+const next={version:1,updatedAt:now,searchCursor:plan.nextCursor,hiringCafeCursor:((old.hiringCafeCursor||0)+1)%config.markets.length,employerCursor:((old.employerCursor||0)+config.maxEmployerRefresh)%Math.max(sources.length,1),sources:allSources,jobs,health};
 await mkdir('data',{recursive:true});await mkdir('reports',{recursive:true});
 await writeFile(statePath+'.tmp',JSON.stringify(next,null,2)+'\n');await rename(statePath+'.tmp',statePath);
 const esc=s=>String(s||'').replace(/[\r\n|]/g,' ').replace(/[<>]/g,'').replace(/\[/g,'(').replace(/\]/g,')');

@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {parsePage, safeUrl, parseSearch} from '../src/sources.mjs';
+import {parsePage, safeUrl, parseSearch,parseRemotejobify,jobUrl} from '../src/sources.mjs';
 test('JSON-LD job retains location, salary basis unknown, and deadline',()=>{
  const html='<script type="application/ld+json">'+JSON.stringify({'@type':'JobPosting',title:'QA Engineer',description:'Java API',hiringOrganization:{name:'Acme'},jobLocation:{address:{addressLocality:'Jakarta',addressCountry:'ID'}},employmentType:'FULL_TIME',validThrough:'2027-01-01',baseSalary:{currency:'IDR',value:{minValue:16000000,unitText:'MONTH'}}})+'</script>';
  const result=parsePage(html,'https://example.com/jobs/1','Acme');
@@ -44,4 +44,11 @@ test('web search discards LinkedIn results even when the provider returns them',
  const feed='<rss><channel><item><title>QA Engineer</title><link>https://www.linkedin.com/jobs/view/123</link></item><item><title>QA Engineer</title><link>https://careers.example.com/jobs/123</link></item></channel></rss>';
  assert.deepEqual(parseSearch(feed).map(job=>job.url),['https://careers.example.com/jobs/123']);
  assert.throws(()=>safeUrl('https://id.linkedin.com/jobs/view/123'),/Unsafe source URL/);
+});
+
+test('Remotejobify surfaces the employer link and employment type for a QA card',()=>{
+ const result=parseRemotejobify('<li><h3><a href="/jobs/id/">QA Engineer</a></h3><a href="/companies/acme/">Acme</a><ul><li>Full-time</li></ul><p>“Worldwide” From the location.</p><a href="https://jobs.ashbyhq.com/acme/1/application">Apply on Acme</a></li>','https://remotejobify.app/remote-jobs/indonesia/qa-testing/');
+ assert.deepEqual(result.jobs.map(job=>[job.company,job.url,job.location,job.employment,job.verified]),[['Acme','https://jobs.ashbyhq.com/acme/1','Remote · Worldwide','Full-time',false]]);
+ assert.ok(jobUrl('https://hiringcafe.com/job/qa-engineer-id'));
+ assert.ok(jobUrl('https://marex.breezy.hr/p/example-qa-engineer'));
 });

@@ -18,7 +18,7 @@ Outputs: `reports/latest.md`, `reports/latest.json`, and durable `data/state.jso
 
 Every four-hour run checks the employer feeds in `config/sources.json`, refreshes previously discovered sources, and runs targeted searches across all configured markets. A rotating query list adds searches for individual QA titles. Search uses Bing RSS by default and supports `BRAVE_SEARCH_API_KEY` as an optional alternative. Search coverage and source failures appear on the dashboard.
 
-Direct feeds include Greenhouse, Ashby, SmartRecruiters, Workable, Breezy and Stockbit. Search results stay unverified until the employer's page can be read. Remote roles still require confirmation of country eligibility and working hours.
+Direct feeds include Greenhouse, Ashby, SmartRecruiters, Workable, Breezy and Stockbit. Search results stay unverified until the employer's page can be read. HiringCafe uses its public search tool with one rotating market per run. Remotejobify checks its Indonesia remote QA category and follows employer links for verification. Remote roles still require confirmation of country eligibility and working hours.
 
 ## Triage
 

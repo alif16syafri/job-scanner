@@ -17,5 +17,7 @@
  {"name":"Wise","kind":"smartrecruiters","board":"Wise","url":"https://jobs.smartrecruiters.com/Wise"},
  {"name":"Monzo","kind":"greenhouse","board":"monzo","url":"https://job-boards.greenhouse.io/monzo"},
  {"name":"GitLab","kind":"greenhouse","board":"gitlab","url":"https://job-boards.greenhouse.io/gitlab"},
- {"name":"Remote","kind":"greenhouse","board":"remotecom","url":"https://job-boards.greenhouse.io/remotecom"}
+ {"name":"Remote","kind":"greenhouse","board":"remotecom","url":"https://job-boards.greenhouse.io/remotecom"},
+ {"name":"HiringCafe","url":"https://hiringcafe.com/api/chatgpt/mcp","kind":"hiringcafe","market":"Indonesia"},
+ {"name":"Remotejobify","url":"https://remotejobify.app/remote-jobs/indonesia/qa-testing/","kind":"remotejobify"}
 ]

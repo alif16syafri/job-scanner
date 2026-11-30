@@ -23,7 +23,7 @@ export async function get(url,headers={},depth=0){
  if(body.length>(largeFeed?16000000:5000000))throw Error('Source response too large');return body;
 }
 function plain(value){const $=cheerio.load(String(value||''));return $.text().replace(/\s+/g,' ').trim();}
-export function jobUrl(url){try{const u=new URL(url);return !linkedinHost.test(u.hostname)&&!/\/blog|\/articles?|\/wiki|\/courses?|\/learn|\/training|\/career-advice|\/career-guide|\/guides?\//i.test(u.pathname)&&(/jobs|careers|career|apply|vacanc|roles|positions|recruit/i.test(u.hostname+u.pathname));}catch{return false;}}
+export function jobUrl(url){try{const u=new URL(url);return (u.hostname.endsWith('.breezy.hr')&&/^\/p\/[^/]+/.test(u.pathname))||(u.hostname==='hiringcafe.com'&&/^\/job\/[^/]+/.test(u.pathname))||!linkedinHost.test(u.hostname)&&!/\/blog|\/articles?|\/wiki|\/courses?|\/learn|\/training|\/career-advice|\/career-guide|\/guides?\//i.test(u.pathname)&&(/jobs|careers|career|apply|vacanc|roles|positions|recruit/i.test(u.hostname+u.pathname));}catch{return false;}}
 function jobFromLd(j,url,name){
  if(j.url)url=safeUrl(new URL(j.url,url).href);
  const locations=[j.jobLocation].flat().filter(Boolean).map(l=>{const a=l.address||{};return [a.addressLocality,a.addressRegion,typeof a.addressCountry==='object'?a.addressCountry.name:a.addressCountry].filter(Boolean).join(', ');});
@@ -57,7 +57,66 @@ export async function webSearch(query){
  const xml=await get(`https://www.bing.com/search?${new URLSearchParams({q:query,format:'rss'})}`);
  if(!xml.includes('<rss'))throw Error('Search returned no RSS feed');return parseSearch(xml);
 }
+export function parseRemotejobify(html,url){
+ const $=cheerio.load(html);
+ const cards=$('li').filter((_,card)=>$(card).children('h3').find('a[href^="/jobs/"]').length>0);
+ if(!cards.length&&!/no remote jobs|0 jobs/i.test($('main').text()))throw Error('Remotejobify returned no readable listing cards');
+ const jobs=cards.toArray().flatMap(element=>{
+  const card=$(element),title=card.children('h3').text().trim();
+  const apply=card.find('a[href]').toArray().find(a=>/^Apply on /i.test($(a).text().trim()));
+  if(!roleMatch(title)||!apply)return [];
+  try{
+   const direct=new URL(safeUrl(new URL($(apply).attr('href'),url).href));
+   if(['jobs.ashbyhq.com','jobs.lever.co'].includes(direct.hostname))direct.pathname=direct.pathname.replace(/\/(?:application|apply)\/?$/,'');
+   const company=card.find('a[href^="/companies/"]').first().text().trim();
+   const employment=card.find('li').toArray().map(e=>$(e).text().trim()).find(t=>/^(full.time|part.time|contract|freelance|temporary)$/i.test(t))||'';
+   const location=card.text().match(/“([^”]+)” From the (?:location|job board field)/)?.[1]||'';
+   return [{title,company,url:direct.href,location:['Remote',location].filter(Boolean).join(' · '),employment,
+    description:'',datePosted:null,verified:false}];
+  }catch{return [];}
+ });
+ return {jobs,links:[]};
+}
+
+async function hiringCafeTool(url,name,args){
+ safeUrl(url);
+ const res=await fetch(url,{
+  method:'POST',redirect:'error',signal:AbortSignal.timeout(25000),
+  headers:{'Content-Type':'application/json',Accept:'application/json, text/event-stream'},
+  body:JSON.stringify({jsonrpc:'2.0',id:1,method:'tools/call',params:{name,arguments:args}})
+ });
+ if(!res.ok)throw Error(`HiringCafe HTTP ${res.status}`);
+ const body=await res.text();
+ const payload=res.headers.get('content-type')?.includes('text/event-stream')
+  ? body.split('\n').find(line=>line.startsWith('data:'))?.slice(5) : body;
+ const response=JSON.parse(payload);
+ if(response.error||response.result?.isError||!response.result?.structuredContent)throw Error('HiringCafe did not return search data');
+ return response.result.structuredContent;
+}
+
+async function hiringCafe(source){
+ const {jobs}=await hiringCafeTool(source.url,'search_hiringcafe_jobs',{
+  prompt:`Find software QA engineer, QA automation, software tester and SDET roles in ${source.market}. Exclude manufacturing, non-software quality assurance, and internships.`,
+  search:'QA Engineer',location:source.market,limit:5
+ });
+ if(!Array.isArray(jobs))throw Error('HiringCafe returned an unreadable job list');
+ const results=[];
+ for(const item of jobs.filter(job=>roleMatch(job.title)&&job.id)){
+  try{
+   const {job}=await hiringCafeTool(source.url,'get_hiringcafe_job_details',{job_id:item.id});
+   if(!job?.applyUrl)continue;
+   results.push({title:job.title,company:job.company,url:safeUrl(job.applyUrl),verified:false,
+    location:[job.location,job.workplaceType==='Remote'?'Remote':''].filter(Boolean).join(' · '),
+    employment:(job.employmentTypes||[]).join(', '),datePosted:job.datePosted||null,
+    description:job.description||job.requirementsSummary||''});
+  }catch(error){if(results.length===0)throw error;break;}
+ }
+ return {jobs:results,links:[]};
+}
+
 export async function employer(source){
+ if(source.kind==='remotejobify')return parseRemotejobify(await get(source.url),source.url);
+ if(source.kind==='hiringcafe')return hiringCafe(source);
  if(source.kind==='stockbit'){
   const links=[];
   for(let page=1;page<=20;page++){
