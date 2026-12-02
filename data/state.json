@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T23:50:28.708Z",
-  "searchCursor": 96,
-  "hiringCafeCursor": 4,
-  "employerCursor": 9,
+  "updatedAt": "2026-12-02T22:43:13.829Z",
+  "searchCursor": 108,
+  "hiringCafeCursor": 5,
+  "employerCursor": 21,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -185,7 +185,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Cermati"
       ],
@@ -219,7 +219,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Cermati"
       ],
@@ -248,7 +248,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Cermati"
       ],
@@ -285,7 +285,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "PayPay"
       ],
@@ -320,7 +320,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "PayPay"
       ],
@@ -355,7 +355,7 @@
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Justlife"
       ],
@@ -415,7 +415,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Brankas"
       ],
@@ -444,7 +444,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Stockbit"
       ],
@@ -478,7 +478,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Justlife"
       ],
@@ -512,7 +512,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Justlife"
       ],
@@ -548,7 +548,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Justlife"
       ],
@@ -589,7 +589,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "idataraya"
       ],
@@ -617,7 +617,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -645,7 +645,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -671,7 +671,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Wise"
       ],
@@ -699,7 +699,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Wise"
       ],
@@ -729,7 +729,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Wise"
       ],
@@ -758,7 +758,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Wise"
       ],
@@ -786,7 +786,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Wise"
       ],
@@ -1018,7 +1018,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1056,7 +1056,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1092,7 +1092,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1116,12 +1116,12 @@
       "url": "https://jobs.lever.co/BTSE/ed2da226-a787-493e-ace0-9890ca3d2f8a",
       "location": "",
       "employment": "Full-time",
-      "description": "Senior QA Automation EngineerSoutheast AsiaBTSE – Engineering /Full-time /RemoteApply for this job About BTSE: BTSE Group is a global leader in fintech and blockchain technology, anchored by three core business pillars: Exchange, Payments, and Infrastructure Development. Serving over 100 corporate clients worldwide, we provide white-label exchange and payment solutions. Our offerings encompass everything from exchange infrastructure hosting and development to custody, wallets, payments, blockchain integration, trading, and more. We are looking for talented professionals in marketing, operations, customer support, and other departments. The roles offered may be on-site, remote, or hybrid, in collaboration with our local partner. About the Opportunity: We are seeking a detail-oriented and passionate QA Automation Engineer to join our team. You will design, develop, and implement automated tests to ensure the highest quality of our software products. This role is critical in streamlining testing processes and enhancing product delivery speed and reliability.Responsibilities Design, develop, and maintain robust automation test frameworks and scripts for functional, regression, and performance testing. Collaborate with cross-functional teams, including developers, product managers, and QA team members, to identify testing needs and deliver high-quality software. Execute automated test suites and analyze results to detect software failures and defects. Identify, document, and track bugs through resolution, using appropriate tracking tools. Optimize and enhance existing automation frameworks for better coverage and reliability. Stay updated with the latest trends and tools in QA automation to implement improvements. Requirements Experienced with Application Testing/ System Testing/ Web base Testing. Able to quickly read through API spec and create automation script such as python or Robot framework. and hands-on experience on using tools such as Postman to test it and verify the result. Knowledge of testing processes and methodologies. (e.g, unit testing, integration testing, system testing). Experience in UI automation tools such as Selenium and/or knowledge in stress testing tools such as jMeter, K6, or LoadRunner Technical background with understanding and/or hands-on experience in software development lifecycle and web technologies, such as inspecting api result, etc. Experience in an agile environment. Experience with internal communication skills. Excellent written and verbal communication skills. Experienced with organizational skills including attention to detail and multi-tasking skills. Analysis skill on faults and bugs found. #LI-MC1We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.Apply for this jobBTSE Home PageJobs powered by",
+      "description": "Senior QA Automation EngineerSoutheast Asia / Hong KongBTSE – Engineering /Full-time /RemoteApply for this job About BTSE: BTSE Group is a global leader in fintech and blockchain technology, anchored by three core business pillars: Exchange, Payments, and Infrastructure Development. Serving over 100 corporate clients worldwide, we provide white-label exchange and payment solutions. Our offerings encompass everything from exchange infrastructure hosting and development to custody, wallets, payments, blockchain integration, trading, and more. We are looking for talented professionals in marketing, operations, customer support, and other departments. The roles offered may be on-site, remote, or hybrid, in collaboration with our local partner. About the Opportunity: We are seeking a detail-oriented and passionate QA Automation Engineer to join our team. You will design, develop, and implement automated tests to ensure the highest quality of our software products. This role is critical in streamlining testing processes and enhancing product delivery speed and reliability.Responsibilities Design, develop, and maintain robust automation test frameworks and scripts for functional, regression, and performance testing. Collaborate with cross-functional teams, including developers, product managers, and QA team members, to identify testing needs and deliver high-quality software. Execute automated test suites and analyze results to detect software failures and defects. Identify, document, and track bugs through resolution, using appropriate tracking tools. Optimize and enhance existing automation frameworks for better coverage and reliability. Stay updated with the latest trends and tools in QA automation to implement improvements. Requirements Experienced with Application Testing/ System Testing/ Web base Testing. Able to quickly read through API spec and create automation script such as python or Robot framework. and hands-on experience on using tools such as Postman to test it and verify the result. Knowledge of testing processes and methodologies. (e.g, unit testing, integration testing, system testing). Experience in UI automation tools such as Selenium and/or knowledge in stress testing tools such as jMeter, K6, or LoadRunner Technical background with understanding and/or hands-on experience in software development lifecycle and web technologies, such as inspecting api result, etc. Experience in an agile environment. Experience with internal communication skills. Excellent written and verbal communication skills. Experienced with organizational skills including attention to detail and multi-tasking skills. Analysis skill on faults and bugs found. #LI-MC1We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.Apply for this jobBTSE Home PageJobs powered by",
       "datePosted": null,
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1154,7 +1154,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1182,7 +1182,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1212,7 +1212,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1241,7 +1241,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1275,7 +1275,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1308,7 +1308,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-01T23:50:28.708Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1714,6 +1714,203 @@
         ],
         "rejections": []
       }
+    },
+    "35127e94f126d1647bf7": {
+      "title": "QA Automation Engineer – Mobile & AI-Assisted Testing",
+      "company": "Astratech",
+      "url": "https://hiringcafe.com/job/qa-automation-engineer-mobile-and-ai-assisted-testing-astratech-abu-6zmout20mhl2or9n",
+      "verified": false,
+      "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates",
+      "employment": "Full Time",
+      "datePosted": "2026-11-27T05:07:43.000Z",
+      "description": "Role Summary We are looking for a QA Automation Engineer – Mobile & AI-Assisted Testing to join our engineering team in Abu Dhabi. You will play a key role in developing, maintaining and improving our mobile test automation platform across Android and iOS, while leveraging AI-assisted testing to increase automation coverage and efficiency. Key Responsibilities Design, develop and maintain automated UI test cases for BOTIM's Android and iOS applications. Build and execute multi-device testing scenarios, including voice/video calls and chat interactions between multiple devices. Execute and stabilise automated smoke and regression testing suites, identifying application defects, flaky tests and environmental issues. Investigate test failures, perform root-cause analysis and log defects using Jira. Improve automated test coverage by mapping automation cases to Zephyr test cases and ensuring comprehensive functional validation. Operate and maintain AI-assisted test case generation pipelines, reviewing AI-generated test cases and improving assertions to ensure test quality. Manage and maintain the mobile device farm, including Android devices using ADB/scrcpy and iOS devices using WebDriverAgent/go-ios. Oversee device health, application installations, test accounts and test data management. Contribute to the development and enhancement of the automation platform, including its Spring Boot backend, Vue.js web console and reporting capabilities. Generate automation reports, maintain technical documentation and support business-line QA teams in adopting automation practices. Requirements Bachelor's degree in Computer Science, Software Engineering or a related technical discipline. Minimum 4 years of experience in Quality Assurance, with at least 2 years of hands-on mobile UI automation experience. Strong practical experience with mobile automation frameworks such as Appium, UiAutomator2, XCUITest or WebDriverAgent. Strong programming skills in Java or Python. Good understanding of Android and iOS environments, including ADB, application permissions, system pop-ups and UI element locators (XPath and Accessibility IDs). Experience troubleshooting flaky automated tests and analysing test execution results at scale. Familiarity with Jira, Zephyr, SQL/MySQL, Docker and CI/CD pipelines. Comfortable working with shell scripting, Git and REST APIs. Strong analytical and problem-solving skills, with the ability to investigate complex testing issues. Fluent English communication skills, both written and verbal.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-02T22:43:13.829Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 63,
+        "reasons": [
+          "Java",
+          "CI/CD",
+          "AI-assisted QA",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
+    },
+    "5d54fa282500970f459e": {
+      "title": "Senior Software Engineer-SDET",
+      "company": "Information System Associates",
+      "url": "https://hiringcafe.com/job/senior-software-engineer-sdet-information-system-associates-united-pjubsukukb63db6w",
+      "verified": false,
+      "location": "United Arab Emirates",
+      "employment": "Full Time",
+      "datePosted": "2026-09-29T00:00:00.000Z",
+      "description": "Senior Software Engineer-SDET Date: 29 Sept 2026 Senior Software Engineer-SDET Company: IT & Digital Solutions Job Purpose Provides development expertise across the various streams in the software development domain. Responsible for implementation and quality automation of the software products of ISA. Assists in the delivery of software projects and implementation of technologies. Understands industry best practices and adopts the emerging technologies agreed. Key Result Responsibilities Delivers software products and components for ISA provides technology expertise and contributes to technology stack, design, development, deployment and automated testing. In collaboration with product team, project managers, and IT solutions managers, assists in translating business needs into technical implementations in line with the architectural principles laid down for ISA products. Assists in testing and implementation of technical solutions reviews technical documentation, user guides, training manuals, and system specifications ensuring quality, compliance, and completeness. Assists in reviewing giving feedback on specifications and information of the architectural design provided by product team. Co identifies the technical tools and languages needed for the design execution in line with the adopted technical and quality standards. Ensures the User Interfaces used for the product are in line with requirements and rightly implemented. Key Result Responsibilities-Continued Assists in identifying and implementing best practices, new trends, and emerging technologies that bring best value to ISA clients partners with cross functional teams to explore ways and means to adopt such technologies. Assists in Implementing agreed remedies and preventative measures in compliance with the architecture. Assists ISA teams to meet agreed service levels provides needed status reports to specialists, users, and managers as requested. Acts provactively to ensure continuous knowledge sharing within ISA to empower other team members. Maintains effective working relationships with a variety of stakeholders, including project managers, product, operations, governance and enterprise development teams. Participates and influences thinking and decision making with respect to technology to the best of ISA. Performs any other additional responsibilities as directed by the line manager. Qualifications (Academic, training, languages) Bachelors degree in IT Engineering,Computer Science,Information Technology or equivalent. Fluent in English Language. Work Experience 3+ years of hands-on experience in software test automation, with proven delivery in agile squads. Travel, airline, or transactional/e-commerce platform experience is preferred. Strong proficiency in modern test automation frameworks (Selenium, Playwright, Cypress, RestAssured, or equivalent). Proficient in at least one programming language used for automation (Java, C#, Python, or JavaScript/TypeScript). Solid working knowledge of CI/CD pipelines and quality gate design (Azure DevOps, Jenkins, GitHub Actions). Good understanding of software architecture, APIs, microservices, and databases. Fluent in English Language. Able to analyze telemetry, flake data, and defect trends and translate them into actions. Exposure to performance testing, load testing, and non-functional testing. Working knowledge of observability tools (Datadog, Dynatrace, or equivalent). Strong debugging, problem-solving, and risk-assessment skills. Demonstrates ownership, coaches peers, and delivers consistently against squad KPIs.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-02T22:43:13.829Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 69,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "CI/CD",
+          "Fintech / commerce"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
+    },
+    "1552800716e1781dbb17": {
+      "title": "Senior QA Automation Engineer",
+      "company": "Softana Systems",
+      "url": "https://hiringcafe.com/job/senior-qa-automation-engineer-softana-systems-ras-al-khaimah-ras-al-ghs377f64balbnhf",
+      "verified": false,
+      "location": "Ras Al Khaimah, Ras Al Khaimah, United Arab Emirates",
+      "employment": "Full Time",
+      "datePosted": "2026-09-29T07:31:24.000Z",
+      "description": "Now we're looking for an Automation QA Engineer with Typescript to join our team and make his own contribution to our products. Responsibilities Design, implement, and maintain end-to-end automated tests in TypeScript, developed and maintained alongside the application code Collaborate closely with developers throughout the feature lifecycle, including design, implementation, and defect resolution Participate in defining test strategies at both feature and system levels Contribute to the development and continuous improvement of the automation testing framework Make informed decisions on the appropriate use of mocks, stubs, or real integrations depending on testing goals Ensure automated tests are reliable, maintainable, and suitable for execution in CI/CD pipelines Participate in code reviews for test code and, when appropriate, application code Provide fast, clear, and actionable feedback on quality and defects to the development team Promote a built-in quality mindset and continuous improvement of testing practices across the team Requirements 3–5+ years of experience in test automation within product or platform teams Strong hands-on experience with TypeScript / JavaScript Experience writing end-to-end tests alongside application code (near-code / monorepo approach) Proven experience working in cross-functional teams with close collaboration with Backend, Frontend, and DevOps engineers Practical experience with modern E2E testing frameworks (Playwright or equivalent) Strong understanding of testing principles and strategies, including the test pyramid, shift-left approach, and contract testing Experience with REST API testing, data validation, and system-level testing Ability to design and implement mocks, stubs, and other test doubles to ensure stable and isolated tests Solid understanding of object-oriented and/or functional programming concepts as applied to test code and frameworks Experience working with CI/CD pipelines (GitLab CI, Jenkins, GitHub Actions, or similar) Familiarity with test observability and reporting tools (e.g., Allure, TestOps, CI-based reporting) Strong communication skills with the ability to actively participate in technical discussions and challenge requirements constructively English proficiency at Intermediate level or higher, both written and spoken Nice to Have Experience writing and maintaining integration tests (service-to-service, contract-based testing) Experience contributing to the design and evolution of test automation frameworks Practical knowledge of Docker and test environment configuration Experience testing GraphQL APIs Experience with distributed systems or high-load platforms Experience in non-functional testing, including performance, reliability, and resilience testing",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-02T22:43:13.829Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 53,
+        "reasons": [
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
+    },
+    "a0d3e19849969ec7aa1c": {
+      "title": "Staff Quality Assurance Engineer",
+      "company": "ai71",
+      "url": "https://hiringcafe.com/job/staff-quality-assurance-engineer-ai71-abu-dhabi-abu-dhabi-tz6y6i0ytds8pmw6",
+      "verified": false,
+      "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates",
+      "employment": "Full Time",
+      "datePosted": "2026-10-12T07:54:58.000Z",
+      "description": "About AI71 AI71 builds enterprise-grade AI and data platform software for organisations operating in regulated, mission-critical environments. Our solutions are delivered in two deployment modes: Managed SaaS — multi-tenant, cloud-hosted, continuously updated. On-premises — single-tenant installs in customer data centres, including fully disconnected and air-gapped environments. Quality engineering at AI71 means proving that releases behave correctly in the cloud and behind a firewall, including fully disconnected, air-gapped installs where a shipped defect can't be quietly patched the next day. The Mission As a Lead / Staff QA Engineer you set the quality strategy and testing architecture for AI71's platform. You own test architecture and release-quality standards across both SaaS and on-prem operating models, mentor QA engineers across teams, and drive multi-quarter quality strategy. You are a force multiplier. Key Responsibilities Define test architecture and quality standards across the platform (test pyramid, automation strategy, release gates). Lead major decisions on test tooling, automation investment, and release-quality processes. Mentor senior QA engineers; raise the quality bar across multiple teams. Drive cross-team initiatives that reduce defect escape rate and improve release confidence. Partner with engineering and product leadership on multi-quarter quality strategy. Own the release sign-off process, including for fully air-gapped / on-prem release candidates. Ensure quality practices scale across managed SaaS and disconnected on-prem deployments. What You’ll Bring 10+ years of QA, test engineering, or quality architecture with a history of architectural ownership. At least 2 years focused on testing complex data-driven applications, ML models, or AI agents. Proven track record designing test architecture and quality processes at scale. Expert proficiency in Python (Pytest) and standard libraries (Selenium/Playwright, Requests). Mentorship record — engineers you have grown now operate independently at higher levels. Track record of leading major quality initiatives end-to-end. Deep comfort architecting test strategy for systems that run in both managed SaaS and on-premises / disconnected air-gapped environments. Nice to have Conference speaking, technical writing, or industry thought leadership. Open-source test tooling contributions. Arabic language skills. Why AI71? Final Line of Defence: You define whether an AI agent is \"trusted\" to negotiate a contract or design a critical system component in a safety-critical environment. Tax-Free Compensation: A market-leading, 100% tax-free salary and benefits package. Full Relocation Support: Comprehensive assistance including flights, housing support, and visa sponsorship for you and your family to Abu Dhabi. Pioneering Work: Set the global standard for how organisations validate intelligent systems using world-leading models.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-02T22:43:13.829Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 49,
+        "reasons": [
+          "Selenium"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
+    },
+    "5e44f21a8844848b4557": {
+      "title": "Automation QA Engineer (QVAC) (100% remote)",
+      "company": "Tether",
+      "url": "https://hiringcafe.com/job/automation-qa-engineer-qvac-100-remote-tether-united-arab-emirates-sec8dpxdjiydi5s4",
+      "verified": false,
+      "location": "United Arab Emirates · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-10-14T18:22:17.000Z",
+      "description": "Job description Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all at a fraction of the cost. Transparency is the bedrock of everything we do, ensuring trust in every transaction. Innovate with Tether Tether Finance: Our innovative product suite features the world’s most trusted stablecoin, USDT , relied upon by hundreds of millions worldwide, alongside pioneering digital asset tokenization services. But that’s just the beginning: Tether Power: Driving sustainable growth, our energy solutions optimize excess power for Bitcoin mining using eco-friendly practices in state-of-the-art, geo-diverse facilities. Tether Data: Fueling breakthroughs in AI and peer-to-peer technology, we reduce infrastructure costs and enhance global communications with cutting-edge solutions like KEET , our flagship app that redefines secure and private data sharing. Tether Education : Democratizing access to top-tier digital learning, we empower individuals to thrive in the digital and gig economies, driving global growth and opportunity. Tether Evolution : At the intersection of technology and human potential, we are pushing the boundaries of what is possible, crafting a future where innovation and human capabilities merge in powerful, unprecedented ways. Why Join Us? Our team is a global talent powerhouse, working remotely from every corner of the world. If you’re passionate about making a mark in the fintech space, this is your opportunity to collaborate with some of the brightest minds, pushing boundaries and setting new standards. We’ve grown fast, stayed lean, and secured our place as a leader in the industry. If you have excellent English communication skills and are ready to contribute to the most innovative platform on the planet, Tether is the place for you. Are you ready to be part of the future? About the job We’re looking for an Automation QA Engineer with strong automation skills who also takes ownership of manual testing for our desktop and mobile applications. Responsibilities Build and maintain desktop and mobile test automation for critical user flows. Integrate tests into CI/CD pipelines and keep them fast and reliable. Investigate failures, fix flaky tests, and manage test data and environments Report clear, reproducible bugs and verify fixes Work with developers and product on testability and acceptance criteria Perform hands-on functional, exploratory, and regression testing of new features Choose manual or automated coverage based on risk; maintain regression suites. Job requirements Mandatory: 4+ years in QA automation, plus hands-on manual and exploratory testing experience. Strong programming skills in TypeScript/JavaScript. Experience running tests in CI/CD pipelines (for example, GitHub Actions). Hands-on experience with Playwright for desktop or web, and WebdriverIO + Appium for mobile. Experience testing Electron and/or React Native apps, including on real iOS and Android devices. Experience using AI tools in QA and critically reviewing their output. Testing AI-powered applications is a plus. Important information for candidates Recruitment scams have become increasingly common. To protect yourself, please keep the following in mind when applying for roles: Apply only through our official channels. We do not use third-party platforms or agencies for recruitment unless clearly stated. All open roles are listed on our official careers page: https://tether.recruitee.com/ Verify the recruiter’s identity. All our recruiters have verified LinkedIn profiles. If you’re unsure, you can confirm their identity by checking their profile or contacting us through our website. Be cautious of unusual communication methods. We do not conduct interviews over WhatsApp, Telegram, or SMS. All communication is done through official company emails and platforms. Double-check email addresses. All communication from us will come from emails ending in @ tether.to or @ tether.io We will never request payment or financial details. If someone asks for personal financial information or payment at any point during the hiring process, it is a scam. Please report it immediately. When in doubt, feel free to reach out through our official website.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-02T22:43:13.829Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 61,
+        "reasons": [
+          "CI/CD",
+          "Fintech / commerce",
+          "AI-assisted QA",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
+    },
+    "4e10689c3f5e9344ccd4": {
+      "title": "Software Quality Assurance  -  Manual Testing (Senior)",
+      "company": "Cermati",
+      "location": "Central Jakarta, id",
+      "employment": "Full-time",
+      "description": "Create detailed, comprehensive and well-structured test plans and test cases.Perform all types of testing to ensure overall quality of the Product like user interface testing, functionality testing, regression testing, integration testing, etc.Create & manage bug reports and communicate with the teamCollaborate with Engineering, UI/UX, Infrastructure and Product Management teams.Be an active part of analysis, design and planning activities.Be an enthusiastic advocate for good Agile practices.Eager to learn and grow as a professional. A formal degree in Computer Science is preferred, but candidates with demonstrable skills and experience are equally valuedMinimum 2 year experience in Quality Assurance (Manual)Experience in working with Web as well as Mobile applications (iOS & Android)Experience in API testing using tools like Postman, Jmeter, SoapUI, etc.Experience related to HTTP debugging on web and mobile based application (iOS & Android) using Developer tools/console.High level of comfort in using SQL for in-depth data testing.Experience in using test case and bug management tools like Phabricator, Test Rail, etc.Experience in working in Agile process methodology.Good analytical and problem-solving skills.Good interpersonal and communication skills. Should be comfortable with written and spoken English.Able to work independently or with limited assistance.Familiarity with banking products, financial systems, or fintech applications is a plus, but not strictly required.Experience in programming languages like NodeJS, Java, Python, Ruby, etc is a plus but not required.Experience in Automation Testing using frameworks like Appium, Selenium, TestNG, Cucumber, TestCafe, NightwatchJS, etc. is a plus but not required.Experience in CI/CD process using Jenkins, Gitlab, etc. is a plus but not required.If you think you're capable, prove to us that you have the ability or portfolio",
+      "url": "https://jobs.smartrecruiters.com/cermaticom/744000164720859",
+      "datePosted": "2026-12-02T04:25:57.410Z",
+      "verified": true,
+      "source": "Cermati",
+      "firstSeen": "2026-12-02T22:43:13.829Z",
+      "lastSeen": "2026-12-02T22:43:13.829Z",
+      "sources": [
+        "Cermati"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 96,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "BDD / Cucumber",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "Mobile testing",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Salary undisclosed",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -1721,66 +1918,6 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
-    },
-    {
-      "source": "Remote",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "source": "www.techtarget.com",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Marex",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "idataraya",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Brankas",
-      "status": "ok",
-      "count": 1
     },
     {
       "source": "Xendit",
@@ -1833,62 +1970,117 @@
       "count": 0
     },
     {
-      "source": "Search: Taiwan|QA Engineer",
+      "source": "Remote",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|QA Automation Engineer",
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|SDET",
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "YouTrip",
+      "status": "error",
+      "message": "Workable HTTP 429"
+    },
+    {
+      "source": "Marex",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|Software Tester",
+      "source": "idataraya",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|Test Engineer",
+      "source": "Brankas",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "Search: France|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|Software Engineer in Test",
+      "source": "Search: France|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|QA Engineer",
+      "source": "Search: France|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|QA Automation Engineer",
+      "source": "Search: France|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|SDET",
+      "source": "Search: France|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|Software Tester",
+      "source": "Search: France|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|Test Engineer",
+      "source": "Search: Ireland|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|Software Engineer in Test",
+      "source": "Search: Ireland|QA Automation Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Ireland|SDET",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Ireland|Software Tester",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Ireland|Test Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Ireland|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -1993,6 +2185,86 @@
       "count": 0
     },
     {
+      "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: Trust Wallet",
       "status": "ok",
       "count": 1
@@ -2039,91 +2311,6 @@
     },
     {
       "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
       "status": "ok",
       "count": 1
     }
