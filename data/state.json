@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T01:59:27.303Z",
-  "searchCursor": 0,
-  "hiringCafeCursor": 6,
-  "employerCursor": 11,
+  "updatedAt": "2026-12-04T14:00:36.888Z",
+  "searchCursor": 12,
+  "hiringCafeCursor": 7,
+  "employerCursor": 1,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -219,7 +219,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Cermati"
       ],
@@ -248,7 +248,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Cermati"
       ],
@@ -285,7 +285,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "PayPay"
       ],
@@ -320,7 +320,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "PayPay"
       ],
@@ -355,7 +355,7 @@
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Justlife"
       ],
@@ -376,7 +376,7 @@
     "3120cea2ce00f69fe642": {
       "title": "QA Engineer I/II",
       "company": "YouTrip",
-      "location": "Petaling Jaya, Malaysia; Bangkok, Thailand",
+      "location": "Bangkok, Thailand",
       "description": "We Are:YouTrip is the leading and fastest-growing multi-currency payment platform in Asia Pacific. In 2018, we pioneered the region's first multi-currency digital wallet. Now, YouTrip is the #1 multi-currency digital wallet trusted by millions across the region, processing over US$15 billion in total payment value annually. Our consumer and business propositions – YouTrip and YouBiz – empower individuals and businesses with inclusive, accessible, and affordable financial solutions. YouTrip has raised over US$110 million to date, including its recent Series B round led by global venture capital firm Lightspeed Venture Partners—underscoring strong investor confidence in its mission to transform digital financial services across the Asia Pacific. Recognised as World Economic Forum’s Global Innovator 2025, CNBC’s World’s Top Fintech Companies (2025, 2024), and LinkedIn’s Top Startup (2024, 2023), YouTrip is dedicated to creating the next generation of digital finance services for consumers and businesses.Valuing an entrepreneurial culture of diversity and inclusion, we are seeking driven individuals to join our fast-growing regional team as we push the boundaries of innovative fintech solutions. Job Description: QA EngineerWe are looking for a detail-oriented QA Engineer who is passionate about delivering high-quality software and great user experiences. In this role, you will work closely with cross-functional teams to plan, execute, and document manual test cases across our mobile and web applications. While automation experience is not required, a willingness to learn and collaborate with our automation team is highly valued.You WillDesign, document, and execute manual test cases for:iOS and Android Mobile ApplicationsWeb applicationsBackend Services / APIsValidate new features against acceptance criteria and UX expectationsParticipate in sprint planning, grooming, and review sessions to assess test scope and quality risksPerform functional, regression, accessibility, and release validation testingLog and track defects; work closely with engineering teams for proper resolutionSupport UAT and partner/vendor integration testingPerform build verification and release readiness checksProvide clear test results, documentation, and feedback to stakeholdersContribute to improving QA processes and documentation(Optional) Assist automation team by helping identify automation candidates and preparing test scenarios Bachelor’s degree in Computer Science, Engineering, or equivalent experience At least 3 years experience in software QA focusing on manual testingStrong understanding of QA methodologies, SDLC, and release processesExperience writing and executing test plans and test casesHands-on experience testing iOS/Android mobile applications, web applications and backend services / REST APIsFamiliarity with bug & test management tools (Jira, TestRail, etc.)Strong analytical mindset and attention to detailGood communication and collaboration skillsNice to HaveUnderstanding of basic automation concepts (Appium, Selenium, Postman, etc.)Exposure to CI/CD, device testing platforms (e.g., BrowserStack)FinTech or payments domain experience",
       "employment": "Full-time",
       "url": "https://apply.workable.com/youtrip/j/757099B257",
@@ -384,19 +384,18 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "YouTrip"
       ],
       "triage": {
         "status": "review",
-        "score": 72,
+        "score": 66,
         "reasons": [
           "Selenium",
           "CI/CD",
           "Fintech / commerce",
-          "Mobile testing",
-          "Preferred geography"
+          "Mobile testing"
         ],
         "flags": [
           "Visa / relocation support unverified",
@@ -415,7 +414,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Brankas"
       ],
@@ -444,7 +443,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Stockbit"
       ],
@@ -478,7 +477,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Justlife"
       ],
@@ -512,7 +511,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Justlife"
       ],
@@ -548,7 +547,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Justlife"
       ],
@@ -589,7 +588,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "idataraya"
       ],
@@ -617,7 +616,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -645,7 +644,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -671,7 +670,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Wise"
       ],
@@ -699,7 +698,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Wise"
       ],
@@ -758,7 +757,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Wise"
       ],
@@ -786,7 +785,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Wise"
       ],
@@ -1014,11 +1013,11 @@
       "location": "; Remote",
       "employment": "FULL_TIME",
       "description": "About the companyTrust Wallet is the secure, self-custody Web3 wallet that empowers people to own and control their digital assets. Whether you're new to crypto or an experienced user, Trust Wallet makes it easier, safer, and more convenient to explore Web3, securely access dApps, manage your crypto, and buy and sell digital assets, all in one place.Job SummaryWe are seeking an experienced and hands-on QA Lead to drive the quality strategy and execution for Trust Wallet’s products across mobile, web, backend services, and APIs.The ideal candidate combines strong technical expertise in software testing and automation with proven leadership capabilities. You will lead and develop a team of QA engineers, establish scalable quality practices, and work closely with Engineering, Product, Security, and other stakeholders to ensure the delivery of secure, reliable, and user-friendly products.As QA Lead, you will take ownership of quality throughout the software development lifecycle, identify and mitigate release risks, and foster a culture in which quality is a shared responsibility across the organization.Role & ResponsibilitiesDefine and drive the overall QA strategy, quality standards, testing methodologies, and automation roadmap across mobile, web, backend, and API productsLead, mentor, and develop a team of QA engineers, providing technical guidance, regular feedback, and support for career growthPartner with Engineering, Product, Security, and other stakeholders to define acceptance criteria, assess risks, and establish appropriate testing strategiesOwn end-to-end quality planning and execution for product releases, including functional, regression, integration, performance, compatibility, and exploratory testingEstablish scalable test automation frameworks and increase automated test coverage across critical user journeys and platform componentsIntroduce effective quality gates into CI/CD pipelines and continuously improve release confidence and engineering efficiencyReview test plans, test cases, automation code, and defect reports to ensure quality, consistency, and maintainabilityIdentify, prioritize, and communicate product and release risks, providing clear quality assessments and release recommendations to stakeholdersDefine and monitor quality metrics such as defect leakage, automation coverage, test effectiveness, release stability, and production incident trendsLead defect triage and root cause analysis, working with relevant teams to resolve issues and prevent recurrenceImprove QA processes, tools, environments, and documentation to support rapid and reliable product deliveryChampion shift-left testing and promote shared ownership of quality across engineering and product teamsStay current with developments in QA engineering, test automation, mobile technologies, blockchain systems, and cryptocurrency securityQualification & RequirementsOver 10 years of experience in software quality assurance, including significant experience in senior or technical leadership positionsProven experience leading, mentoring, and developing QA engineers in a fast-paced Agile environmentStrong hands-on experience designing and implementing test strategies for mobile applications, web applications, backend services, and APIsStrong expertise in test automation tools and frameworks such as Appium, Selenium, or equivalent technologiesExperience with API testing tools such as Postman and network debugging tools such as Charles or ProxymanProficiency in Java or another relevant programming language, with the ability to design, review, and maintain automation frameworksExperience integrating automated testing and quality gates into CI/CD pipelinesSolid knowledge of functional, regression, integration, exploratory, performance, compatibility, and security testingStrong understanding of SDLC, Agile methodologies, release management, defect management, and software testing best practicesDemonstrated ability to define quality metrics, analyze trends, and use data to drive improvementsExcellent analytical, troubleshooting, prioritization, and risk-management skillsStrong communication and stakeholder-management skills, with the ability to influence technical and non-technical partnersHigh level of ownership, attention to detail, and ability to operate effectively in a rapidly evolving environmentSolid understanding of cryptocurrency, blockchain technology, decentralized applications, or wallet security is highly advantageousPreferred QualificationsExperience testing consumer-facing fintech, cryptocurrency, blockchain, security, or high-availability productsExperience with mobile testing across iOS and Android devices, operating systems, and device configurationsFamiliarity with blockchain transactions, wallet operations, smart contracts, dApps, staking, swaps, and cross-chain functionalityExperience with performance, security, or reliability testing tools and practicesExperience building or scaling a QA function within a globally distributed organizationRelevant software testing or Agile certifications are a plusAdditional InformationThis is a global and fully remote role. You must have the right to work for the country you are based.Why work at Trust Wallet?Be a part of the world’s leading blockchain ecosystem that continues to grow.Excellent learning and career development opportunities.Work alongside diverse, world-class talent, in an environment where learning and growth opportunities are endless.Tackle fast-paced, challenging and unique projects.Work in a truly global organization, with international teams and a flat organizational structure.Work fully remotely with flexible working hours.Enjoy competitive salary and benefits.Apply today to join our team in building the world’s most trusted and secure crypto wallet and enable a decentralized future for everyone.Trust Wallet is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.*Due to the large amount of the applications, please consider your application as unsuccessful should you not be contacted within 4 weeks from your application date.",
-      "datePosted": "2026-11-24",
+      "datePosted": null,
       "verified": true,
-      "source": "Trust Wallet",
+      "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1051,29 +1050,31 @@
       "url": "https://jobs.ashbyhq.com/trust-wallet/7891e33d-fd9b-4caf-8bb2-442dd4fc4466",
       "location": "; Remote",
       "employment": "CONTRACTOR",
-      "description": "About the companyTrust Wallet is the secure, self-custody Web3 wallet that empowers people to own and control their digital assets. Whether you're new to crypto or an experienced user, Trust Wallet makes it easier, safer, and more convenient to explore Web3, securely access dApps, manage your crypto, and buy and sell digital assets, all in one place. About the RoleWe're hiring a Senior QA Engineer to strengthen our release cycle across Trust Wallet's mobile apps (iOS + Android).You'll work alongside our QA team on regression testing, bug triage, and release support, helping us deliver higher-quality mobile releases on a predictable schedule. This is a hands-on, execution-focused role: no automation coding is required, but strong manual testing skills and structured bug reporting are essential. What You'll DoExecute regression test cycles on iOS and Android release candidates across our supported device matrix.File high-quality bug reports with clear reproduction steps, environment details, logs, and severity rationale.Perform exploratory testing on new features and flows, surfacing edge cases the automated suite misses.Triage incoming bugs from internal product testing, production reports, and user feedback channels.Coordinate with developers and release managers during RC cycles — confirming fixes, verifying blockers, unblocking release gates.Maintain and extend manual test documentation (checklists, test cases, regression matrices) in our test management tools.Support release-day validation including smoke tests on production builds and post-release monitoring.Must Have3–5 years hands-on manual QA experience on both iOS and Android mobile apps.A high level of proactivity and a strong desire to deliver high-quality productsStrong track record with structured bug reporting — reproduction rates, device/OS matrices, logs, severity.Experience owning or supporting full regression cycles on a scheduled release cadence.Solid exploratory testing skills — session-based, risk-prioritized, documented.Familiarity with test management and bug tracking tools (TestRail, Xray, Zephyr, Jira, Shortcut, or Notion).Experience with real-device testing via BrowserStack, Sauce Labs, or similar services.Excellent written English and async communication — contractors operate across timezones with written handoffs.Working-hours overlap with CET business hours (at least 4 hours daily).Nice to HaveExperience with Selenium, WebdriverIO, and Appium.At least basic proficiency in Java, C#, JavaScript, Python, and Go.Prior experience testing crypto wallets, DeFi, or fintech applications (or sensitive financial/user-data products).Exposure to containerised or cloud-based test infrastructure.Familiarity with browser extension testing (Chrome, Firefox, Brave).Comfort with basic log/network inspection tools (Charles Proxy, Xcode Instruments, Android Studio Logcat).Exposure to release management workflows and RC-gating processes.Additional InformationThis is a global and fully remote role. You must have the right to work for the country you are based.Why work at Trust Wallet?Be a part of the world’s leading blockchain ecosystem that continues to grow.Excellent learning and career development opportunities.Work alongside diverse, world-class talent, in an environment where learning and growth opportunities are endless.Tackle fast-paced, challenging and unique projects.Work in a truly global organization, with international teams and a flat organizational structure.Work fully remotely with flexible working hours.Enjoy competitive salary and benefits.Apply today to join our team in building the world’s most trusted and secure crypto wallet and enable a decentralized future for everyone.Trust Wallet is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.*Due to the large amount of the applications, please consider your application as unsuccessful should you not be contacted within 4 weeks from your application date.",
-      "datePosted": "2026-11-17",
+      "description": "About the companyTrust Wallet is the secure, self-custody Web3 wallet that empowers people to own and control their digital assets. Whether you're new to crypto or an experienced user, Trust Wallet makes it easier, safer, and more convenient to explore Web3, securely access dApps, manage your crypto, and buy and sell digital assets, all in one place.About the RoleWe're hiring a Senior QA Engineer to own quality for features within the Trust Wallet mobile apps (iOS + Android), the browser extension, and the backend services.This is a hands-on senior role covering exploratory, regression, automated, and API testing. You'll work inside a product engineering team, alongside developers, PMs, and other QAs, and help raise how the wider QA group works.What You'll DoOwn quality for your area end to end - from reviewing requirements and acceptance criteria, through test planning, to release sign-off and post-release checks.Test across the stack - mobile UI, browser extension, and the APIs underneath (REST/gRPC), including webhooks and integrations with third-party providers.Build and maintain automation for high-value flows (UI and API), and decide what is worth automating versus testing by hand.Run regression and release-candidate cycles on iOS and Android across our device matrix; confirm fixes, verify blockers, and hold the release gate when quality isn't there.Do risk-based exploratory testing on new features, with a focus on edge cases: failed and pending payments, retries, timeouts, partial failures, region and KYC rules.File high-quality bug reports - clear repro steps, environment, logs, network traces, and a severity call you can defend.Triage incoming issues from internal testing, production reports, and user feedback, and route them to the right owner.Use test environments well - mocked providers, scripted test states, and seeded data - to cover scenarios that are hard to reach on real systems.Improve how we test - test documentation, checklists, tooling, and practices that other QAs and engineers reuse. Mentor less experienced QAs.Must Have5+ years in QA, including real ownership of releases for a consumer mobile app (iOS and Android).Automation experience in at least one language (TypeScript/JavaScript, Java or Python) with a framework such as Appium, WebdriverIO, Playwright, or similar.Solid API testing - Postman or equivalent, reading API specs, checking responses and error handling, and testing async flows such as webhooks and status updates.Network and log inspection - Proxyman or Charles, Xcode console, Android Logcat. You can find out why something failed, not only that it failed.Structured bug reporting and exploratory testing - session-based, risk-prioritised, documented.Experience with test management and tracking tools (Shortcut, Jira, TestRail, Notion, or similar) and real-device testing (BrowserStack, Sauce Labs, or similar).Uses AI tools day to day to speed up test design, test data setup, and analysis of results and logs.Excellent written English and comfort working async across time zones.Nice to HaveTesting crypto wallets, DeFi, payments, or other fintech products (on/off-ramp, card or Apple/Google Pay flows, KYC).Browser extension testing (Chrome, Firefox, Brave).Adding tests to CI pipelines; contract or performance testing.Release management and RC-gating processes.Additional InformationThis is a global and fully remote role. You must have the right to work for the country you are based.Why work at Trust Wallet?Be a part of the world’s leading blockchain ecosystem that continues to grow.Excellent learning and career development opportunities.Work alongside diverse, world-class talent, in an environment where learning and growth opportunities are endless.Tackle fast-paced, challenging and unique projects.Work in a truly global organization, with international teams and a flat organizational structure.Work fully remotely with flexible working hours.Enjoy competitive salary and benefits.Apply today to join our team in building the world’s most trusted and secure crypto wallet and enable a decentralized future for everyone.Trust Wallet is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.*Due to the large amount of the applications, please consider your application as unsuccessful should you not be contacted within 4 weeks from your application date.",
+      "datePosted": "2026-12-04",
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
       ],
       "triage": {
         "status": "review",
-        "score": 68,
+        "score": 70,
         "reasons": [
-          "Selenium",
           "Java",
+          "API testing",
           "Fintech / commerce",
+          "AI-assisted QA",
           "Mobile testing"
         ],
         "flags": [
           "Visa / relocation support unverified",
           "Remote country eligibility unverified",
           "Salary undisclosed",
+          "Check experience: playwright",
           "Check experience: appium"
         ],
         "rejections": []
@@ -1092,7 +1093,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1121,7 +1122,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1154,7 +1155,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1182,7 +1183,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1212,7 +1213,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1241,7 +1242,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1275,7 +1276,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1308,7 +1309,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1345,7 +1346,7 @@
       "description": "Hungry, Humble, Honest, with Heart. The Opportunity The NDB team operates like a startup — fast-moving, passionate, and collaborative. We are solving complex problems in database management and automation. If you enjoy working on challenging problems, owning quality, and collaborating in an engineering-driven culture, this is the team for you. About the Team Known for strong collaboration, innovation, and continuous learning. Solving challenging problems in the data management and automation space. Hybrid work environment: 3 day/week in the office Uses modern tools and technologies for efficient collaboration across geographies. Your Role Collaborate with developers and product managers to understand feature requirements and customer use cases. Design and execute test plans to ensure functional, integration, and regression coverage. Develop and maintain automated test scripts using Python within existing frameworks. Contribute to enhancing automation frameworks for scalability and maintainability. Perform manual and exploratory testing for complex scenarios when needed. Debug issues, analyze logs, and work closely with engineering teams to resolve defects. Participate in Agile ceremonies and own quality for assigned features end-to-end. What You Will Bring 2–4 years of experience in QA and test automation for enterprise-grade software. Strong programming skills in Python for writing automation scripts. Good understanding of QA methodologies, test design techniques, and SDLC. Hands-on experience in at least one of the following is a big plus: Databases (Postgres, MongoDB, MySQL, Oracle, SQL Server) Storage systems or Virtualization technologies Familiarity with Linux environments and basic troubleshooting skills. Exposure to cloud platforms (AWS/Azure) is a plus. Ability to work in a fast-paced Agile environment with strong collaboration skills. Bachelor's degree in computer science or related field. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. Cambridge, San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1380,7 +1381,7 @@
       "description": "Hungry, Humble, Honest, with Heart. The Opportunity Nutanix is a global leader in cloud software and a pioneer in hyperconverged infrastructure solutions, making computing invisible anywhere. Companies around the world use Nutanix software to leverage a single platform to manage any app, at any location, at any scale for their private, hybrid and multi-cloud environments. About the Team Microservices Platform (MSP) Functional Test team is tasked with test planning, test scenario design, test case development and test automation suite development, to assess and improve the overall quality of our Kubernetes-based platform products. The role encompasses influencing product design by leveraging the wide knowledge of the product portfolio, continuous improvement using a keen eye for system performance, scalability aspects and ensuring that a quality-first mindset is instituted within our development practices. Also, automation of complex tests that mimic customer environments and workloads to ensure performance and scalability baselines. Your Role Develop comprehensive test plans, convert them into high-quality test cases, automate and execute the tests to validate the functionality and performance of products and services. Build and enhance automation framework(s) both from functional and non-functional perspectives. Collaborate closely with developers and other customer-facing stakeholders to comprehend design and implementations, ensuring thorough testing of all features. Perform both manual and automated testing both from an API and UI perspective to ensure the high quality of the feature(s) under development. Support the regression teams by keeping the Quality Index of released features intact and ensuring the stability of existing automation test suites. Identify, document, and track defects until resolution, upholding software quality and integrity. Measure product quality in terms of functionality, scalability, high availability and usability of the product features What You Will Bring Bachelors or Masters in Computer Science or related field. 5+ years of Enterprise software QA and test automation experience. Experience in Software Development or Test Automation in one of the following programming languages:Python/Java/C++/Go (Python preferred) - (Must Have). Strong fundamentals in Linux Operating systems, Object-Oriented Programming, Algorithms, Data Structures, and Problem-Solving (Must Have). Solid understanding and working knowledge of virtualization concepts — Compute/storage/network virtualization and Docker, Kubernetes (Must Have). Excellent skills in debugging complex distributed applications. Background in API and UI test automation. Experience in using AI-assisted tools for coding, analysis and debugging, Prompt engineering for enhanced productivity. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1510,14 +1511,14 @@
     "5c97a065b2072703c7a1": {
       "title": "What are an SDET’s roles and responsibilities?",
       "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
-      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Post-quantum migration exposes what CIOs can’t see or change Anthropic’s AI quantum findings put future encryption under scrutiny AWS enters open-weight AI race with low-cost Ergo model AWS expands custom silicon offerings as agents gobble resources Webinars December 4, 2026, 7:30 AM ET The KDR State of Data Report 2026 - Panel On-demand 62 min The Road to 6G Starts in the Backhaul Network On-demand 57 min Monetizing the AI Super-Cycle in an Optically Constrained Environment On-demand 34 min 5 Factors that Will Shape AI Strategies in 2027 and Beyond View all What We're Reading Business Insider Inside Google’s Plan to Turn Search Into a Personal AI Agent AP News FAA leader explains causes of nationwide ground stop Construction Dive Construction CEOs highlight risk in data centers, get bullish on infrastructure View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure Feds’ Nvidia scrutiny could increase supply chain risks for AI buyers By Beth Pariseau Why DuckDB, Amplify and Context made headlines at AWS re:Invent 2026 By Torsten Volk AWS re:Invent 2026 conference guide By Erin Sullivan This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
+      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Post-quantum migration exposes what CIOs can’t see or change Anthropic’s AI quantum findings put future encryption under scrutiny AWS enters open-weight AI race with low-cost Ergo model AWS expands custom silicon offerings as agents gobble resources Webinars December 4, 2026, 7:30 AM ET The KDR State of Data Report 2026 - Panel On-demand 57 min Monetizing the AI Super-Cycle in an Optically Constrained Environment On-demand 34 min 5 Factors that Will Shape AI Strategies in 2027 and Beyond On-demand 32 min From Pilot to Scale: Making AI Work Across Your Retail Stores View all What We're Reading Business Insider Inside Google’s Plan to Turn Search Into a Personal AI Agent AP News FAA leader explains causes of nationwide ground stop Construction Dive Construction CEOs highlight risk in data centers, get bullish on infrastructure View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure NaaS cuts Tenn. city’s gear costs 20%, speeds switch swaps 4x–8x By James Alan Miller 2 Million GPUs, AI Factories and SRAM: AWS’ re:Invent silicon shakeup By Beth Pariseau Feds’ Nvidia scrutiny could increase supply chain risks for AI buyers By Beth Pariseau This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
       "company": "www.techtarget.com",
       "location": "",
       "verified": true,
       "source": "www.techtarget.com",
       "searchMarket": "Philippines",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "web-search",
         "www.techtarget.com"
@@ -1889,7 +1890,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-02T22:43:13.829Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Cermati"
       ],
@@ -1924,7 +1925,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Cermati"
       ],
@@ -1958,7 +1959,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-04T01:59:27.303Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
       "sources": [
         "Wise"
       ],
@@ -2072,6 +2073,109 @@
         ],
         "rejections": []
       }
+    },
+    "afaa1541a009f946119d": {
+      "title": "Software Development Engineer in Test - Search Department (SED)",
+      "company": "Rakuten Group",
+      "url": "https://hiringcafe.com/job/software-development-engineer-in-test-search-department-sed-rakuten-8cla3gldld5av0v7",
+      "verified": false,
+      "location": "Tokyo, Tokyo, Japan",
+      "employment": "Full Time",
+      "datePosted": "2026-12-04T00:00:00.000Z",
+      "description": "Job Description: Business Overview Rakuten is one of the biggest marketplace of Japan and is the largest internet ecosystem with a wide range of services ranging from e-Commerce, Travel, Banking, Fintech, Food Delivery, Golf, Insurance, Instant Messaging, Mobile Network etc. Rakuten has over 140 services globally. Our mission is to empower people and society through the internet while aiming at becoming the Global Innovation Company. Department Overview Search Department (SED) is part of the AI Engineering Supervisory Department (AIESD) under AI & Data Division (AIDD) in Rakuten. Search Department focuses on Search, Discovery, and Navigation experience for users of Rakuten. We in Search Department help demand meet supply through our services that are engineered for scale, performance, and ease of use. We support 20 plus Rakuten Businesses across three different continents, 50 plus user functions and over a billion active users annually generating over two billion dollars in revenue directly from us. Search Application Engineering Group is responsible for delivering some of the Mission critical Rakuten Applications used by millions of users. Position: Position Details ・Design, implement, and maintain automated test suites (UI, API, visual regression) using TypeScript, Playwright, and Jest. ・Define test plans, scenarios, and the overall test strategy for new features and releases. ・Perform manual and exploratory testing where automation isn't practical. ・Integrate automated tests into CI/CD pipelines, including parallel execution, reporting, and quality gates. ・Monitor and reduce flaky tests, and keep suites fast and reliable. ・Investigate failures and work out root causes with developers across frontend, backend, and environment. ・Help to introduce and govern AI-assisted testing practices, such as test generation, self-healing locators, and AI-assisted review. This includes setting guidelines for their use. ・Help to define and track quality metrics (coverage, flakiness, defect escape rate, test execution time) and report on them. ・Review test code and take part in code reviews. ・Work with developers, product managers, and designers to build quality in from the start (shift-left). Mandatory Qualifications: ・Bachelor's degree in Computer Science or a related field, or equivalent practical experience. ・Over 3 years of experience in test automation for web applications (UI and API). ・Strong TypeScript/JavaScript skills. ・Hands-on experience with Playwright (or similar) and Jest. ・Experience designing test plans, scenarios, and test strategy, covering both manual and automated UI testing. ・Experience integrating automated tests into CI/CD pipelines. ・Proficiency with Git and the Unix/Linux command line. ・Experience with automated visual regression testing. ・Experience using AI tools in testing and defining processes and guidelines for them. ・Experience defining quality processes, gates, and metrics. ・Strong analytical, debugging, and communication skills. Desired Qualifications: ・Experience in creating Jenkins Pipeline and usage of Groovy. #engineer #applicationsengineer #aianddatadiv",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 68,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "AI-assisted QA",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
+    },
+    "3763f1d592d121c8fc92": {
+      "title": "Software Development Engineer in Test (2+ years)",
+      "company": "Nutanix",
+      "url": "https://hiringcafe.com/job/software-development-engineer-in-test-2-years-nutanix-san-jose-km74kkpgdegmlzmh",
+      "verified": false,
+      "location": "San Jose or Durham or Mexico City or Bangalore or Pune or Hoofddorp or Belgrade or Barcelona or Singapore or Sydney or Tokyo",
+      "employment": "Full Time",
+      "datePosted": "2026-11-30T17:03:58.513Z",
+      "description": "Hungry, Humble, Honest, with Heart. The Opportunity Nutanix is a global leader in cloud software and a pioneer in hyperconverged infrastructure solutions, making computing invisible anywhere. Companies around the world use Nutanix software to leverage a single platform to manage any app, at any location, at any scale for their private, hybrid and multi-cloud environments. About the Team Catalog Functional Test team is tasked with test planning, test scenario design, test case development and test automation suite development, to assess and improve the overall quality of our products. The role encompasses influencing product design by leveraging the wide knowledge of the product portfolio, continuous improvement using a keen eye for system performance, scalability aspects and ensuring that a quality-first mindset is instituted within our development practices. Your Role Develop comprehensive test plans, convert them into high-quality test cases, automate and execute the tests to validate the functionality and performance of products and services. Build and enhance automation framework(s) both from functional and non-functional perspectives. Collaborate closely with developers and other customer-facing stakeholders to comprehend design and implementations, ensuring thorough testing of all features. Perform both manual and automated testing both from an API and UI perspective to ensure the high quality of the feature(s) under development. Support the regression teams by keeping the Quality Index of released features intact and ensuring the stability of existing automation test suites. Identify, document, and track defects until resolution, upholding software quality and integrity. Measure product quality in terms of functionality, scalability, high availability and usability of the product features What You Will Bring Bachelors or Masters in Computer Science or related field. 2+ years of Enterprise software QA and test automation experience. Experience in Software Development or Test Automation in one of the following programming languages:Python/Go (Python preferred) - (Must Have). Strong fundamentals in Linux Operating systems, Object-Oriented Programming, Algorithms, Data Structures, and Problem-Solving (Must Have). Solid understanding and working knowledge of virtualization concepts — Compute/storage/network virtualization and Docker, Kubernetes (Must Have). Excellent skills in debugging complex distributed applications. Background in API and UI test automation. Experience in using AI-assisted tools for coding, analysis and debugging, Prompt engineering for enhanced productivity. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "reject",
+        "score": 57,
+        "reasons": [
+          "API testing",
+          "AI-assisted QA",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": [
+          "India location excluded",
+          "Onsite location outside target regions"
+        ]
+      }
+    },
+    "b48b4d130b823ceb10b2": {
+      "title": "Software Development Engineer in Test - Search Department (SED)",
+      "company": "Rakuten Group",
+      "url": "https://hiringcafe.com/job/software-development-engineer-in-test-search-department-sed-rakuten-y0nmg497n1ag8avn",
+      "verified": false,
+      "location": "Tokyo, Tokyo, Japan",
+      "employment": "Full Time",
+      "datePosted": "2026-12-04T00:00:00.000Z",
+      "description": "Job Description: Business Overview Rakuten is one of the biggest marketplace of Japan and is the largest internet ecosystem with a wide range of services ranging from e-Commerce, Travel, Banking, Fintech, Food Delivery, Golf, Insurance, Instant Messaging, Mobile Network etc. Rakuten has over 140 services globally. Our mission is to empower people and society through the internet while aiming at becoming the Global Innovation Company. Department Overview Search Department (SED) is part of the AI Engineering Supervisory Department (AIESD) under AI & Data Division (AIDD) in Rakuten. Search Department focuses on Search, Discovery, and Navigation experience for users of Rakuten. We in Search Department help demand meet supply through our services that are engineered for scale, performance, and ease of use. We support 20 plus Rakuten Businesses across three different continents, 50 plus user functions and over a billion active users annually generating over two billion dollars in revenue directly from us. Search Application Engineering Group is responsible for delivering some of the Mission critical Rakuten Applications used by millions of users. Position: Position Details ・Design, implement, and maintain automated test suites (UI, API, visual regression) using TypeScript, Playwright, and Jest. ・Define test plans, scenarios, and the overall test strategy for new features and releases. ・Perform manual and exploratory testing where automation isn't practical. ・Integrate automated tests into CI/CD pipelines, including parallel execution, reporting, and quality gates. ・Monitor and reduce flaky tests, and keep suites fast and reliable. ・Investigate failures and work out root causes with developers across frontend, backend, and environment. ・Help to introduce and govern AI-assisted testing practices, such as test generation, self-healing locators, and AI-assisted review. This includes setting guidelines for their use. ・Help to define and track quality metrics (coverage, flakiness, defect escape rate, test execution time) and report on them. ・Review test code and take part in code reviews. ・Work with developers, product managers, and designers to build quality in from the start (shift-left). Mandatory Qualifications: ・Bachelor's degree in Computer Science or a related field, or equivalent practical experience. ・Over 3 years of experience in test automation for web applications (UI and API). ・Strong TypeScript/JavaScript skills. ・Hands-on experience with Playwright (or similar) and Jest. ・Experience designing test plans, scenarios, and test strategy, covering both manual and automated UI testing. ・Experience integrating automated tests into CI/CD pipelines. ・Proficiency with Git and the Unix/Linux command line. ・Experience with automated visual regression testing. ・Experience using AI tools in testing and defining processes and guidelines for them. ・Experience defining quality processes, gates, and metrics. ・Strong analytical, debugging, and communication skills. Desired Qualifications: ・Experience in creating Jenkins Pipeline and usage of Groovy. #engineer #applicationsengineer #aianddatadiv",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 68,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "AI-assisted QA",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -2079,6 +2183,56 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
+    },
+    {
+      "source": "Agoda",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Airwallex",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Careem",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Delivery Hero",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Canva",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Wise",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Monzo",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "GitLab",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Remote",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 5
     },
     {
       "source": "Remotejobify",
@@ -2141,112 +2295,62 @@
       "count": 0
     },
     {
-      "source": "Agoda",
+      "source": "Search: Jakarta|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Airwallex",
+      "source": "Search: Jakarta|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Careem",
+      "source": "Search: Jakarta|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Delivery Hero",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Canva",
+      "source": "Search: Jakarta|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Wise",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Monzo",
+      "source": "Search: Jakarta|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "GitLab",
+      "source": "Search: Jakarta|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Remote",
+      "source": "Search: Indonesia remote|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Search: Europe remote|QA Engineer",
+      "source": "Search: Indonesia remote|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|QA Automation Engineer",
+      "source": "Search: Indonesia remote|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|SDET",
+      "source": "Search: Indonesia remote|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|Software Tester",
+      "source": "Search: Indonesia remote|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Europe remote|Software Engineer in Test",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Worldwide remote|QA Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Worldwide remote|QA Automation Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Worldwide remote|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Worldwide remote|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Worldwide remote|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Worldwide remote|Software Engineer in Test",
+      "source": "Search: Indonesia remote|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -2351,9 +2455,44 @@
       "count": 0
     },
     {
-      "source": "Detail: Trust Wallet",
+      "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
+    },
+    {
+      "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Trust Wallet",
+      "status": "error",
+      "message": "HTTP 404"
     },
     {
       "source": "Detail: Trust Wallet",
@@ -2447,41 +2586,6 @@
     },
     {
       "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
       "status": "ok",
       "count": 1
     }
