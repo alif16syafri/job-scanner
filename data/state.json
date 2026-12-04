@@ -1,10 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T14:00:36.888Z",
-  "searchCursor": 12,
-  "hiringCafeCursor": 7,
-  "employerCursor": 1,
+  "updatedAt": "2026-12-04T23:55:03.486Z",
+  "searchCursor": 24,
+  "hiringCafeCursor": 8,
+  "employerCursor": 13,
   "sources": [
+    {
+      "name": "cerebras",
+      "url": "https://jobs.ashbyhq.com/cerebras",
+      "kind": "ashby",
+      "board": "cerebras"
+    },
+    {
+      "name": "surveymonkey",
+      "url": "https://jobs.ashbyhq.com/surveymonkey",
+      "kind": "ashby",
+      "board": "surveymonkey"
+    },
+    {
+      "name": "standardbots",
+      "url": "https://jobs.ashbyhq.com/standardbots",
+      "kind": "ashby",
+      "board": "standardbots"
+    },
+    {
+      "name": "certifyos",
+      "url": "https://jobs.ashbyhq.com/certifyos",
+      "kind": "ashby",
+      "board": "certifyos"
+    },
+    {
+      "name": "blooming-health",
+      "url": "https://jobs.ashbyhq.com/blooming-health",
+      "kind": "ashby",
+      "board": "blooming-health"
+    },
+    {
+      "name": "bidgely-inc",
+      "url": "https://jobs.ashbyhq.com/bidgely-inc",
+      "kind": "ashby",
+      "board": "bidgely-inc"
+    },
+    {
+      "name": "Certa",
+      "url": "https://jobs.ashbyhq.com/Certa",
+      "kind": "ashby",
+      "board": "Certa"
+    },
+    {
+      "name": "hims-and-hers",
+      "url": "https://jobs.ashbyhq.com/hims-and-hers",
+      "kind": "ashby",
+      "board": "hims-and-hers"
+    },
     {
       "name": "www.techtarget.com",
       "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
@@ -219,7 +267,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Cermati"
       ],
@@ -248,7 +296,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Cermati"
       ],
@@ -285,7 +333,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "PayPay"
       ],
@@ -320,7 +368,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "PayPay"
       ],
@@ -355,7 +403,7 @@
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Justlife"
       ],
@@ -384,7 +432,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "YouTrip"
       ],
@@ -414,7 +462,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Brankas"
       ],
@@ -443,7 +491,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Stockbit"
       ],
@@ -477,7 +525,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Justlife"
       ],
@@ -511,7 +559,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Justlife"
       ],
@@ -547,7 +595,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Justlife"
       ],
@@ -588,7 +636,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "idataraya"
       ],
@@ -616,7 +664,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -644,7 +692,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -670,7 +718,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Wise"
       ],
@@ -698,7 +746,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Wise"
       ],
@@ -757,7 +805,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Wise"
       ],
@@ -785,7 +833,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Wise"
       ],
@@ -1017,7 +1065,7 @@
       "verified": true,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1055,7 +1103,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1093,7 +1141,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1122,7 +1170,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1155,7 +1203,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1183,7 +1231,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1213,7 +1261,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1242,7 +1290,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1276,7 +1324,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1309,7 +1357,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1890,7 +1938,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-02T22:43:13.829Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Cermati"
       ],
@@ -1925,7 +1973,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Cermati"
       ],
@@ -1959,7 +2007,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
       "sources": [
         "Wise"
       ],
@@ -2176,6 +2224,426 @@
         ],
         "rejections": []
       }
+    },
+    "320f8c8ba4c2933e885f": {
+      "title": "Senior Software Development Engineer in Test",
+      "company": "SailPoint",
+      "url": "https://hiringcafe.com/job/senior-software-development-engineer-in-test-sailpoint-united-kingdom-ffevnz0dnjyay7dp",
+      "verified": false,
+      "location": "United Kingdom · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-11-18T00:00:00.000Z",
+      "description": "This role is based in the UK. You will be required to interview in person. About SailPoint SailPoint is the leader in identity security for the cloud enterprise. Our identity security solutions secure and enable thousands of companies worldwide, giving our customers unmatched visibility into the entirety of their digital workforce, ensuring workers have the right access to do their job – no more, no less. Built on a foundation of AI and ML, our Identity Security Cloud Platform delivers the right level of access to the right identities and resources at the right time—matching the scale, velocity, and changing needs of today’s cloud-oriented, modern enterprise. About the Role Join the team building SailPoint Observability & Insights, an industry-leading visualization capability for identity governance that shows every access path from identities to sensitive data and enables fast, policy-driven action from a unified view. As a Software Development Engineer in Test, you will take ownership of the quality and reliability of our platform. You will develop and implement automated testing frameworks, create extensive test plans, and ensure that processes consistently meet established quality standards across all layers of the testing trophy. Your day-to-day will involve utilizing a modern tech stack including Cypress, Selenium, Playwright, Pactflow, TestNG, PyTest, k6, Datadog, and CI/CD tools to drive several projects to completion from a quality perspective. About the Team You will be joining the dynamic and collaborative SailPoint Observability & Insights team, working closely with engineers, engineering managers, and product managers. In addition to our core visualization platform, our team owns Response & Remediation—an incident response capability that allows admins to detect and respond to threats from external systems—along with an exciting new product slated for release this year. We are a team that values quality, cross-functional collaboration, and continuous improvement, and we rely on our SDETs to act as technical mentors and customer advocates. Roadmap for Success 30 Days Ramp up on existing Observability & Insights testing, key pipelines, and operational practices. Deliver scoped testing improvements to fill missing gaps in the testing trophy and production deployment monitoring for Observability & Insights, Response and Remediation, and our new product. Build effective working relationships within the team and with immediate partner teams. Gain foundational knowledge in the Identity Governance domain via hands-on learning and formal training sessions. 60 Days Own the majority of the testing process and infrastructure with absolute confidence in quality and coverage. Propose and implement broader improvements to testing, including establishing new tests run as part of CI pipelines. Mentor other members of the team on testing best practices and framework adoption. Write comprehensive test plans that provide thorough test coverage for both critical and edge case scenarios based on business requirements. 6 Months Operate as the trusted test owner of the product, with your test improvements making a considerable impact on the quality and reliability of releases. Collaborate in a well-honed and efficient manner with the whole team to ensure all new and existing features receive a solid level of testing coverage. Strengthen team practices through rigorous code reviews, tooling enhancements, mentorship, and clear documentation. Verify the quality of features added or enhanced in the product, acting as a customer advocate to ensure offerings are well-designed and easy to use. 1 Year Drive the long-term automation testing strategy and framework architecture across the entire Observability & Insights suite. Ensure testing processes scale alongside the growth of the team and the introduction of new features and product lines. Participate actively in on-call rotations for data systems and drive incident learnings into lasting, automated quality fixes. Requirements Bachelors degree in related field, or equivalent professional experience 5+ years of experience in a SDET/Automation Test Engineering role. 5+ years of designing, developing, and maintaining functional UI test framework with frameworks such as Cypress, Selenium, or Playwright. 3+ years of experience designing, developing, and maintaining automated integration testing of APIs with tools such as Pactflow, TestNG, PyTest, or Selenium. 2+ years developing and/or maintaining performance tests with frameworks such as k6, karate, or loadster. Experience acting as a technical mentor to help drive adoption of new frameworks and automation testing best practices. Experience working with monitoring and system logs utilizing tools like Datadog to help identify potential defects. Experience working with CI/CD to help drive parallel development of test coverage alongside release code to optimize deployment quality. Experience working in agile environments and proficiency with project management tools such as Jira and Confluence. Have excellent written and oral English communication skills. Experience testing graph-based visualization products is preferred. Experience with security testing and accessibility testing is preferred. Experience working with a distributed team is preferred. Benefits At SailPoint, we empower businesses to take control of identity security—and we do the same for our people. Whether you're engineering solutions, advising customers, or accelerating business growth, you’ll expand your skills, collaborate with top talent, and grow with purpose. Benefits are dependent upon your country location however SailPoint provides: Competitive pay Medical, dental and vision plans Paid Holidays Career and growth opportunities SailPoint is an equal opportunity employer and we welcome all qualified candidates to apply to join our team. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or any other category protected by applicable law. Alternative methods of applying for employment are available to individuals unable to submit an application through this site because of a disability. Contact applicationassistance@sailpoint.com or mail to 11120 Four Points Dr, Suite 100, Austin, TX 78726, to discuss reasonable accommodations. NOTE: Any unsolicited resumes sent by candidates or agencies to this email will not be considered for current openings at SailPoint.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 60,
+        "reasons": [
+          "Selenium",
+          "CI/CD",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
+    },
+    "f3d77e87a1d6ef3cb67b": {
+      "title": "Senior Software Development Engineer in Test",
+      "company": "Biller Genie",
+      "url": "https://hiringcafe.com/job/senior-software-development-engineer-in-test-biller-genie-belfast-jdka9ebrb4utvbbk",
+      "verified": false,
+      "location": "Belfast, Northern Ireland, United Kingdom",
+      "employment": "Full Time",
+      "datePosted": "2026-12-03T00:00:00.000Z",
+      "description": "Job Title: Senior Software Development Engineer in Test (SDET) Location: Belfast, Northern Ireland Work Arrangement: Hybrid Position Overview: We are seeking an experienced Senior Software Development Engineer in Test (SDET) to act as a catalyst for quality across our engineering organisation. You will be a first-class engineer who builds & maintains our automated testing infrastructure, enabling rapid feedback cycles and the delivery of high-quality software at speed. This is a technical leadership role: you will advocate for quality throughout the software development lifecycle, design test strategies, influence our test architecture, mentor others in test automation, and partner with engineering teams to build quality in from the ground up rather than test it at the end. We are an AI-enabled engineering team, and we believe the future is about empowering engineers with the latest tools, building through custom skills, agents, and harnesses, and we are looking for people who embrace AI, are excited about the future, and want to help shape the way we embed AI tooling throughout our developer experience. If you are passionate about quality engineering, comfortable using AI tooling to work faster and smarter, and want to shape testing practice in a fast-paced fintech environment, we want you on our team. Primary Job Responsibilities: Test Architecture: Design and implement scalable test automation frameworks that enable rapid feedback and continuous testing Quality Engineering: Partner with development teams to build quality into the development process through test automation, code reviews, and best practices Innovation: Research and implement new testing tools and methodologies, including AI and agentic engineering approaches, to improve our testing efficiency and coverage Continuous Improvement: Lead initiatives to enhance our testing infrastructure, practices and metrics to drive quality improvements Technical Leadership: Mentor team members in test automation best practices and quality engineering principles Perform other duties required by Management Essential Criteria: BSc or MSc in Computer Science, Software Engineering or related field OR equivalent commercial experience Minimum 5 years of software testing experience in SaaS environments Strong proficiency in at least one object-oriented programming language, ideally C#, though strong OO fundamentals in Java, Python or a similar language are equally welcome Extensive hands-on experience with test automation frameworks and tools (e.g. NUnit, xUnit, Moq, SpecFlow/Reqnroll, or the equivalents in your language of choice) Experience with API testing tools and techniques (e.g. Postman, RestSharp) Experience with UI/browser automation (e.g. Playwright, Selenium) Practical experience working with AI and agentic engineering processes Working knowledge of SQL and database testing Familiarity with CI/CD pipelines and tools Experience of cloud technologies such as Azure/AWS/GCP Proficient with Git and related workflows Strong attention to detail and work ethic Strong analytical and problem-solving skills Excellent communication (both written and verbal) and interpersonal skills Ability to work effectively with cross-functional teams Legal right to work in the UK Desirable Criteria: Proficient with Claude or Claude Code Experience with performance testing frameworks and tools (e.g. k6, JMeter, NBomber) Knowledge of security testing principles and tools Experience with test data generation and management Experience of LEAN software development practices Experience with Azure Functions and Queues ISTQB Advanced Level or relevant technical certifications Experience in the Financial services industry Experience mentoring engineers or leading a test/QA function What We Offer: Private health insurance Group life death benefit Auto-enrollment pension with employer contributions matched to 5% 25 days holiday per year 10 statutory/bank holidays per year Opportunities for professional growth and development A collaborative and innovative work environment About Us: Biller Genie is an award-winning B2B SaaS platform, recently ranked #516 on the Inc. 5000 list of the fastest-growing companies in the United States. With headquarters in Orlando and a growing Engineering Hub in Belfast, we're scaling fast, with over 100 hires planned through 2028. Our Mission: To provide an automated A/R platform that seamlessly integrates existing business processes for the SMB market. Our Core Values: Get S**t Done Right - We work hard and ensure tasks are completed correctly and on time, every time. Own it - We are subject matter experts who know what we know, and we are confident enough to speak up when we see something wrong. Catch Up - We are high performers and love a fast-paced environment. Believe in the Genie - We are passionate about where we are going as a team, and we show we care. Class Shines - We are articulate professionals who carry ourselves well and speak with purpose. How We Work: Our engineers work with agents and harnesses as a default, not an experiment. Our interview process includes a practical exercise using AI tooling. If that sounds like the way you want to build, you will thrive here; if you would rather write every line by hand, this is likely not the right fit. Biller Genie is an equal opportunities employer. We welcome applications from all suitably qualified persons. Please note we are unable to offer visa sponsorship.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 80,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa sponsorship unavailable; work authorization required",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "67d5170ad64f1863e7cc": {
+      "title": "SDET (Software Development Engineer in Test)",
+      "company": "Legal & General",
+      "url": "https://hiringcafe.com/job/sdet-software-development-engineer-in-test-legal-and-general-london-ola83uied5hrob5v",
+      "verified": false,
+      "location": "London, England, United Kingdom",
+      "employment": "Full Time",
+      "datePosted": "2026-11-20T11:19:45.732Z",
+      "description": "Company Description: Legal & General (L&G) is a leading UK financial services group and major global investor. We’ve been safeguarding people’s financial futures since 1836, and strive to build a better society, while improving the lives of our customers and creating value for shareholders. We are one of the world’s largest asset managers and provide powerful asset origination capabilities. Together, these underpin our retirement and protection solutions: we are an international player in pension risk transfer, in UK and US life insurance, and in UK workplace pensions and retirement income. Who we are Our Retail business supports customers throughout their lives, to help them save, plan, protect and enjoy retirement. We’re a leading provider of retirement and protection solutions. We aim to support our c.12.8 million policyholders and workplace members throughout their lifelong financial journeys. We focus on helping the customers of today and tomorrow achieve better long-term outcomes. We either talk with them directly or work with intermediaries and employers to meet their needs. We use the latest technology to connect with them quickly, efficiently and wherever possible in highly personalised ways. Job Description: At Legal & General, we're transforming the way technology enables our business and delivers exceptional experiences for our customers. We're looking for a talented SDET to join our engineering team, helping to build, test and support scalable, secure and resilient cloud-based applications. This is an exciting opportunity for an experienced Software Development Engineer in Test who is passionate about quality engineering, automation and continuous improvement. You'll work closely with engineers, technical leaders and stakeholders to shape testing strategies, enhance platform reliability and drive engineering excellence across modern AWS-based solutions. What you'll be doing: Building and enhancing high-quality software features and automated testing solutions across cloud-based applications Analysing complex technical challenges and resolving end-to-end issues across distributed systems Defining and implementing test strategies that improve quality, security, usability and accessibility Conducting code reviews and promoting engineering best practice across functional and non-functional requirements Driving improvements in CI/CD pipelines, deployment processes and platform reliability Collaborating with engineers to reduce technical debt and evolve application architecture Mentoring colleagues, sharing technical knowledge and contributing to a culture of continuous learning Researching emerging technologies and identifying opportunities to improve products, tooling and ways of working Who we're looking for: Strong experience developing and testing enterprise applications using Java or other JVM-based languages Proven expertise working with AWS cloud services, including serverless technologies and containerised solutions Strong knowledge of software testing practices, including test-driven development and automation frameworks Experience building and supporting CI/CD pipelines, source control processes and automated deployment practices Good understanding of microservices, distributed systems, APIs and modern software architecture patterns Knowledge of web security, API security and secure software development practices Experience working within Agile delivery environments such as Scrum or Kanban Strong collaboration, communication and problem-solving skills, with a passion for continuous improvement and knowledge sharing Whatever your role, we reward performance and behaviour with a package that looks after all the things that are important to you. Here are some of the benefits we offer: The opportunity to participate in our annual, performance -related bonus plan and valuable share schemes Generous pension contribution Life assurance Healthcare Plan (permanent employees only) At least 25 days holiday, plus public holidays, 26 days after 2 years’ service. There’s also the option to buy and sell holiday Competitive family leave Participate in our electric car scheme, which offers employees the option to hire a brand-new electric car through tax efficient salary sacrifice (permanent employees only) There are many discounts we offer – both for our own products and at a range of high street stores and online We’re creating net‑zero carbon workplaces by 2030 by investing in our sustainable, modern offices across the UK, all designed to bring people together and elevate the in‑person experience #LI-NH1 Additional Information: At L&G, we believe it's possible to generate positive returns today while helping to build a better future for all. If you join us, you’ll be part of a welcoming, inclusive culture, with opportunities to collaborate with people of diverse backgrounds, views, and experiences. Guided by leaders with integrity who care about your future and wellbeing. Empowered through initiatives which support people to develop their careers and excel. We care passionately about outcomes rather than attendance and are therefore open to discussing all kinds of flexible working options including part-time and job shares. Although some roles have limited flexibility due to customer demand, we accommodate requests when we can. It doesn’t matter if you don’t meet every single criterion in this advert. Instead, think about what you excel at and what else you can bring in terms of strengths, potential and connection to our purpose.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 61,
+        "reasons": [
+          "Java",
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "f2df65a743ccbdf89c73": {
+      "title": "Software Dev. Engineer in Test, Conversational shopping",
+      "company": "Amazon",
+      "url": "https://hiringcafe.com/job/software-dev-engineer-in-test-conversational-shopping-amazon-london-m8rd15j282gh48qb",
+      "verified": false,
+      "location": "London, England, United Kingdom",
+      "employment": "Full Time",
+      "datePosted": "2026-12-04T11:19:24.446Z",
+      "description": "Description We are looking for a passionate and skilled Software Development Engineer in Test (SDET) to join the Rufus Quality Engineering team. Rufus is Amazon's conversational AI shopping assistant, and as an SDET on this team, you will play a critical role in building scalable test automation frameworks, enabling Continuous Deployment (Full CD), and driving quality excellence across Rufus services. This role is ideal for engineers who thrive at the intersection of software development and quality engineering — building tools, frameworks, and intelligent systems that empower developers to ship high-quality features at speed. Key job responsibilities Test Automation Framework Development: Design, build, and maintain scalable test automation frameworks for Rufus backend services, frontend applications, and GenAI model validation. Tool Development: Build and maintain internal testing tools that enable SDEs to self-serve test execution and quality validation. GenAI Quality Validation: Develop testing strategies and tooling for validating generative AI outputs, including prompt engineering evaluation, model response quality benchmarking, and regression testing. Autonomous Test Generation: Contribute to the development of agentic AI systems for autonomous test generation, intelligent failure analysis, and predictive quality modeling. Collaboration: Partner with feature teams to embed quality earlier in the development lifecycle, reducing production escapes through proactive testing and quality gates. Basic Qualifications - Experience programming with at least one modern language such as Java, C++, or C# including object-oriented design - Experience building test automation frameworks and tools Preferred Qualifications - Knowledge of overall system architecture, scalability, reliability, and performance in a database environment - Experience with security in service-oriented architectures and web services Amazon is an equal opportunities employer. We believe passionately that employing a diverse workforce is central to our success. We make recruiting decisions based on your experience and skills. We value your passion to discover, invent, simplify and build. Protecting your privacy and the security of your data is a longstanding top priority for Amazon. Please consult our Privacy Notice (https://www.amazon.jobs/en/privacy_page) to know more about how we collect, use and transfer the personal data of our candidates. Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 48,
+        "reasons": [
+          "Java"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "c87c17773b864042ea48": {
+      "title": "SDET (Software Development Engineer in Test)",
+      "company": "Legal & General",
+      "url": "https://hiringcafe.com/job/sdet-software-development-engineer-in-test-legal-and-general-london-ts3m90yqx68qfkl9",
+      "verified": false,
+      "location": "London, England, United Kingdom",
+      "employment": "Full Time",
+      "datePosted": "2026-11-20T11:19:45.000Z",
+      "description": "Company Description Legal & General (L&G) is a leading UK financial services group and major global investor. We’ve been safeguarding people’s financial futures since 1836, and strive to build a better society, while improving the lives of our customers and creating value for shareholders. We are one of the world’s largest asset managers and provide powerful asset origination capabilities. Together, these underpin our retirement and protection solutions: we are an international player in pension risk transfer, in UK and US life insurance, and in UK workplace pensions and retirement income. Who we are Our Retail business supports customers throughout their lives, to help them save, plan, protect and enjoy retirement. We’re a leading provider of retirement and protection solutions. We aim to support our c.12.8 million policyholders and workplace members throughout their lifelong financial journeys. We focus on helping the customers of today and tomorrow achieve better long-term outcomes. We either talk with them directly or work with intermediaries and employers to meet their needs. We use the latest technology to connect with them quickly, efficiently and wherever possible in highly personalised ways. Job Description At Legal & General, we're transforming the way technology enables our business and delivers exceptional experiences for our customers. We're looking for a talented SDET to join our engineering team, helping to build, test and support scalable, secure and resilient cloud-based applications. This is an exciting opportunity for an experienced Software Development Engineer in Test who is passionate about quality engineering, automation and continuous improvement. You'll work closely with engineers, technical leaders and stakeholders to shape testing strategies, enhance platform reliability and drive engineering excellence across modern AWS-based solutions. What you'll be doing: Building and enhancing high-quality software features and automated testing solutions across cloud-based applications Analysing complex technical challenges and resolving end-to-end issues across distributed systems Defining and implementing test strategies that improve quality, security, usability and accessibility Conducting code reviews and promoting engineering best practice across functional and non-functional requirements Driving improvements in CI/CD pipelines, deployment processes and platform reliability Collaborating with engineers to reduce technical debt and evolve application architecture Mentoring colleagues, sharing technical knowledge and contributing to a culture of continuous learning Researching emerging technologies and identifying opportunities to improve products, tooling and ways of working Who we're looking for: Strong experience developing and testing enterprise applications using Java or other JVM-based languages Proven expertise working with AWS cloud services, including serverless technologies and containerised solutions Strong knowledge of software testing practices, including test-driven development and automation frameworks Experience building and supporting CI/CD pipelines, source control processes and automated deployment practices Good understanding of microservices, distributed systems, APIs and modern software architecture patterns Knowledge of web security, API security and secure software development practices Experience working within Agile delivery environments such as Scrum or Kanban Strong collaboration, communication and problem-solving skills, with a passion for continuous improvement and knowledge sharing Whatever your role, we reward performance and behaviour with a package that looks after all the things that are important to you. Here are some of the benefits we offer: The opportunity to participate in our annual, performance -related bonus plan and valuable share schemes Generous pension contribution Life assurance Healthcare Plan (permanent employees only) At least 25 days holiday, plus public holidays, 26 days after 2 years’ service. There’s also the option to buy and sell holiday Competitive family leave Participate in our electric car scheme, which offers employees the option to hire a brand-new electric car through tax efficient salary sacrifice (permanent employees only) There are many discounts we offer – both for our own products and at a range of high street stores and online We’re creating net‑zero carbon workplaces by 2030 by investing in our sustainable, modern offices across the UK, all designed to bring people together and elevate the in‑person experience #LI-NH1 Additional Information At L&G, we believe it's possible to generate positive returns today while helping to build a better future for all. If you join us, you’ll be part of a welcoming, inclusive culture, with opportunities to collaborate with people of diverse backgrounds, views, and experiences. Guided by leaders with integrity who care about your future and wellbeing. Empowered through initiatives which support people to develop their careers and excel. We care passionately about outcomes rather than attendance and are therefore open to discussing all kinds of flexible working options including part-time and job shares. Although some roles have limited flexibility due to customer demand, we accommodate requests when we can. It doesn’t matter if you don’t meet every single criterion in this advert. Instead, think about what you excel at and what else you can bring in terms of strengths, potential and connection to our purpose.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 61,
+        "reasons": [
+          "Java",
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "4ad9c0c5f345186b2fdf": {
+      "title": "AI Inference Core - Senior SDET, Release Integration Testing",
+      "url": "https://jobs.ashbyhq.com/cerebras/08ffd14b-cb60-4916-9946-735e49594308",
+      "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.About the RoleWe are looking for an experienced, hands-on Senior Software Development Engineer in Test (SDET) to join the Release Integration Testing (RIT) function within Release & Feature Qualification for AI Inference Core.The Production Engine for Inference Core — turning integrated features into reliable production releases.In this role, you will develop sophisticated test automation, validate complex AI inference systems, investigate cross-stack failures, and drive improvements in release quality and reliability. You will work across AI frameworks, runtime, compiler, kernels, distributed systems, infrastructure, and hardware to identify integration risks and ensure production readiness.This is a highly technical, hands-on engineering role requiring strong software development, automation, and debugging skills. You will independently own complex testing initiatives, contribute to test architecture and release qualification strategies, and collaborate closely with engineering teams to improve system reliability.Release Integration Testing (RIT) is the bridge between feature qualification and release qualification. Feature teams retain ownership of feature design, feature-level qualification, and feature regression. RIT focuses on integration readiness, cross-stack validation, regression stability, and first-pass rollout triage for AI Inference Core.What Makes This Role DistinctSoftware engineering applied to quality: Design and develop scalable test automation, frameworks, diagnostics, and tooling to validate complex AI inference systems—not just execute test cases.Cross-stack technical challenges: Debug and validate interactions across AI frameworks, runtime, compiler, kernels, distributed systems, infrastructure, and hardware.Integration and release ownership: Independently drive integration testing, regression validation, and release qualification activities for complex inference-core features.Inference-path validation: Identify and test high-risk interactions across runtime, host, device programming, memory, scheduling, and model execution.Production reliability: Improve master and release-branch stability through robust automation, failure analysis, and actionable quality metrics.Technical collaboration: Partner with SDETs, software engineers, infrastructure teams, and release owners to resolve complex issues and improve engineering efficiency.What You Will DoDesign, develop, and maintain automated test frameworks, tools, and infrastructure to validate AI inference software across multiple components and system layers.Independently own integration testing and qualification activities for complex inference-core features, identifying dependencies, interaction risks, and potential coverage gaps.Develop and execute comprehensive end-to-end, integration, regression, and system-level tests across AI frameworks, runtime, compiler, kernels, infrastructure, and hardware.Analyze unit, simulation, benchmark, feature-test, and integration results to assess readiness, identify gaps, and provide evidence-based recommendations for release qualification.Investigate and debug complex cross-stack failures, perform root cause analysis, collaborate with engineering teams on fixes, and implement automated tests to prevent regressions.Improve master and release-branch stability by identifying regressions, triaging failures, validating fixes, and contributing to release-quality metrics and reporting.Build and enhance internal tooling for test automation, diagnostics, monitoring, dashboards, CI/CD workflows, and release qualification pipelines.Collaborate with feature engineering, Integration, Core Infrastructure, and release teams to improve test coverage, accelerate debugging, and support coordinated feature rollouts.Contribute to test architecture, risk-based testing strategies, and continuous improvements in automation efficiency, system observability, and release reliability.Provide technical guidance and mentorship to junior engineers through code reviews, debugging sessions, and sharing testing best practices.Minimum Skills & QualificationsStrong software engineering fundamentals with professional experience developing software, automated testing frameworks, or test infrastructure.Proficiency in Python, Go, or a similar programming language, with demonstrated experience writing maintainable, production-quality code.Experience designing, developing, and maintaining automated tests and frameworks for complex software systems.Strong debugging and problem-solving skills, including the ability to investigate failures across multiple components, analyze logs and system behavior, and identify root causes.Solid understanding of software testing methodologies, including integration testing, system testing, regression testing, and end-to-end validation.Experience working with CI/CD pipelines, test automation infrastructure, and software development workflows.Working knowledge of operating systems, networking, distributed systems, or systems-level software concepts.Ability to independently own complex technical problems, prioritize testing efforts, and drive issues through resolution.Strong communication and collaboration skills, with experience working across multiple engineering teams to deliver reliable software.Preferred SkillsExperience testing or developing distributed systems, infrastructure software, runtime systems, compilers, kernels, or other low-level software.Experience with AI/ML infrastructure, LLM inference, model deployment, multimodal workloads, or large-scale compute environments.Exposure to hardware accelerators, GPU systems, software/hardware integration, or high-performance computing.Experience building scalable test frameworks, distributed test systems, release pipelines, or internal developer tools.Familiarity with performance testing, profiling, observability, fault injection, reliability engineering, or production failure analysis.Experience with containers, Kubernetes, cloud infrastructure, cluster orchestration, or large-scale distributed computing environments.Experience using debugging and observability tools to diagnose complex system-level issues.Experience working in fast-paced engineering environments, including startups or teams developing complex systems software.What Success Looks LikeYou independently deliver robust, scalable automation and test infrastructure that improves integration and release qualification.Complex cross-stack defects are identified and resolved earlier in the development cycle, reducing issues discovered during final release qualification or production.Regression testing provides reliable, actionable signals that improve master and release-branch stability.Debugging cycles are shorter through improved diagnostics, automation, and effective collaboration across engineering teams.Test coverage and qualification processes evolve to support increasingly complex AI inference features and workloads.Your technical contributions improve release predictability, engineering efficiency, and overall system reliability.You are a trusted technical contributor who helps raise engineering quality through strong code, sound judgment, and mentorship.LocationThis role follows a hybrid schedule and requires in-office presence at least three days per week. Fully remote work is not available.Office locations: Sunnyvale, CA or Toronto, ON.Why Join CerebrasPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:Build a breakthrough AI platform beyond the constraints of the GPU.Publish and open source their cutting-edge AI research.Work on one of the fastest AI supercomputers in the world.Enjoy job stability with startup vitality.Our simple, non-corporate work culture that respects individual beliefs.Find out more about what it's like to work at Cerebras here! Apply today and become part of the forefront of groundbreaking advancements in AI!Cerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.This website or its third-party tools process personal data. For more details, click here to review our CCPA disclosure notice.",
+      "company": "Cerebras Systems",
+      "location": "Sunnyvale , California , United States; Remote; Canada; United States",
+      "verified": true,
+      "source": "cerebras",
+      "searchMarket": "Malaysia",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "web-search",
+        "cerebras"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 46,
+        "reasons": [
+          "CI/CD"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "US schedule / Indonesia eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      },
+      "employment": "FULL_TIME",
+      "datePosted": "2026-10-19",
+      "validThrough": null,
+      "salary": null
+    },
+    "07e59f35adacdb20fa0f": {
+      "title": "Senior Software Engineer I - SDET",
+      "url": "https://jobs.ashbyhq.com/surveymonkey/cd21d6dd-41ab-4031-8776-c806a637fdf2",
+      "description": "SurveyMonkey is the world’s most popular platform for surveys and forms, built for business—loved by users. We combine powerful capabilities with intuitive design, effectively serving every use case, from customer experience to employee engagement, market research to payment and registration forms. With built-in research expertise and AI-powered technology, it’s like having a team of expert researchers at your fingertips.Trusted by millions—from startups to Fortune 500 companies—SurveyMonkey helps teams gather insights and information that inspire better decisions, create experiences people love, and drive business growth. Discover how at surveymonkey.com. What we’re looking forOur engineering teams develop scalable, enterprise-grade features and platform services. We believe quality is built in, not tested in, and our SDETs empower developers to take ownership of quality by shifting left and building robust automation into daily development workflows.We’re looking for a forward-thinking Senior SDET with 5+ years of software engineering and test automation experience. In this role, you’ll architect automation solutions, integrate test suites into modern CI/CD pipelines, and explore AI-assisted testing tools to improve efficiency across the software development lifecycle (SDLC). You’ll play an important role in advancing our quality engineering practices and helping teams deliver reliable, high-quality products at scale.What you’ll be working onArchitect, scale, and maintain test automation frameworks across UI, API, and integration testing.Leverage AI toolkits and generative AI utilities to optimize test creation, bug synthesis, test data generation, and visual regression checks.Champion a shift-left approach by advocating for testability early in the design and sprint planning phases.Integrate continuous test execution into CI/CD build pipelines (e.g., GitHub Actions, Jenkins) to provide rapid feedback and improve release confidence.Partner with developers, product leaders, and DevOps teams to identify bottlenecks, conduct root cause analysis, and improve overall software quality.Establish and track quality governance metrics while driving test efficiency across the engineering organization. Contribute to non-functional testing, including performance, load, security, and accessibility verification, where applicable.We’d love to hear from people with5+ years of professional experience in software development and automated quality engineering (SDET).Proficiency in modern programming languages such as JavaScript/TypeScript, Python, or Java.Hands-on experience with automated web and API testing frameworks such as Playwright, WebdriverIO, Cypress, or REST Assured.Experience with AI-assisted testing tools and approaches, such as AI-driven test generation, self-healing tests, or LLM-based test data creation.Experience integrating automated tests into CI/CD systems, along with familiarity with containerization technologies (e.g., Docker) and modern DevOps practices.Understanding of microservices architecture, HTTP/RESTful APIs, and contract testing.Strong analytical and problem-solving skills, with the ability to collaborate effectively with distributed engineering teams and cross-functional partners in an Agile environment.SurveyMonkey believes in-person collaboration is valuable for building relationships, fostering community, and enhancing our speed and execution in problem-solving and decision-making. As such, this opportunity is hybrid and requires you to work from the SurveyMonkey office in Bengaluru 3 days per week.#LI - HybridWhy SurveyMonkey? We’re glad you askedAt SurveyMonkey, curiosity powers everything we do. We’re a global company where people from all backgrounds can make an impact, build meaningful connections, and grow their careers. Our teams work in a flexible, hybrid environment with thoughtfully designed offices and programs like the CHOICE Fund to help employees thrive in work and life.We’ve been trusted by organizations for over 25 years, and we’re just getting started. Our milestones include celebrating a quarter-century of curiosity with 25 acts of giving, opening new hubs in Costa Rica and India, crossing the threshold of 100 billion questions answered, and earning recognition as one of the Most Inspiring Workplaces across North America and Asia.We live our company values—like championing inclusion and making it happen—by embedding them into how we hire, collaborate, and grow. They help shape everything from our culture to our business decisions. Come join us and see where your curiosity can take you.Our commitment to an inclusive workplaceSurveyMonkey is an equal opportunity employer committed to providing a workplace free from harassment and discrimination. We celebrate the unique differences of our employees because that is what drives curiosity, innovation, and the success of our business. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, gender identity or expression, age, marital status, veteran status, disability status, pregnancy, parental status, genetic information, political affiliation, or any other status protected by the laws or regulations in the locations where we operate. Accommodations are available for applicants with disabilities.Your dataFor more information on how SurveyMonkey (including its subsidiary and affiliated companies) processes your personal data as a job candidate or applicant, please see our Global Applicant and Candidate Data Privacy Notice. Please note that we may use artificial intelligence (AI) tools to support parts of the hiring process, such as sourcing candidates, reviewing applications, analyzing resumes, or summarizing interviews. These tools assist our recruitment team but do not replace human judgment.",
+      "company": "SurveyMonkey",
+      "location": "Bengaluru, Karnataka, India; Remote; India",
+      "verified": true,
+      "source": "surveymonkey",
+      "searchMarket": "Malaysia",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "web-search",
+        "surveymonkey"
+      ],
+      "triage": {
+        "status": "reject",
+        "score": 70,
+        "reasons": [
+          "Java",
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: aws"
+        ],
+        "rejections": [
+          "India location excluded"
+        ]
+      },
+      "employment": "FULL_TIME",
+      "datePosted": "2026-11-20",
+      "validThrough": null,
+      "salary": null
+    },
+    "4aaf109e7d711e2feb2b": {
+      "title": "SDET -  Senior Software Developer Engineer in Test (SDET)",
+      "url": "https://jobs.ashbyhq.com/standardbots/04b31525-c965-4a6f-b276-de6086e331c3",
+      "description": "About Standard BotsStandard Bot’s mission is to significantly lower the barrier to entry to real-world automation, bringing the power of bits to the world of atoms and unlocking productivity for entire new industries and users.Our user facing applications and APIs unlock the power of automation for entire new use cases. A relentless focus on simplicity and ease of use brings the revolutionary potential of robotic automation to new users and industries. Notes This role will be required to come into our Glen Cove robotics factory 5 days/weekWhat You'll DoYou write the code that proves our software works. SDETs are developers first. You build the test-automation and feature test suites the rest of QA runs on, and you validate features in real time alongside the engineers building them, so bugs are caught before they become ticketsResponsibilitiesBuild and own automated tests and feature test suites (end-to-end, integration)Validate features in real time during the sprint, partnering tightly with developers so defects are solved as they appear.Hand off maintainable feature test code to Systems Test Engineers and support them as they extend it.Build SW-based mocks/simulators for hardware (e.g., grippers) so testing isn't gated on physical hardware.Develop tooling and infrastructure that makes the whole QA org faster (test data, reporting).Review designs and PRs for testability and push coverage upstream into development.Skills You'll BringQuality-First Mindset: Quality is the job, not a gate at the end of it. You value simplicity, reliability, and velocity in equal measure, treat every escaped defect as a process to fix, and would rather prevent a bug than file one.Strong Software Engineering: 3+ years (or strong equivalent) writing production-quality code daily in Python, TypeScript/JavaScript, or similar.Test Automation & Frameworks: Deep experience in automated test infrastructure (Playwright, pytest, Jest) and CI/CD pipelines.Systems Thinking: Comfortable debugging networked/distributed systems.Collaboration: You enjoy pairing with developers and Systems Engineers.Who You AreA quality-first developer, first and foremost. Someone who measures their work by what doesn't break in the field, and who wants to apply strong software skills to robotic quality. No robotics background required.Nice To HaveHardware-in-the-loop or system-level testingEmbedded systems or real-time applicationsROS2, Docker, or robotics software stacksCompensation and Benefits:The salary range for this role is $110,000 to $150,000, depending on experience. We are open to a variety of seniority levels for this role and will build compensation packages that are commensurate with seniority and skill level. Base salary is just one part of the overall compensation at Standard Bots. All Full-Time Employees are eligible for Employee Stock Options. We also offer a package of benefits including paid time off, medical/dental/vision insurance, life insurance, disability insurance, and 401(k) to regular full-time employees.",
+      "company": "Standard Bots",
+      "location": "Glen Cove, NY (Hybrid 3 days/week onsite), NY, USA",
+      "verified": true,
+      "source": "standardbots",
+      "searchMarket": "Malaysia",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "web-search",
+        "standardbots"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 46,
+        "reasons": [
+          "CI/CD"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "US schedule / Indonesia eligibility unverified",
+          "Salary needs net-pay / local-cost assessment",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      },
+      "employment": "FULL_TIME",
+      "datePosted": "2026-09-22",
+      "validThrough": null,
+      "salary": {
+        "amount": 120000,
+        "currency": "USD",
+        "period": "YEAR",
+        "basis": "unknown"
+      }
+    },
+    "9d499c3f7adf03a3f55b": {
+      "title": "SDET @ CertifyOS",
+      "url": "https://jobs.ashbyhq.com/certifyos/3ac954c0-376b-41ad-953b-e3df7e835114",
+      "description": "About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. We’re solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network ...",
+      "company": "Unverified",
+      "location": "",
+      "verified": false,
+      "source": "web-search",
+      "searchMarket": "Malaysia",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "web-search"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 47,
+        "reasons": [
+          "API testing"
+        ],
+        "flags": [
+          "Employment type unverified",
+          "Employer details not verified",
+          "Location unverified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "56ec36d1a810ada906d2": {
+      "title": "Senior Software Development Engineer in Test (SDET)",
+      "url": "https://jobs.ashbyhq.com/blooming-health/84dd4cb7-de64-457f-a00c-9da8a8430fd2",
+      "description": "Senior Software Development Engineer in Test (SDET) About Blooming Health Blooming Health is on a mission to transform social care! Our AI-powered platform identifies social needs and barriers by continuously collecting real-time data from member interactions and screenings. It then drives action through automated, empathetic outreach in 55+ languages/dialects to engage individuals across ...",
+      "company": "Unverified",
+      "location": "",
+      "verified": false,
+      "source": "web-search",
+      "searchMarket": "Malaysia",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "web-search"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 40,
+        "reasons": [],
+        "flags": [
+          "Employment type unverified",
+          "Employer details not verified",
+          "Location unverified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "3edd5097a9a83462aaf0": {
+      "title": "SDET 3 @ Bidgely, Inc - jobs.ashbyhq.com",
+      "url": "https://jobs.ashbyhq.com/bidgely-inc/949f4fcd-0b39-4ec1-8748-c73504946cb5",
+      "description": "ABOUT BIDGELY Bidgely is a Silicon Valley AI company transforming how utilities and their customers understand and manage energy. The UtilityAI platform turns smart-meter data into appliance-level insights, and Agentic CX brings GenAI assistants to utility chat, voice IVR and customer service. Leading utilities across North America, Europe and Asia rely on Bidgely, and the Bengaluru ...",
+      "company": "Unverified",
+      "location": "",
+      "verified": false,
+      "source": "web-search",
+      "searchMarket": "Malaysia",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "web-search"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 40,
+        "reasons": [],
+        "flags": [
+          "Employment type unverified",
+          "Employer details not verified",
+          "Location unverified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "5d0133f6f09a49fb8849": {
+      "title": "Software Development Engineer in Test - SDET @ Certa",
+      "url": "https://jobs.ashbyhq.com/Certa/b11ff3f4-b175-426a-a05a-f1b687cd5eda",
+      "description": "As an SDET II, you'll own significant parts of our test infrastructure and drive quality strategy across the engineering team. You'll design testing approaches for complex features, mentor junior engineers, and make architectural decisions that shape how we approach automation at scale.",
+      "company": "Unverified",
+      "location": "",
+      "verified": false,
+      "source": "web-search",
+      "searchMarket": "Malaysia",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "web-search"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 40,
+        "reasons": [],
+        "flags": [
+          "Employment type unverified",
+          "Employer details not verified",
+          "Location unverified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "175bf4a5d2fe8f2442af": {
+      "title": "Sr. Staff SDET, Customer Engineering @ Hims & Hers",
+      "url": "https://jobs.ashbyhq.com/hims-and-hers/d2a277ee-dc5f-41ec-a057-56c436775a52",
+      "description": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for ...",
+      "company": "Unverified",
+      "location": "",
+      "verified": false,
+      "source": "web-search",
+      "searchMarket": "Malaysia",
+      "firstSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "sources": [
+        "web-search"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 40,
+        "reasons": [],
+        "flags": [
+          "Employment type unverified",
+          "Employer details not verified",
+          "Location unverified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -2183,6 +2651,56 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Marex",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "idataraya",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Brankas",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Xendit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Grab",
+      "status": "ok",
+      "count": 0
     },
     {
       "source": "Agoda",
@@ -2240,117 +2758,62 @@
       "count": 10
     },
     {
-      "source": "www.techtarget.com",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
+      "source": "Search: Singapore|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Marex",
+      "source": "Search: Singapore|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "idataraya",
+      "source": "Search: Singapore|SDET",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "Search: Singapore|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Brankas",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Xendit",
+      "source": "Search: Singapore|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Grab",
+      "source": "Search: Singapore|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|QA Engineer",
+      "source": "Search: Malaysia|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|QA Automation Engineer",
+      "source": "Search: Malaysia|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|SDET",
+      "source": "Search: Malaysia|SDET",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "Search: Malaysia|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|Software Tester",
+      "source": "Search: Malaysia|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Jakarta|Software Engineer in Test",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Indonesia remote|QA Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Indonesia remote|QA Automation Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Indonesia remote|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Indonesia remote|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Indonesia remote|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Indonesia remote|Software Engineer in Test",
+      "source": "Search: Malaysia|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -2455,6 +2918,56 @@
       "count": 0
     },
     {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
@@ -2540,52 +3053,17 @@
       "count": 1
     },
     {
-      "source": "Detail: Cermati",
+      "source": "Detail: cerebras",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: Cermati",
+      "source": "Detail: surveymonkey",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
+      "source": "Detail: standardbots",
       "status": "ok",
       "count": 1
     }
