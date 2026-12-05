@@ -1,10 +1,15 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T09:00:13.629Z",
-  "searchCursor": 36,
-  "hiringCafeCursor": 9,
-  "employerCursor": 25,
+  "updatedAt": "2026-12-05T17:56:38.697Z",
+  "searchCursor": 48,
+  "hiringCafeCursor": 10,
+  "employerCursor": 7,
   "sources": [
+    {
+      "name": "www.techtarget.com",
+      "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
+      "kind": "html"
+    },
     {
       "name": "cerebras",
       "url": "https://jobs.ashbyhq.com/cerebras",
@@ -52,11 +57,6 @@
       "url": "https://jobs.ashbyhq.com/hims-and-hers",
       "kind": "ashby",
       "board": "hims-and-hers"
-    },
-    {
-      "name": "www.techtarget.com",
-      "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
-      "kind": "html"
     },
     {
       "name": "Cermati",
@@ -267,7 +267,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Cermati"
       ],
@@ -296,7 +296,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Cermati"
       ],
@@ -333,7 +333,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "PayPay"
       ],
@@ -368,7 +368,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "PayPay"
       ],
@@ -403,7 +403,7 @@
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Justlife"
       ],
@@ -432,7 +432,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "YouTrip"
       ],
@@ -462,7 +462,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Brankas"
       ],
@@ -491,7 +491,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Stockbit"
       ],
@@ -525,7 +525,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Justlife"
       ],
@@ -559,7 +559,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Justlife"
       ],
@@ -595,7 +595,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Justlife"
       ],
@@ -636,7 +636,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "idataraya"
       ],
@@ -664,7 +664,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -692,7 +692,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -718,7 +718,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Wise"
       ],
@@ -746,7 +746,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Wise"
       ],
@@ -805,7 +805,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Wise"
       ],
@@ -833,7 +833,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Wise"
       ],
@@ -1103,7 +1103,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1141,7 +1141,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1170,7 +1170,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1203,7 +1203,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1231,7 +1231,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1261,7 +1261,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1290,7 +1290,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1324,7 +1324,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1357,7 +1357,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1394,7 +1394,7 @@
       "description": "Hungry, Humble, Honest, with Heart. The Opportunity The NDB team operates like a startup — fast-moving, passionate, and collaborative. We are solving complex problems in database management and automation. If you enjoy working on challenging problems, owning quality, and collaborating in an engineering-driven culture, this is the team for you. About the Team Known for strong collaboration, innovation, and continuous learning. Solving challenging problems in the data management and automation space. Hybrid work environment: 3 day/week in the office Uses modern tools and technologies for efficient collaboration across geographies. Your Role Collaborate with developers and product managers to understand feature requirements and customer use cases. Design and execute test plans to ensure functional, integration, and regression coverage. Develop and maintain automated test scripts using Python within existing frameworks. Contribute to enhancing automation frameworks for scalability and maintainability. Perform manual and exploratory testing for complex scenarios when needed. Debug issues, analyze logs, and work closely with engineering teams to resolve defects. Participate in Agile ceremonies and own quality for assigned features end-to-end. What You Will Bring 2–4 years of experience in QA and test automation for enterprise-grade software. Strong programming skills in Python for writing automation scripts. Good understanding of QA methodologies, test design techniques, and SDLC. Hands-on experience in at least one of the following is a big plus: Databases (Postgres, MongoDB, MySQL, Oracle, SQL Server) Storage systems or Virtualization technologies Familiarity with Linux environments and basic troubleshooting skills. Exposure to cloud platforms (AWS/Azure) is a plus. Ability to work in a fast-paced Agile environment with strong collaboration skills. Bachelor's degree in computer science or related field. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. Cambridge, San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1429,7 +1429,7 @@
       "description": "Hungry, Humble, Honest, with Heart. The Opportunity Nutanix is a global leader in cloud software and a pioneer in hyperconverged infrastructure solutions, making computing invisible anywhere. Companies around the world use Nutanix software to leverage a single platform to manage any app, at any location, at any scale for their private, hybrid and multi-cloud environments. About the Team Microservices Platform (MSP) Functional Test team is tasked with test planning, test scenario design, test case development and test automation suite development, to assess and improve the overall quality of our Kubernetes-based platform products. The role encompasses influencing product design by leveraging the wide knowledge of the product portfolio, continuous improvement using a keen eye for system performance, scalability aspects and ensuring that a quality-first mindset is instituted within our development practices. Also, automation of complex tests that mimic customer environments and workloads to ensure performance and scalability baselines. Your Role Develop comprehensive test plans, convert them into high-quality test cases, automate and execute the tests to validate the functionality and performance of products and services. Build and enhance automation framework(s) both from functional and non-functional perspectives. Collaborate closely with developers and other customer-facing stakeholders to comprehend design and implementations, ensuring thorough testing of all features. Perform both manual and automated testing both from an API and UI perspective to ensure the high quality of the feature(s) under development. Support the regression teams by keeping the Quality Index of released features intact and ensuring the stability of existing automation test suites. Identify, document, and track defects until resolution, upholding software quality and integrity. Measure product quality in terms of functionality, scalability, high availability and usability of the product features What You Will Bring Bachelors or Masters in Computer Science or related field. 5+ years of Enterprise software QA and test automation experience. Experience in Software Development or Test Automation in one of the following programming languages:Python/Java/C++/Go (Python preferred) - (Must Have). Strong fundamentals in Linux Operating systems, Object-Oriented Programming, Algorithms, Data Structures, and Problem-Solving (Must Have). Solid understanding and working knowledge of virtualization concepts — Compute/storage/network virtualization and Docker, Kubernetes (Must Have). Excellent skills in debugging complex distributed applications. Background in API and UI test automation. Experience in using AI-assisted tools for coding, analysis and debugging, Prompt engineering for enhanced productivity. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1559,24 +1559,23 @@
     "5c97a065b2072703c7a1": {
       "title": "What are an SDET’s roles and responsibilities?",
       "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
-      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Post-quantum migration exposes what CIOs can’t see or change Anthropic’s AI quantum findings put future encryption under scrutiny AWS enters open-weight AI race with low-cost Ergo model AWS expands custom silicon offerings as agents gobble resources Webinars December 4, 2026, 7:30 AM ET The KDR State of Data Report 2026 - Panel On-demand 57 min Monetizing the AI Super-Cycle in an Optically Constrained Environment On-demand 34 min 5 Factors that Will Shape AI Strategies in 2027 and Beyond On-demand 32 min From Pilot to Scale: Making AI Work Across Your Retail Stores View all What We're Reading Business Insider Inside Google’s Plan to Turn Search Into a Personal AI Agent AP News FAA leader explains causes of nationwide ground stop Construction Dive Construction CEOs highlight risk in data centers, get bullish on infrastructure View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure NaaS cuts Tenn. city’s gear costs 20%, speeds switch swaps 4x–8x By James Alan Miller 2 Million GPUs, AI Factories and SRAM: AWS’ re:Invent silicon shakeup By Beth Pariseau Feds’ Nvidia scrutiny could increase supply chain risks for AI buyers By Beth Pariseau This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
+      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Tech giants urge encryption upgrades after NSA warning For banks, post-quantum security presents huge risks Anthropic’s AI quantum findings put future encryption under scrutiny Chinese open source AI pervades U.S. business. Restricting it is hard Webinars December 8, 2026, 2:00 PM ET Bypass the Power Bottleneck - Allan Schurr & Kosta Papasideris, ERock (Replay Webinar) On-demand 33 min The cloud automation trap: Build intelligent workflows when the data can't leave the building On-demand 24 min From production signals to informed fixes with groundcover and Kiro On-demand 30 min Work Where You Want: Bringing Production Context to Engineers and Agents View all What We're Reading Computer Weekly Has AI really broken data encryption? What you need to know CIO Dive The tech industry has an AI fluency problem NPR House passes BAAJA permitting reform bill View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure Strategies for self-managed and hybrid LLM deployments By Kerry Doyle New AWS framework, dev tools pledge AI gains, but face org friction By Ben Lutkevich AI automation for legacy systems and existing workflows By George Lawton This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
       "company": "www.techtarget.com",
       "location": "",
       "verified": true,
       "source": "www.techtarget.com",
-      "searchMarket": "Philippines",
+      "searchMarket": "United Kingdom",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "web-search",
         "www.techtarget.com"
       ],
       "triage": {
         "status": "review",
-        "score": 51,
+        "score": 46,
         "reasons": [
-          "CI/CD",
-          "Mobile testing"
+          "CI/CD"
         ],
         "flags": [
           "Employment type unverified",
@@ -1938,7 +1937,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-02T22:43:13.829Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Cermati"
       ],
@@ -1973,7 +1972,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Cermati"
       ],
@@ -2007,7 +2006,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "Wise"
       ],
@@ -2167,7 +2166,7 @@
       "description": "Hungry, Humble, Honest, with Heart. The Opportunity Nutanix is a global leader in cloud software and a pioneer in hyperconverged infrastructure solutions, making computing invisible anywhere. Companies around the world use Nutanix software to leverage a single platform to manage any app, at any location, at any scale for their private, hybrid and multi-cloud environments. About the Team Catalog Functional Test team is tasked with test planning, test scenario design, test case development and test automation suite development, to assess and improve the overall quality of our products. The role encompasses influencing product design by leveraging the wide knowledge of the product portfolio, continuous improvement using a keen eye for system performance, scalability aspects and ensuring that a quality-first mindset is instituted within our development practices. Your Role Develop comprehensive test plans, convert them into high-quality test cases, automate and execute the tests to validate the functionality and performance of products and services. Build and enhance automation framework(s) both from functional and non-functional perspectives. Collaborate closely with developers and other customer-facing stakeholders to comprehend design and implementations, ensuring thorough testing of all features. Perform both manual and automated testing both from an API and UI perspective to ensure the high quality of the feature(s) under development. Support the regression teams by keeping the Quality Index of released features intact and ensuring the stability of existing automation test suites. Identify, document, and track defects until resolution, upholding software quality and integrity. Measure product quality in terms of functionality, scalability, high availability and usability of the product features What You Will Bring Bachelors or Masters in Computer Science or related field. 2+ years of Enterprise software QA and test automation experience. Experience in Software Development or Test Automation in one of the following programming languages:Python/Go (Python preferred) - (Must Have). Strong fundamentals in Linux Operating systems, Object-Oriented Programming, Algorithms, Data Structures, and Problem-Solving (Must Have). Solid understanding and working knowledge of virtualization concepts — Compute/storage/network virtualization and Docker, Kubernetes (Must Have). Excellent skills in debugging complex distributed applications. Background in API and UI test automation. Experience in using AI-assisted tools for coding, analysis and debugging, Prompt engineering for enhanced productivity. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
       "source": "HiringCafe",
       "firstSeen": "2026-12-04T14:00:36.888Z",
-      "lastSeen": "2026-12-04T14:00:36.888Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2391,20 +2390,20 @@
     "4ad9c0c5f345186b2fdf": {
       "title": "AI Inference Core - Senior SDET, Release Integration Testing",
       "url": "https://jobs.ashbyhq.com/cerebras/08ffd14b-cb60-4916-9946-735e49594308",
-      "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.About the RoleWe are looking for an experienced, hands-on Senior Software Development Engineer in Test (SDET) to join the Release Integration Testing (RIT) function within Release & Feature Qualification for AI Inference Core.The Production Engine for Inference Core — turning integrated features into reliable production releases.In this role, you will develop sophisticated test automation, validate complex AI inference systems, investigate cross-stack failures, and drive improvements in release quality and reliability. You will work across AI frameworks, runtime, compiler, kernels, distributed systems, infrastructure, and hardware to identify integration risks and ensure production readiness.This is a highly technical, hands-on engineering role requiring strong software development, automation, and debugging skills. You will independently own complex testing initiatives, contribute to test architecture and release qualification strategies, and collaborate closely with engineering teams to improve system reliability.Release Integration Testing (RIT) is the bridge between feature qualification and release qualification. Feature teams retain ownership of feature design, feature-level qualification, and feature regression. RIT focuses on integration readiness, cross-stack validation, regression stability, and first-pass rollout triage for AI Inference Core.What Makes This Role DistinctSoftware engineering applied to quality: Design and develop scalable test automation, frameworks, diagnostics, and tooling to validate complex AI inference systems—not just execute test cases.Cross-stack technical challenges: Debug and validate interactions across AI frameworks, runtime, compiler, kernels, distributed systems, infrastructure, and hardware.Integration and release ownership: Independently drive integration testing, regression validation, and release qualification activities for complex inference-core features.Inference-path validation: Identify and test high-risk interactions across runtime, host, device programming, memory, scheduling, and model execution.Production reliability: Improve master and release-branch stability through robust automation, failure analysis, and actionable quality metrics.Technical collaboration: Partner with SDETs, software engineers, infrastructure teams, and release owners to resolve complex issues and improve engineering efficiency.What You Will DoDesign, develop, and maintain automated test frameworks, tools, and infrastructure to validate AI inference software across multiple components and system layers.Independently own integration testing and qualification activities for complex inference-core features, identifying dependencies, interaction risks, and potential coverage gaps.Develop and execute comprehensive end-to-end, integration, regression, and system-level tests across AI frameworks, runtime, compiler, kernels, infrastructure, and hardware.Analyze unit, simulation, benchmark, feature-test, and integration results to assess readiness, identify gaps, and provide evidence-based recommendations for release qualification.Investigate and debug complex cross-stack failures, perform root cause analysis, collaborate with engineering teams on fixes, and implement automated tests to prevent regressions.Improve master and release-branch stability by identifying regressions, triaging failures, validating fixes, and contributing to release-quality metrics and reporting.Build and enhance internal tooling for test automation, diagnostics, monitoring, dashboards, CI/CD workflows, and release qualification pipelines.Collaborate with feature engineering, Integration, Core Infrastructure, and release teams to improve test coverage, accelerate debugging, and support coordinated feature rollouts.Contribute to test architecture, risk-based testing strategies, and continuous improvements in automation efficiency, system observability, and release reliability.Provide technical guidance and mentorship to junior engineers through code reviews, debugging sessions, and sharing testing best practices.Minimum Skills & QualificationsStrong software engineering fundamentals with professional experience developing software, automated testing frameworks, or test infrastructure.Proficiency in Python, Go, or a similar programming language, with demonstrated experience writing maintainable, production-quality code.Experience designing, developing, and maintaining automated tests and frameworks for complex software systems.Strong debugging and problem-solving skills, including the ability to investigate failures across multiple components, analyze logs and system behavior, and identify root causes.Solid understanding of software testing methodologies, including integration testing, system testing, regression testing, and end-to-end validation.Experience working with CI/CD pipelines, test automation infrastructure, and software development workflows.Working knowledge of operating systems, networking, distributed systems, or systems-level software concepts.Ability to independently own complex technical problems, prioritize testing efforts, and drive issues through resolution.Strong communication and collaboration skills, with experience working across multiple engineering teams to deliver reliable software.Preferred SkillsExperience testing or developing distributed systems, infrastructure software, runtime systems, compilers, kernels, or other low-level software.Experience with AI/ML infrastructure, LLM inference, model deployment, multimodal workloads, or large-scale compute environments.Exposure to hardware accelerators, GPU systems, software/hardware integration, or high-performance computing.Experience building scalable test frameworks, distributed test systems, release pipelines, or internal developer tools.Familiarity with performance testing, profiling, observability, fault injection, reliability engineering, or production failure analysis.Experience with containers, Kubernetes, cloud infrastructure, cluster orchestration, or large-scale distributed computing environments.Experience using debugging and observability tools to diagnose complex system-level issues.Experience working in fast-paced engineering environments, including startups or teams developing complex systems software.What Success Looks LikeYou independently deliver robust, scalable automation and test infrastructure that improves integration and release qualification.Complex cross-stack defects are identified and resolved earlier in the development cycle, reducing issues discovered during final release qualification or production.Regression testing provides reliable, actionable signals that improve master and release-branch stability.Debugging cycles are shorter through improved diagnostics, automation, and effective collaboration across engineering teams.Test coverage and qualification processes evolve to support increasingly complex AI inference features and workloads.Your technical contributions improve release predictability, engineering efficiency, and overall system reliability.You are a trusted technical contributor who helps raise engineering quality through strong code, sound judgment, and mentorship.LocationThis role follows a hybrid schedule and requires in-office presence at least three days per week. Fully remote work is not available.Office locations: Sunnyvale, CA or Toronto, ON.Why Join CerebrasPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:Build a breakthrough AI platform beyond the constraints of the GPU.Publish and open source their cutting-edge AI research.Work on one of the fastest AI supercomputers in the world.Enjoy job stability with startup vitality.Our simple, non-corporate work culture that respects individual beliefs.Find out more about what it's like to work at Cerebras here! Apply today and become part of the forefront of groundbreaking advancements in AI!Cerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.This website or its third-party tools process personal data. For more details, click here to review our CCPA disclosure notice.",
-      "company": "Cerebras Systems",
-      "location": "Sunnyvale , California , United States; Remote; Canada; United States",
+      "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nAbout the Role\n\nWe are looking for an experienced, hands-on Senior Software Development Engineer in Test (SDET) to join the Release Integration Testing (RIT) function within Release & Feature Qualification for AI Inference Core.\n\nThe Production Engine for Inference Core — turning integrated features into reliable production releases.\n\nIn this role, you will develop sophisticated test automation, validate complex AI inference systems, investigate cross-stack failures, and drive improvements in release quality and reliability. You will work across AI frameworks, runtime, compiler, kernels, distributed systems, infrastructure, and hardware to identify integration risks and ensure production readiness.\n\nThis is a highly technical, hands-on engineering role requiring strong software development, automation, and debugging skills. You will independently own complex testing initiatives, contribute to test architecture and release qualification strategies, and collaborate closely with engineering teams to improve system reliability.\n\nRelease Integration Testing (RIT) is the bridge between feature qualification and release qualification. Feature teams retain ownership of feature design, feature-level qualification, and feature regression. RIT focuses on integration readiness, cross-stack validation, regression stability, and first-pass rollout triage for AI Inference Core.\n\n\n\nWhat Makes This Role Distinct\n\n - Software engineering applied to quality: Design and develop scalable test automation, frameworks, diagnostics, and tooling to validate complex AI inference systems—not just execute test cases.\n\n - Cross-stack technical challenges: Debug and validate interactions across AI frameworks, runtime, compiler, kernels, distributed systems, infrastructure, and hardware.\n\n - Integration and release ownership: Independently drive integration testing, regression validation, and release qualification activities for complex inference-core features.\n\n - Inference-path validation: Identify and test high-risk interactions across runtime, host, device programming, memory, scheduling, and model execution.\n\n - Production reliability: Improve master and release-branch stability through robust automation, failure analysis, and actionable quality metrics.\n\n - Technical collaboration: Partner with SDETs, software engineers, infrastructure teams, and release owners to resolve complex issues and improve engineering efficiency.\n\n\n\nWhat You Will Do\n\n - Design, develop, and maintain automated test frameworks, tools, and infrastructure to validate AI inference software across multiple components and system layers.\n\n - Independently own integration testing and qualification activities for complex inference-core features, identifying dependencies, interaction risks, and potential coverage gaps.\n\n - Develop and execute comprehensive end-to-end, integration, regression, and system-level tests across AI frameworks, runtime, compiler, kernels, infrastructure, and hardware.\n\n - Analyze unit, simulation, benchmark, feature-test, and integration results to assess readiness, identify gaps, and provide evidence-based recommendations for release qualification.\n\n - Investigate and debug complex cross-stack failures, perform root cause analysis, collaborate with engineering teams on fixes, and implement automated tests to prevent regressions.\n\n - Improve master and release-branch stability by identifying regressions, triaging failures, validating fixes, and contributing to release-quality metrics and reporting.\n\n - Build and enhance internal tooling for test automation, diagnostics, monitoring, dashboards, CI/CD workflows, and release qualification pipelines.\n\n - Collaborate with feature engineering, Integration, Core Infrastructure, and release teams to improve test coverage, accelerate debugging, and support coordinated feature rollouts.\n\n - Contribute to test architecture, risk-based testing strategies, and continuous improvements in automation efficiency, system observability, and release reliability.\n\n - Provide technical guidance and mentorship to junior engineers through code reviews, debugging sessions, and sharing testing best practices.\n\n\n\nMinimum Skills & Qualifications\n\n - Strong software engineering fundamentals with professional experience developing software, automated testing frameworks, or test infrastructure.\n\n - Proficiency in Python, Go, or a similar programming language, with demonstrated experience writing maintainable, production-quality code.\n\n - Experience designing, developing, and maintaining automated tests and frameworks for complex software systems.\n\n - Strong debugging and problem-solving skills, including the ability to investigate failures across multiple components, analyze logs and system behavior, and identify root causes.\n\n - Solid understanding of software testing methodologies, including integration testing, system testing, regression testing, and end-to-end validation.\n\n - Experience working with CI/CD pipelines, test automation infrastructure, and software development workflows.\n\n - Working knowledge of operating systems, networking, distributed systems, or systems-level software concepts.\n\n - Ability to independently own complex technical problems, prioritize testing efforts, and drive issues through resolution.\n\n - Strong communication and collaboration skills, with experience working across multiple engineering teams to deliver reliable software.\n\n\n\nPreferred Skills\n\n - Experience testing or developing distributed systems, infrastructure software, runtime systems, compilers, kernels, or other low-level software.\n\n - Experience with AI/ML infrastructure, LLM inference, model deployment, multimodal workloads, or large-scale compute environments.\n\n - Exposure to hardware accelerators, GPU systems, software/hardware integration, or high-performance computing.\n\n - Experience building scalable test frameworks, distributed test systems, release pipelines, or internal developer tools.\n\n - Familiarity with performance testing, profiling, observability, fault injection, reliability engineering, or production failure analysis.\n\n - Experience with containers, Kubernetes, cloud infrastructure, cluster orchestration, or large-scale distributed computing environments.\n\n - Experience using debugging and observability tools to diagnose complex system-level issues.\n\n - Experience working in fast-paced engineering environments, including startups or teams developing complex systems software.\n\n\n\nWhat Success Looks Like\n\n - You independently deliver robust, scalable automation and test infrastructure that improves integration and release qualification.\n\n - Complex cross-stack defects are identified and resolved earlier in the development cycle, reducing issues discovered during final release qualification or production.\n\n - Regression testing provides reliable, actionable signals that improve master and release-branch stability.\n\n - Debugging cycles are shorter through improved diagnostics, automation, and effective collaboration across engineering teams.\n\n - Test coverage and qualification processes evolve to support increasingly complex AI inference features and workloads.\n\n - Your technical contributions improve release predictability, engineering efficiency, and overall system reliability.\n\n - You are a trusted technical contributor who helps raise engineering quality through strong code, sound judgment, and mentorship.\n\n\n\nLocation\n\n - This role follows a hybrid schedule and requires in-office presence at least three days per week. Fully remote work is not available.\n\n - Office locations: Sunnyvale, CA or Toronto, ON.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
+      "company": "cerebras",
+      "location": "Sunnyvale, CA; Toronto, CAN",
       "verified": true,
       "source": "cerebras",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "web-search",
         "cerebras"
       ],
       "triage": {
-        "status": "review",
+        "status": "reject",
         "score": 46,
         "reasons": [
           "CI/CD"
@@ -2412,27 +2411,28 @@
         "flags": [
           "Visa / relocation support unverified",
           "Remote country eligibility unverified",
-          "US schedule / Indonesia eligibility unverified",
           "Salary undisclosed"
         ],
-        "rejections": []
+        "rejections": [
+          "Onsite location outside target regions"
+        ]
       },
-      "employment": "FULL_TIME",
-      "datePosted": "2026-10-19",
+      "employment": "Full-time",
+      "datePosted": "2026-10-19T17:20:23.739+00:00",
       "validThrough": null,
       "salary": null
     },
     "07e59f35adacdb20fa0f": {
       "title": "Senior Software Engineer I - SDET",
       "url": "https://jobs.ashbyhq.com/surveymonkey/cd21d6dd-41ab-4031-8776-c806a637fdf2",
-      "description": "SurveyMonkey is the world’s most popular platform for surveys and forms, built for business—loved by users. We combine powerful capabilities with intuitive design, effectively serving every use case, from customer experience to employee engagement, market research to payment and registration forms. With built-in research expertise and AI-powered technology, it’s like having a team of expert researchers at your fingertips.Trusted by millions—from startups to Fortune 500 companies—SurveyMonkey helps teams gather insights and information that inspire better decisions, create experiences people love, and drive business growth. Discover how at surveymonkey.com. What we’re looking forOur engineering teams develop scalable, enterprise-grade features and platform services. We believe quality is built in, not tested in, and our SDETs empower developers to take ownership of quality by shifting left and building robust automation into daily development workflows.We’re looking for a forward-thinking Senior SDET with 5+ years of software engineering and test automation experience. In this role, you’ll architect automation solutions, integrate test suites into modern CI/CD pipelines, and explore AI-assisted testing tools to improve efficiency across the software development lifecycle (SDLC). You’ll play an important role in advancing our quality engineering practices and helping teams deliver reliable, high-quality products at scale.What you’ll be working onArchitect, scale, and maintain test automation frameworks across UI, API, and integration testing.Leverage AI toolkits and generative AI utilities to optimize test creation, bug synthesis, test data generation, and visual regression checks.Champion a shift-left approach by advocating for testability early in the design and sprint planning phases.Integrate continuous test execution into CI/CD build pipelines (e.g., GitHub Actions, Jenkins) to provide rapid feedback and improve release confidence.Partner with developers, product leaders, and DevOps teams to identify bottlenecks, conduct root cause analysis, and improve overall software quality.Establish and track quality governance metrics while driving test efficiency across the engineering organization. Contribute to non-functional testing, including performance, load, security, and accessibility verification, where applicable.We’d love to hear from people with5+ years of professional experience in software development and automated quality engineering (SDET).Proficiency in modern programming languages such as JavaScript/TypeScript, Python, or Java.Hands-on experience with automated web and API testing frameworks such as Playwright, WebdriverIO, Cypress, or REST Assured.Experience with AI-assisted testing tools and approaches, such as AI-driven test generation, self-healing tests, or LLM-based test data creation.Experience integrating automated tests into CI/CD systems, along with familiarity with containerization technologies (e.g., Docker) and modern DevOps practices.Understanding of microservices architecture, HTTP/RESTful APIs, and contract testing.Strong analytical and problem-solving skills, with the ability to collaborate effectively with distributed engineering teams and cross-functional partners in an Agile environment.SurveyMonkey believes in-person collaboration is valuable for building relationships, fostering community, and enhancing our speed and execution in problem-solving and decision-making. As such, this opportunity is hybrid and requires you to work from the SurveyMonkey office in Bengaluru 3 days per week.#LI - HybridWhy SurveyMonkey? We’re glad you askedAt SurveyMonkey, curiosity powers everything we do. We’re a global company where people from all backgrounds can make an impact, build meaningful connections, and grow their careers. Our teams work in a flexible, hybrid environment with thoughtfully designed offices and programs like the CHOICE Fund to help employees thrive in work and life.We’ve been trusted by organizations for over 25 years, and we’re just getting started. Our milestones include celebrating a quarter-century of curiosity with 25 acts of giving, opening new hubs in Costa Rica and India, crossing the threshold of 100 billion questions answered, and earning recognition as one of the Most Inspiring Workplaces across North America and Asia.We live our company values—like championing inclusion and making it happen—by embedding them into how we hire, collaborate, and grow. They help shape everything from our culture to our business decisions. Come join us and see where your curiosity can take you.Our commitment to an inclusive workplaceSurveyMonkey is an equal opportunity employer committed to providing a workplace free from harassment and discrimination. We celebrate the unique differences of our employees because that is what drives curiosity, innovation, and the success of our business. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, gender identity or expression, age, marital status, veteran status, disability status, pregnancy, parental status, genetic information, political affiliation, or any other status protected by the laws or regulations in the locations where we operate. Accommodations are available for applicants with disabilities.Your dataFor more information on how SurveyMonkey (including its subsidiary and affiliated companies) processes your personal data as a job candidate or applicant, please see our Global Applicant and Candidate Data Privacy Notice. Please note that we may use artificial intelligence (AI) tools to support parts of the hiring process, such as sourcing candidates, reviewing applications, analyzing resumes, or summarizing interviews. These tools assist our recruitment team but do not replace human judgment.",
-      "company": "SurveyMonkey",
-      "location": "Bengaluru, Karnataka, India; Remote; India",
+      "description": "SurveyMonkey is the world’s most popular platform for surveys and forms, built for business—loved by users. We combine powerful capabilities with intuitive design, effectively serving every use case, from customer experience to employee engagement, market research to payment and registration forms. With built-in research expertise and AI-powered technology, it’s like having a team of expert researchers at your fingertips.\n\nTrusted by millions—from startups to Fortune 500 companies—SurveyMonkey helps teams gather insights and information that inspire better decisions, create experiences people love, and drive business growth. Discover how at surveymonkey.com http://surveymonkey.com.\n\n\n \n\n\nWHAT WE’RE LOOKING FOR\n\nOur engineering teams develop scalable, enterprise-grade features and platform services. We believe quality is built in, not tested in, and our SDETs empower developers to take ownership of quality by shifting left and building robust automation into daily development workflows.\n\nWe’re looking for a forward-thinking Senior SDET with 5+ years of software engineering and test automation experience. In this role, you’ll architect automation solutions, integrate test suites into modern CI/CD pipelines, and explore AI-assisted testing tools to improve efficiency across the software development lifecycle (SDLC). You’ll play an important role in advancing our quality engineering practices and helping teams deliver reliable, high-quality products at scale.\n\n\n\n\nWHAT YOU’LL BE WORKING ON\n\n - Architect, scale, and maintain test automation frameworks across UI, API, and integration testing.\n\n - Leverage AI toolkits and generative AI utilities to optimize test creation, bug synthesis, test data generation, and visual regression checks.\n\n - Champion a shift-left approach by advocating for testability early in the design and sprint planning phases.\n\n - Integrate continuous test execution into CI/CD build pipelines (e.g., GitHub Actions, Jenkins) to provide rapid feedback and improve release confidence.\n\n - Partner with developers, product leaders, and DevOps teams to identify bottlenecks, conduct root cause analysis, and improve overall software quality.\n\n - Establish and track quality governance metrics while driving test efficiency across the engineering organization. Contribute to non-functional testing, including performance, load, security, and accessibility verification, where applicable.\n\n\n\n\nWE’D LOVE TO HEAR FROM PEOPLE WITH\n\n - 5+ years of professional experience in software development and automated quality engineering (SDET).\n\n - Proficiency in modern programming languages such as JavaScript/TypeScript, Python, or Java.\n\n - Hands-on experience with automated web and API testing frameworks such as Playwright, WebdriverIO, Cypress, or REST Assured.\n\n - Experience with AI-assisted testing tools and approaches, such as AI-driven test generation, self-healing tests, or LLM-based test data creation.\n\n - Experience integrating automated tests into CI/CD systems, along with familiarity with containerization technologies (e.g., Docker) and modern DevOps practices.\n\n - Understanding of microservices architecture, HTTP/RESTful APIs, and contract testing.\n\n - Strong analytical and problem-solving skills, with the ability to collaborate effectively with distributed engineering teams and cross-functional partners in an Agile environment.\n\n\n\nSurveyMonkey believes in-person collaboration is valuable for building relationships, fostering community, and enhancing our speed and execution in problem-solving and decision-making. As such, this opportunity is hybrid and requires you to work from the SurveyMonkey office in Bengaluru 3 days per week.\n\n\n\n#LI - Hybrid\n\n\nWhy SurveyMonkey? We’re glad you asked\n\nAt SurveyMonkey, curiosity powers everything we do. We’re a global company where people from all backgrounds can make an impact, build meaningful connections, and grow their careers. Our teams work in a flexible, hybrid environment with thoughtfully designed offices and programs like the CHOICE Fund https://www.surveymonkey.com/curiosity/the-c-h-o-i-c-e-fund-at-surveymonkey/ to help employees thrive in work and life.\n\nWe’ve been trusted by organizations for over 25 years, and we’re just getting started. Our milestones include celebrating a quarter-century of curiosity with 25 acts of giving https://www.surveymonkey.com/curiosity/25-anniversary-acts-of-giving/, opening new hubs in Costa Rica https://www.surveymonkey.com/curiosity/bringing-global-survey-tools-together-with-pura-vida-surveymonkey-launches-in-costa-rica/ and India https://www.surveymonkey.com/newsroom/expands-global-footprint-new-bengaluru-office/, crossing the threshold of 100 billion questions answered https://www.linkedin.com/posts/surveymonkey_this-week-were-celebrating-a-monumental-activity-7320476713241436160-1njI?utm_source=share&utm_medium=member_desktop&rcm=ACoAACXxneYBWR2gGWzCKIZny7jMucfLGW7KORE, and earning recognition as one of the Most Inspiring Workplaces across North America https://www.surveymonkey.com/newsroom/surveymonkey-celebrates-inspiring-workplaces-win-in-na-2025/ and Asia https://www.surveymonkey.com/newsroom/surveymonkey-celebrates-inspiring-workplaces-win-in-asia/.\n\nWe live our company values https://www.surveymonkey.com/curiosity/surveymonkey-company-values-refresh-2025/—like championing inclusion and making it happen—by embedding them into how we hire, collaborate, and grow. They help shape everything from our culture to our business decisions. Come join us and see where your curiosity can take you.\n\n\nOur commitment to an inclusive workplace\n\nSurveyMonkey is an equal opportunity employer committed to providing a workplace free from harassment and discrimination. We celebrate the unique differences of our employees because that is what drives curiosity, innovation, and the success of our business. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, gender identity or expression, age, marital status, veteran status, disability status, pregnancy, parental status, genetic information, political affiliation, or any other status protected by the laws or regulations in the locations where we operate. Accommodations are available for applicants with disabilities.\n\n\nYour data\n\nFor more information on how SurveyMonkey (including its subsidiary and affiliated companies) processes your personal data as a job candidate or applicant, please see our Global Applicant and Candidate Data Privacy Notice https://www.surveymonkey.com/mp/legal/candidate-privacy-notice/. Please note that we may use artificial intelligence (AI) tools to support parts of the hiring process, such as sourcing candidates, reviewing applications, analyzing resumes, or summarizing interviews. These tools assist our recruitment team but do not replace human judgment.",
+      "company": "surveymonkey",
+      "location": "Bengaluru",
       "verified": true,
       "source": "surveymonkey",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
         "web-search",
         "surveymonkey"
@@ -2449,7 +2449,6 @@
         ],
         "flags": [
           "Visa / relocation support unverified",
-          "Remote country eligibility unverified",
           "Salary undisclosed",
           "Check experience: playwright",
           "Check experience: cypress",
@@ -2459,8 +2458,8 @@
           "India location excluded"
         ]
       },
-      "employment": "FULL_TIME",
-      "datePosted": "2026-11-20",
+      "employment": "Full-time",
+      "datePosted": "2026-11-20T16:28:02.882+00:00",
       "validThrough": null,
       "salary": null
     },
@@ -2504,34 +2503,45 @@
       }
     },
     "9d499c3f7adf03a3f55b": {
-      "title": "SDET @ CertifyOS",
+      "title": "SDET",
       "url": "https://jobs.ashbyhq.com/certifyos/3ac954c0-376b-41ad-953b-e3df7e835114",
-      "description": "About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. We’re solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network ...",
-      "company": "Unverified",
-      "location": "",
-      "verified": false,
-      "source": "web-search",
+      "description": "About CertifyOS\n\nCertifyOS is building the data infrastructure that powers modern healthcare.\n\nToday, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. We’re solving that problem.\n\nOur API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healthcare organizations maintain accurate, compliant, and reliable provider networks at scale.\n\nOur vision is simple: One API. One provider ID. Frictionless provider data.\n\nWe’re backed by leading investors and built by a team with deep experience in provider data systems. At CertifyOS, we value authenticity, accountability, collaboration, results, and openness to feedback. We’re building a high-ownership team focused on solving real infrastructure problems that impact millions of patients.\n\n\n\n\nABOUT THE ROLE\n\nWe are looking for an AI-first Software Development Engineer in Test (SDET) to help us build reliable, scalable, and high-quality software.\n\nThis role goes beyond traditional QA and test automation. You will leverage AI-assisted engineering and agentic workflows to accelerate test development, improve test coverage, automate quality checks, and identify performance and scalability issues.\n\nYou will work closely with developers, product managers, and engineering leaders to embed quality throughout the software development lifecycle.\n\nWe expect you to think like a software engineer, automate like an SDET, and use AI as a force multiplier.\n\n\n\n\nKEY RESPONSIBILITIES\n\n\n\n\n1. AI-FIRST QUALITY ENGINEERING\n\n - Adopt AI-assisted and agentic approaches across the testing lifecycle.\n\n - Use AI coding agents to generate, execute, debug, and maintain automated tests.\n\n - Build AI-assisted workflows for test case generation from product specifications and acceptance criteria.\n\n - Explore agentic testing approaches that can independently execute workflows, identify failures, and report defects.\n\n - Use AI to analyse test failures, identify patterns, and suggest potential root causes.\n\n - Continuously identify opportunities to reduce manual effort through AI and automation.\n\n\n2. TEST AUTOMATION\n\n - Build and maintain scalable automation frameworks for UI, API, integration, and end-to-end testing.\n\n - Develop reusable test components and automation libraries.\n\n - Automate critical business workflows and regression suites.\n\n - Integrate automated testing into CI/CD pipelines.\n\n - Use Playwright, Cypress, Selenium, or equivalent frameworks.\n\n\n3. PERFORMANCE & LOAD TESTING\n\n - Design and execute load, stress, spike, and endurance tests.\n\n - Simulate real-world traffic, concurrent users, and high-volume API requests.\n\n - Establish performance benchmarks and service-level objectives.\n\n - Identify bottlenecks across APIs, databases, microservices, and infrastructure.\n\n - Use tools such as k6, JMeter, Locust, or Gatling.\n\n - Analyse latency, throughput, resource utilisation, and error rates.\n\n - Work with developers to identify and resolve performance bottlenecks.\n\n\n4. SCALABILITY & RELIABILITY ENGINEERING\n\n - Validate application behaviour as traffic, data volume, and workloads increase.\n\n - Identify scalability limitations across distributed systems.\n\n - Test asynchronous workflows, queues, event processing, retries, and failure recovery.\n\n - Evaluate database performance and query efficiency under load.\n\n - Identify resource constraints and potential points of failure.\n\n - Contribute to capacity planning and reliability improvements.\n\n\n5. ENGINEERING COLLABORATION\n\n - Work with developers and product managers to identify quality risks early.\n\n - Participate in technical design and code reviews.\n\n - Define quality gates and automation standards.\n\n - Build a culture where quality is everyone’s responsibility.\n   \n   \n\n\nREQUIRED SKILLS & EXPERIENCE\n\n - 3–6 years of experience in software testing and automation engineering.\n\n - Strong programming skills in Python, Java, or JavaScript/TypeScript.\n\n - Hands-on experience with Playwright, Cypress, or Selenium.\n\n - Strong API automation and backend testing experience.\n\n - Experience with performance testing tools such as k6, JMeter, or Locust.\n\n - Understanding of microservices and distributed systems.\n\n - Good knowledge of SQL and database testing.\n\n - Experience integrating automated tests into CI/CD pipelines.\n\n - Practical experience using AI coding assistants and AI agents.\n\n - Ability to analyse logs, metrics, and performance bottlenecks.\n   \n   \n\n\nAI & EMERGING ENGINEERING PRACTICES\n\nWe expect candidates to:\n\n - Be comfortable working with AI coding agents such as Claude Code, Cursor, or GitHub Copilot.\n\n - Use AI to generate test scenarios, automation scripts, and test data.\n\n - Understand how to validate AI-generated code and prevent unreliable tests.\n\n - Explore agentic workflows for autonomous test execution and failure analysis.\n\n - Build reusable AI-powered testing workflows rather than relying only on manual prompting.\n   \n   \n\n\nGOOD TO HAVE\n\n - Experience with AWS or GCP.\n\n - Familiarity with Docker and Kubernetes.\n\n - Experience with Kafka or other messaging systems.\n\n - Exposure to Grafana, Prometheus, Datadog, or similar observability tools.\n\n - Knowledge of chaos engineering and resilience testing.\n\n - Experience with database performance tuning.\n   \n   \n\n\nWHAT SUCCESS LOOKS LIKE\n\n - AI-assisted automation across critical product workflows.\n\n - Reduced manual testing and regression effort.\n\n - Faster feedback through automated quality gates.\n\n - Reliable performance benchmarks for critical APIs and workflows.\n\n - Early detection of performance and scalability bottlenecks.\n\n - Improved release confidence as product traffic and data volumes grow.\n\n - Continuous improvement in engineering productivity through AI adoption.\n\n\n\nBenefits of Working at Certify\n\n - At Certify, we’re building with intention and taking care of the people doing the work.\n\n - Your well-being matters to us. We provide 100% coverage of health, dental, and vision insurance premiums for employees. Our US-based team benefits from unlimited PTO, with at least two weeks off each year to recharge.  In India, employees are supported with health insurance, statutory leave benefits, and additional wellness (menstrual) leave for women.\n\n\n\nWe are an equal opportunity employer committed to building an inclusive environment where everyone feels valued and empowered to do their best work, and we welcome applicants from all backgrounds and experiences.\n\nIf you require reasonable accommodations during the application process, please contact recruiting@certifyos.com.\n\nWe are also committed to pay transparency and foster an open culture where compensation conversations are encouraged and respected.",
+      "company": "certifyos",
+      "location": "Bengaluru, India; Remote",
+      "verified": true,
+      "source": "certifyos",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
-        "web-search"
+        "web-search",
+        "certifyos"
       ],
       "triage": {
-        "status": "review",
-        "score": 47,
+        "status": "reject",
+        "score": 79,
         "reasons": [
-          "API testing"
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA",
+          "Mobile testing"
         ],
         "flags": [
-          "Employment type unverified",
-          "Employer details not verified",
-          "Location unverified",
           "Visa / relocation support unverified",
-          "Salary undisclosed"
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: aws"
         ],
-        "rejections": []
-      }
+        "rejections": [
+          "India location excluded"
+        ]
+      },
+      "datePosted": "2026-11-05T13:11:55.239+00:00",
+      "employment": "Full-time"
     },
     "56ec36d1a810ada906d2": {
       "title": "Senior Software Development Engineer in Test (SDET)",
@@ -2562,32 +2572,42 @@
       }
     },
     "3edd5097a9a83462aaf0": {
-      "title": "SDET 3 @ Bidgely, Inc - jobs.ashbyhq.com",
+      "title": "SDET 3",
       "url": "https://jobs.ashbyhq.com/bidgely-inc/949f4fcd-0b39-4ec1-8748-c73504946cb5",
-      "description": "ABOUT BIDGELY Bidgely is a Silicon Valley AI company transforming how utilities and their customers understand and manage energy. The UtilityAI platform turns smart-meter data into appliance-level insights, and Agentic CX brings GenAI assistants to utility chat, voice IVR and customer service. Leading utilities across North America, Europe and Asia rely on Bidgely, and the Bengaluru ...",
-      "company": "Unverified",
-      "location": "",
-      "verified": false,
-      "source": "web-search",
+      "description": "ABOUT BIDGELY\n\nBidgely is a Silicon Valley AI company transforming how utilities and their customers understand and manage energy. The UtilityAI platform turns smart-meter data into appliance-level insights, and Agentic CX brings GenAI assistants to utility chat, voice IVR and customer service. Leading utilities across North America, Europe and Asia rely on Bidgely, and the Bengaluru engineering center is a certified Great Place to Work.\n\n\nTHE ROLE\n\nWe are hiring a senior SDET to own quality across customer-facing products: web dashboards, APIs, notifications, and GenAI products such as chatbots, voice IVR and AI agents. You will define how AI agents are tested, build automated evals, and set the quality criteria for release. You will also own test strategy for your area, and build and improve UI, API and end-to-end automation and regression coverage. This is a hands-on engineering role working closely with GenAI engineering, CX engineering and product teams.\n\n\nKEY RESPONSIBILITIES\n\n - Own test strategy and release quality criteria for your product area.\n\n - Build and maintain UI automation (Selenium or Playwright), API automation and end-to-end regression suites.\n\n - Design evaluation strategy for AI agents using LLM-as-judge, rubrics and other eval techniques.\n\n - Build eval datasets and automated evaluation suites in Python, integrated with CI/CD.\n\n - Test AI agents for accuracy, consistency, tool usage, safety and data handling.\n\n - Debug agent failures using LangSmith and similar AI observability tools.\n\n - Analyse release-over-release quality and identify regressions.\n\n - Review product requirements and identify gaps in requirements and test coverage.\n\n - Review test code, set testing standards and mentor SDETs.\n\n - Communicate findings and recommendations to engineering, product and leadership.\n\n\nREQUIREMENTS\n\n - 6–9 years in software testing, including hands-on SDET experience.\n\n - Good working knowledge of both Python and Java.\n\n - Experience owning test strategy and improving automation and release quality.\n\n - Experience with UI automation using Selenium or Playwright.\n\n - Experience building API automation and end-to-end frameworks with CI/CD.\n\n - Ability to analyse product requirements and identify testing gaps.\n\n - Prior experience testing chatbots, IVRs and GenAI agents.\n\n - Experience designing evals, rubrics and LLM-as-judge evaluations.\n\n - Working knowledge of LangChain, LangGraph and LangSmith or similar tools.\n\n - Experience building eval harnesses or tooling for AI agents.\n\n - Strong analytical and communication skills.\n\n\nTECH YOU WILL WORK WITH\n\nPython, Java, Selenium, Playwright, REST API testing, Postman, TestNG, PyTest, LangChain, LangGraph, LangSmith, LLM evaluation (evals), LLM-as-judge, RAG testing, AI agent testing, end-to-end testing, regression testing, CI/CD, GitHub Actions, Jenkins, AWS.\n\n",
+      "company": "bidgely-inc",
+      "location": "India; Remote",
+      "verified": true,
+      "source": "bidgely-inc",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
       "sources": [
-        "web-search"
+        "web-search",
+        "bidgely-inc"
       ],
       "triage": {
-        "status": "review",
-        "score": 40,
-        "reasons": [],
-        "flags": [
-          "Employment type unverified",
-          "Employer details not verified",
-          "Location unverified",
-          "Visa / relocation support unverified",
-          "Salary undisclosed"
+        "status": "reject",
+        "score": 70,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD"
         ],
-        "rejections": []
-      }
+        "flags": [
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: aws"
+        ],
+        "rejections": [
+          "India location excluded"
+        ]
+      },
+      "datePosted": "2026-10-23T08:07:44.848+00:00",
+      "employment": "Full-time"
     },
     "5d0133f6f09a49fb8849": {
       "title": "Software Development Engineer in Test - SDET @ Certa",
@@ -2771,6 +2791,311 @@
         ],
         "rejections": []
       }
+    },
+    "d3b56d386c9003b1015c": {
+      "title": "Senior QA Automation Engineer",
+      "company": "Context Labs",
+      "url": "https://hiringcafe.com/job/senior-qa-automation-engineer-context-labs-amsterdam-north-holland-dcjes9dyjot4uzg1",
+      "verified": false,
+      "location": "Amsterdam, North Holland, Netherlands",
+      "employment": "Full Time",
+      "datePosted": "2026-11-24T00:00:00.000Z",
+      "description": "Senior QA Automation Engineer Amsterdam, The Netherlands (Hybrid) About this position: Context Labs is seeking a Senior Quality Assurance Automation Engineer. You will be responsible for leading the testing effort for Context Labs products and helping define the testing workflow. You have excellent interpersonal skills, are organized, detail-oriented and a motivated self-starter that can easily adapt to a fast-paced environment. This position reports directly to the CTO. In this role you will: Work closely with the CTO, developers, and other stakeholders. Participate in the effort to define and implement best practices for testing, performance, and maintainability. Work with cross-functional teams spanning product, development, data science, and research teams to drive engineering decisions. Drive creation of scripts for automation of repetitive and routine tasks in CI/CD . Manage test implementation projects which could include new tools and new versions of existing tools. Implement automated tests using various languages and tools including JavaScript, Python, and Java. Mentor and train other engineers. Make technical decisions and collaborate with TC team and others to implement a comprehensive test automation strategy. Assess test quality, coverage, and team’s automation maturity. Stay ahead of the curve for innovative technologies and techniques with an eye towards the continual improvement of both the team’s skillset and automation strategy. Anything else as may reasonably be required by the company. Experience: 7+ years of experience in Development or QA Automation. Hands-on experience with automated testing tools (e.g., Playwright, Nightwatch, Selenium, Cypress, TestNG, Junit, or similar) and Microservice Testing tools (Postman, Jest). Experience developing E2E and API tests. Understanding of CI/CD practices and experience working with tools like Jenkins, Bitbucket, GitHub or similar. Experience with one or more Test Case Management Tools (Rally, Quality Center/ALM, TestRail, etc.) with Playwright as a plus. Experience in cloud service (SaaS & PaaS) testing. Strong problem-solving, analytical, and troubleshooting skills. Knowledge of Jira, DevOps, Agile/Scrum Methodologies. Experience with data pipelines is a plus, ensuring data integrity throughout the entire pipeline by implementing thorough testing at each stage. Preferred Experience: B.S Computer Science, other scientific degree, or equivalent work experience. Experience with TestRail is a plus. Why you’ll like it here: Context Labs is collaborative at its core. You’ll work within your team and across the organization allowing for continuous learning and discovery. We set goals that matter and provide value in all that we do, from building meaningful products to positively impacting carbon reduction and climate change. Context Labs’ mission is to transform complex data into continuously proven information. Powered by Immutably™, an innovative, trusted data fabric platform, our integrated solutions deliver context-driven insights that enable human networks to spot patterns, correlate trends - and reveal the ground truth hidden inside the world’s most complicated, persistent problems. We understand that applying for a job can be intimidating. Applicants rarely meet every single job requirement, and we know there are many skills and backgrounds that will contribute to success in this role. If you’re interested in applying, please do so. Context Labs embraces diversity and equal opportunity. We are committed to building a team that represents a variety of backgrounds, perspectives, and skills. We believe the more inclusive we are, the better our products will be. Context Labs will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, perform essential job functions, and receive other benefits and privileges of employment. If you require accommodation, please contact Erica Mackoff at HR@contextlabs.com. Who we are: Context Labs builds industrial AI data infrastructure for global markets, giving energy and industrial companies trusted data and AI outputs they can defend. Its platform turns fragmented operational and emissions data into continuously proven information, while sensitive data stays within each company’s own environment. Because the data is verified and the workflows validated, one platform can support any output, from carbon management and compliance to commercial use. The company grew out of research at MIT and is led by a team that helped build the internet at scale through earlier companies. Context Labs has offices in Amsterdam, Cambridge, Mass., and Houston, TX. Learn more at www.contextlabs.com.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 70,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
+    },
+    "994cc5df07195858b76d": {
+      "title": "QA Engineer",
+      "company": "Virtual Vaults",
+      "url": "https://hiringcafe.com/job/qa-engineer-virtual-vaults-rotterdam-south-holland-di12h91rolzvixh4",
+      "verified": false,
+      "location": "Rotterdam, South Holland, Netherlands",
+      "employment": "Full Time",
+      "datePosted": "2026-10-14T14:00:10.000Z",
+      "description": "*At Virtual Vaults, we're always interested in connecting with talented people who are excited about what we do. Even if there isn't a role that perfectly matches your background today, we'd love to hear from you. If you believe you can help us shape the future of secure collaboration and dealmaking, don't hesitate to reach out. About Virtual Vaults Virtual Vaults is the leading data room provider in the Benelux and expanding rapidly across Europe. Founded to simplify and accelerate dealmaking for the mid-market, it has become the trusted partner for advisors and deal teams who value clarity, control, and speed. The platform brings preparation, diligence, and closing together in one connected environment, supported by transparent pricing and a customer success team that stays engaged at every stage. By reducing friction and cost while improving quality, Virtual Vaults helps dealmakers move faster and close with confidence. Your mission as a QA Engineer As a QA Engineer, you are the gatekeeper of quality. You will design, execute, and automate tests that ensure our platform is fast, secure, and reliable, supporting seamless M&A deals globally. You will be the technical and functional QA expert in a close-knit team, actively involved from concept to release. You’ll have the freedom to shape your work, refine our test frameworks, and turn test scenarios into automated tests. We believe in ownership, and your work will directly contribute to the confidence with which we ship. What you will do: Analyse and troubleshoot automated test results. Write, automate, and maintain functional test scenarios. Improve our test frameworks in collaboration with developers. Join feature development from idea to deployment. Take shared ownership of quality within the team. Your profile: Bachelor’s or Master’s in Computer Science, Software Engineering, or related field. 3+ years of QA experience (test automation, performance testing, or security testing). Experience with TypeScript and/or C#. Experience with Playwright or a comparable Test Automation frameworks Github and Microsoft Azure (or similar cloud solutions). Familiar with Postman, DevTools, and ideally BurpSuite. TMap or ISTQB certification is a plus. Strong analytical mindset and eye for detail. Proactive, curious, and enjoy sharing testing knowledge. Fluent in English, Dutch is a plus. What we offer you A hands-on role with room to influence both the product and how it's built. You'll work in an open, flat, collaborative team where sharing knowledge, asking questions, and improving the way we work are part of the job. Salary: €4.000 – €6.000 depending on skills and experience 32-40 hours per week with flexible working hours Hybrid work = Minimum of 3 days in the office and 2 days from home (based on 40 hours per week) 27 vacation days. 100% pension contribution paid by Virtual Vaults. NS Business Card for commute, or a allowance of 25ct per kilometer (based on living a minimum of 10km from the office) Training budget for personal and professional development A professional, ambitious and informal work environment Fun company events and team outings Daily fresh lunch and fruit provided at the office Our recruitment process: Round 1: 30 min informal video call with our recruiter. Round 2: 60–90 min in-office interview with members of the team. Offer! 🎉 Why join us? At Virtual Vaults, your ideas are valued, and your work will directly impact thousands of professionals worldwide. We are a place where quality leads the way, growth and learning are prioritized, and your curiosity is encouraged. Disclaimer for Recruitment Agencies: Virtual Vaults does not accept unsolicited CVs or candidate profiles. Without a prior written agreement, any submissions become the property of Virtual Vaults and no compensation will be owed.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 45,
+        "reasons": [
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
+    },
+    "e556e1481ee18ce95044": {
+      "title": "Senior Software Development Engineer in Test (SDET)  - AI Cluster",
+      "company": "cerebras",
+      "url": "https://jobs.ashbyhq.com/cerebras/708b4906-c873-40a1-9b6d-71b6fdda326e",
+      "verified": true,
+      "source": "cerebras",
+      "location": "Sunnyvale, CA",
+      "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nIn AI infrastructure organization, simplifying large hardware deployments with push button, single pane of glass for observability/monitoring and software capabilities for build-in resiliency are some of the key focus areas. As senior software development engineer in Test, we are looking for a candidate who can make a big impact on how we test and validate thousands of nodes in large deployments to ensure the cluster is 99.999% reliable. \n \nResponsibilities\n \n\n - You will be hired to innovate and execute tests on cutting edge AI infrastructure. Be a thinker, define optimized test strategies and methodologies.\n\n - Cerebras is growing and innovating at a rapid pace and so is the ML community and AI models. Be a quick learner, adapt to new technologies, and bring your expertise. We are looking to hire a team with a diverse skill set.\n\n - Deep understanding of how large-scale distributed ML training and inference works. Build a strong understanding of how to break these large distributed systems challenge into smaller components that can be unit tested.\n\n - Automate first approach - In large scale deployment, automation drives efficiency and scalability. Aim for 100% automated tests to test all cluster features in areas of high availability, failure scenarios, performance, stress and security.\n\n - Champion cluster security, reliability for uptime of 99.9999% and ease of use with observability.\n\n - Test all components of AI cluster including but not limited to cluster software involving kubernetes, prometheus and grafana. Cluster hardware components like ML wafer scale accelerators, CPU runtime nodes, High speed swarmx interconnect, High speed data transfer of weights through memoryx interconnect.\n\n Qualifications\n\n \n\n - Bachelor's or master's degree in engineering in computer science, electrical, AI, data science or related field.\n\n - 5+ years of experience in testing one of areas like enterprise software, distributed systems, datacenter hardware and software.\n\n - Strong coding skills in one of the programming languages like python, golang and C/C++.\n\n - Strong debugging skills to debug issues in large distributed systems, hardware, and software. Experience with debugging tools like pdb, gdb, strace and network monitors.\n\n - Strong understanding of operating systems internals like memory management, file system working, security and performance.\n\n - Strong understanding of datacenter layout, device performance characteristics like Servers, Memory, BIOS, PCIe, networking and storage.\n\n - Experience with cloud technologies like AWS, kubernetes and dockers. Monitoring tools like grafana, prometheus is huge plus.\n\n - Understanding and experience of ML model training and inference is a huge plus.\n\n - Understand of ML hardware accelerators like GPU, custom accelerator ASIC is a huge plus.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
+      "datePosted": "2026-07-15T10:44:57.830+00:00",
+      "employment": "Full-time",
+      "firstSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "sources": [
+        "cerebras"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 45,
+        "reasons": [
+          "Mobile testing"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "33a62e98f116fe6d4911": {
+      "title": "Staff GPU Inference SDET",
+      "company": "cerebras",
+      "url": "https://jobs.ashbyhq.com/cerebras/74abc38e-f2c8-4c9b-bda2-945dea2c365d",
+      "verified": true,
+      "source": "cerebras",
+      "location": "Sunnyvale, CA; Toronto, CAN",
+      "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nAbout the Role\nAs a Staff GPU Inference SDET, you will be the founding quality, reliability, and validation lead for a new GPU Inference Development team. Working closely with engineering leads and cross-functional systems infrastructure teams, you will design, build, and scale the end-to-end release qualification and automated test ecosystem for our GPU inference stack and rack-scale accelerated compute fleets. In this high-impact role, you will be responsible for building automated test suites to validate multi-node GPU cluster bring-up, verifying prefill worker optimizations, testing open-source and custom serving engines, and ensuring numerical correctness and performance stability under real-world streaming workloads. You will be the primary technical anchor ensuring production-grade reliability, fault isolation, and peak inference performance across accelerated GPU infrastructure. \n\nWHAT YOU’LL DO \n\nBuild GPU Release Qualification Systems: \n\nDesign and implement automated test automation frameworks, regression gates, and release qualification pipelines for the complete GPU inference stack—spanning custom API services, model-serving workers, container runtimes, serving engines, driver stacks, and firmware.\n\nInference Serving & Workload Validation:\n\nBenchmark and stress-test distributed LLM serving frameworks, focusing on prefill vs. decode worker performance, continuous batching, prefix caching, KV-cache efficiency, and tensor/expert parallelism. \n\nPerformance & Performance Modeling Verification: \n\nBuild automated workload replay and benchmarking tools to validate GPU performance models. Track critical serving metrics including Time-to-First-Token (TTFT), Inter-Token Latency (ITL), request throughput, tail latency (P99), and capacity efficiency. \n\nNumerical Correctness & Quality Gates: \n\nBuild validation infrastructure to ensure model accuracy, precision stability (FP16/FP8/quantization), determinism, and output correctness across software updates, kernel fusions, and hardware revisions. \n\nFault Injection & Fleet Resilience: \n\nEngineer chaos engineering and fault-injection suites to simulate node failures, inter-node network degradation, GPU memory leaks, driver/firmware mismatches, and automated recovery paths for multi-node GPU clusters. \n\nObservability & CI/CD Integration: \n\nIntegrate automated test pipelines with telemetry tools (e.g., Prometheus, Grafana) to turn one-off investigations into repeatable engineering gates and continuous performance monitoring. \n\nREQUIREMENTS:\n\n8+ years of software engineering experience as an SDET, Infrastructure Quality Lead, or Systems Test Engineer. \n\nGPU & Cluster Infrastructure Expertise: \n\nHands-on experience bringing up, provisioning, and validating multi-node GPU clusters (NVIDIA or AMD ecosystem) across public cloud infrastructure or enterprise data center environments. \n\nInference Stack Knowledge: \n\nDeep understanding of LLM serving engines and distributed runtimes, including prefill vs. decode disaggregation, KV-cache management, and dynamic batching. \n\nAutomation & Scripting: \n\nExpert-level Python programming skills with extensive experience designing custom test automation frameworks, diagnostic tooling, and CI/CD integration.  \n\nOrchestration & Networking: \n\nStrong proficiency with container orchestration tools (e.g., Kubernetes, Slurm, Ray) and high-performance cluster interconnects (e.g., InfiniBand, RoCE, NCCL). \n\nFailure Analysis & Debugging: \n\nProven background in root-cause analysis across software/hardware boundaries, stress testing, and node failure simulation in distributed systems. \n\nNICE TO HAVES: \n\n - Direct experience with either AMD (ROCm / HIP) or NVIDIA software stacks. \n\n - Experience building workload replay tools, ML evaluation pipelines, or MLPerf Inference benchmark suites. \n\n - Familiarity with low-level kernel profiling tools (PyTorch Profiler, NVTX, ROCm profilers) or C++\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
+      "datePosted": "2026-09-09T22:33:33.947+00:00",
+      "employment": "Full-time",
+      "firstSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "sources": [
+        "cerebras"
+      ],
+      "triage": {
+        "status": "reject",
+        "score": 53,
+        "reasons": [
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": [
+          "Onsite location outside target regions"
+        ]
+      }
+    },
+    "5587a8aea4a019179cb4": {
+      "title": "Supplier Quality Engineer - New Grad",
+      "company": "cerebras",
+      "url": "https://jobs.ashbyhq.com/cerebras/04ce4198-d9b6-4aae-ad11-97708033f94a",
+      "verified": true,
+      "source": "cerebras",
+      "location": "Sunnyvale, CA",
+      "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\n\nABOUT THE ROLE\n\nWe are looking for a New College Graduate Supplier Quality Engineer to support supplier quality for the components, printed circuit board assemblies, subassemblies, and system-level products used in Cerebras systems.\n\nIn this role, you will work with experienced Supplier Quality Engineers and collaborate with Design Engineering, Manufacturing Engineering, Reliability Engineering, Operations, Strategic Sourcing, and suppliers. You will review supplier quality documentation, monitor supplier performance, investigate manufacturing issues, and help ensure suppliers are ready to support new-product introduction and production.\n\nAs you develop technical knowledge and experience, you will take increasing ownership of First Article Inspection reviews, routine supplier corrective actions, supplier-performance analysis, and qualification activities. Complex, high-risk, or business-critical decisions will be handled in partnership with senior members of the Supplier Quality team.\n\n\n\nKEY RESPONSIBILITIES\n\n - Review First Article Inspection packages against engineering drawings, specifications, dimensional results, and material and process certifications. Identify gaps in supplier evidence and, after appropriate training, approve packages within an assigned level of authority.\n\n - Maintain First Article, supplier-qualification, audit, and quality records in Product Lifecycle Management and quality-management systems using established document, revision, and change-control practices.\n\n - Monitor supplier scorecards and quality trends, including defects, parts per million, supplier escapes, audit findings, repeat nonconformances, and corrective-action aging. Summarize risks and escalate adverse trends.\n\n - Issue and manage routine Supplier Corrective Action Requests with guidance as needed. Review supplier containment and 8D responses, track commitments and due dates, and help verify corrective-action effectiveness using objective evidence.\n\n - Support new-supplier assessments and qualification activities, including reviews of technical capability, quality systems, manufacturing controls, inspection methods, traceability, capacity, and risk.\n\n - Participate in supplier quality-system and manufacturing-process audits. Document observations, track assigned corrective actions, and help drive findings to closure.\n\n - Support supplier readiness for new-product-introduction and pilot builds by reviewing inspection plans, process flows, process failure mode and effects analyses, control plans, measurement methods, and capability data where applicable.\n\n - Assist with incoming-quality issues, nonconformance investigations, material disposition, deviations, supplier change notifications, and changes involving processes, tooling, manufacturing sites, or sub-tier suppliers.\n\n - Use structured problem-solving methods such as 8D, 5 Whys, and fishbone analysis to investigate supplier and manufacturing-quality issues.\n\n - Work with Engineering, Operations, Strategic Sourcing, and suppliers to communicate requirements, resolve quality issues, and drive assigned actions to closure.\n\n\nSKILLS AND QUALIFICATIONS\n\n - 2026 new graduate available for an immediate start. \n\n - Bachelor's degree in Mechanical Engineering, Electrical Engineering, Manufacturing Engineering, Industrial Engineering, Materials Science, or a related technical field, completed or expected before the position's start date.\n\n - Zero to two years of relevant experience. Internships, co-op assignments, research, laboratory work, and hands-on engineering projects are valued.\n\n - Foundational understanding of manufacturing, inspection, quality engineering, statistics, and structured problem-solving.\n\n - Ability to read engineering drawings and specifications, with foundational knowledge of tolerances and geometric dimensioning and tolerancing.\n\n - Familiarity with First Article Inspection and quality tools such as statistical process control, Cp/Cpk, measurement-system analysis, process failure mode and effects analysis, control plans, 8D, and 5 Whys through coursework, internships, or project experience.\n\n - Exposure to one or more relevant manufacturing processes, such as printed circuit board assembly, cables, machining, sheet metal, plastics, or system assembly.\n\n - Proficiency with Excel or similar tools for organizing, analyzing, and presenting quality data.\n\n - Familiarity with, or the ability to learn, Product Lifecycle Management and quality-management systems, including document control, revision control, engineering changes, approval workflows, and configuration traceability.\n\n - Ability to evaluate technical evidence, distinguish facts from assumptions, document findings accurately, and communicate risks clearly.\n\n - Strong attention to detail, organization, curiosity, initiative, and willingness to learn from experienced engineers and manufacturing partners.\n\n - Ability to work effectively across internal engineering and operations teams and with external suppliers.\n\n - Willingness to travel to domestic and international supplier sites as needed for assessments, production support, training, and issue resolution.\n\n\nPREFERRED QUALIFICATIONS\n\n - Internship, co-op, project, or research experience in supplier quality, manufacturing, hardware development, quality engineering, or operations.\n\n - Familiarity with ISO 9001, AS9100, Advanced Product Quality Planning, Production Part Approval Process, or another relevant quality standard or product-qualification framework.\n\n - Hands-on participation in an engineering organization or project such as Formula SAE, robotics, aerospace, electronics, or a university manufacturing laboratory.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
+      "datePosted": "2026-09-18T16:27:48.837+00:00",
+      "employment": "Full-time",
+      "firstSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "sources": [
+        "cerebras"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 45,
+        "reasons": [
+          "Mobile testing"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "5e77f22ccb7697ac98bc": {
+      "title": "Senior Product Quality Engineer",
+      "company": "cerebras",
+      "url": "https://jobs.ashbyhq.com/cerebras/a3f0196e-3ca9-40ca-a3d6-b0c4611b15b6",
+      "verified": true,
+      "source": "cerebras",
+      "location": "Sunnyvale, CA",
+      "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nAbout the Role:\n\nWe are looking for a hands-on Senior Quality Engineer to drive PCBA manufacturing quality across our contract manufacturers (CMs) and suppliers. Printed circuit board assembly quality is central to this role: you will own assembly process control and board-level defect resolution from NPI through aggressive volume ramps. You will set the bar for structured root cause analysis and corrective action, working with Reliability Engineering, Manufacturing Operations, and our CMs to build a quality-first culture.\n\nResponsibilities:\n\nPCBA Quality:\n\n· Own PCBA quality at our CMs across SMT, through-hole, press-fit, and rework, enforcing IPC Class 3 workmanship where required.\n\n· Use SPI, AOI, X-ray, ICT, and functional test data to drive defect Pareto and DPMO reduction and catch process drift early.\n\n· Lead board-level failure analysis of solder and assembly defects (voiding, head-in-pillow, opens, BGA/LGA joint failures) with FA labs.\n\n· Partner with Design and Supplier Quality on incoming material and PCB fabrication issues that affect assembly yield.\n\nManufacturing Quality:\n\n· Serve as the primary quality interface with CMs: audits, line walks, quality gates, and outgoing checks.\n\n· Drive containment, corrective action, and verification to closure; own the quality alert and non-conformance disposition process.\n\n· Track and report key metrics (first-pass yield, DPMO, escape rate) to stakeholders.\n\nNPI Quality:\n\n· Establish control plans, quality gates, and test and inspection coverage for new products, using PFMEA and PCBA DFM/DFA reviews.\n\n· Lead first-article inspection and ensure a stable handoff from prototype to volume production.\n\nContinuous Improvement:\n\n· Drive consistent use of 8D, 5 Whys, and PFMEA across functions, and mentor others in structured problem solving.\n\n· Combine manufacturing and field data with Reliability Engineering to detect systemic issues early.\n\n· Review manufacturing and supplier changes for risk before implementation, and feed audit learnings back into the process.\n\nSkills and Qualifications:\n\n· 5–8 years in manufacturing or product quality engineering, including 3+ years of hands-on PCBA quality on complex, high-density boards (large-format, high layer count, fine-pitch BGA). Datacenter, semiconductor, networking, or automotive electronics background preferred.\n\n· Working knowledge of IPC-A-600, IPC-A-610, J-STD-001, IPC-7711/7721, J-STD-033, and ANSI/ESD S20.20; IPC CIS or CIT certification strongly preferred.\n\n· Proven record managing CM quality, including containment, corrective action, yield improvement, and NPI launches.\n\n· Strong in SPC, DOE, and control plans; able to read assembly drawings, BOMs, and Gerber/ODB++ data.\n\n· Hands-on 8D, 5 Whys, and PFMEA/DFMEA experience; a go-to problem solver and mentor.\n\n· Data fluency in Excel, Python, or SQL, with the ability to present findings in clear dashboards.\n\n· B.S. in Mechanical, Electrical, Industrial, or Manufacturing Engineering, or a related field.\n\n· Strong interpersonal skills and a sense of humor; thrives in a fast-paced, inclusive environment.\n\nThe base salary range for this position is $175,000 to $250,000 annually. Actual compensation may include bonus and equity, and will be determined based on factors such as experience, skills, and qualifications.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
+      "datePosted": "2026-11-20T21:50:46.517+00:00",
+      "employment": "Full-time",
+      "firstSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "sources": [
+        "cerebras"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 40,
+        "reasons": [],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "c6005428a8c93e8746f1": {
+      "title": "SDET -  Senior Software Developer Engineer in Test (SDET)",
+      "company": "standardbots",
+      "url": "https://jobs.ashbyhq.com/StandardBots/04b31525-c965-4a6f-b276-de6086e331c3",
+      "verified": true,
+      "source": "standardbots",
+      "location": "Glen Cove, NY",
+      "description": "ABOUT STANDARD BOTS\n\nStandard Bot’s mission is to significantly lower the barrier to entry to real-world automation, bringing the power of bits to the world of atoms and unlocking productivity for entire new industries and users.\n\nOur user facing applications and APIs unlock the power of automation for entire new use cases. A relentless focus on simplicity and ease of use brings the revolutionary potential of robotic automation to new users and industries. \n\n\n\nNotes This role will be required to come into our Glen Cove robotics factory 5 days/week\n\n\n\n\nWHAT YOU'LL DO\n\nYou write the code that proves our software works. SDETs are developers first. You build the test-automation and feature test suites the rest of QA runs on, and you validate features in real time alongside the engineers building them, so bugs are caught before they become tickets\n\n\nRESPONSIBILITIES\n\n - Build and own automated tests and feature test suites (end-to-end, integration)\n\n - Validate features in real time during the sprint, partnering tightly with developers so defects are solved as they appear.\n\n - Hand off maintainable feature test code to Systems Test Engineers and support them as they extend it.\n\n - Build SW-based mocks/simulators for hardware (e.g., grippers) so testing isn't gated on physical hardware.\n\n - Develop tooling and infrastructure that makes the whole QA org faster (test data, reporting).\n\n - Review designs and PRs for testability and push coverage upstream into development.\n\n\nSKILLS YOU'LL BRING\n\n - Quality-First Mindset: Quality is the job, not a gate at the end of it. You value simplicity, reliability, and velocity in equal measure, treat every escaped defect as a process to fix, and would rather prevent a bug than file one.\n\n - Strong Software Engineering: 3+ years (or strong equivalent) writing production-quality code daily in Python, TypeScript/JavaScript, or similar.\n\n - Test Automation & Frameworks: Deep experience in automated test infrastructure (Playwright, pytest, Jest) and CI/CD pipelines.\n\n - Systems Thinking: Comfortable debugging networked/distributed systems.\n\n - Collaboration: You enjoy pairing with developers and Systems Engineers.\n\n\nWHO YOU ARE\n\nA quality-first developer, first and foremost. Someone who measures their work by what doesn't break in the field, and who wants to apply strong software skills to robotic quality. No robotics background required.\n\n\nNICE TO HAVE\n\n - Hardware-in-the-loop or system-level testing\n\n - Embedded systems or real-time applications\n\n - ROS2, Docker, or robotics software stacks\n\n\n\n\nCOMPENSATION AND BENEFITS:\n\nThe salary range for this role is $110,000 to $150,000, depending on experience. We are open to a variety of seniority levels for this role and will build compensation packages that are commensurate with seniority and skill level. Base salary is just one part of the overall compensation at Standard Bots. All Full-Time Employees are eligible for Employee Stock Options. We also offer a package of benefits including paid time off, medical/dental/vision insurance, life insurance, disability insurance, and 401(k) to regular full-time employees.",
+      "datePosted": "2026-09-22T22:10:37.248+00:00",
+      "employment": "Full-time",
+      "firstSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "sources": [
+        "standardbots"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 46,
+        "reasons": [
+          "CI/CD"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
+    },
+    "4a7b5e3773be5f2e4301": {
+      "title": "Manual QA Tester (Contract 3+ months) ",
+      "company": "standardbots",
+      "url": "https://jobs.ashbyhq.com/StandardBots/87c9fcc2-a779-48df-aa37-f4838d201dee",
+      "verified": true,
+      "source": "standardbots",
+      "location": "Glen Cove, NY",
+      "description": "WHAT YOU'LL DO\n\nWe're looking for a sharp, methodical manual tester to add dedicated manual-testing capacity to the QA org during a busy stretch of releases. You'll run structured manual and exploratory test passes across Standard Bots' software — the robot control apps, teach pendant, and core workflows — execute regression every release, and file clean, well-documented bugs. Because our software drives physical 6-axis robots, a bug isn't just a UI glitch; it can move real hardware. Careful, observant testing is the whole job.\n\nThis is a contract role (roughly 3 months, with the option to extend). It's a strong fit for an experienced manual tester who is disciplined, hardware-curious, and writes crisp reproduction steps.\n\n\nRESPONSIBILITIES\n\n - Execute manual regression and smoke passes across software releases — on the product UI and on real robots — to catch regressions before they reach customers.\n\n - Run broad exploratory testing across complex robotic workflows: probe edge cases, unusual sequences, and the failure modes scripted tests miss.\n\n - Write and maintain clear, repeatable manual test cases in our test-management tool (Qase), and keep them current as features ship.\n\n - File high-quality bug reports with precise reproduction steps, system state, logs, and firmware/build versions, so engineers can act without back-and-forth.\n\n - Partner with SDETs and Systems Test Engineers to reproduce and isolate defects, and surface the coverage gaps you find along the way.\n\n - Support release QA, including gated test runs and release-candidate validation, and report results clearly.\n\n - Perform basic recovery on test hardware (re-home, reset) to keep test cells available.\n\n\nSKILLS YOU'LL BRING\n\n - Manual Testing Foundation: 2+ years of hands-on manual QA experience, with strong test-case design and disciplined, repeatable execution.\n\n - Exploratory Instincts: A knack for breaking things — you find the failure modes no one thought to script.\n\n - Clear Bug Reporting: Excellent written communication. You capture the state, logs, and steps needed to reproduce, not just a screenshot.\n\n - Hardware Curiosity: Comfortable testing a product where software controls physical hardware, and aware that software bugs have physical consequences.\n\n - Tooling Comfort: At home in Linux/CLI environments and with test-management tools (Qase or similar); basic scripting is a plus.\n\n - Methodical & Reliable: You follow procedures precisely, notice when something is off, and chase it down.\n\n\nWHO YOU ARE\n\nA detail-oriented, self-driven tester who takes pride in catching what everyone else misses. You're comfortable around hardware, communicate clearly, and thrive in a fast-moving release cycle. No robotics background required.\n\n\nNICE TO HAVE\n\n - Experience testing products where software controls physical hardware (robots, EVs, drones, medical devices, appliances)\n\n - Familiarity with test-management tools (Qase, TestRail) and bug trackers (Asana, Jira)\n\n - Basic scripting (Python, Bash) or CLI comfort for log parsing and data extraction\n\n - Exposure to robotic systems (6-axis arms, collaborative robots) or hardware-in-the-loop testing\n\n - Familiarity with network protocols (SSH, HTTP)",
+      "datePosted": "2026-09-18T14:13:11.154+00:00",
+      "employment": "Full-time",
+      "firstSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "sources": [
+        "standardbots"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 45,
+        "reasons": [
+          "Mobile testing"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "266565f4b3ac79803e10": {
+      "title": "SDET 3",
+      "company": "bidgely-inc",
+      "url": "https://jobs.ashbyhq.com/bidgely-inc/e80388c7-54a7-4b75-9745-b5e542128bbf",
+      "verified": true,
+      "source": "bidgely-inc",
+      "location": "India",
+      "description": "The Role\n\nWe are seeking a Senior SDET to take ownership of quality across our customer-facing products, including web dashboards, APIs, notifications, and GenAI solutions such as chatbots, voice IVR, and AI agents. In this role, you will define testing methodologies for AI agents, develop automated evaluations, and establish quality criteria for releases.\n\nYou will be responsible for the test strategy in your area and continually build and enhance UI, API, and end-to-end automation and regression coverage. This is a hands-on engineering position working closely with GenAI engineering, CX engineering, and product teams.\n\n \n\nKey Responsibilities\n\n● Own the test strategy and release quality criteria for your product area.\n● Build and maintain UI automation (using Selenium or Playwright), API automation, and end-to-end regression test suites.\n● Design evaluation strategies for AI agents, utilizing LLM-as-judge, rubrics, and other assessment techniques.\n● Create evaluation datasets and automated evaluation suites in Python, integrated with CI/CD pipelines.\n● Test AI agents for accuracy, consistency, tool usage, safety, and data handling.\n● Debug agent failures using LangSmith or similar AI observability tools.\n● Analyze quality across releases to identify regressions.\n● Review product requirements to pinpoint gaps in requirements and test coverage.\n● Review test code, define testing standards, and mentor other SDETs.\n● Communicate findings and recommendations with engineering, product, and leadership teams.\n\n\n\nRequirements\n\n● 6–9 years of software testing experience, including hands-on SDET roles.\n● Proficiency in both Python and Java.\n● Experience owning test strategies and enhancing automation and release quality.\n● Experience with UI automation tools such as Selenium or Playwright.\n● Experience developing API automation and end-to-end frameworks within CI/CD.\n● Ability to analyze product requirements and spot testing gaps.\n● Previous experience testing chatbots, IVRs, and GenAI agents.\n● Experience designing evaluations, rubrics, and LLM-as-judge assessments.\n● Working knowledge of LangChain, LangGraph, LangSmith, or similar tools.\n● Experience creating evaluation frameworks or tools for AI agents.\n● Strong analytical and communication skills.\n\n \n\nTech You Will Work With\n\nPython, Java, Selenium, Playwright, REST API testing, Postman, TestNG, PyTest, LangChain, LangGraph, LangSmith, LLM evaluation, LLM-as-judge, RAG testing, AI agent testing, end-to-end testing, regression testing, CI/CD, GitHub Actions, Jenkins, AWS.",
+      "datePosted": "2026-11-04T10:04:01.243+00:00",
+      "employment": "Full-time",
+      "firstSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "sources": [
+        "bidgely-inc"
+      ],
+      "triage": {
+        "status": "reject",
+        "score": 70,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: aws"
+        ],
+        "rejections": [
+          "India location excluded"
+        ]
+      }
+    },
+    "791523f7b13a7ef91517": {
+      "title": "Software Development Engineer in Test - SDET",
+      "company": "Certa",
+      "url": "https://jobs.ashbyhq.com/certa/b11ff3f4-b175-426a-a05a-f1b687cd5eda",
+      "verified": true,
+      "source": "Certa",
+      "location": "India; Remote",
+      "description": "Certa (certa.ai http://certa.ai) is an AI-native third-party risk management platform that unifies the full third-party lifecycle, from onboarding through continuous monitoring and offboarding. Enterprises from the Fortune 500 to fast-growing startups use our no-code platform to manage vendors, suppliers, and partners across risk, compliance, and ESG. Trusted by Honeywell, Uber, MARS, and Boeing, we've processed over 10 million entities for 100,000+ users across 120+ countries.\n\n \n\n\nABOUT THE ROLE\n\nAs an SDET II, you'll own significant parts of our test infrastructure and drive quality strategy across the engineering team. You'll design testing approaches for complex features, mentor junior engineers, and make architectural decisions that shape how we approach automation at scale.\n\n\n\n\nWHAT YOU'LL DO\n\n - Build test infrastructure: Architect and implement test frameworks and infrastructure, and make architectural decisions about test design patterns and abstractions.\n\n - Drive quality strategy: Design testing strategies for new features and platform capabilities, and integrate testing earlier in the development lifecycle through cross-team collaboration.\n\n - Optimize & maintain: Refactor and optimize existing test suites for maintainability and performance, and improve CI/CD pipeline performance and test execution times.\n\n - Manage environments & tooling: Build and manage AWS-based test environments, and develop custom tooling and reporting to surface quality insights.\n\n - Mentor: Mentor SDET I engineers and conduct technical code reviews.\n\n\n\n\nWHAT YOU'LL NEED\n\n - Test automation & frameworks: Extensive Playwright experience (including deep knowledge of fixtures architecture), object-oriented test framework design with layered patterns (PCOM/POM) and scalable abstractions over linear scripts, and API testing/orchestration (REST/GraphQL integrated with UI workflows).\n\n - TypeScript & software design: Advanced TypeScript (generics, decorators, advanced typing patterns, type inference), deep understanding of asynchronous programming, concurrency, and race-condition prevention, and strong software design principles including domain-driven design and patterns (Factory, Builder, Facade, Composite).\n\n - Infrastructure & DevOps: Hands-on AWS (EC2 configuration, CloudWatch log analysis, debugging cloud environments), Docker (containerization, docker-compose, image management), CI/CD debugging and optimization, with Terraform a plus.\n\n - Version control: Expert-level Git, GitHub, and distributed version control workflows.\n\n - Reporting & tooling: Advanced reporting (Allure, Playwright HTML reports, custom solutions), test infrastructure and framework architecture, performance optimization at scale, and npm ecosystem/package management.\n\n\n\n\nCOMPENSATION AND BENEFITS\n\n - Compensation: Top of market salary + bonuses and equity\n\n - Time off: 49 days paid time off\n\n - Benefits: PTO, full benefits, retirement and wellness plans.\n\n - Growth: Professional development support, remote workspace setup bonus.\n\n - Team building: Annual company offsites in exciting locations around the world\n\n\n\nLOCATION\n\n - Certa is a remote-first company and we hire globally. We believe strongly in each team member working from the location that they choose. Should Certers wish to meet and work in person they have 3 lively office locations they can travel to:\n   \n   - London\n   \n   - San Francisco\n   \n   - Jaipur\n\nThe perfect place for Certers to collaborate, co-work and have face to face meetings.\n\n\n\nWHY CERTA\n\n - Category leadership. Certa was named a Leader in the inaugural 2026 Gartner Magic Quadrant for Third-Party Risk Management Tools - recognition that we're defining the category, not following it.\n\n - Industry recognition. We've been honored across the analyst and awards landscape, including Top Tech and Customer Value distinctions in The Hackett Group's 2026 Risk Management SolutionMap, the ProcureTech100 (Advanced AI and Risk Management categories), and Best Overall eProcurement Software in the FinTech Breakthrough Awards.\n\n - A top place to work. Certa was named one of Forbes' Best Startup Employers in the US. We're a fast-growing company where you'll wear many hats, ship quickly, and shape decisions that matter.\n\n - Real scale with strong backing. We've processed over 10 million entities for 100,000+ users across 120+ countries. We're well-funded by leading investors including Fin Capital, Vertex Ventures, and Point72 Ventures, on the back of an oversubscribed Series B, headed towards Series C.\n\n \n\nWe're excited to meet you!\n\n ",
+      "datePosted": "2026-09-02T12:05:06.175+00:00",
+      "employment": "Full-time",
+      "firstSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "sources": [
+        "Certa"
+      ],
+      "triage": {
+        "status": "reject",
+        "score": 59,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: aws"
+        ],
+        "rejections": [
+          "India location excluded"
+        ]
+      }
     }
   },
   "health": [
@@ -2778,6 +3103,86 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
+    },
+    {
+      "source": "Monzo",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "GitLab",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Remote",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "source": "cerebras",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "surveymonkey",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "standardbots",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "certifyos",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "blooming-health",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "bidgely-inc",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Certa",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "ok",
+      "count": 1
     },
     {
       "source": "YouTrip",
@@ -2840,107 +3245,62 @@
       "count": 5
     },
     {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
+      "source": "Search: Japan|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "PayPay",
+      "source": "Search: Japan|QA Automation Engineer",
       "status": "ok",
-      "count": 2
+      "count": 0
     },
     {
-      "source": "Justlife",
+      "source": "Search: Japan|SDET",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Monzo",
+      "source": "Search: Japan|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "GitLab",
+      "source": "Search: Japan|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Remote",
+      "source": "Search: Japan|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 9
-    },
-    {
-      "source": "Search: United Arab Emirates|QA Engineer",
+      "source": "Search: United Kingdom|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|QA Automation Engineer",
+      "source": "Search: United Kingdom|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|SDET",
+      "source": "Search: United Kingdom|SDET",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Search: United Kingdom|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Software Tester",
+      "source": "Search: United Kingdom|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: United Arab Emirates|Software Engineer in Test",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|QA Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|QA Automation Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|Software Engineer in Test",
+      "source": "Search: United Kingdom|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -3045,6 +3405,91 @@
       "count": 0
     },
     {
+      "source": "Detail: Trust Wallet",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Welo Global",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: BTSE",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: CoverGo",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "Detail: YallaPlay",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Fuelerate",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Alpaca",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: EULER",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Binance",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: YouTrip",
       "status": "ok",
       "count": 1
@@ -3090,87 +3535,7 @@
       "count": 1
     },
     {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Trust Wallet",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Welo Global",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: BTSE",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: CoverGo",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "Detail: YallaPlay",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Fuelerate",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Alpaca",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: EULER",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Binance",
+      "source": "Detail: www.techtarget.com",
       "status": "ok",
       "count": 1
     }
