@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T17:56:38.697Z",
-  "searchCursor": 48,
-  "hiringCafeCursor": 10,
-  "employerCursor": 7,
+  "updatedAt": "2026-12-06T02:19:51.488Z",
+  "searchCursor": 60,
+  "hiringCafeCursor": 11,
+  "employerCursor": 19,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -267,7 +267,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Cermati"
       ],
@@ -296,7 +296,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Cermati"
       ],
@@ -333,7 +333,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "PayPay"
       ],
@@ -368,7 +368,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "PayPay"
       ],
@@ -403,7 +403,7 @@
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Justlife"
       ],
@@ -432,7 +432,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "YouTrip"
       ],
@@ -462,7 +462,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Brankas"
       ],
@@ -491,7 +491,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Stockbit"
       ],
@@ -525,7 +525,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Justlife"
       ],
@@ -559,7 +559,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Justlife"
       ],
@@ -595,7 +595,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Justlife"
       ],
@@ -636,7 +636,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "idataraya"
       ],
@@ -664,7 +664,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -692,7 +692,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -718,7 +718,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Wise"
       ],
@@ -746,7 +746,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Wise"
       ],
@@ -805,7 +805,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Wise"
       ],
@@ -833,7 +833,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Wise"
       ],
@@ -1103,7 +1103,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1141,7 +1141,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1170,7 +1170,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1203,7 +1203,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1231,7 +1231,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1261,7 +1261,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1290,7 +1290,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1324,7 +1324,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1357,7 +1357,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1559,14 +1559,14 @@
     "5c97a065b2072703c7a1": {
       "title": "What are an SDET’s roles and responsibilities?",
       "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
-      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Tech giants urge encryption upgrades after NSA warning For banks, post-quantum security presents huge risks Anthropic’s AI quantum findings put future encryption under scrutiny Chinese open source AI pervades U.S. business. Restricting it is hard Webinars December 8, 2026, 2:00 PM ET Bypass the Power Bottleneck - Allan Schurr & Kosta Papasideris, ERock (Replay Webinar) On-demand 33 min The cloud automation trap: Build intelligent workflows when the data can't leave the building On-demand 24 min From production signals to informed fixes with groundcover and Kiro On-demand 30 min Work Where You Want: Bringing Production Context to Engineers and Agents View all What We're Reading Computer Weekly Has AI really broken data encryption? What you need to know CIO Dive The tech industry has an AI fluency problem NPR House passes BAAJA permitting reform bill View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure Strategies for self-managed and hybrid LLM deployments By Kerry Doyle New AWS framework, dev tools pledge AI gains, but face org friction By Ben Lutkevich AI automation for legacy systems and existing workflows By George Lawton This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
+      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Tech giants urge encryption upgrades after NSA warning For banks, post-quantum security presents huge risks Anthropic’s AI quantum findings put future encryption under scrutiny Chinese open source AI pervades U.S. business. Restricting it is hard Webinars December 8, 2026, 2:00 PM ET Bypass the Power Bottleneck - Allan Schurr & Kosta Papasideris, ERock (Replay Webinar) On-demand 24 min From production signals to informed fixes with groundcover and Kiro On-demand 30 min Work Where You Want: Bringing Production Context to Engineers and Agents On-demand 54 min Future-ready Fall Protection for the 5G Telecom Tower Era View all What We're Reading Computer Weekly Has AI really broken data encryption? What you need to know CIO Dive The tech industry has an AI fluency problem NPR House passes BAAJA permitting reform bill View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure Strategies for self-managed and hybrid LLM deployments By Kerry Doyle New AWS framework, dev tools pledge AI gains, but face org friction By Ben Lutkevich AI automation for legacy systems and existing workflows By George Lawton This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
       "company": "www.techtarget.com",
       "location": "",
       "verified": true,
       "source": "www.techtarget.com",
-      "searchMarket": "United Kingdom",
+      "searchMarket": "Netherlands",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "web-search",
         "www.techtarget.com"
@@ -1937,7 +1937,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-02T22:43:13.829Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Cermati"
       ],
@@ -1972,7 +1972,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Cermati"
       ],
@@ -2006,7 +2006,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Wise"
       ],
@@ -2638,32 +2638,43 @@
       }
     },
     "175bf4a5d2fe8f2442af": {
-      "title": "Sr. Staff SDET, Customer Engineering @ Hims & Hers",
+      "title": "Sr. Staff SDET, Customer Engineering",
       "url": "https://jobs.ashbyhq.com/hims-and-hers/d2a277ee-dc5f-41ec-a057-56c436775a52",
-      "description": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for ...",
-      "company": "Unverified",
-      "location": "",
-      "verified": false,
-      "source": "web-search",
+      "description": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for results. By normalizing health & wellness challenges and innovating on their solutions, we’re making better health outcomes easier to achieve. \n\n\n\nHims & Hers is a public company, traded on the NYSE under the ticker symbol “HIMS.” To learn more about the brand and offerings, you can visit hims.com/about http://hims.com/about and hims.com/how-it-works http://hims.com/how-it-works . For information on the company’s outstanding benefits, culture, and its talent-first flexible/remote work approach, see below and visit www.hims.com/careers-professionals http://www.hims.com/careers-professionals.\n\n\n\n\nABOUT THE ROLE:\n\nThe best SDETs in the industry are no longer measured by how many tests they write. They're measured by the systems they build that decide whether software is safe to ship — and, increasingly, by how well they wield AI to do it.\n\n\n\nThat's the role we're hiring for. We're looking for a Senior Staff SDET to own quality architecture and engineering strategy for our most critical systems, and to lead how we apply AI across our entire testing and release pipeline. You'll build the frameworks, platforms, and agent-driven workflows that the rest of engineering depends on, define what \"safe to ship\" means here, and stay deep in the code while doing it.\n\n\n\nThis is a genuinely hands-on senior technical leadership role with impact that spans many teams. If you want to build AI-native quality systems rather than bolt AI tools onto a legacy suite, this is that job.\n\n\n\n\nWHY THIS ROLE IS DIFFERENT\n\n - AI is the core of the work. You'll own how we use LLMs and agents for test generation, failure triage, self-healing, and release decisioning — and you'll set the guardrails that keep it trustworthy.\n\n - You'll test AI, not just test with it. We ship AI-powered product features, which means building evaluation harnesses, golden datasets, and probabilistic assertions for systems that don't return the same answer twice. This is frontier work with very little established playbook.\n\n - Real autonomy and real scope. You'll set the technical direction for quality engineering, not inherit someone else's strategy.\n\n\n\n\nYOU WILL:\n\nOwn quality architecture and strategy\n\n - Own quality architecture for our most critical systems and initiatives, defining long-term quality strategy aligned with business and product goals.\n\n - Design shared quality platforms, automation frameworks, and test infrastructure that are adopted across multiple teams.\n\n - Establish quality patterns and guardrails that scale across teams, eliminating duplicated, brittle, or low-signal testing approaches through platform-level solutions.\n\n - Anticipate systemic quality and reliability risks and drive preventative architectural solutions before they impact customers.\n\n - Set the standard for what \"great\" looks like in quality engineering at scale.\n\nLead our AI-driven testing strategy\n\n - Define and drive our strategy for AI-assisted testing — autonomous test generation, intelligent test selection, agent-based failure triage, and self-healing automation — with a clear-eyed view of where each genuinely pays off and where it adds noise.\n\n - Build the guardrails that make AI-driven testing trustworthy: knowing when a self-healing agent is masking a real regression versus absorbing harmless implementation drift is the difference between leverage and liability.\n\n - Orchestrate AI agents as part of the CI/CD decision pipeline, turning raw test signal into release confidence rather than more dashboards.\n\n - Own quality for our AI-powered product features — designing eval suites, golden datasets, LLM-as-judge scorers, and statistical approaches for non-deterministic behavior, plus testing for hallucination, safety, and response stability.\n\n - Establish how we test AI-generated application code, validating behavioral correctness and not just syntactic plausibility.\n\n - Evaluate emerging AI testing tooling with real rigor, and be honest about what doesn't work.\n\nRaise the bar operationally and across the team\n\n - Lead the operational maturity of our quality systems and signals — defining quality metrics, dashboards, and release confidence indicators, and leading post-incident analysis that informs architectural and process improvements.\n\n - Produce exemplary technical artifacts — quality architecture documents, automation frameworks, test platforms — that set the bar for the rest of the team, while staying hands-on in critical quality systems and automation code paths.\n\n - Serve as the accountable technical leader for strategic initiatives, proactively managing reliability, scalability, and technical debt across teams.\n\n - Mentor senior SDETs, quality engineers, and other senior technical leaders — especially on building AI fluency into their practice.\n\n - Establish hiring standards, coaching, and talent development.\n\n - Champion customer-centric quality decisions, ensuring technical trade-offs reflect real user needs and long-term product value.\n\n - Partner with Engineering and Product leadership to embed scalability and resilience into roadmap planning, not just technical design.\n\n\n\n\nYOU HAVE:\n\n - 10+ years of hands-on experience in quality engineering or SDET roles, including experience architecting quality strategy and automation platforms across multiple teams.\n\n - Proven track record designing and scaling test automation frameworks across the full stack — frontend web, mobile, and backend/API (e.g., Playwright, Cypress, Selenium, Appium, Postman, or similar).\n\n - Deep proficiency in one or more programming languages (e.g., JavaScript, TypeScript, Kotlin) used to build and maintain shared automation frameworks and tooling. You write production-quality code, not just test scripts.\n\n - Hands-on experience applying AI to testing — LLM-assisted test generation, agent-based workflows, intelligent test selection, or self-healing automation — with informed opinions about where it delivers and where it disappoints.\n\n - Demonstrated ability to define quality architecture and standards that scale across many teams, including shared quality platforms and test infrastructure.\n\n - Strong grasp of modern development and delivery practices (agile/lean, DevOps, shift-left testing, TDD) and experience embedding quality gates into CI/CD systems (e.g., GitHub Actions, CircleCI, Jenkins).\n\n - Experience mentoring and developing senior quality engineers and senior technical leaders, with a track record of raising the technical bar across a group or organization.\n\n - History of leading post-incident and root-cause analysis that drives architectural and process change.\n\n - Excellent judgment on trade-offs between short-term delivery and long-term system resilience and maintainability.\n\n - Strong executive communication skills, with the ability to influence engineering and product leadership on quality strategy, risk, and investment.\n\n - Experience with performance and load testing at scale.\n\n\n\n\nNICE TO HAVE:\n\n - Familiarity with LLM observability and evaluation tooling (e.g., Braintrust, Arize, MLflow, LangSmith, or similar).\n\n - Experience with cloud-based testing platforms and tools (e.g., AWS Device Farm, Sauce Labs, BrowserStack).\n\n - Familiarity with e-commerce or healthcare platforms and quality-at-scale practices in regulated environments.\n\n - Experience with internationalization and localization testing.\n\n - A track record of building quality engineering communities of practice — tech talks, katas, lunch-and-learns.\n\n - Published writing, talks, or open-source work on modern testing practice or AI in quality engineering.\n\n - Experience building evaluation or testing infrastructure for LLM-based or ML-driven product features (e.g., eval harnesses, LLM-as-judge scoring, regression testing for non-deterministic systems).\n   \n   \n\n\nOUR BENEFITS (THERE ARE MORE BUT HERE ARE SOME HIGHLIGHTS):\n\n - Competitive salary & equity compensation for full-time roles\n\n - Unlimited PTO, company holidays, and quarterly mental health days\n\n - Comprehensive health benefits including medical, dental & vision, and parental leave\n\n - Employee Stock Purchase Program (ESPP)\n\n - 401k benefits with employer matching contribution\n\n - Offsite team retreats\n\n\n\nWe are committed to building a workforce that reflects diverse perspectives and prioritizes ethics, wellness, and a strong sense of belonging. If you're excited about this role, we encourage you to apply—even if you're not sure if your background or experience is a perfect match.\n\n\n\nHims considers all qualified applicants for employment, including applicants with arrest or conviction records, in accordance with the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act, and any similar state or local fair chance laws.\n\n\n\nIt is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.\n\n\n\nHims & Hers is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please contact us at accommodations@forhims.com and describe the needed accommodation. Your privacy is important to us, and any information you share will only be used for the legitimate purpose of considering your request for accommodation. Hims & Hers gives consideration to all qualified applicants without regard to any protected status, including disability. Please do not send resumes to this email address.\n\n\n\nTo learn more about how we collect, use, retain, and disclose Personal Information, please visit our Global Candidate Privacy Statement https://www.hims.com/global-candidate-privacy-statement.",
+      "company": "hims-and-hers",
+      "location": "US - Remote; Remote",
+      "verified": true,
+      "source": "hims-and-hers",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-04T23:55:03.486Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
-        "web-search"
+        "web-search",
+        "hims-and-hers"
       ],
       "triage": {
         "status": "review",
-        "score": 40,
-        "reasons": [],
+        "score": 72,
+        "reasons": [
+          "Selenium",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "AI-assisted QA"
+        ],
         "flags": [
-          "Employment type unverified",
-          "Employer details not verified",
-          "Location unverified",
           "Visa / relocation support unverified",
-          "Salary undisclosed"
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: appium",
+          "Check experience: aws"
         ],
         "rejections": []
-      }
+      },
+      "datePosted": "2026-10-27T05:19:39.005+00:00",
+      "employment": "Full-time"
     },
     "bdfe4dd30737188a1586": {
       "title": "Senior Test Automation Engineer/Software Development Engineer in Test (d/f/m)",
@@ -3073,7 +3084,7 @@
       "datePosted": "2026-09-02T12:05:06.175+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
       "sources": [
         "Certa"
       ],
@@ -3096,6 +3107,122 @@
           "India location excluded"
         ]
       }
+    },
+    "365971eb638aadde766e": {
+      "title": "Sr. Engineer, Design Quality Assurance",
+      "company": "hims-and-hers",
+      "url": "https://jobs.ashbyhq.com/hims-and-hers/7d97f3d0-f544-49b0-a618-4dd1b7569283",
+      "verified": true,
+      "source": "hims-and-hers",
+      "location": "Menlo Park, California",
+      "description": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for results. By normalizing health & wellness challenges and innovating on their solutions, we’re making better health outcomes easier to achieve. \n\n\n\nHims & Hers is a public company, traded on the NYSE under the ticker symbol “HIMS.” To learn more about the brand and offerings, you can visit hims.com/about http://hims.com/about and hims.com/how-it-works http://hims.com/how-it-works . For information on the company’s outstanding benefits, culture, and its talent-first flexible/remote work approach, see below and visit www.hims.com/careers-professionals http://www.hims.com/careers-professionals.\n\n\n\n\nABOUT THE ROLE:\n\nThe Sr. Design Assurance Engineer, reporting to the Director of Device Quality, supports sustaining and new product design and development activities and ensures the effective transfer of new products into manufacturing. We are looking for a strong engineer who enjoys working in a fast paced and rapidly growing environment where taking initiative and collaborating cross-functionally are critical for success.\n\n \n\n\nYOU WILL:\n\n - Apply sound, systematic problem-solving methodologies in identifying, prioritizing, communicating, and resolving quality issues.\n\n - Acts as an effective team member in supporting quality disciplines, decisions, and practices.\n\n - Work within a cross-functional team to identify and implement effective controls for realization of Class II  medical devices.\n\n - Write various technical documentation for procedure execution, technical rationale, and evidence of the development process.\n\n - Support Design Assurance activities as related to Risk Management, Design Controls, and other DA related priorities.\n\n - Support Post Market activities, as necessary, of risk based on post-market signals.\n\n - Actively participate in the Design Change process to ensure the proposed changes to the products are systemically and thoroughly analyzed and assessed.\n\n - Demonstrate good working knowledge and application of validation and statistical techniques in compliance with associated regulatory requirements and internal standards.\n\n - Support the verification, validation, and usability testing to meet or exceed internal and external requirements.\n\n - Develop, update, and maintain Design History File and Design Input / Output documentation (Product Specification, Component Specifications, and Prints).\n\n - Generate, update, and maintain product risk management tools (e.g., Hazard Analysis, Fault Tree, FMEAs).\n\n - Partner with R&D to determine and implement Design Controls based on Risk Management, Customer Needs, and Manufacturing Input.\n\n - Partner cross-functionally to identify and support value improvement efforts to support business goals. \n\n\nYOU HAVE:\n\n - Minimum of a bachelor’s degree in mechanical or biomedical engineering (or other related technical discipline).\n\n - 5 - 8+  years of experience in design assurance, new product development or related medical device / regulated industry experience.\n\n - Self-motivated with a passion for solving problems and a bias for action.\n\n - Strong communication skills (verbal & written).\n\n - Demonstrated use of Quality tools/methodologies.\n\n - Ability to effectively work and collaborate in a mixed onsite + remote environment.\n\n - Demonstrated experience creating detailed technical documents.\n\n \n\n\nPREFERRED QUALIFICATIONS:\n\n - Experience in development and/or manufacturing of Class II medical devices\n\n - ISO 13485, ISO 14971 and Quality System Regulations understanding with a focus on Design Controls and Risk Analysis.\n\n - Experienced problem solver, capable of facilitating the problem-solving process.\n\n - Adaptable and effective collaborator in a team environment or in self-directed work.\n\n - Experience with design changes, complaint management, and corrective action.\n\n \n\n\nOUR BENEFITS (THERE ARE MORE BUT HERE ARE SOME HIGHLIGHTS):\n\n - Competitive salary & equity compensation for full-time roles\n\n - Unlimited PTO, company holidays, and quarterly mental health days\n\n - Comprehensive health benefits including medical, dental & vision, and parental leave\n\n - Employee Stock Purchase Program (ESPP)\n\n - Employee discounts on hims & hers & Apostrophe online products\n\n - 401k benefits with employer matching contribution\n\n - Offsite team retreats\n\n \n\nConditions of Employment: \n\n - This position will require working with Hazardous Drugs (HD) and would require that Personal Protective Equipment (PPE) be worn for the length of working with these drugs. These items would include gloves, respiratory protection, gown and other items as required.\n\n - This position requires medical approval to wear respiratory protection in the form of negative or positive pressure respirators, including N95, full face respirator, SCBA, or Powered Air Purifying Respirator (PAPR).\n\n - Physical exertion required. Including, but not limited to, walking up to 50% of the time, standing up to 100% of the time, squatting and bending up to 20% of the time and lifting up to 80% of the time for up to a twelve hour shift. Must be able to lift up to 50lbs.\n\n - Due to the risk of reproductive capability in handling or compounding certain Hazardous Drugs (HD) associates must be willing to confirm that they understand the potential risks (teratogenicity, carcinogenicity and reproductive effects) of handling hazardous drugs.\n\n \n\n\n\nWe are committed to building a workforce that reflects diverse perspectives and prioritizes ethics, wellness, and a strong sense of belonging. If you're excited about this role, we encourage you to apply—even if you're not sure if your background or experience is a perfect match.\n\n\n\nHims considers all qualified applicants for employment, including applicants with arrest or conviction records, in accordance with the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act, and any similar state or local fair chance laws.\n\n\n\nIt is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.\n\n\n\nHims & Hers is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please contact us at accommodations@forhims.com and describe the needed accommodation. Your privacy is important to us, and any information you share will only be used for the legitimate purpose of considering your request for accommodation. Hims & Hers gives consideration to all qualified applicants without regard to any protected status, including disability. Please do not send resumes to this email address.\n\n\n\nTo learn more about how we collect, use, retain, and disclose Personal Information, please visit our Global Candidate Privacy Statement https://www.hims.com/global-candidate-privacy-statement.",
+      "datePosted": "2026-11-18T20:58:05.988+00:00",
+      "employment": "Full-time",
+      "firstSeen": "2026-12-06T02:19:51.488Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
+      "sources": [
+        "hims-and-hers"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 40,
+        "reasons": [],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "a58b59b496b144680d8d": {
+      "title": "Quality Assurance Investigations Specialist",
+      "company": "hims-and-hers",
+      "url": "https://jobs.ashbyhq.com/hims-and-hers/ae54d436-8197-4699-b36a-6a59a76c3b67",
+      "verified": true,
+      "source": "hims-and-hers",
+      "location": "Mesa, Arizona; Gilbert, Arizona",
+      "description": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for results. By normalizing health & wellness challenges and innovating on their solutions, we’re making better health outcomes easier to achieve. \n\n\n\nHims & Hers is a public company, traded on the NYSE under the ticker symbol “HIMS.” To learn more about the brand and offerings, you can visit hims.com/about http://hims.com/about and hims.com/how-it-works http://hims.com/how-it-works . For information on the company’s outstanding benefits, culture, and its talent-first flexible/remote work approach, see below and visit www.hims.com/careers-professionals http://www.hims.com/careers-professionals.\n\n\n\n\nABOUT THE ROLE:\n\n We are seeking an experienced Quality Assurance Investigations Specialist to join the Quality Unit at our compounding pharmacy in Gilbert, Arizona. In this role, you will lead and support investigations into quality-related events within our 503A compounding pharmacy operations. Reporting to the Quality Assurance Manager, you will partner closely with Quality Control (QC) and Quality Systems to ensure deviations, nonconformances, complaints, and other quality events are thoroughly investigated with rigorous root cause analysis and complete documentation.\n\nYou will ensure investigations are conducted in compliance with applicable regulatory requirements, including USP <795>, <797>, and <800>.\n\nM-F 8-5pm\n\n\n\n\nKEY RESPONSIBILITIES:\n\n Event Investigation & Root Cause Analysis\n\n - Investigate customer complaints and quality-related events, working closely with pharmacists to assess product quality events\n\n - Lead, document, and coordinate investigations of deviations, nonconformances, complaints, OOS results, and other quality events.\n\n - Perform structured root cause analyses to determine true causes.\n\n - Ensure timely initiation, progress, and closure of investigations within defined quality system timelines.\n\n - Collaborate with production, the QC laboratory, and QA to gather evidence and assess event impact.\n\nCorrective and Preventive Actions (CAPA)\n\n - Identify and recommend appropriate CAPAs to prevent recurrence of issues.\n\n - Ensure CAPA actions are practical, risk-based, and aligned with regulatory and company standards.\n\n - Track CAPA implementation and verify effectiveness.\n\nCompliance & Documentation\n\n - Prepare clear, accurate, and compliant investigation reports in accordance with internal SOPs and regulatory requirements.\n\n - Maintain complete records to support regulatory inspections and internal audits.\n\n - Escalate critical issues to Quality leadership in a timely manner.\n\nCross-Functional Collaboration\n\n - Work closely with QA, QC, and Quality Systems to ensure consistent application of investigation procedures.\n\n - Facilitate communication between operations, technical teams, and quality groups during investigations.\n\n - Participate in site-level quality review boards and investigation review committees.\n\nContinuous Improvement\n\n - Identify trends across investigations and recommend systemic improvements.\n\n - Support training of staff on deviation reporting, investigation practices, and documentation standards.\n\n - Contribute to the enhancement of site procedures for deviation and OOS management.\n\n\nQUALIFICATIONS:\n\nEducation & Experience\n\n - Bachelor's degree preferred in a relevant discipline (science, quality, or engineering-related field), or an equivalent combination of education and experience.\n\n - 3+ years of related experience in quality, manufacturing, or a regulated industry may substitute for a degree.\n\n - Pharmacy Technician or trainee license, or willingness to obtain one.\n\nKnowledge & Skills\n\n - Strong understanding of USP <795>, <797>, and <800> standards, FDA 21 CFR Parts 210 & 211, and cGMP; GDP and GLP experience preferred.\n\n - Experience with investigations, deviation management, and escalation procedures.\n\n - Excellent attention to detail, documentation practices, and organizational skills.\n\n - Excellent written and verbal communication skills, including technical writing.\n\n - Strong collaboration skills across multidisciplinary teams.\n\n - Ability to manage multiple investigations under tight timelines.\n\n - Proficiency in Google Workspace; proficiency with electronic quality systems (e.g., TrackWise, MasterControl) preferred.\n\nKey Competencies\n\n - Analytical and detail-oriented mindset.\n\n - Strong problem-solving and decision-making abilities.\n\n - Clear and professional communication.\n\n - High sense of accountability and ownership.\n\n - Ability to work independently and within cross-functional teams. \n\n\nOUR BENEFITS (THERE ARE MORE BUT HERE ARE SOME HIGHLIGHTS):\n\n - Competitive salary & equity compensation for full-time roles\n\n - Unlimited PTO, company holidays, and quarterly mental health days\n\n - Comprehensive health benefits including medical, dental & vision, and parental leave\n\n - Employee Stock Purchase Program (ESPP)\n\n - Employee discounts on hims & hers & Apostrophe online products\n\n - 401k benefits with employer matching contribution\n\n - Offsite team retreats\n\n \n\nConditions of Employment: \n\n - This position will require working with Hazardous Drugs (HD) and would require that Personal Protective Equipment (PPE) be worn for the length of working with these drugs. These items would include gloves, respiratory protection, gown and other items as required.\n\n - This position requires medical approval to wear respiratory protection in the form of negative or positive pressure respirators, including N95, full face respirator, SCBA, or Powered Air Purifying Respirator (PAPR).\n\n - Physical exertion required. Including, but not limited to, walking up to 50% of the time, standing up to 100% of the time, squatting and bending up to 20% of the time and lifting up to 80% of the time for up to a twelve hour shift. Must be able to lift up to 50lbs.\n\n - Due to the risk of reproductive capability in handling or compounding certain Hazardous Drugs (HD) associates must be willing to confirm that they understand the potential risks (teratogenicity, carcinogenicity and reproductive effects) of handling hazardous drugs.\n\n \n\n\n\nWe are committed to building a workforce that reflects diverse perspectives and prioritizes ethics, wellness, and a strong sense of belonging. If you're excited about this role, we encourage you to apply—even if you're not sure if your background or experience is a perfect match.\n\n\n\nHims considers all qualified applicants for employment, including applicants with arrest or conviction records, in accordance with the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act, and any similar state or local fair chance laws.\n\n\n\nIt is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.\n\n\n\nHims & Hers is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please contact us at accommodations@forhims.com and describe the needed accommodation. Your privacy is important to us, and any information you share will only be used for the legitimate purpose of considering your request for accommodation. Hims & Hers gives consideration to all qualified applicants without regard to any protected status, including disability. Please do not send resumes to this email address.\n\n\n\nTo learn more about how we collect, use, retain, and disclose Personal Information, please visit our Global Candidate Privacy Statement https://www.hims.com/global-candidate-privacy-statement.",
+      "datePosted": "2026-10-19T17:49:22.370+00:00",
+      "employment": "Full-time",
+      "firstSeen": "2026-12-06T02:19:51.488Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
+      "sources": [
+        "hims-and-hers"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 40,
+        "reasons": [],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "a2c5434f3c3b491d6b9c": {
+      "title": "Quality Assurance Investigations Specialist",
+      "company": "hims-and-hers",
+      "url": "https://jobs.ashbyhq.com/hims-and-hers/f7d2c5af-2d66-4da8-b6ac-ef98c708ba1c",
+      "verified": true,
+      "source": "hims-and-hers",
+      "location": "New Albany, Ohio",
+      "description": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for results. By normalizing health & wellness challenges and innovating on their solutions, we’re making better health outcomes easier to achieve. \n\n\n\nHims & Hers is a public company, traded on the NYSE under the ticker symbol “HIMS.” To learn more about the brand and offerings, you can visit hims.com/about http://hims.com/about and hims.com/how-it-works http://hims.com/how-it-works . For information on the company’s outstanding benefits, culture, and its talent-first flexible/remote work approach, see below and visit www.hims.com/careers-professionals http://www.hims.com/careers-professionals.\n\n\n\n\nQA INVESTIGATIONS SPECIALIST\n\nQuality Unit  | New Albany, OH|  Full-Time, On-Site\n\n\n\n\nABOUT THE ROLE\n\nWe are seeking an experienced Quality Assurance Investigations Specialist to join the Quality Unit at our compounding pharmacy in New Albany, OH. In this role, you will lead and support investigations into quality-related events within our 503A compounding pharmacy operations. Reporting to the Quality Assurance Manager, you will partner closely with Quality Control (QC) and Quality Systems to ensure deviations, nonconformances, complaints, and other quality events are thoroughly investigated with rigorous root cause analysis and complete documentation.\n\nYou will ensure investigations are conducted in compliance with applicable regulatory requirements, including USP <795>, <797>, and <800>.\n\n\nKEY RESPONSIBILITIES\n\nEvent Investigation & Root Cause Analysis\n\n - Lead, document, and coordinate investigations of deviations, nonconformances, complaints, OOS results, and other quality events.\n\n - Investigate customer complaints and quality-related events, working closely with pharmacists to assess product quality events\n\n - Perform structured root cause analyses to determine true causes.\n\n - Ensure timely initiation, progress, and closure of investigations within defined quality system timelines.\n\n - Collaborate with production, the QC laboratory, and QA to gather evidence and assess event impact.\n\nCorrective and Preventive Actions (CAPA)\n\n - Identify and recommend appropriate CAPAs to prevent recurrence of issues.\n\n - Ensure CAPA actions are practical, risk-based, and aligned with regulatory and company standards.\n\n - Track CAPA implementation and verify effectiveness.\n\nCompliance & Documentation\n\n - Prepare clear, accurate, and compliant investigation reports in accordance with internal SOPs and regulatory requirements.\n\n - Maintain complete records to support regulatory inspections and internal audits.\n\n - Escalate critical issues to Quality leadership in a timely manner.\n\nCross-Functional Collaboration\n\n - Work closely with QA, QC, and Quality Systems to ensure consistent application of investigation procedures.\n\n - Facilitate communication between operations, technical teams, and quality groups during investigations.\n\n - Participate in site-level quality review boards and investigation review committees.\n\nContinuous Improvement\n\n - Identify trends across investigations and recommend systemic improvements.\n\n - Support training of staff on deviation reporting, investigation practices, and documentation standards.\n\n - Contribute to the enhancement of site procedures for deviation and OOS management.\n\n\nQUALIFICATIONS\n\nEducation & Experience\n\n - Bachelor's degree preferred in a relevant discipline (science, quality, or engineering-related field), or an equivalent combination of education and experience.\n\n - 3+ years of related experience in quality, manufacturing, or a regulated industry may substitute for a degree.\n\n - Pharmacy Technician or trainee license, or willingness to obtain one.\n\nKnowledge & Skills\n\n - Strong understanding of USP <795>, <797>, and <800> standards, FDA 21 CFR Parts 210 & 211, and cGMP; GDP and GLP experience preferred.\n\n - Experience with investigations, deviation management, and escalation procedures.\n\n - Excellent attention to detail, documentation practices, and organizational skills.\n\n - Excellent written and verbal communication skills, including technical writing.\n\n - Strong collaboration skills across multidisciplinary teams.\n\n - Ability to manage multiple investigations under tight timelines.\n\n - Proficiency in Google Workspace; proficiency with electronic quality systems (e.g., TrackWise, MasterControl) preferred.\n\nKey Competencies\n\n - Analytical and detail-oriented mindset.\n\n - Strong problem-solving and decision-making abilities.\n\n - Clear and professional communication.\n\n - High sense of accountability and ownership.\n\n - Ability to work independently and within cross-functional teams.\n\n\nOUR BENEFITS\n\nThere are more, but here are some highlights:\n\n - Competitive salary & equity compensation for full-time roles\n\n - Unlimited PTO, company holidays, and quarterly mental health days\n\n - Comprehensive health benefits, including medical, dental & vision, and parental leave\n\n - Employee Stock Purchase Program (ESPP)\n\n - 401(k) with employer matching contribution\n\n - Offsite team retreats\n\nConditions of Employment: \n\n - This position will require working with Hazardous Drugs (HD) and would require that Personal Protective Equipment (PPE) be worn for the length of working with these drugs. These items would include gloves, respiratory protection, gown and other items as required.\n\n - This position requires medical approval to wear respiratory protection in the form of negative or positive pressure respirators, including N95, full face respirator, SCBA, or Powered Air Purifying Respirator (PAPR).\n\n - Physical exertion required. Including, but not limited to, walking up to 50% of the time, standing up to 100% of the time, squatting and bending up to 20% of the time and lifting up to 80% of the time for up to a twelve hour shift. Must be able to lift up to 50lbs.\n\n - Due to the risk of reproductive capability in handling or compounding certain Hazardous Drugs (HD) associates must be willing to confirm that they understand the potential risks (teratogenicity, carcinogenicity and reproductive effects) of handling hazardous drugs.\n\n \n\n\n\nWe are committed to building a workforce that reflects diverse perspectives and prioritizes ethics, wellness, and a strong sense of belonging. If you're excited about this role, we encourage you to apply—even if you're not sure if your background or experience is a perfect match.\n\n\n\nHims considers all qualified applicants for employment, including applicants with arrest or conviction records, in accordance with the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance, the California Fair Chance Act, and any similar state or local fair chance laws.\n\n\n\nIt is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.\n\n\n\nHims & Hers is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please contact us at accommodations@forhims.com and describe the needed accommodation. Your privacy is important to us, and any information you share will only be used for the legitimate purpose of considering your request for accommodation. Hims & Hers gives consideration to all qualified applicants without regard to any protected status, including disability. Please do not send resumes to this email address.\n\n\n\nTo learn more about how we collect, use, retain, and disclose Personal Information, please visit our Global Candidate Privacy Statement https://www.hims.com/global-candidate-privacy-statement.",
+      "datePosted": "2026-10-30T14:45:35.163+00:00",
+      "employment": "Full-time",
+      "firstSeen": "2026-12-06T02:19:51.488Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
+      "sources": [
+        "hims-and-hers"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 40,
+        "reasons": [],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "3e53a2966672c99ed59f": {
+      "title": "J-CPT-11838 Quality Assurance Confirming Virtual Assistant",
+      "company": "20four7VA",
+      "url": "https://20four7va.breezy.hr/p/2117f1df0ec5-j-cpt-11838-quality-assurance-confirming-virtual-assistant",
+      "location": "",
+      "employment": "Full-time",
+      "description": "%HEADER_COMPANY_WEBSITE%%HEADER_EMPLOYEES%J-CPT-11838 Quality Assurance Confirming Virtual AssistantWorldwide%LABEL_POSITION_TYPE_REMOTE%%LABEL_POSITION_TYPE_FULL_TIME%Operations%BREADCRUMB_JOB_OPENINGS%J-CPT-11838 Quality Assurance Confirming Virtual Assistant%BUTTON_APPLY_TO_POSITION%%BUTTON_APPLY_USING_LINKED_IN%APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for faster processing.Log in using your 20four7VA-issued email address to access the portal.If you’ve just logged in to the Team Portal, please proceed to review the Independent Contractor Opportunity outlined below.💡 Quick Tip: Upload your resume first—this will automatically populate most of the fields in the application form. Let the magic happen!If you're interested in this opportunity, click APPLY TO POSITION to proceed.********************************************************************Title: J-CPT-11838 Quality Assurance Confirming Virtual AssistantIndependent Contractor – J-CPT-11838 Quality Assurance Confirming Virtual Assistant/Business Support VA/Operations/Intermediate-Advanced Level (Remote).Overview20four7VA is seeking offshore independent contractors to deliver remote services to clients worldwide, with a primary focus on developed markets such as the United States, the United Kingdom, Canada, and Australia.A multi-state bath remodeling company and authorized dealer of leading bath brands, operating in 22 states with a high-volume in-home appointment call center, is seeking Quality Assurance Confirming Virtual Assistants to verify every appointment its call center agents set.The VA will listen to recorded appointment-setting calls, confirm that agents followed the script and SOPs, and verify that each appointment meets the criteria for dispatching a designer to the home: all homeowners and decision-makers will be present, the address is correct, and the project is in scope. Confirmed appointments are dispositioned so they can be issued without extra calls to the homeowner.Accuracy, attention to detail, and consistent judgment are the priorities, and full training is provided on the company’s criteria, scripts, and systems.The objective of each engagement is to assist the client in improving business efficiency, enhancing service delivery, or supporting operational functions through high-quality, task-specific services rendered by a qualified contractor.Scope of ServicesContractors will be required to provide services that align with the following client tasks:Appointment Call Auditing• Review and analyze inbound and outbound appointment-setting calls to ensure agent adherence to standard operatingprocedures (SOPs)• Confirm that agents followed the script and covered every required point• Identify and document any deviations from SOPs and provide constructive feedback to the respective agentsAppointment Criteria Evaluation• Develop a thorough understanding of the criteria required for dispatching designers to conduct in-home consultations• Verify that all homeowners and decision-makers will be present for the appointment• Confirm the address, appointment date and time, arrival window, ownership, and project scope• Assess each appointment based on the established criteria to determine its validity and eligibility for an in-home designconsultation• Disposition confirmed appointments in the system and flag those that need follow-upDocumentation & Reporting• Maintain accurate and detailed records of each audited call, highlighting key observations and areas of improvement• Collaborate with team supervisors to create actionable reports summarizing daily findings 20four7VAFeedback & Training• Provide regular feedback to call center agents based on call auditing results• Collaborate with the training team to identify recurring issues and contribute to the development of targeted trainingprogramsCross-Functional Collaboration & Continuous Improvement• Work closely with installation teams to understand specific requirements and expectations for customer home visits• Communicate effectively with various departments to address concerns related to call quality and criteria fulfillment• Proactively identify opportunities for process improvement within the quality assurance framework• Contribute to the development and refinement of SOPs and dispatching criteriaEach engagement is based on a defined scope of work and is governed by an independent contractor agreement. Services must be performed professionally, with adherence to any timelines, guidelines, and deliverables agreed upon in writing.SkillsThe Contractor must demonstrate proficiency in the following, depending on the Client’s requirements:Strong attention to detail and commitment to accuracy and precision requiredExcellent written and verbal communication skills requiredAbility to adapt to changing priorities and handle multiple tasks simultaneously requiredAbility to work independently and research answers to questions requiredPrevious experience in quality assurance, call auditing, or a related field strongly preferredProficiency with documentation and analysis software and tools preferredFamiliarity with bathroom remodel installation processes a plusIDEAL CANDIDATE PROFILE• Exceptionally detail-oriented and accurate when reviewing calls and records• Consistent and objective when applying established criteria• Strong listener who catches missing or unclear information• Comfortable working through a high volume of calls efficiently• Clear and constructive when giving feedback• Reliable with shift schedules, including alternating weekday and Saturday shiftsAPPLICATION SOFTWARE KNOWLEDGEABLE / REQUIRED• CRM and Appointment Management System (e.g., Salesforce or Similar; Training Provided)• Call Recording and Phone System (e.g., RingCentral or Similar; Training Provided)• QA Criteria and Disposition Tools (Training Provided)• Google Workspace or Microsoft 365Work ScheduleContracted Hours per Week: 40 HoursScheduled Working Days: Alternating Weekly Between Monday–Friday and Tuesday–SaturdayDaily Working Time: EST. Open and flexible with scheduling.Note: The Company will make reasonable efforts to align the Assigned VA’s schedule with the Client’s preferred hours as set forth above. However, availability may vary based on time zones, capacity, and the contracted hours set in this SOW. Any changes must be mutually agreed to in writing through a revised SOW.Terms of EngagementContractors will operate under a Master Services Agreement and a Statement of WorkThis is not an offer of employment; contractors are not employees of 20four7VA or any clientAll compensation is processed through 20four7VA according to the terms of the engagementRole Summary & RequirementsREQUIRED SERVICE: Business Support/OpearationsREQUESTED EXPERIENCE TIER LEVEL: Intermediate, Advanced LevelContracted Hours per Week: 40 hours/weekDaily Working Time: EST. Open and flexible with scheduling.Scheduled Working Days: Alternating Weekly Between Monday–Friday and Tuesday–SaturdayREPORTING TO/POC: To Be DeterminedNumber of VAs: 5GENDER PREFERENCE: NoneLANGUAGES SPOKEN/PREFERENCE: English ACCENT PREFERENCE: Level A–B (Native or Near-Native English Accent Required)REGION PREFERENCES: Philippines Preferred; Open to Other RegionsWhat we offerCompetitive ratesWeekly paymentsVarious open roles are availableFree training and upskillingConstant support and guidanceA vibrant community always ready to support youAnd more!%BUTTON_APPLY_TO_POSITION%%BUTTON_APPLY_USING_LINKED_IN%%FOOTER_POWERED_BY%breezy",
+      "datePosted": null,
+      "verified": true,
+      "source": "20four7VA",
+      "firstSeen": "2026-12-06T02:19:51.488Z",
+      "lastSeen": "2026-12-06T02:19:51.488Z",
+      "sources": [
+        "Remotejobify",
+        "20four7VA"
+      ],
+      "triage": {
+        "status": "reject",
+        "score": 46,
+        "reasons": [
+          "Fintech / commerce"
+        ],
+        "flags": [
+          "Location unverified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": [
+          "Outside software QA roles"
+        ]
+      }
     }
   },
   "health": [
@@ -3105,64 +3232,14 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "Monzo",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "GitLab",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Remote",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 9
-    },
-    {
-      "source": "cerebras",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "surveymonkey",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "standardbots",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "certifyos",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "blooming-health",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "bidgely-inc",
-      "status": "ok",
-      "count": 2
-    },
-    {
       "source": "Certa",
       "status": "ok",
       "count": 1
+    },
+    {
+      "source": "hims-and-hers",
+      "status": "ok",
+      "count": 4
     },
     {
       "source": "Cermati",
@@ -3245,62 +3322,87 @@
       "count": 5
     },
     {
-      "source": "Search: Japan|QA Engineer",
+      "source": "Monzo",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|QA Automation Engineer",
+      "source": "GitLab",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|SDET",
+      "source": "Remote",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "Search: Germany|QA Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Germany|QA Automation Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Germany|SDET",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Search: Japan|Software Tester",
+      "source": "Search: Germany|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Test Engineer",
+      "source": "Search: Germany|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Software Engineer in Test",
+      "source": "Search: Germany|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|QA Engineer",
+      "source": "Search: Netherlands|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|QA Automation Engineer",
+      "source": "Search: Netherlands|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|SDET",
+      "source": "Search: Netherlands|SDET",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Search: United Kingdom|Software Tester",
+      "source": "Search: Netherlands|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|Test Engineer",
+      "source": "Search: Netherlands|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|Software Engineer in Test",
+      "source": "Search: Netherlands|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -3405,51 +3507,6 @@
       "count": 0
     },
     {
-      "source": "Detail: Trust Wallet",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Welo Global",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: BTSE",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: CoverGo",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "Detail: YallaPlay",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Fuelerate",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Alpaca",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: EULER",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "Detail: Cermati",
       "status": "ok",
       "count": 1
@@ -3531,6 +3588,56 @@
     },
     {
       "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Trust Wallet",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: 20four7VA",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Welo Global",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: BTSE",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: CoverGo",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "Detail: YallaPlay",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Fuelerate",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Alpaca",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: EULER",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Binance",
       "status": "ok",
       "count": 1
     },
