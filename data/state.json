@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T23:20:16.244Z",
-  "searchCursor": 84,
-  "hiringCafeCursor": 13,
-  "employerCursor": 13,
+  "updatedAt": "2026-12-07T09:49:15.459Z",
+  "searchCursor": 96,
+  "hiringCafeCursor": 14,
+  "employerCursor": 25,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -267,7 +267,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Cermati"
       ],
@@ -296,7 +296,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Cermati"
       ],
@@ -333,7 +333,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "PayPay"
       ],
@@ -368,7 +368,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "PayPay"
       ],
@@ -403,7 +403,7 @@
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Justlife"
       ],
@@ -432,7 +432,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "YouTrip"
       ],
@@ -462,7 +462,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Brankas"
       ],
@@ -491,7 +491,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Stockbit"
       ],
@@ -525,7 +525,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Justlife"
       ],
@@ -559,7 +559,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Justlife"
       ],
@@ -595,7 +595,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Justlife"
       ],
@@ -636,7 +636,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "idataraya"
       ],
@@ -664,7 +664,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -692,7 +692,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -718,7 +718,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Wise"
       ],
@@ -746,7 +746,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Wise"
       ],
@@ -805,7 +805,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Wise"
       ],
@@ -833,7 +833,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Wise"
       ],
@@ -1103,7 +1103,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1141,7 +1141,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1170,7 +1170,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1203,7 +1203,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1231,7 +1231,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1261,7 +1261,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1290,7 +1290,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1324,7 +1324,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1357,7 +1357,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1937,7 +1937,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-02T22:43:13.829Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Cermati"
       ],
@@ -1972,7 +1972,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Cermati"
       ],
@@ -2006,7 +2006,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Wise"
       ],
@@ -3203,7 +3203,7 @@
       "verified": true,
       "source": "20four7VA",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
       "sources": [
         "Remotejobify",
         "20four7VA"
@@ -3499,6 +3499,222 @@
         ],
         "rejections": []
       }
+    },
+    "65db24abc90213d035cb": {
+      "title": "SDET/Automation Engineer II",
+      "company": "YouTrip",
+      "location": "Bengaluru, India",
+      "description": "YouTrip is the leading and fastest-growing multi-currency payment platform in Asia Pacific. In 2018, we pioneered the region's first multi-currency digital wallet. Now, YouTrip is the #1 multi-currency digital wallet trusted by millions across the region, processing over US$15 billion in total payment value annually. Our consumer and business propositions – YouTrip and YouBiz – empower individuals and businesses with inclusive, accessible, and affordable financial solutions. YouTrip has raised over US$110 million to date, including its recent Series B round led by global venture capital firm Lightspeed Venture Partners—underscoring strong investor confidence in its mission to transform digital financial services across the Asia Pacific. Recognised as World Economic Forum’s Global Innovator 2025, CNBC’s World’s Top Fintech Companies (2025, 2024), and LinkedIn’s Top Startup (2024, 2023), YouTrip is dedicated to creating the next generation of digital finance services for consumers and businesses.Valuing an entrepreneurial culture of diversity and inclusion, we are seeking driven individuals to join our fast-growing regional team as we push the boundaries of innovative fintech solutions. Job Description: SDET Engineer (Automation)We are seeking a talented and experienced SDET Engineer with a strong focus on mobile app automation to join our QA team. The ideal candidate will have a passion for ensuring the quality and reliability of mobile applications through automated testing frameworks and tools. In this role, you will collaborate closely with cross-functional teams to develop and execute comprehensive test plans and automation scripts to validate the functionality, performance, and usability of our mobile apps.Responsibilities:Develop, maintain, and execute automated test scripts for mobile applications and APIs using industry-standard automation frameworks such as Appium, Selenium, or Postman.Design and implement test automation strategies and frameworks to ensure efficient and effective test coverage across multiple mobile platforms (iOS and Android) and API endpoints.Collaborate with software engineers, product managers, and designers to understand requirements, identify test scenarios, and define acceptance criteria for mobile app features.Participate in sprint planning, design reviews, and requirement grooming sessions to provide input on testability, test cases, and test automation feasibility.Conduct thorough regression testing of our mobile apps, web applications and APIs to identify and report defects, ensuring that issues are addressed promptly and resolved satisfactorily.Analyze test results, track and report defects, and provide detailed test reports and metrics to stakeholders to facilitate decision making and release readiness assessments.Stay current with emerging trends, technologies, and best practices in test automations. Sharing knowledge and insights with fellow team members.Handle and manage the release process, continuously optimising it for efficiency and reliability.Conduct User Acceptance Testing (UAT) while integrating our software with partner/vendor systems. Play an active role in enhancing our testing and deployment processes, including the implementation of a robust deployment gatekeeping process.Requirements:Bachelor's degree in Computer Science, Engineering, or related field4 Years experience in software quality assurance, with a focus on test automation.Strong proficiency in automated testing frameworks and tools for mobile applications and APIs such as Appium, Selenium, Postman or similarProven experience in planning and executing functional, performance, and regression testing.Strong ability to evaluate both functional and non-functional requirements to define testing scope.Excellent collaboration skills to work effectively with stakeholders and understand project requirements.Proficiency in creating and maintaining test plans, test cases, and test scripts.Familiarity with QA best practices and a willingness to share and document them for the team.Experience in handling release processes and continuously optimising them.Knowledge of User Acceptance Testing (UAT) and integrating software with partner/vendor systems.Having experience automating with Java (or any other coding language), JavaScript, Selenium/Appium or BrowserStackHaving FinTech domain knowledge or experience would be advantageTo applyIf you are interested in this position, please click Apply Now and send in your CV. Due to the high volume of applications, only shortlisted candidates will be contacted.",
+      "employment": "Full-time",
+      "url": "https://apply.workable.com/youtrip/j/328291C966",
+      "datePosted": "2026-12-07T00:00:00.000Z",
+      "verified": true,
+      "source": "YouTrip",
+      "firstSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "sources": [
+        "YouTrip"
+      ],
+      "triage": {
+        "status": "reject",
+        "score": 75,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "Fintech / commerce",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: appium"
+        ],
+        "rejections": [
+          "India location excluded"
+        ]
+      }
+    },
+    "2b75ac7852e27f3a04d8": {
+      "title": "Software Development Engineer in Test (SDET)",
+      "company": "Axos Bank",
+      "url": "https://hiringcafe.com/job/software-development-engineer-in-test-sdet-axos-bank-manila-metro-e7o18602higcs0fy",
+      "verified": false,
+      "location": "Manila, Metro Manila, Philippines",
+      "employment": "Full Time",
+      "datePosted": "2026-10-15T00:00:00.000Z",
+      "description": "Axos Business Center, Corp About This Job As a member of the Quality Engineering team, the Software Development Engineer in Test (SDET) designs, develops, and maintains scalable test software and automation frameworks that validate Axos core banking capabilities across Web UI, APIs, databases, mobile applications, and integrated services. The SDET applies software engineering practices to improve testability, reliability, and delivery speed throughout the software development lifecycle. This role partners closely with Product, Development, DevOps, Project, and Production Support teams to define quality strategies, prevent defects, and deliver secure, resilient, and maintainable solutions. Responsibilities Works as part of an Agile cross-functional team to define the test strategy, acceptance criteria, and automation approach for new features and enhancements. Designs, develops, reviews, and maintains reliable automated tests and reusable test components using sound software engineering principles. Builds and evolves automation frameworks, test utilities, data-management solutions, and service mocks that support Web UI, API, database, integration, and mobile testing. Integrates automated tests into CI/CD pipelines and establishes fast, actionable quality feedback at appropriate stages of delivery. Reviews requirements, architecture, technical designs, and code changes to identify risks, improve testability, and prevent defects early. Develops effective functional, integration, contract, regression, and end-to-end tests based on product and technical risk. Investigates test failures and production defects using logs, queries, traces, and other diagnostic data; documents findings and partners with engineers through resolution. Improves automation reliability, execution time, maintainability, observability, and coverage while reducing flaky tests and redundant manual validation. Contributes to coding standards, peer reviews, technical documentation, and engineering practices for quality-related code and tooling. Uses quality metrics and defect trends to identify systemic risks and recommend improvements to product design, development, testing, and release processes. Minimum Qualifications Bachelor’s degree in Computer Science, Software Engineering, Information Technology, or a related field, or equivalent practical experience. 3+ years of experience in software development, quality engineering, or test automation, including ownership of production-grade automated test solutions. Strong programming skills in JavaScript or TypeScript; experience with an additional language such as Java, C#, or Python is preferred. Experience designing or extending test automation frameworks using tools such as Playwright, Cypress, Selenium WebDriver, Appium, or equivalent technologies. Experience testing REST APIs and distributed integrations, including authentication, data validation, error handling, and service contracts. Proficiency in writing and troubleshooting SQL queries in Oracle and/or Microsoft SQL Server. Experience integrating automated tests with source control, build systems, and CI/CD pipelines. Working knowledge of software design, object-oriented or modular programming, data structures, debugging, and code-review practices. Strong understanding of Agile delivery, the software development lifecycle, test levels, risk-based testing, and defect-prevention practices. Strong analytical, written, and verbal communication skills, with the ability to explain technical risks and influence quality decisions across teams. Additional Qualifications Financial services, fintech, or consumer banking experience, including familiarity with security, privacy, auditability, and regulatory expectations. Experience with cloud platforms, containerized environments, service virtualization, messaging systems, or microservice architectures. Experience with performance, accessibility, security, resilience, or reliability testing. Experience using observability and diagnostic tools for logs, metrics, traces, and production troubleshooting. Experience with low-code/no-code automation tools and the judgment to select code-based or low-code approaches appropriately. Demonstrated ability to mentor peers, champion engineering standards, and drive continuous improvement across teams. Key Knowledge, Skills, and Abilities Applies an engineering mindset to quality by building maintainable solutions, designing for testability, and addressing root causes rather than relying on repetitive manual validation. Demonstrates strong coding, debugging, systems-thinking, and problem-solving skills across user interfaces, services, databases, and integrated platforms. Balances test depth, execution speed, maintainability, and business risk when selecting automation approaches. Takes ownership of quality outcomes, proactively identifies risks, and constructively challenges requirements, designs, and release decisions when evidence warrants it. Collaborates effectively with engineers and non-technical stakeholders while communicating defects, risks, tradeoffs, and recommendations clearly. Plans, prioritizes, and delivers independently in a fast-paced environment with changing priorities. About Axos Born digital-first, Axos delivers financial tools and services that allow individuals, small businesses, and companies to access and manage their money how, when, and where they want. We’re a diverse team of dynamic, insightful, and independent innovators who are excited to provide technology-driven solutions that offer unbeatable value to our customers. Axos Financial is our holding company and is publicly traded on the New York Stock Exchange under the symbol \"AX\" (NYSE: AX). Learn More about working at Axos Business Center Pre-Employment Background Check, Medical, and Drug Test: All offers are contingent upon the candidate successfully passing a credit check, criminal background check, and pre-employment medical and drug screening. Equal Employment Opportunity: Axos is an Equal Opportunity employer. We are committed to providing equal employment opportunities to all employees and applicants without regard to race, religious creed, color, sex (including pregnancy, breast feeding and related medical conditions), gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship status, military and veteran status, marital status, age, protected medical condition, genetic information, physical disability, mental disability, or any other protected status in accordance with all applicable federal, state, and local laws. Job Functions and Work Environment: While performing the duties of this position, the employee is required to sit for extended periods of time. Manual dexterity and coordination are required while operating standard office equipment such as computer keyboard and mouse, calculator, telephone, copiers, etc. The work environment characteristics described here are representative of those an employee may encounter while performing the essential functions of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions of this position.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 76,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: appium",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "e429e4b30097e2db9381": {
+      "title": "QA Automation Engineer",
+      "company": "Bitdefender",
+      "url": "https://hiringcafe.com/job/qa-automation-engineer-bitdefender-philippines-ctdw86e8ti8akmhk",
+      "verified": false,
+      "location": "Philippines · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-10-08T01:58:45.000Z",
+      "description": "Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trusted experts for eliminating threats, protecting privacy, digital identity and data, and enabling cyber resilience. With deep investments in research and development, Bitdefender Labs discovers hundreds of new threats each minute and validates billions of threat queries daily. The company has pioneered breakthrough innovations in antimalware, IoT security, behavioral analytics, and artificial intelligence and its technology is licensed by more than 180 of the world’s most recognized technology brands. Founded in 2001, Bitdefender has customers in 170+ countries with offices around the world. For more information, visit https://www.bitdefender.com We are looking for a motivated QA Automation Engineer to join our growing QA team in APAC region and build the software, frameworks, and engineering practices that improve the quality, reliability, and scalability of GravityZone products. Reporting to the QA Lead, you will design and develop automated test systems for web, API, micro-services, and backend processing workflows. You will work closely with software engineers, product managers, tech leads, and QA engineers across different countries, cultures, and time zones to improve testability and deliver high-quality software in an Agile environment. This position is ideal for Software Engineer in Test with strong software engineering skills and quality-engineering judgment who can work independently, solve complex technical problems, and build maintainable automation at scale. Manual and exploratory testing may be performed when needed, but the primary focus is software development for testing, automation architecture, and continuous quality feedback. You will have the opportunity to gain insight into how Bitdefender protects millions of users worldwide, from small businesses to large enterprises and law enforcement organizations, against constantly evolving cyber threats. About the Role Automation Framework and Tooling Development : Design, develop, and maintain reusable Java-based automation components, API clients, Page Object Models, test-data utilities, and diagnostic tools using Maven, TestNG, and Selenium. Automated Test Development and Coverage : Build reliable automated coverage for GravityZone UI, REST/JSON-RPC APIs, backend processing, and system integrations, prioritizing critical workflows and regression risks. CI/CD and Test Reliability : Integrate automated suites into Bamboo, investigate failures, reduce flaky tests, and improve execution speed and reporting. Connect automated results to TestRail for coverage and execution tracking. Testability and Technical Mentorship : Collaborate with developers on testable designs, review automation code, define engineering standards, and mentor QA engineers in coding and automation practices. Release Validation and Targeted Manual Testing : Support release readiness through acceptance, smoke, and exploratory testing where automation is unavailable or unsuitable. Investigate defects and contribute to release-owner activities. Environment and Infrastructure Support : Provision and troubleshoot cloud and on-premise test environments and contribute to the maintenance of QA virtualization infrastructure, including Proxmox. About You 8+ years in software development, test automation, or quality engineering, with substantial hands-on experience building automated test systems. Strong Java programming, object-oriented design, and debugging skills, with hands-on experience using Maven, TestNG, and Selenium WebDriver. Proven ownership of automation framework architecture, including reusable libraries and Page Object Models, with maintainable test code supported by code reviews and engineering standards. Experience automating web interfaces, including Web Components and Shadow DOM, alongside REST/JSON-RPC APIs, asynchronous backend workflows, and integrations; able to validate data using SQL or NoSQL queries. Experience reducing flaky tests, improving execution speed, and building reliable test-data setup and cleanup. Able to integrate and troubleshoot automated suites in CI/CD pipelines, preferably Bamboo. Experience with AI-assisted software development and testing, including LLM-based tools, AI-generated test cases, automation code generation, test analysis, and debugging. Ability to read application code, improve testability with developers, and distinguish product defects from automation or environment failures; comfortable with Git and pull-request workflows. Hands-on TestRail experience managing test cases, runs, results, and Jira traceability. Experience integrating automated results through the TestRail is highly desirable. Experience testing on Windows and Linux, with practical networking knowledge and familiarity with virtualized environments such as VMware or Proxmox. Strong testing fundamentals and risk-based judgment, with an automation-first approach and manual or exploratory testing when needed for release validation. Ability to lead technical improvements, mentor QA engineers, and collaborate across time zones, with clear written and spoken English and effective documentation in Jira and Confluence. Bonus Points if You Have ISTQB or other software testing certifications Hands-on experience testing and validating applications deployed in cloud-based environments, including AWS and GCP. Hands-on experience with Playwright, Cypress, or similar automation tools Demonstrated maturity in adopting and applying AI technologies to improve software quality, test automation, debugging, and engineering productivity. #LI-JW1",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 74,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "dfdcbf77dd4e4ed9b5cb": {
+      "title": "Sr QA Automation Engineer",
+      "company": "Apex Fintech Philippines Inc",
+      "url": "https://hiringcafe.com/job/sr-qa-automation-engineer-apex-fintech-philippines-inc-manila-metro-3suzbzjsrtudk583",
+      "verified": false,
+      "location": "Manila, Metro Manila, Philippines",
+      "employment": "Full Time",
+      "datePosted": "2026-11-20T00:00:00.000Z",
+      "description": "WHO WE ARE Apex Fintech Solutions (Apex) powers innovation and the future of digital wealth management by building tech-forward solutions that help simplify, automate, and facilitate access to financial markets for all. Our robust suite of fintech software enables us to support clients such as Stash, Betterment, SoFi, Webull, and eToro, amongst many others; collectively, Apex powers access to the stock market for over 22+ million end customers. At Apex, we are changing how the securities industry operates by reinventing the status quo, which was manual, slow, and accessible only by the ultra-wealthy. We're digitizing and democratizing systems so that everyone has an opportunity to invest. When you're at Apex, you drive this change. You're part of a global team with a clear vision: to be the trusted technology that powers the digital economy. Our offices in Austin, Dallas, Chicago, New York, Portland, Belfast, and Manila are home to over 1,000 employees. Together, we’re shaping the future of financial innovation. Embrace change. Solve big. Win together. And be G.R.E.A.T. — grit, results, empathy, accountability, and teamwork — with Apex. We’re proud to be recognized for the innovative work we do, the purpose-driven nature of our work, and the collaborative culture we’ve created. Here are just a few of the many awards we’ve recently received: Best Places to Work 2026, 2025, 2024, 2023 - Presented by BuiltIn WealthTech of the Year 2025 - Presented by US FinTech Awards The World’s Top 250 Fintech Companies 2024 - Presented by CNBC ABOUT THIS ROLE We are seeking a highly skilled Senior QA Automation Engineer to join our team working on a comprehensive web-based application platform. You will be responsible for ensuring the quality and reliability of complex, multi-module applications across various business domains. As a Senior QA Automation Engineer, you will be responsible for designing, developing, and maintaining automated test suites for our multi-application platform. You will work with modern testing technologies to ensure the quality and reliability of web applications with complex user workflows and integrations. Duties/Responsibilities Design, develop, and maintain automated test scripts for web interfaces using Playwright framework and/or Selenium (WebDriver) with Java. Build and maintain robust Page Object Models (POM) for complex web applications. Design and execute performance testing strategies to identify bottlenecks and ensure application scalability. Develop and maintain automated test suites for mobile applications (iOS and Android). Collaborate with development and DevOps teams to integrate automated testing within CI/CD pipelines. Perform manual, exploratory testing, and usability validation for areas not suitable for automation. Create comprehensive test cases for both manual and automated testing scenarios Collaborate with cross-functional teams including developers, designers, and product managers to understand project requirements and ensure comprehensive test coverage. Create reusable test fixtures and utilities for data management. Execute automated tests and analyze results to identify defects and areas for improvement. Develop and maintain API testing capabilities for web service integrations Conduct load, stress, and endurance testing to validate system performance under various conditions. Monitor and analyze performance metrics to provide actionable recommendations. Participate in test planning, test case creation, and test strategy development. Review and maintain test documentation including test plans, test cases, and testing procedures. Execute comprehensive test suites across multiple environments. Conduct automated smoke, functional, sanity, and regression testing cycles. Document test cases, test results, and defects in a clear and organized manner. Stay updated with industry trends and best practices in UI automation testing. Education and/or Experience Bachelor's degree in Computer Science, Engineering, or related field. 5+ years of prior work experience in QA Automation, with demonstrated expertise in test framework design and development. 3+ years of experience in UI automation testing using tools like Playwright, Selenium (WebDriver) with Java, or similar frameworks (e.g. Cypress). Proven experience working with complex, multi-module applications and architectures. Experience leading test automation initiatives and mentoring junior team members. Applied knowledge of enterprise-level software testing methodologies and best practices. Experience developing and implementing test strategies across multiple projects and teams. Industry-recognized certifications in software testing (ISTQB, ASTQB, etc.) are a plus. Required Skills/Abilities Advanced expertise in automating tests for complex web applications using Playwright, and Selenium (WebDriver) with Java Proficiency in TypeScript/JavaScript and Node.js for building and maintaining test automation solutions. Skilled in designing, developing, and maintaining robust test frameworks with Page Object Model architecture. Skilled in testing RESTful services and GraphQL APIs for integration and end-to-end scenarios. Strong communication and teamwork skills for working effectively within Agile, cross-functional teams. Applied knowledge of software testing methodologies, including test planning, strategy, and creation of comprehensive test cases. Ability to troubleshoot complex testing issues and ensure application reliability. Excellent documentation skills for test cases, results, procedures, and defect reporting. Desired Skills Basic business knowledge in Cost Basis and Tax. Experience with performance testing tools such as JMeter or similar frameworks (e.g. K6, OctoPerf, Gatling, or LoadRunner). Proficiency in analyzing performance metrics and identifying system bottlenecks. Experience with mobile test automation frameworks like Appium or similar frameworks (e.g. Detox, XCUITest, Espresso). Experience with performance monitoring and APM tools (New Relic, Datadog, Dynatrace). Understanding of performance testing methodologies including load, stress, spike, and endurance testing. Work Environment This job operates in a hybrid, office environment 2 days per week. ​ Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties, or responsibilities required of the employee for this job. Duties, responsibilities, and activities may change at any time with or without notice. Our Rewards We offer a robust package of employee perks and benefits, including a market-leading salary with an annual bonus, 20 days of vacation leave plus regular and special non-working holidays, and a training and development budget. Our benefits also cover private health insurance for medical and dental, as well as life insurance. We emphasize work-life balance with flexible working hours, parental leave, a modern city center office, and a hybrid work schedule that allows for greater flexibility by partially working from home. Additional perks include monthly team lunch-outs, unlimited drinks and snacks, and company recognition & rewards. EEO Statement Apex Fintech Solutions is an equal opportunity employer that does not discriminate on the basis of race, color, religion, sex (including pregnancy, sexual orientation, and gender identity), national origin, age, disability, veteran status, marital status, or any other protected characteristic. Our hiring practices ensure that all qualified applicants receive fair consideration without regard to these characteristics. Disability Statement Apex Fintech Solutions is committed to creating an inclusive and accessible workplace for all candidates, including those with disabilities. We are dedicated to ensuring equal employment opportunities and providing reasonable accommodations to qualified individuals with disabilities. If you require reasonable accommodations to participate in the application or interview process, please submit your request via the Candidate Accommodation Requests Form. We will work with you to provide the necessary accommodations to ensure your full participation in our hiring process.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 81,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
+    },
+    "32319c6b560922904040": {
+      "title": "QA Engineer",
+      "company": "Tyler Technologies",
+      "url": "https://hiringcafe.com/job/qa-engineer-tyler-technologies-bonifacio-global-city-metro-manila-w336e9itkgi1reuo",
+      "verified": false,
+      "location": "Bonifacio Global City, Metro Manila, Philippines",
+      "employment": "Full Time",
+      "datePosted": "2026-12-04T09:04:25.000Z",
+      "description": "Description We're looking for a Software QA Engineer to help us ship reliable, secure, and thoroughly quality certify our cloud‑native applications. You'll work in cross-functional teams alongside developers, automation engineers and product managers, building automated test suites, shaping quality strategy, and using modern AI-assisted tooling to test smarter Key Responsibilities Design, write, and maintain test suites for both manual and automated tests (UI, API, integration, and end-to-end) that run reliably in CI/CD pipelines. Use AI-assisted tools to generate test cases, analyze failures, triage flaky tests, and speed up test maintenance, and review their output critically. Define test plans and strategies from requirements and user stories, and take part in refinement and design reviews (\"shift-left\" testing). Perform exploratory, regression, functional and performance testing on web, database and/or API-based products. Test AI/LLM-powered features where relevant: evaluating output quality, edge cases, safety, and regressions. Log clear, reproducible defects, and work with developers to find root causes. Monitor release health using dashboards and production telemetry, and contribute to post-release verification and incident reviews. Contribute to quality metrics (defect escape rate, test coverage, flakiness, mean time to detect) and drive continuous improvement. Include basic security, accessibility, and data-privacy checks in test coverage. Required Qualifications 4–7 years of experience in software QA and test automation. Hands-on experience with an automation framework such as Playwright, Cypress, Selenium, or Appium. Proficiency in at least one language: TypeScript/JavaScript, Python, Java, or C#. Experience in databases like SQL, Oracle or similar databases for data validation and manipulation. Experience testing REST/GraphQL APIs (Postman, REST Assured, or similar). Working knowledge of CI/CD tools (GitHub Actions, GitLab CI, Jenkins, or Azure DevOps). Solid understanding of SDLC, Agile/Scrum, and test design techniques (boundary analysis, equivalence partitioning, risk-based testing). Experience with defect and test management tools (Jira, Zephyr, TestRail, Xray, or similar). Strong written and verbal communication skills, with an analytical, detail-oriented mindset. Preferred Qualifications Experience in Enterprise Resource Planning (ERP) products. Exposure to AI-assisted testing tools, prompt-based test generation, or LLM evaluation frameworks. We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 74,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
+    },
+    "e9d63cc4255182c1a1aa": {
+      "title": "QA Automation Engineer",
+      "company": "Sandman Software Systems",
+      "url": "https://hiringcafe.com/job/qa-automation-engineer-sandman-software-systems-quezon-city-metro-quf6c13lmrjzkxpb",
+      "verified": false,
+      "location": "Quezon City, Metro Manila, Philippines",
+      "employment": "Full Time",
+      "datePosted": "2026-12-03T05:03:53.571Z",
+      "description": "Sandman Software Systems Inc. is seeking a technically skilled and detail-oriented QA Automation Engineer to develop, maintain, and improve automated testing solutions across its software projects. The role focuses on building and maintaining end-to-end automated testing scripts, regression testing, and continuous improvement of testing frameworks. The successful candidate will work closely with the Quality Assurance (QA) and Information Technology (IT) teams to improve testing coverage, efficiency, and reliability. Key Responsibilities: Test Automation Development & Maintenance: Develop, execute, and maintain end-to-end automated test scripts for web applications and business workflows. Build and improve reusable automation components and existing testing frameworks. Troubleshoot failed scripts, investigate root causes, and improve automation reliability. Automate functional, regression, end-to-end, and applicable negative or edge-case scenarios. QA Testing & Continuous Improvement: Collaborate with Manual QA testers to capture end-to-end test case scenarios. Additionally, identify and prioritize suitable automation opportunities. Ensure automated tests align with business requirements and expected system behavior. Support API, backend, and data validation testing where applicable. Evaluate testing tools and recommend improvements to automation coverage, efficiency, and maintainability. Collaboration & Reporting: Work with Manual QA testers and IT on automation requirements, technical dependencies, and integrations. Maintain documentation of scripts, test results, and technical issues. Monitor and report automation performance, including coverage, execution time, and script reliability. Qualifications: Bachelor's degree in Computer Science, Information Technology, or a related field is preferred. At least 2 years of actual building and maintaining end-to-end test scripts as QA Automation Engineer or similar experience, preferably with a background in functional and regression testing. Proficiency in at least one automation framework, such as Robot Framework, Selenium, Playwright, or equivalent. Working knowledge of at least one programming or scripting language, such as Python, Java, JavaScript, or TypeScript. Experience writing, debugging, and maintaining automation scripts. Familiarity with API testing tools (e.g., Postman), Git, and software development lifecycle practices. Knowledge of SQL, CI/CD pipelines, or mobile automation tools is an advantage. Strong analytical, problem-solving, and communication skills. Ability to work independently and collaborate effectively with cross-functional teams. What We Offer: We offer a competitive compensation and benefits package, including: Base Salary: Competitive, commensurate with experience. Paid Time Off: 13 days of vacation leave. Healthcare: Comprehensive HMO coverage. Bonuses: Quarterly performance-based incentives. Growth : Annual merit-based salary increases and opportunities for technical development.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 75,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -3508,69 +3724,9 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "cerebras",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "surveymonkey",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "standardbots",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "certifyos",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "blooming-health",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "bidgely-inc",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Certa",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hims-and-hers",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "YouTrip",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "source": "Marex",
@@ -3628,6 +3784,26 @@
       "count": 5
     },
     {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Monzo",
       "status": "ok",
       "count": 0
@@ -3653,62 +3829,62 @@
       "count": 10
     },
     {
-      "source": "Search: Vietnam|QA Engineer",
+      "source": "Search: Taiwan|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|QA Automation Engineer",
+      "source": "Search: Taiwan|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|SDET",
+      "source": "Search: Taiwan|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|Software Tester",
+      "source": "Search: Taiwan|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|Test Engineer",
+      "source": "Search: Taiwan|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|Software Engineer in Test",
+      "source": "Search: Taiwan|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|QA Engineer",
+      "source": "Search: Hong Kong|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|QA Automation Engineer",
+      "source": "Search: Hong Kong|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|SDET",
+      "source": "Search: Hong Kong|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|Software Tester",
+      "source": "Search: Hong Kong|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|Test Engineer",
+      "source": "Search: Hong Kong|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|Software Engineer in Test",
+      "source": "Search: Hong Kong|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -3813,42 +3989,7 @@
       "count": 0
     },
     {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
+      "source": "Detail: YouTrip",
       "status": "ok",
       "count": 1
     },
@@ -3894,6 +4035,46 @@
     },
     {
       "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
       "status": "ok",
       "count": 1
     },
