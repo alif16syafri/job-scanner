@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T02:58:38.378Z",
-  "searchCursor": 108,
-  "hiringCafeCursor": 15,
-  "employerCursor": 7,
+  "updatedAt": "2026-12-08T16:40:25.786Z",
+  "searchCursor": 0,
+  "hiringCafeCursor": 16,
+  "employerCursor": 19,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -267,7 +267,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Cermati"
       ],
@@ -296,7 +296,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Cermati"
       ],
@@ -333,7 +333,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "PayPay"
       ],
@@ -368,7 +368,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "PayPay"
       ],
@@ -398,12 +398,12 @@
       "title": "QA Engineer",
       "company": "Justlife",
       "location": "",
-      "description": "Thanks for visiting our Career Page. Please review our open positions and apply to the positions that match your qualifications. Current Openings Field Sales Executive – Speciality Services Dubai, Dubai, United Arab Emirates Operations Support Executive Dubai, Dubai, United Arab Emirates Business and Operations - KSA Operations Executive - Remote Egypt Business and Operations - KSA Business Development Account Executive - Home Cleaning Dubai, Dubai, United Arab Emirates Business Development Account Manager - Home Cleaning Dubai, Dubai, United Arab Emirates Business Development Business Operations Manager Dubai, Dubai, United Arab Emirates Business Development Category Manager Dubai, Dubai, United Arab Emirates Business Development Telesales Executive - Outbound Dubai, Dubai, United Arab Emirates Business Development Engineering QA Engineer Dubai, Dubai, United Arab Emirates Engineering QA Engineer - Remote Turkey Engineering QA Engineer - Remote India Engineering Fulfillment - CX Customer Relations Supervisor Dubai, Dubai, United Arab Emirates Fulfillment - CX Fulfilment Operations Manager – Supply & Fulfilment Dubai, United Arab Emirates Fulfilment Marketing Performance Team Lead Dubai, United Arab Emirates Marketing Social Media Executive Dubai, Dubai, United Arab Emirates Marketing Quality Head Housekeeping Trainer Dubai, United Arab Emirates Quality",
+      "description": "Thanks for visiting our Career Page. Please review our open positions and apply to the positions that match your qualifications. Current Openings Field Sales Executive – Speciality Services Dubai, Dubai, United Arab Emirates Operations Support Executive Dubai, Dubai, United Arab Emirates Business and Operations - KSA Operations Executive - Remote Egypt Business and Operations - KSA Business Development Account Executive - Home Cleaning Dubai, Dubai, United Arab Emirates Business Development Account Manager - Home Cleaning Dubai, Dubai, United Arab Emirates Business Development Business Operations Manager Dubai, Dubai, United Arab Emirates Business Development Category Manager Dubai, Dubai, United Arab Emirates Business Development Telesales Executive - Outbound Dubai, Dubai, United Arab Emirates Business Development Engineering QA Engineer Dubai, Dubai, United Arab Emirates Engineering QA Engineer - Remote Turkey Engineering QA Engineer - Remote India Engineering Fulfillment - CX Customer Relations Supervisor Dubai, Dubai, United Arab Emirates Fulfillment - CX Fulfilment Operations Manager – Supply & Fulfilment Dubai, United Arab Emirates Fulfilment Marketing Performance Team Lead Dubai, United Arab Emirates Marketing Social Media Executive Dubai, Dubai, United Arab Emirates Marketing People and Culture Organizational Development & People Analytics Manager Dubai, Dubai, United Arab Emirates People and Culture Quality Head Housekeeping Trainer Dubai, United Arab Emirates Quality",
       "url": "https://career.justlife.com",
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Justlife"
       ],
@@ -432,7 +432,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "YouTrip"
       ],
@@ -462,7 +462,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Brankas"
       ],
@@ -491,7 +491,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Stockbit"
       ],
@@ -525,7 +525,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Justlife"
       ],
@@ -559,7 +559,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Justlife"
       ],
@@ -595,7 +595,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Justlife"
       ],
@@ -636,7 +636,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "idataraya"
       ],
@@ -664,7 +664,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -692,7 +692,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -718,7 +718,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Wise"
       ],
@@ -746,7 +746,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Wise"
       ],
@@ -805,7 +805,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Wise"
       ],
@@ -833,7 +833,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Wise"
       ],
@@ -1103,7 +1103,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1141,7 +1141,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1170,7 +1170,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1203,7 +1203,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1231,7 +1231,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1261,7 +1261,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1290,7 +1290,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1324,7 +1324,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1357,7 +1357,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1734,7 +1734,7 @@
       "description": "What You’ll Do Collaboration: Work closely with Engineering and Product teams to develop comprehensive test strategies for new features and releases across WEB, API, and MOBILE (iOS, Android) platforms Test Management: Create and update automated tests when feature changes. Incrementally expand automation coverage based on the backlog, continuously reducing the scope of manual regression Test Execution: Actively contribute to increasing automated test coverage for end-to-end, smoke, and regression tests across UI, BE and MOBILE components. Develop ad-hoc testing scripts as necessary. Test Optimization: Address flaky tests by prioritizing their fixes and cover manually caught or customer-reported bugs with automated tests What We’re Looking For (Core Requirements) Trading Workflow Familiarity: Understanding of trading workflows, including order matching, order lifecycle, market data, trade data, and risk Protocol Familiarity: Experience testing REST API, Web-Sockets, GraphQL, and JSON-RPC protocols, especially in the context of trading systems Tool Proficiency: Familiarity with some of the following: UI Automation: Selenium WebDriver, Playwright, Cypress, BDD Cucumber BE Automation: Rest-Assured, Karate, PyTest, Postman, SOAPUI Mobile Automation: Appium, Detox, Katalon Test Management: Testrail, Jira Xray, Zephyr, Allure CI/CD: Github Actions, Jenkins, AWS Codebuild Log Analysis: Grafana, Splunk, Datadog, ELK stack Others: Firebase, AWS Device Farm, Browserstack, Lambdatest Programming Proficiency: Proficient in Python/Golang and Typescript. Preferred Qualifications Domain Experience: Prior experience with cryptocurrency exchanges, trading platforms, or fintech Blockchain/DeFi Exposure: Familiarity with Blockchain or DeFi applications, including interactions with Web-3 wallets like Metamask Performance and Load Testing: Experience with tools like K6, JMeter, Locust Security Testing: Experience with tools like OWASP ZAP, BurpSuite",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T23:50:28.708Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1937,7 +1937,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-02T22:43:13.829Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Cermati"
       ],
@@ -1972,7 +1972,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Cermati"
       ],
@@ -2006,7 +2006,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Wise"
       ],
@@ -2647,7 +2647,7 @@
       "source": "hims-and-hers",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "web-search",
         "hims-and-hers"
@@ -3084,7 +3084,7 @@
       "datePosted": "2026-09-02T12:05:06.175+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Certa"
       ],
@@ -3119,7 +3119,7 @@
       "datePosted": "2026-11-18T20:58:05.988+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3147,7 +3147,7 @@
       "datePosted": "2026-10-19T17:49:22.370+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3175,7 +3175,7 @@
       "datePosted": "2026-10-30T14:45:35.163+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3201,9 +3201,9 @@
       "description": "%HEADER_COMPANY_WEBSITE%%HEADER_EMPLOYEES%J-CPT-11838 Quality Assurance Confirming Virtual AssistantWorldwide%LABEL_POSITION_TYPE_REMOTE%%LABEL_POSITION_TYPE_FULL_TIME%Operations%BREADCRUMB_JOB_OPENINGS%J-CPT-11838 Quality Assurance Confirming Virtual Assistant%BUTTON_APPLY_TO_POSITION%%BUTTON_APPLY_USING_LINKED_IN%APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for faster processing.Log in using your 20four7VA-issued email address to access the portal.If you’ve just logged in to the Team Portal, please proceed to review the Independent Contractor Opportunity outlined below.💡 Quick Tip: Upload your resume first—this will automatically populate most of the fields in the application form. Let the magic happen!If you're interested in this opportunity, click APPLY TO POSITION to proceed.********************************************************************Title: J-CPT-11838 Quality Assurance Confirming Virtual AssistantIndependent Contractor – J-CPT-11838 Quality Assurance Confirming Virtual Assistant/Business Support VA/Operations/Intermediate-Advanced Level (Remote).Overview20four7VA is seeking offshore independent contractors to deliver remote services to clients worldwide, with a primary focus on developed markets such as the United States, the United Kingdom, Canada, and Australia.A multi-state bath remodeling company and authorized dealer of leading bath brands, operating in 22 states with a high-volume in-home appointment call center, is seeking Quality Assurance Confirming Virtual Assistants to verify every appointment its call center agents set.The VA will listen to recorded appointment-setting calls, confirm that agents followed the script and SOPs, and verify that each appointment meets the criteria for dispatching a designer to the home: all homeowners and decision-makers will be present, the address is correct, and the project is in scope. Confirmed appointments are dispositioned so they can be issued without extra calls to the homeowner.Accuracy, attention to detail, and consistent judgment are the priorities, and full training is provided on the company’s criteria, scripts, and systems.The objective of each engagement is to assist the client in improving business efficiency, enhancing service delivery, or supporting operational functions through high-quality, task-specific services rendered by a qualified contractor.Scope of ServicesContractors will be required to provide services that align with the following client tasks:Appointment Call Auditing• Review and analyze inbound and outbound appointment-setting calls to ensure agent adherence to standard operatingprocedures (SOPs)• Confirm that agents followed the script and covered every required point• Identify and document any deviations from SOPs and provide constructive feedback to the respective agentsAppointment Criteria Evaluation• Develop a thorough understanding of the criteria required for dispatching designers to conduct in-home consultations• Verify that all homeowners and decision-makers will be present for the appointment• Confirm the address, appointment date and time, arrival window, ownership, and project scope• Assess each appointment based on the established criteria to determine its validity and eligibility for an in-home designconsultation• Disposition confirmed appointments in the system and flag those that need follow-upDocumentation & Reporting• Maintain accurate and detailed records of each audited call, highlighting key observations and areas of improvement• Collaborate with team supervisors to create actionable reports summarizing daily findings 20four7VAFeedback & Training• Provide regular feedback to call center agents based on call auditing results• Collaborate with the training team to identify recurring issues and contribute to the development of targeted trainingprogramsCross-Functional Collaboration & Continuous Improvement• Work closely with installation teams to understand specific requirements and expectations for customer home visits• Communicate effectively with various departments to address concerns related to call quality and criteria fulfillment• Proactively identify opportunities for process improvement within the quality assurance framework• Contribute to the development and refinement of SOPs and dispatching criteriaEach engagement is based on a defined scope of work and is governed by an independent contractor agreement. Services must be performed professionally, with adherence to any timelines, guidelines, and deliverables agreed upon in writing.SkillsThe Contractor must demonstrate proficiency in the following, depending on the Client’s requirements:Strong attention to detail and commitment to accuracy and precision requiredExcellent written and verbal communication skills requiredAbility to adapt to changing priorities and handle multiple tasks simultaneously requiredAbility to work independently and research answers to questions requiredPrevious experience in quality assurance, call auditing, or a related field strongly preferredProficiency with documentation and analysis software and tools preferredFamiliarity with bathroom remodel installation processes a plusIDEAL CANDIDATE PROFILE• Exceptionally detail-oriented and accurate when reviewing calls and records• Consistent and objective when applying established criteria• Strong listener who catches missing or unclear information• Comfortable working through a high volume of calls efficiently• Clear and constructive when giving feedback• Reliable with shift schedules, including alternating weekday and Saturday shiftsAPPLICATION SOFTWARE KNOWLEDGEABLE / REQUIRED• CRM and Appointment Management System (e.g., Salesforce or Similar; Training Provided)• Call Recording and Phone System (e.g., RingCentral or Similar; Training Provided)• QA Criteria and Disposition Tools (Training Provided)• Google Workspace or Microsoft 365Work ScheduleContracted Hours per Week: 40 HoursScheduled Working Days: Alternating Weekly Between Monday–Friday and Tuesday–SaturdayDaily Working Time: EST. Open and flexible with scheduling.Note: The Company will make reasonable efforts to align the Assigned VA’s schedule with the Client’s preferred hours as set forth above. However, availability may vary based on time zones, capacity, and the contracted hours set in this SOW. Any changes must be mutually agreed to in writing through a revised SOW.Terms of EngagementContractors will operate under a Master Services Agreement and a Statement of WorkThis is not an offer of employment; contractors are not employees of 20four7VA or any clientAll compensation is processed through 20four7VA according to the terms of the engagementRole Summary & RequirementsREQUIRED SERVICE: Business Support/OpearationsREQUESTED EXPERIENCE TIER LEVEL: Intermediate, Advanced LevelContracted Hours per Week: 40 hours/weekDaily Working Time: EST. Open and flexible with scheduling.Scheduled Working Days: Alternating Weekly Between Monday–Friday and Tuesday–SaturdayREPORTING TO/POC: To Be DeterminedNumber of VAs: 5GENDER PREFERENCE: NoneLANGUAGES SPOKEN/PREFERENCE: English ACCENT PREFERENCE: Level A–B (Native or Near-Native English Accent Required)REGION PREFERENCES: Philippines Preferred; Open to Other RegionsWhat we offerCompetitive ratesWeekly paymentsVarious open roles are availableFree training and upskillingConstant support and guidanceA vibrant community always ready to support youAnd more!%BUTTON_APPLY_TO_POSITION%%BUTTON_APPLY_USING_LINKED_IN%%FOOTER_POWERED_BY%breezy",
       "datePosted": null,
       "verified": true,
-      "source": "20four7VA",
+      "source": "Remotejobify",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "Remotejobify",
         "20four7VA"
@@ -3511,7 +3511,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-12-07T09:49:15.459Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
       "sources": [
         "YouTrip"
       ],
@@ -3879,6 +3879,42 @@
         ],
         "rejections": []
       }
+    },
+    "0466a3dd29f6153a2aed": {
+      "title": "Test Automation Manager",
+      "company": "Bupa Hong Kong",
+      "url": "https://hiringcafe.com/job/test-automation-manager-bupa-hong-kong-ngau-tau-kok-kwun-tong-district-e4rzpvmydghpzimr",
+      "verified": false,
+      "location": "Ngau Tau Kok, Kwun Tong District, Hong Kong",
+      "employment": "Full Time",
+      "datePosted": "2026-11-13T00:00:00.000Z",
+      "description": "The Test Automation Manager for Bupa HK (Health Insurance & Health Services) is responsible for defining and delivering the test automation strategy, frameworks and capabilities to improve software quality, accelerate delivery and reduce manual testing effort. The role leads the design, development and maintenance of reusable automated tests across front-end, API, integration and back-end systems, embedding continuous testing within CI/CD pipelines across Agile, Scrum, Waterfall and hybrid delivery environments. Working closely with project managers, solution architects, business analysts, developers, application specialists and business users, the role establishes risk-based automation coverage, oversees test execution and defect resolution, and provides clear reporting on quality and release readiness. The role also leads and coaches the testing team and manages vendors to build sustainable automation capabilities and support reliable technology delivery. Responsibilities Define and drive the test automation strategy, roadmap and standards across projects and programmes, prioritising high-value, risk-based coverage for functional, integration and regression testing. Lead the design, development and maintenance of scalable, reusable automation frameworks and test suites covering web, mobile, API and back-end applications. Partner with developers and DevOps teams to integrate automated tests into CI/CD pipelines, establish quality gates and enable early defect detection and continuous feedback. Evaluate and select automation tools and manage relevant vendors, balancing technical suitability, maintainability, licensing costs and business value. Work with business analysts, product teams and business users to translate requirements and acceptance criteria into automated scenarios, aligning coverage with critical business journeys and supporting SIT and UAT. Establish and report automation metrics, including coverage, execution time, test reliability, defect leakage and manual effort reduction, to guide continuous improvement and release readiness decisions. Oversee automated test execution, investigate failures, distinguish application defects from script or environment issues, and coordinate defect resolution, retesting and root cause analysis. Establish coding, review, version control and documentation standards for automation assets; coordinate test environments, test data and service virtualisation in line with data privacy and security requirements. Coordinate internal teams, external vendors and onshore/offshore engineers to manage automation scope, estimates, resources, dependencies and delivery milestones. Identify opportunities to extend automation to performance and other non-functional testing, working with specialist teams, and support related ad-hoc initiatives as required. Carry out all duties in accordance with Bupa’s policies and procedures Lead and coach QA and automation engineers, providing hands-on technical guidance, code reviews and structured knowledge sharing to strengthen automation skills and engineering practices. Drive sustainable adoption of test automation across Bupa HK, balancing automated and manual testing to improve delivery speed, quality and operational reliability. Requirements Bachelor’s degree or above in computer science, information systems, or a related discipline Minimum 8 years of experience in software testing or quality engineering, including substantial hands-on test automation experience and experience leading testing teams or automation initiatives. Proven experience defining automation strategies and building maintainable web, mobile and API test frameworks for medium-sized to large projects involving complex integrations, multiple stakeholders and geographically distributed teams. Strong programming and debugging skills in languages such as Java, JavaScript/TypeScript or Python, with hands-on experience in tools such as Playwright, Selenium, Cypress or Appium and API testing tools or libraries. Practical experience integrating automated testing with CI/CD pipelines and Git-based version control, together with knowledge of SQL, test data management, IT architecture, APIs and system integration. Strong understanding of SDLC, Agile/Scrum, Waterfall and risk-based testing, including regression, system integration, UAT and defect management; experience in insurance or health services is an advantage. Demonstrated team leadership, coaching and vendor management skills, with strong analytical and problem-solving capabilities and the ability to communicate technical risks, quality metrics and delivery priorities clearly to technical and business stakeholders. Fluent English with strong presentation, technical documentation and report writing skills; relevant testing or test automation certification, such as ISTQB, is an advantage. Benefits Bupa offers 5 days’ work per week and comprehensive remuneration packages including base salary, study assistance plan, company pension plan, life and medical benefit, dental benefit, annual leave, examination leave, etc. Bupa is an equal opportunity employer and welcomes applications from qualified candidates. Information provided will be treated in strict confidence and only be used for consideration of application with Bupa. Personal data collected will be used for recruitment purposes only. Bupa will be in touch for any opportunities that matches your profile. All personal data of unsuccessful application will be destroyed 24 months from the date of receiving the application. Full version of Data Privacy Notice available upon request. What we offer? Pension Plan Paid Time Off Work From Home Training & Development Performance Bonus",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-08T16:40:25.786Z",
+      "lastSeen": "2026-12-08T16:40:25.786Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 75,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -3888,64 +3924,14 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "Monzo",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "GitLab",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Remote",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "source": "www.techtarget.com",
+      "source": "Certa",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "cerebras",
+      "source": "hims-and-hers",
       "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "surveymonkey",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "standardbots",
-      "status": "ok",
-      "count": 3
-    },
-    {
-      "source": "certifyos",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "blooming-health",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "bidgely-inc",
-      "status": "ok",
-      "count": 2
+      "count": 4
     },
     {
       "source": "Cermati",
@@ -4028,62 +4014,87 @@
       "count": 5
     },
     {
-      "source": "Search: France|QA Engineer",
+      "source": "Monzo",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: France|QA Automation Engineer",
+      "source": "GitLab",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: France|SDET",
+      "source": "Remote",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: France|Software Tester",
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "Search: Europe remote|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: France|Test Engineer",
+      "source": "Search: Europe remote|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: France|Software Engineer in Test",
+      "source": "Search: Europe remote|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Ireland|QA Engineer",
+      "source": "Search: Europe remote|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Ireland|QA Automation Engineer",
+      "source": "Search: Europe remote|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Ireland|SDET",
+      "source": "Search: Europe remote|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Ireland|Software Tester",
+      "source": "Search: Worldwide remote|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Ireland|Test Engineer",
+      "source": "Search: Worldwide remote|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Ireland|Software Engineer in Test",
+      "source": "Search: Worldwide remote|SDET",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Worldwide remote|Software Tester",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Worldwide remote|Test Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Worldwide remote|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -4188,56 +4199,6 @@
       "count": 0
     },
     {
-      "source": "Detail: Trust Wallet",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: 20four7VA",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Welo Global",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: BTSE",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: CoverGo",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "Detail: YallaPlay",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Fuelerate",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Alpaca",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: EULER",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "Detail: Cermati",
       "status": "ok",
       "count": 1
@@ -4324,6 +4285,56 @@
     },
     {
       "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Trust Wallet",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: 20four7VA",
+      "status": "error",
+      "message": "HTTP 404"
+    },
+    {
+      "source": "Detail: Welo Global",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: BTSE",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: CoverGo",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "Detail: YallaPlay",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Fuelerate",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Alpaca",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: EULER",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Binance",
       "status": "ok",
       "count": 1
     }
