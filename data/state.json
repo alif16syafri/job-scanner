@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T09:49:15.459Z",
-  "searchCursor": 96,
-  "hiringCafeCursor": 14,
-  "employerCursor": 25,
+  "updatedAt": "2026-12-08T02:58:38.378Z",
+  "searchCursor": 108,
+  "hiringCafeCursor": 15,
+  "employerCursor": 7,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -267,7 +267,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Cermati"
       ],
@@ -296,7 +296,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Cermati"
       ],
@@ -333,7 +333,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "PayPay"
       ],
@@ -368,7 +368,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "PayPay"
       ],
@@ -398,12 +398,12 @@
       "title": "QA Engineer",
       "company": "Justlife",
       "location": "",
-      "description": "Thanks for visiting our Career Page. Please review our open positions and apply to the positions that match your qualifications. Current Openings Field Sales Executive – Speciality Services Dubai, Dubai, United Arab Emirates Operations Support Executive Dubai, Dubai, United Arab Emirates Business and Operations - KSA Operations Executive - Remote Egypt Business and Operations - KSA Business Development Account Executive - Home Cleaning Dubai, Dubai, United Arab Emirates Business Development Account Manager - Home Cleaning Dubai, Dubai, United Arab Emirates Business Development Business Operations Manager Dubai, Dubai, United Arab Emirates Business Development Category Manager Dubai, Dubai, United Arab Emirates Business Development Telesales Executive - Outbound Dubai, Dubai, United Arab Emirates Business Development Engineering QA Engineer Dubai, Dubai, United Arab Emirates Engineering QA Engineer - Remote Turkey Engineering QA Engineer - Remote India Engineering Fulfillment - CX Customer Relations Supervisor Dubai, Dubai, United Arab Emirates Fulfillment - CX Fulfilment Operations Manager – Supply & Fulfilment Dubai, United Arab Emirates Fulfilment Marketing CRM Executive Dubai, Dubai, United Arab Emirates Marketing Performance Team Lead Dubai, United Arab Emirates Marketing Social Media Executive Dubai, Dubai, United Arab Emirates Marketing Quality Head Housekeeping Trainer Dubai, United Arab Emirates Quality",
+      "description": "Thanks for visiting our Career Page. Please review our open positions and apply to the positions that match your qualifications. Current Openings Field Sales Executive – Speciality Services Dubai, Dubai, United Arab Emirates Operations Support Executive Dubai, Dubai, United Arab Emirates Business and Operations - KSA Operations Executive - Remote Egypt Business and Operations - KSA Business Development Account Executive - Home Cleaning Dubai, Dubai, United Arab Emirates Business Development Account Manager - Home Cleaning Dubai, Dubai, United Arab Emirates Business Development Business Operations Manager Dubai, Dubai, United Arab Emirates Business Development Category Manager Dubai, Dubai, United Arab Emirates Business Development Telesales Executive - Outbound Dubai, Dubai, United Arab Emirates Business Development Engineering QA Engineer Dubai, Dubai, United Arab Emirates Engineering QA Engineer - Remote Turkey Engineering QA Engineer - Remote India Engineering Fulfillment - CX Customer Relations Supervisor Dubai, Dubai, United Arab Emirates Fulfillment - CX Fulfilment Operations Manager – Supply & Fulfilment Dubai, United Arab Emirates Fulfilment Marketing Performance Team Lead Dubai, United Arab Emirates Marketing Social Media Executive Dubai, Dubai, United Arab Emirates Marketing Quality Head Housekeeping Trainer Dubai, United Arab Emirates Quality",
       "url": "https://career.justlife.com",
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Justlife"
       ],
@@ -432,7 +432,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "YouTrip"
       ],
@@ -462,7 +462,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Brankas"
       ],
@@ -491,7 +491,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Stockbit"
       ],
@@ -525,7 +525,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Justlife"
       ],
@@ -559,7 +559,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Justlife"
       ],
@@ -595,7 +595,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Justlife"
       ],
@@ -636,7 +636,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "idataraya"
       ],
@@ -664,7 +664,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -692,7 +692,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -718,7 +718,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Wise"
       ],
@@ -746,7 +746,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Wise"
       ],
@@ -805,7 +805,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Wise"
       ],
@@ -833,7 +833,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Wise"
       ],
@@ -1103,7 +1103,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1141,7 +1141,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1170,7 +1170,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1203,7 +1203,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1231,7 +1231,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1261,7 +1261,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1290,7 +1290,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1324,7 +1324,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1357,7 +1357,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1559,14 +1559,14 @@
     "5c97a065b2072703c7a1": {
       "title": "What are an SDET’s roles and responsibilities?",
       "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
-      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Tech giants urge encryption upgrades after NSA warning For banks, post-quantum security presents huge risks Anthropic’s AI quantum findings put future encryption under scrutiny Chinese open source AI pervades U.S. business. Restricting it is hard Webinars December 8, 2026, 2:00 PM ET Bypass the Power Bottleneck - Allan Schurr & Kosta Papasideris, ERock (Replay Webinar) On-demand 24 min From production signals to informed fixes with groundcover and Kiro On-demand 30 min Work Where You Want: Bringing Production Context to Engineers and Agents On-demand 54 min Future-ready Fall Protection for the 5G Telecom Tower Era View all What We're Reading Computer Weekly Has AI really broken data encryption? What you need to know CIO Dive The tech industry has an AI fluency problem NPR House passes BAAJA permitting reform bill View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure Strategies for self-managed and hybrid LLM deployments By Kerry Doyle New AWS framework, dev tools pledge AI gains, but face org friction By Ben Lutkevich AI automation for legacy systems and existing workflows By George Lawton This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
+      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular For banks, post-quantum security presents huge risks Tech giants urge encryption upgrades after NSA warning Anthropic’s AI quantum findings put future encryption under scrutiny Chinese open source AI pervades U.S. business. Restricting it is hard Webinars December 15, 2026, 2:00 PM ET Data Quality: The Hidden Risk Behind Your Customer-Facing AI December 10, 2026, 11:00 AM ET Ask Your Infrastructure: Using AI to Find Risk Before It Finds You with Presidio and NetApp December 10, 2026, 10:00 AM ET Key Management as Code with Azure Managed HSM December 8, 2026, 2:00 PM ET Bypass the Power Bottleneck - Allan Schurr & Kosta Papasideris, ERock (Replay Webinar) View all What We're Reading The New York Times Scams, Lawsuits and Data Centers: The Man Married to Alice Huang Fast Forward AI speed is creating new bottlenecks Cybersecurity Dive Cybersecurity experts urge calm as government encryption warnings spark confusion View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure Trump signs BAAJA, putting new power costs on data centers By Shane Snider AWS re:Invent 2026 conference guide By Erin Sullivan The cloud bill isn’t the problem — it’s the receipt By David Linthicum This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
       "company": "www.techtarget.com",
       "location": "",
       "verified": true,
       "source": "www.techtarget.com",
       "searchMarket": "Netherlands",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-06T02:19:51.488Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "web-search",
         "www.techtarget.com"
@@ -1734,7 +1734,7 @@
       "description": "What You’ll Do Collaboration: Work closely with Engineering and Product teams to develop comprehensive test strategies for new features and releases across WEB, API, and MOBILE (iOS, Android) platforms Test Management: Create and update automated tests when feature changes. Incrementally expand automation coverage based on the backlog, continuously reducing the scope of manual regression Test Execution: Actively contribute to increasing automated test coverage for end-to-end, smoke, and regression tests across UI, BE and MOBILE components. Develop ad-hoc testing scripts as necessary. Test Optimization: Address flaky tests by prioritizing their fixes and cover manually caught or customer-reported bugs with automated tests What We’re Looking For (Core Requirements) Trading Workflow Familiarity: Understanding of trading workflows, including order matching, order lifecycle, market data, trade data, and risk Protocol Familiarity: Experience testing REST API, Web-Sockets, GraphQL, and JSON-RPC protocols, especially in the context of trading systems Tool Proficiency: Familiarity with some of the following: UI Automation: Selenium WebDriver, Playwright, Cypress, BDD Cucumber BE Automation: Rest-Assured, Karate, PyTest, Postman, SOAPUI Mobile Automation: Appium, Detox, Katalon Test Management: Testrail, Jira Xray, Zephyr, Allure CI/CD: Github Actions, Jenkins, AWS Codebuild Log Analysis: Grafana, Splunk, Datadog, ELK stack Others: Firebase, AWS Device Farm, Browserstack, Lambdatest Programming Proficiency: Proficient in Python/Golang and Typescript. Preferred Qualifications Domain Experience: Prior experience with cryptocurrency exchanges, trading platforms, or fintech Blockchain/DeFi Exposure: Familiarity with Blockchain or DeFi applications, including interactions with Web-3 wallets like Metamask Performance and Load Testing: Experience with tools like K6, JMeter, Locust Security Testing: Experience with tools like OWASP ZAP, BurpSuite",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T23:50:28.708Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1937,7 +1937,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-02T22:43:13.829Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Cermati"
       ],
@@ -1972,7 +1972,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Cermati"
       ],
@@ -2006,7 +2006,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Wise"
       ],
@@ -2397,7 +2397,7 @@
       "source": "cerebras",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "web-search",
         "cerebras"
@@ -2432,7 +2432,7 @@
       "source": "surveymonkey",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "web-search",
         "surveymonkey"
@@ -2512,7 +2512,7 @@
       "source": "certifyos",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "web-search",
         "certifyos"
@@ -2581,7 +2581,7 @@
       "source": "bidgely-inc",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "web-search",
         "bidgely-inc"
@@ -2878,7 +2878,7 @@
       "datePosted": "2026-07-15T10:44:57.830+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "cerebras"
       ],
@@ -2907,7 +2907,7 @@
       "datePosted": "2026-09-09T22:33:33.947+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "cerebras"
       ],
@@ -2938,7 +2938,7 @@
       "datePosted": "2026-09-18T16:27:48.837+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "cerebras"
       ],
@@ -2966,7 +2966,7 @@
       "datePosted": "2026-11-20T21:50:46.517+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "cerebras"
       ],
@@ -2992,7 +2992,7 @@
       "datePosted": "2026-09-22T22:10:37.248+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "standardbots"
       ],
@@ -3021,7 +3021,7 @@
       "datePosted": "2026-09-18T14:13:11.154+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "standardbots"
       ],
@@ -3049,7 +3049,7 @@
       "datePosted": "2026-11-04T10:04:01.243+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "bidgely-inc"
       ],
@@ -3203,7 +3203,7 @@
       "verified": true,
       "source": "20four7VA",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "Remotejobify",
         "20four7VA"
@@ -3511,7 +3511,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-12-07T09:49:15.459Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
       "sources": [
         "YouTrip"
       ],
@@ -3715,6 +3715,170 @@
         ],
         "rejections": []
       }
+    },
+    "70151fe9e35f00aa297b": {
+      "title": "(Senior) Software Development Engineer in Test",
+      "company": "Gogolook",
+      "url": "https://hiringcafe.com/job/senior-software-development-engineer-in-test-gogolook-taipei-taipei-iw8keutmcktlxquo",
+      "verified": false,
+      "location": "Taipei, Taipei, Taiwan",
+      "employment": "Full Time",
+      "datePosted": "2026-10-27T06:56:01.866Z",
+      "description": "About us Gogolook is a leading TrustTech company founded in 2012 and listed on the Taiwan Stock Exchange in 2025 under the stock code 6902. With \"Build for Trust\" as its core value, the company has expanded its business from Asia to Europe and America. Gogolook’s AI technology is built on the world's largest database of digital scam data, encompassing phone numbers, websites, virtual currency wallet addresses, and other factors. The company provides diverse anti-scam and fintech services for both consumers and businesses. Its anti-scam offerings include the digital anti-scam app \"Whoscall\" and a range of enterprise scam prevention solutions in combination with \"ScamAdviser.\" The Fintech BU empowers consumers through data-driven financial services and inclusive lending: Roo.Cash（袋鼠金融）offers transparent matchmaking for financial products like credit cards, while JUJI（招財麻吉）provides an innovative microloan service for rapid, convenient funding during urgent financial needs. A foundation member of the Global Anti-Scam Alliance (GASA), Gogolook has also teamed up with a number of institutes such as the Taiwan National Police Agency Criminal Investigation Bureau, the Financial Supervisory Service of South Korea, Thai Royal Police, the Fukuoka city and Shibuya City government, the Philippines Cybercrime Investigation and Coordinating Center, and the Royal Malaysia Police and state government to fight scam, dedicated to creating a \"scam-free environment.\" Why you should join Gogolook Influential products: What we make are meaningful products that create values for society and defend against frauds. Emphasize self-growth: We encourage technical community activities, subsidize tickets for conferences and workshops so that learning is continuously supported by the company. Unleash your talent: We respect the professional opinions of everyone, encourage team members to discuss with each other, and make awesome products together. Transparent culture: We publicly share the company's information to all, every member can read and feedback, and become a part of participating in the proposal. About the Role We're looking for a Senior SDET to join the Free & AD iOS Squad in our Anti-Scam BU. You'll own quality for our iOS app and support Android test automation, helping us build strong mobile testing on both platforms. You'll work closely with PMs, Designers, and Engineers (Mobile and Backend), from ideation and spec refinement through test planning to launch. You'll do more than find bugs: you'll help the team spot risks early and build quality into every stage of development. Your Missions Be part of the full product lifecycle : Build a deep understanding of product goals, user scenarios, and business value. Work with your squad on test strategies and test plans, and write test cases. Early in the requirements and spec phase, raise risks, edge cases, and testing concerns from a user and product perspective. Own iOS test automation : Build and maintain a stable, maintainable UI/E2E test framework with Swift + XCUITest. Support Android test automation : Help maintain and extend our Python + Appium framework, and design reusable test modules and data structures. Integrate with CI/CD : Run automated tests in CI/CD pipelines (e.g., GitHub Actions, GitLab CI, CircleCI) at the PR, nightly, and pre-release stages, as part of our release health gate. Raise the bar on test code : Write maintainable test code in Swift and Python, and help QA and engineers make their automated tests easier to read and maintain. Improve testability : Work with QA and engineering on test-friendly design, including test environment strategy, feature flag and config design, and process improvements. Ad testing : Own in-app ad testing. This covers ad SDK integration, rendering across ad formats (banner, interstitial, native, rewarded, etc.), mediation and ad request flows, and the accuracy of impression and click tracking. You'll also assess how ads affect app performance and stability, such as launch time, memory, and crashes. What You'll Bring 3–5+ years of experience in test automation or as an SDET, with solid hands-on mobile app testing and automation. Strong product sense. You understand product goals, user needs, and business context, and you set testing focus and priorities based on how much a feature matters to users and the business, rather than only checking against the spec. Hands-on experience building or maintaining iOS test automation with Swift + XCUITest. Proficiency in Swift, with the ability to write clean, maintainable test code. Strong grasp of testing fundamentals and the test pyramid: you can design the right test strategy and coverage, and judge what should and shouldn't be automated. Ability to turn test frameworks into well-documented internal products that QA and engineering can easily adopt and extend. Nice to Have Hands-on test automation experience on both iOS and Android, especially with Python + Appium. Familiarity with the iOS development ecosystem (e.g., Xcode, TestFlight, Fastlane). Hands-on experience testing mobile app ads, such as: Ad SDK integrations, e.g., Google AdMob, Google Ad Manager Mediation and waterfall/bidding validation Ad event tracking and data reconciliation Privacy compliance testing, e.g., ATT and GDPR/CMP consent flows Experience integrating automated tests into CI/CD pipelines and using them for release decisions (e.g., release gates, smoke checks). Proficiency with network debugging and API testing tools: Use proxy tools such as Charles or Proxyman to inspect requests and responses between the app and backend. Use interception, rewriting, and mocking to simulate edge cases such as error responses, poor network conditions, and timeouts. Use Postman to test and validate APIs, including building collections, managing environments, and writing basic test scripts. Experience with device cloud platforms (e.g., Firebase), or with snapshot or performance testing. Interest or experience in anti-fraud, security, or privacy products. Why Join Gogolook Meaningful work : Our Anti-Scam products help users spot scams every day. The quality you protect directly affects their safety and trust. Broad impact : Your work shapes the reliability, testing efficiency, and delivery quality of our whole mobile platform, not just one app. Cross-functional collaboration : You'll work closely with PMs, Designers, Engineers, and QA to help build a more trustworthy society.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 64,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: appium",
+          "Check experience: swift"
+        ],
+        "rejections": []
+      }
+    },
+    "82b06ab8fdbec6980d19": {
+      "title": "Staff SDET, AI Gateway",
+      "company": "Netskope",
+      "url": "https://hiringcafe.com/job/staff-sdet-ai-gateway-netskope-taipei-taiwan-f82a2vw05945cdle",
+      "verified": false,
+      "location": "Taipei, Taiwan, Taiwan",
+      "employment": "Full Time",
+      "datePosted": "2026-09-01T03:17:15.000Z",
+      "description": "Join the Future of Security at Netskope Netskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero Trust Engine, and the powerful NewEdge network to gain full visibility and control without performance trade-offs. At Netskope, our technology is driven by our greatest strength: our people. We believe that belonging powers innovation, and success is both personal and organizational. We embrace differences in gender, ethnicity, beliefs, ability, and identity, creating an environment where every voice is heard and respected. We empower our employees to bring their authentic selves to work, grow their careers through continuous education and mentorship, and lead with transparency and curiosity. Join a team where you belong, where you are encouraged to be an entrepreneur, and where together, we continue to redefine the landscape of security. Visit Careers at Netskope to learn more. Follow us on LinkedIn and Instagram. Please note, this team is hiring across all levels and candidates are individually assessed and appropriately leveled based upon their skills and experience. About the Role Netskope AI Gateway helps global enterprises securely adopt and scale Generative AI. We are looking for a Staff Software Development Engineer in Test (SDET) to own quality for significant areas of the AI Gateway product, its supporting services, and its APIs, across SaaS and on-prem/hybrid customer environments. This is a hands-on individual-contributor role with real ownership. The areas assigned to you are yours: you set the testing direction and build what is needed to execute it, bringing hard calls to the QE lead as a peer rather than waiting for a specification or a checklist before you act. Depth matters more than volume in this role. We are looking for someone who can get a long way into an ambiguous problem before needing help, go deep when a failure crosses service, infrastructure, and network boundaries, and work directly with developers and product managers to get the underlying problem fixed rather than routed around. What You Will Be Doing Own Quality for Your Areas: For the features and services assigned to you, own the outcome: reliability, correctness, performance, security-related behaviors, and user experience expectations. Decide what needs testing and at which layer, set the bar for shipping that area, and be accountable for what gets through. Turn Ambiguity into a Plan: Start from partial requirements, an architecture diagram, and a conversation with the developer, and produce a concrete test approach. Surface the risks nobody has written down yet, decide which ones matter, and state clearly what you are choosing not to cover and why. Build the Automation: Design and implement the automated suites and the frameworks, harnesses, and fixtures behind them. Write them as real software: readable, maintainable, and quick to triage when they fail. Keep flakiness low through deterministic test design, environment isolation, and disciplined use of mocking and service virtualization. Use AI Where It Earns Its Place: Bring AI and agent-based tooling into the testing workflow: generating scaffolding and test data, navigating unfamiliar code, summarizing logs and failures, and shortening the path from symptom to hypothesis. Be equally clear about the limits. AI-generated tests can look thorough while asserting nothing that matters, so you check what the assertions actually prove. The tool can draft the work, but the coverage decision and the verdict stay yours. Validate the Gateway Data Path: Verify that AI Gateway stays compatible with the provider APIs it fronts, that policy matches exactly the requests it should, and that the resulting action and logging are correct. Debug Deep and Across Boundaries: Be the person who gets to the bottom of hard failures. Trace problems across microservices, asynchronous workflows, Kubernetes networking, TLS and proxy behavior, and CI infrastructure, and come back with a root cause rather than a reassignment. Keep CI/CD Trustworthy: Integrate your tests into CI/CD with attention to signal-to-noise, parallelization, execution time, and reporting that points at the actual failure. Diagnose pipeline and environment problems instead of retrying around them. Share Production Ownership: Own the production service alongside the rest of the AIG engineering team. Take part in the shared on-call rotation, monitor production health, and troubleshoot and resolve critical production issues. Push Problems Upstream: Work directly with developers and product managers. Raise testability and instrumentation needs while designs are still open, argue for the fixes that prevent whole classes of defects, and make sure recurring failure patterns change how the next feature is built. Write bug reports a developer can act on immediately: reproduction steps, logs, traces, and a clear statement of impact. What Success Looks Like The areas you own ship with high confidence, and the defects that do escape are rare and understood. A vague problem handed to you comes back as a clear plan, a working suite, and an explicit list of the risks you accepted. Hard cross-boundary failures land with you and leave with a root cause. Your automation is trusted: when it fails, people believe something is actually broken. AI makes the work faster, and the coverage still holds up when someone reviews it. Developers change designs because of risks you raised early, and the same defect does not come back twice. Required Skills and Experience Experience: 8+ years in software quality engineering / SDET / test automation, including 5+ years on distributed systems, cloud services, or security/networking products. You have owned quality for a substantial product area with little supervision. Autonomy: Track record of taking an under-specified problem and driving it to a working solution, including deciding what not to do. Comfortable being the only person working on something. Programming: Strong software engineering skills in Python (preferred) or Golang. You write automation, libraries, and tooling that hold up as production software rather than as scripts. AI-Assisted Engineering: Practical experience using LLM-based tools or coding agents in real engineering work, and a clear view of where they help and where they mislead. You can point to a case where you caught what the AI missed. Debugging Depth: Demonstrated ability to isolate root cause in complex failures spanning services, infrastructure, and the network layer, rather than escalating them onward. API and Distributed Systems Testing: Extensive hands-on experience testing REST APIs, microservices, and asynchronous workflows. Test Design: Deep command of test strategy, risk-based testing, and layered test design; able to make and defend explicit trade-offs on coverage, cost, execution time, and confidence. CI/CD: Proven ability to build and troubleshoot CI/CD pipelines and the infrastructure that keeps large test suites reliable. Containers and Kubernetes: Strong experience running and testing services on Docker/Kubernetes, and debugging failures involving networking, service discovery, and configuration. Networking: Solid working knowledge of HTTP/S, TLS, proxy/gateway concepts, DNS, and the failure modes that affect AI Gateway deployments. Defect Management: Excellent defect isolation, triage, and tracking discipline (e.g., Jira), with follow-through until the systemic fix lands. Working with Engineering and Product: Able to hold a technical discussion with developers as a peer and to explain risk and trade-offs to product managers clearly. Exceptional verbal and written English for complex technical collaboration. Nice to Have GenAI Ecosystem: Familiarity with the request and response schemas of major LLM provider APIs, such as OpenAI, Anthropic, Google, or Bedrock, including their streaming formats and how these APIs change over time. Cloud Platforms: Experience with AWS, Azure, or GCP, and validating hybrid/on-prem customer deployments. Cybersecurity: Knowledge of secure web development, ZTNA, DLP, and proxy/gateway product concepts. Performance and Scale: Experience designing load and performance tests and analyzing latency/throughput for high-traffic APIs and gateways. Resilience Testing: Fault injection, chaos, or failure-mode testing of distributed services. Observability: Hands-on use of metrics/logging/tracing tooling (e.g., Prometheus, Grafana, OpenTelemetry) for faster test and defect triage. Education BS in Computer Science or equivalent degree required ; MS in Computer Science or equivalent is strongly preferred. Netskope is committed to implementing equal employment opportunities for all employees and applicants for employment. Netskope does not discriminate in employment opportunities or practices based on religion, race, color, sex, marital or veteran statues, age, national origin, ancestry, physical or mental disability, medical condition, sexual orientation, gender identity/expression, genetic information, pregnancy (including childbirth, lactation and related medical conditions), or any other characteristic protected by the laws or regulations of any jurisdiction in which we operate. Netskope respects your privacy and is committed to protecting the personal information you share with us, please refer to Netskope's Privacy Policy for more details. The application window for this position is expected to close within 50 days. You may apply by filling out the below information, or visiting our Netskope Careers site.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 62,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "502a042a8dfe70e6f58b": {
+      "title": "QA Automation Engineer",
+      "company": "Provido Global",
+      "url": "https://hiringcafe.com/job/qa-automation-engineer-provido-global-taiwan-ac9g1nsg49j12hv2",
+      "verified": false,
+      "location": "Taiwan",
+      "employment": "Full Time",
+      "datePosted": "2026-11-19T06:57:03.000Z",
+      "description": "At Provido, we’re more than a technology company. We are a global hub of innovation, creativity, and engineering excellence. Our teams design and deliver intelligent, secure, and high-performance digital solutions that help organizations modernize operations, scale their platforms, and succeed in an increasingly digital world. As part of a dynamic international ecosystem, we bring together forward-thinking engineers, technology specialists, designers, and delivery professionals who transform ideas into scalable, real-world solutions with measurable business impact. If you are motivated by challenge, inspired by technology, and ready to grow with a company that truly invests in its people, your journey starts here. 👉 Why We Need You We are looking for a talented and experienced English speaking QA Automation Engineer to join our Taiwan team in a hybrid work arrangement. You will be a key member of the QA Group and be responsible for providing testing services for various projects in the overall release pipeline and will be expected to work in collaboration with the Senior QA Engineers to provide a high standard of testing services ensuring our software products demonstrate the quality and polish the company stands for. You will work closely with a team of Business Analysts, Project Managers, Developers, and other QA team members under Agile Methodology. You will also leverage AI-assisted development tools such as Microsoft Copilot, Cursor, or Claude to enhance productivity 👉 What You’ll Be Doing Test Automation - Design, develop, and maintain automated test suites for functional, regression, API, and performance testing across web and mobile platforms. Framework Development - Build and improve test automation frameworks using modern tools and best practices, ensuring scalability and maintainability CI/CD Integration - Integrate automated tests into CI/CD pipelines using GitHub Action (primary), with familiarity in Jenkins, Azure DevOps, or similar tools considered a plus, to enable continuous testing and rapid feedback Defect Management - Identify, document, and track defects in Jira, work with developers to reproduce issues and verify fixes API Testing - Develop and execute automated API tests using tools such as Postman, RestAssured, or similar Performance Testing - Design and run load and performance tests using k6 (primary), with familiarity in JMeter, Gatling, or similar tools considered a plus Test Case Creation - Create detailed, comprehensive and well-structured test cases, as well as Test run and update test cases Testing Execution - Perform functional, regression, smoke, sanity, integration and exploratory testing Collaboration - Work closely with Developers, Business Analysts, Project Managers and Senior QAs to clarify requirements to ensure test coverage, Have a solid foundation in a variety of software development methodologies, especially Agile development; experience in Agile with Scrum/Kanban 👉 What You Bring to the Team Bachelor's degree educated in technical discipline or equivalent qualification 3+ years of hands-on experience in test automation engineering Proficiency in at least one programming language for automation, with JavaScript/TypeScript as the primary language. Experience with Python, Java, or C# is considered a plus. Strong understanding of API testing and experience with REST/GraphQL APIs. Familiarity with performance and load testing tools, with k6 as the primary tool. Experience with JMeter, Gatling, or similar tools is considered a plus. Experience in API testing and DB validation Experience using Jira or similar defect-tracking tools Excellent ability to work both collaboratively and with limited supervision Ability to work effectively with continuous change and short deadlines Excellent problem-solving skills and good attention to detail Excellent soft skills such as reporting, communication, involving communicating technical and nontechnical information in writing and verbally Professional proficiency in English is required 👉 Preferred Skills Experience in Agency and Credit platform highly preferred ISEB-ISTQB qualification is an advantage Experience in fintech, or high-traffic consumer products Experience working with AI-assisted development tools such as Microsoft Copilot, Cursor, ChatGPT, Claude or similar platforms is highly desirable 👉 Why You’ll Love Working with Us ☐ Employee Benefits & Advantages At Provido, we value our employees and nurture a culture of progress and creativity. Our team members enjoy a supportive, inclusive, and growth-focused environment. ☐ Competitive Compensation & Performance Incentives Provido offers an attractive salary package and performance-based bonuses to recognize and reward your contribution. ☐ Flexible Working Options We support remote and hybrid working models to help you maintain a healthy work-life balance. ☐ Health & Well-being Support We provide comprehensive health insurance, wellness initiatives, and resources to support both physical and mental well-being. ☐ Career Advancement & Development Programs We invest in continuous learning through training programs, mentorship, and clearly defined career development paths. ☐ Team-Oriented & Inclusive Workplace Our culture is built on diversity, inclusion, and collaboration. Every voice matters and innovation is encouraged. ☐ Team Events & Social Activities We organize regular team-building activities and social events to strengthen relationships and create a positive, connected workplace.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 71,
+        "reasons": [
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "7ab0e49b9a44ab74f92e": {
+      "title": "Senior SDET Engineer (TrendLife)",
+      "company": "Trend Micro",
+      "url": "https://hiringcafe.com/job/senior-sdet-engineer-trendlife-trend-micro-taipei-taipei-xs46xzaw2hbbryd1",
+      "verified": false,
+      "location": "Taipei, Taipei, Taiwan",
+      "employment": "Full Time",
+      "datePosted": "2026-09-14T00:00:00.000Z",
+      "description": "TrendLife™, a global leader in consumer digital life protection, is Trend Micro’s business unit which develops solutions for families so they can have peace of mind in the AI era. At TrendLife™, we’re always seeking exceptional talent; people who want to collaborate with the best and push boundaries together. Here, your work goes beyond building a career. You will help safeguard what matters most and play a vital role in empowering and protecting families in the AI era. Learn more at trendlife.com Responsibilities Oversee technical support quality for the consumer market across client-side and backend systems (Cloud backend, AI Agent Q&A workflows, and billing/payment gateways); perform QA debugging to rapidly pinpoint root causes, gather comprehensive logs, and reproduce issues. Lead the implementation of E2E test automation by converting uncovered customer-reported issues into automated test cases and corresponding user documentation, systematically boosting product quality and reducing recurring support tickets. Monitor post-launch consumer reviews and complaints; leverage AI/Chatbot and Google Analytics (GA) data to proactively improve self-service coverage, transforming complex technical processes into systematic SOPs and customer-facing guides. Design semi-automated verification mechanisms and standardized validation SOPs for non-automatable manual billing, payment, and licensing workflows to mitigate operational risk. Qualifications Deep understanding of software QA methodologies, tools, and processes, with the ability to independently analyze client-side (App/UI) and backend (billing, licensing) issues, collect complete logs, and reproduce defects. Proficiency in Python or Shell Script to independently author and maintain high-quality automation test scripts. Extensive experience with test automation frameworks and at least one mainstream UI automation tool (Playwright, Appium, Selenium), capable of designing and executing full E2E tests spanning UI and backend layers. Hands-on experience integrating tests into CI/CD pipelines (GitHub Actions, Jenkins, GitLab CI). Familiarity with cloud platforms (AWS, Azure, GCP) and containerization technologies (Docker, Kubernetes). Strong communication skills in both Chinese and English. AI-Assisted Development Skills: Practical experience applying AI-native development tools (e.g., Cursor, GitHub Copilot, Claude Code) in production or personal projects. Ability to provide effective context to AI (understanding that output quality heavily depends on input quality). Habit of critically reviewing AI-generated code rather than accepting it blindly, alongside optimizing for token efficiency. Nice to Have Ability to interpret GA and Chatbot metrics to proactively identify customer issue distributions and trends, translating insights into actionable workflow improvements. Experience in mobile testing (iOS/Android). Hands-on experience with performance testing tools (e.g., JMeter, Locust). Experience working in Agile/Scrum development environments. Positive mindset, high maturity, and strong collaborative skills. Strong logical reasoning and problem-solving abilities. =============================================================== 連結智慧 守護世界 --- Connected Intelligence for Securing a Connected World",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 64,
+        "reasons": [
+          "Selenium",
+          "CI/CD",
+          "AI-assisted QA",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: appium",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "cb05e614c9a63a8c87ee": {
+      "title": "Staff Software Development Engineer in Test (SDET)",
+      "company": "standardbots",
+      "url": "https://jobs.ashbyhq.com/StandardBots/54731bf2-1d12-4faa-a57f-97c6c8c7fff0",
+      "verified": true,
+      "source": "standardbots",
+      "location": "Glen Cove, NY",
+      "description": "WHAT YOU'LL DO\n\nYou define how we prove our robot software is reliable, and you build the systems that make that proof repeatable. SDETs are developers first. As a Staff SDET, you are a hands-on technical leader responsible for test architecture and reliability validation across services, simulation, and physical robots.\n\nYou turn difficult field failures into reproducible tests, lead quality initiatives that span teams, and help engineers catch entire classes of defects before they reach customers. This is an individual contributor role with broad technical ownership: your impact comes from the code you write, the engineering decisions you influence, and the capabilities you enable others to build.\n\n\n\n\nWHO YOU ARE\n\nA quality-first developer who enjoys turning ambiguous, difficult failures into engineering problems the team can understand and prevent. You stay close to the code while thinking beyond a single feature or team. You measure success by fewer failures in the field, faster diagnosis, and test systems engineers trust and use. No robotics background required.\n\n\n\n\nRESPONSIBILITIES\n\n - Define and drive a test strategy across software and hardware boundaries. Decide what to validate in component tests, service integration, simulation, and hardware-in-the-loop environments, balancing risk, fidelity, feedback time, and infrastructure cost.\n\n - Architect and implement shared test frameworks, automated suites, and infrastructure that developers and SDETs can extend. Establish clear interfaces, ownership, and maintainability standards.\n\n - Lead investigations into intermittent and systemic failures. Trace root causes across services and turn findings into regression coverage and architectural improvements.\n\n - Build fault injection, workload generation, and observability tools that make failures reproducible and diagnosable. Validate both normal operation under load and correct behavior when components fail.\n\n - Define CI and release criteria with engineering partners. Build trustworthy gates, reduce flaky tests, and ensure failures produce actionable evidence. Measure progress through escaped defects, detection and diagnosis time, and confidence in release decisions.\n\n - Partner with developers early in design and implementation to improve testability, establish behavioral contracts, and prevent defects during development. Review designs and code for failure handling, recovery, and coverage of critical boundaries.\n\n\n\n\nSKILLS YOU'LL BRING\n\n - Quality-First Mindset: You treat quality as an engineering responsibility throughout development. You investigate why a defect was possible and improve the design, tooling, or validation that will prevent the next one. You balance reliability, simplicity, and delivery speed using evidence.\n\n - Strong Software Engineering: A track record of designing, shipping, and maintaining production-quality software and test infrastructure in Python, TypeScript/JavaScript, C++, Go, or similar languages. You can move from an ambiguous systems problem to a practical architecture and implement its critical pieces.\n\n - Test Architecture & Automation: Deep experience building automated test infrastructure and CI/CD pipelines used by multiple teams. You understand how to choose the right test layer, create reliable assertions, control test data and environments, and keep suites fast and maintainable.\n\n - Systems Thinking & Experimental Rigor: Experience debugging failures across processes, services, and networks. You can reason about concurrency, timing, resource constraints, and recovery; design controlled experiments; and distinguish product failures from test infrastructure problems. You know when metrics or a passing test provide insufficient evidence.\n\n - Technical Leadership: Demonstrated ownership of initiatives spanning teams, from identifying the problem and setting priorities to delivering a solution and securing adoption. You communicate tradeoffs clearly, influence designs without relying on reporting authority, and help other engineers become more effective.\n\n - Collaboration: You work closely with software developers and Systems Test Engineers, establish shared ownership of quality, and make difficult release and coverage decisions understandable to technical and nontechnical partners.\n\n\n\n\nNICE TO HAVE\n\n - Hardware-in-the-loop or system-level testing\n\n - Embedded systems or real-time applications\n\n - ROS2, Docker, or robotics software stacks\n\n\n\n\nCOMPENSATION AND BENEFITS:\n\nThe salary range for this role is $140,000 to $190,000 depending on experience. We are open to a variety of seniority levels for this role and will build compensation packages that are commensurate with seniority and skill level. Base salary is just one part of the overall compensation at Standard Bots. All Full-Time Employees are eligible for Employee Stock Options. We also offer a package of benefits including paid time off, medical/dental/vision insurance, life insurance, disability insurance, and 401(k) to regular full-time employees.",
+      "datePosted": "2026-12-07T16:47:07.609+00:00",
+      "employment": "Full-time",
+      "firstSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "sources": [
+        "standardbots"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 46,
+        "reasons": [
+          "CI/CD"
+        ],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -3722,6 +3886,86 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
+    },
+    {
+      "source": "Monzo",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "GitLab",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Remote",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "www.techtarget.com",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "cerebras",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "surveymonkey",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "standardbots",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "source": "certifyos",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "blooming-health",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "bidgely-inc",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "ok",
+      "count": 1
     },
     {
       "source": "YouTrip",
@@ -3784,107 +4028,62 @@
       "count": 5
     },
     {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
+      "source": "Search: France|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Monzo",
+      "source": "Search: France|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "GitLab",
+      "source": "Search: France|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Remote",
+      "source": "Search: France|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "source": "Search: Taiwan|QA Engineer",
+      "source": "Search: France|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|QA Automation Engineer",
+      "source": "Search: France|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|SDET",
+      "source": "Search: Ireland|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|Software Tester",
+      "source": "Search: Ireland|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|Test Engineer",
+      "source": "Search: Ireland|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|Software Engineer in Test",
+      "source": "Search: Ireland|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|QA Engineer",
+      "source": "Search: Ireland|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|QA Automation Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Hong Kong|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Hong Kong|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Hong Kong|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Hong Kong|Software Engineer in Test",
+      "source": "Search: Ireland|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -3989,96 +4188,6 @@
       "count": 0
     },
     {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "Detail: Trust Wallet",
       "status": "ok",
       "count": 1
@@ -4125,6 +4234,96 @@
     },
     {
       "source": "Detail: Binance",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
       "status": "ok",
       "count": 1
     }
