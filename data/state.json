@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:35:55.627Z",
-  "searchCursor": 12,
-  "hiringCafeCursor": 17,
-  "employerCursor": 1,
+  "updatedAt": "2026-12-09T18:56:36.745Z",
+  "searchCursor": 24,
+  "hiringCafeCursor": 18,
+  "employerCursor": 13,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -267,7 +267,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Cermati"
       ],
@@ -296,7 +296,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Cermati"
       ],
@@ -333,7 +333,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "PayPay"
       ],
@@ -368,7 +368,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "PayPay"
       ],
@@ -403,7 +403,7 @@
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Justlife"
       ],
@@ -432,7 +432,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "YouTrip"
       ],
@@ -462,7 +462,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Brankas"
       ],
@@ -491,7 +491,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Stockbit"
       ],
@@ -525,7 +525,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Justlife"
       ],
@@ -559,7 +559,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Justlife"
       ],
@@ -595,7 +595,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Justlife"
       ],
@@ -636,12 +636,12 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "idataraya"
       ],
       "triage": {
-        "status": "review",
+        "status": "reject",
         "score": 46,
         "reasons": [
           "Preferred geography"
@@ -650,7 +650,9 @@
           "Visa / relocation support unverified",
           "Salary needs net-pay / local-cost assessment"
         ],
-        "rejections": []
+        "rejections": [
+          "Application deadline passed"
+        ]
       }
     },
     "d21d2aa1c8eaa4ea4441": {
@@ -664,7 +666,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -692,7 +694,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -718,7 +720,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Wise"
       ],
@@ -746,7 +748,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Wise"
       ],
@@ -805,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Wise"
       ],
@@ -833,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Wise"
       ],
@@ -1103,7 +1105,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1141,7 +1143,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1170,7 +1172,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1203,7 +1205,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1231,7 +1233,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1261,7 +1263,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1290,7 +1292,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1324,7 +1326,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1357,7 +1359,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1937,7 +1939,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-02T22:43:13.829Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Cermati"
       ],
@@ -1972,7 +1974,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Cermati"
       ],
@@ -2006,7 +2008,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Wise"
       ],
@@ -2397,7 +2399,7 @@
       "source": "cerebras",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "web-search",
         "cerebras"
@@ -2432,7 +2434,7 @@
       "source": "surveymonkey",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "web-search",
         "surveymonkey"
@@ -2512,7 +2514,7 @@
       "source": "certifyos",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "web-search",
         "certifyos"
@@ -2581,7 +2583,7 @@
       "source": "bidgely-inc",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "web-search",
         "bidgely-inc"
@@ -2647,7 +2649,7 @@
       "source": "hims-and-hers",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-08T16:40:25.786Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "web-search",
         "hims-and-hers"
@@ -2878,7 +2880,7 @@
       "datePosted": "2026-07-15T10:44:57.830+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "cerebras"
       ],
@@ -2907,7 +2909,7 @@
       "datePosted": "2026-09-09T22:33:33.947+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "cerebras"
       ],
@@ -2938,7 +2940,7 @@
       "datePosted": "2026-09-18T16:27:48.837+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "cerebras"
       ],
@@ -2966,7 +2968,7 @@
       "datePosted": "2026-11-20T21:50:46.517+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "cerebras"
       ],
@@ -2992,7 +2994,7 @@
       "datePosted": "2026-09-22T22:10:37.248+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "standardbots"
       ],
@@ -3021,7 +3023,7 @@
       "datePosted": "2026-09-18T14:13:11.154+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "standardbots"
       ],
@@ -3049,7 +3051,7 @@
       "datePosted": "2026-11-04T10:04:01.243+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "bidgely-inc"
       ],
@@ -3084,7 +3086,7 @@
       "datePosted": "2026-09-02T12:05:06.175+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-08T16:40:25.786Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "Certa"
       ],
@@ -3119,7 +3121,7 @@
       "datePosted": "2026-11-18T20:58:05.988+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-08T16:40:25.786Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3147,7 +3149,7 @@
       "datePosted": "2026-10-19T17:49:22.370+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-08T16:40:25.786Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3175,7 +3177,7 @@
       "datePosted": "2026-10-30T14:45:35.163+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-08T16:40:25.786Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3511,7 +3513,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-12-07T09:49:15.459Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "YouTrip"
       ],
@@ -3863,7 +3865,7 @@
       "datePosted": "2026-12-07T16:47:07.609+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-08T02:58:38.378Z",
-      "lastSeen": "2026-12-08T02:58:38.378Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
       "sources": [
         "standardbots"
       ],
@@ -4049,6 +4051,203 @@
         ],
         "rejections": []
       }
+    },
+    "a736df92b1e62c5aea70": {
+      "title": "Quality Assurance Engineer",
+      "company": "GitLab",
+      "location": "Bangalore, India",
+      "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h2><strong>An overview of this role</strong></h2> <p>As a Quality Assurance Engineer in Enterprise Technology and AI, you’ll help ensure changes are ready to release. You’ll use hands-on functional testing and automation to verify that business workflows still work end to end. You’ll work with program teams and business stakeholders to flag risks early and make it clear what you tested and what still needs attention. Where artificial intelligence (AI) tools help with testing, you’ll review their outputs before relying on them.</p> <h2><strong>What you’ll do</strong></h2> <ul> <li>Review business requirements, process flows, configuration changes, and acceptance criteria to flag gaps, dependencies, and risks early.</li> <li>Build and maintain test scenarios, cases, and data, prioritizing coverage based on the risks of each change or release.</li> <li>Run functional, regression, exploratory, role-based access, and integration tests. Check that workflows work end to end and that data stays consistent across systems.</li> <li>Build and maintain automated tests for user interfaces, application programming interfaces (APIs), and integrations using the team’s established tools and frameworks.</li> <li>Document test results and evidence, report defects with clear steps to reproduce them, and work with business teams, business systems analysts, and developers to resolve issues and verify fixes.</li> <li>Keep test documentation current and accessible in qTest. Share how many of the planned high-risk workflows you’ve tested, how many defects are still open, and what risks remain so teams can make release decisions asynchronously.</li> <li>Use AI-assisted tools where appropriate to design tests, analyze regressions and logs, and summarize defects. Verify their outputs and keep the work traceable and subject to human review.</li> </ul> <h2><strong>What you’ll bring</strong></h2> <ul> <li>Hands-on experience with functional testing and test automation for enterprise business applications such as Salesforce, Zuora, or NetSuite.</li> <li>Experience validating end-to-end workflows across connected systems, including how integrations behave and whether data stays consistent.</li> <li>Ability to turn requirements into prioritized tests that cover expected behavior, failure cases, and edge cases.</li> <li>Familiarity with API testing and using logs or other evidence to investigate unexpected results.</li> <li>Clear written communication, including concise test documentation and defect reports that help others reproduce and resolve issues.</li> <li>A collaborative, detail-oriented approach to working with technical and non-technical partners.</li> <li>Experience using AI-assisted testing tools and verifying their outputs before relying on them.</li> </ul> <h2><strong>About the team</strong></h2> <p>Enterprise Technology supports GitLab’s critical business applications, including Salesforce, Zuora, NetSuite, and related systems. You’ll work with Enterprise Applications and partners across Sales, Marketing, Customer Experience, and Operations to deliver new capabilities while keeping production systems reliable, secure, and compliant. The team works remotely across regions and collaborates asynchronously, sharing progress and risks openly.</p><div class=\"content-conclusion\"><h4><strong>How GitLab Supports Full-Time Employees</strong></h4> <ul> <li><a href=\"https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/\">Benefits to support your health, finances, and well-being</a></li> <li><a href=\"https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto\">Flexible Paid Time Off&nbsp;</a></li> <li><a href=\"https://handbook.gitlab.com/handbook/company/culture/inclusion/tmrg-tmag/\">Team Member Resource Groups</a></li> <li><a href=\"https://handbook.gitlab.com/handbook/total-rewards/stock-options/\">Equity Compensation &amp; Employee Stock Purchase Plan</a></li> <li><a href=\"https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/\">Growth and Development Fund</a></li> <li><a href=\"https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave\">Parental Leave</a>&nbsp;</li> </ul> <p>Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from <a href=\"https://about.gitlab.com/company/culture/inclusion/#examples-of-select-underrepresented-groups\">underrepresented groups</a> are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.</p> <hr> <p><strong>Country Hiring Guidelines: </strong>GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.&nbsp;&nbsp;</p> <p><strong>Privacy Policy: </strong>Please review our <a href=\"https://handbook.gitlab.com/handbook/hiring/candidate-faq/recruitment-privacy-policy/\" target=\"_blank\">Recruitment Privacy Policy.</a> Your privacy is important to us.</p> <p>GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also&nbsp;<a href=\"https://about.gitlab.com/handbook/people-policies/inc-usa/#equal-employment-opportunity-policy\" target=\"_blank\">GitLab’s EEO Policy</a>&nbsp;and&nbsp;<a href=\"https://about.gitlab.com/handbook/labor-and-employment-notices/#eeoc-us-equal-employment-opportunity-commission-notices\" target=\"_blank\">EEO is the Law</a>. If you have a disability or special need that requires&nbsp;<a href=\"https://about.gitlab.com/handbook/people-policies/inc-usa/#reasonable-accommodation\" target=\"_blank\">accommodation</a>, please let us know during the&nbsp;<a href=\"https://about.gitlab.com/handbook/hiring/interviewing/#adjustments-to-our-interview-process\" target=\"_blank\">recruiting process</a>.</p></div>",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+      "verified": true,
+      "source": "GitLab",
+      "datePosted": null,
+      "firstSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "sources": [
+        "GitLab"
+      ],
+      "triage": {
+        "status": "reject",
+        "score": 56,
+        "reasons": [
+          "API testing",
+          "AI-assisted QA",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employment type unverified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": [
+          "India location excluded"
+        ]
+      }
+    },
+    "3b06bb005db698f7af2b": {
+      "title": "Software Development Engineer in Test (SDET)",
+      "company": "Fiserv",
+      "url": "https://hiringcafe.com/job/software-development-engineer-in-test-sdet-fiserv-dublin-leinster-47spncvpyqloeboo",
+      "verified": false,
+      "location": "Dublin, Leinster, Ireland",
+      "employment": "Full Time",
+      "datePosted": "2026-10-07T00:00:00.000Z",
+      "description": "Calling all innovators – find your future at Fiserv. We’re Fiserv, a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial institutions, corporations, merchants, and consumers to one another millions of times a day – quickly, reliably, and securely. Any time you swipe your credit card, pay through a mobile app, or withdraw money from the bank, we’re involved. If you want to make an impact on a global scale, come make a difference at Fiserv. Job Title Software Development Engineer in Test (SDET) What does a successful Software Development Engineer (SDET) do? We are modernising a large-scale payment acquiring platform, replacing a monolithic batch processing system with event-driven microservices on Cloud. The platform processes millions of transactions daily for institutions globally, covering the full acquiring lifecycle. The modernisation spans five independent processing domains, each with its own engineering team. Migration is incremental, with legacy and new systems running in parallel during the transition. As a Software Development Engineer in Test (SDET) you will design, build, and maintain the automated testing frameworks and quality engineering capabilities for the new platform. This role bridges software development and quality assurance — you will write production-grade test code, build testing infrastructure, and embed quality into every stage of the delivery pipeline. This will be roughly 20% strategy and test design, 80% hands-on — building frameworks, writing test code, integrating with CI/CD pipelines, analysing failures, and collaborating with development teams to shift quality left. What you will do: Test Framework Architecture & Development Design, build, and maintain scalable automation frameworks for API, event-driven, and end-to-end testing across the microservices platform. Develop reusable test libraries, utilities, and abstractions that domain teams can consume to accelerate their own test development. Implement contract testing (consumer-driven contracts) to validate API and event schema compatibility across independently deployed services. Build test data management capabilities: synthetic data generation, seeding pipelines, and data virtualisation to enable isolated, repeatable test execution. Functional & Integration Test Automation Write and maintain automated test suites covering REST APIs, Kafka event flows, database operations, and cross-domain integration scenarios. Implement BDD/TDD test patterns aligned with acceptance criteria, working closely with developers and product owners. Design and automate complex end-to-end transaction flows across the acquiring lifecycle (capture, pricing, clearing, funding, disputes). Validate schema evolution and backward compatibility across Avro schemas and Schema Registry. Performance & Resilience Testing Design and develop performance test scripts and scenarios using appropriate tooling (e.g. Gatling, k6, JMeter) targeting REST APIs, Kafka producers/consumers, and database operations. Execute load, stress, soak, and spike tests across environments on AWS EKS, analysing results against defined SLIs/SLOs. Test system behaviour under failure conditions: pod evictions, broker unavailability, database failover, network partitions, and resource exhaustion. Validate back-pressure, retry, and circuit-breaker behaviour across the Kafka event pipeline under sustained load. CI/CD Integration & Quality Gates Integrate automated test suites into GitLab CI pipelines as quality gates — unit, integration, contract, and performance tests running at appropriate stages. Build automated result analysis with clear pass/fail criteria, trend tracking, and regression detection. Implement test parallelisation and optimisation strategies to keep pipeline feedback loops fast. Contribute to the ArgoCD GitOps workflow to ensure test environments are consistently provisioned and reproducible. Observability & Analysis Analyse test failures and production incidents using Dynatrace (APM/tracing), Micrometer/Prometheus metrics, and Splunk logs to identify root causes. Build quality dashboards and metrics reporting: test coverage, pass rates, flakiness trends, performance baselines, and defect escape rates. Produce actionable analysis for engineering teams — not just results, but root-cause insights and recommendations. Track performance trends across releases to detect regressions early and validate the impact of optimisation work. Collaboration & Quality Advocacy Embed quality earlier in the lifecycle: pair with engineers on TDD/BDD, contract tests, schema validation, and testability improvements. Partner with SRE/Platform teams on non-functional requirements: security testing, compliance (PCI, PSD2), and environment management. Participate in design reviews to advocate for testability, observability, and failure-mode coverage. Coach domain teams on automation best practices, shift-left testing, and effective use of the shared test frameworks. Leverage AI-assisted tooling to generate test scripts, analyse failures, and accelerate root-cause analysis. What you will need to have: Software development skills — strong programming ability in Java (or Kotlin/similar JVM language). You write production-quality code with proper design patterns, error handling, and maintainability. Test automation frameworks — hands-on experience building and maintaining automation frameworks (not just writing scripts within an existing framework). Experience with tools such as JUnit 5, REST Assured, Cucumber, or equivalent. Distributed systems testing — experience testing microservices architectures with asynchronous messaging (Kafka or equivalent), understanding how to validate eventual consistency, event ordering, and end-to-end data flows. API testing — deep experience with REST API testing including contract testing, schema validation, and integration testing across multiple services. CI/CD integration — experience embedding automated tests into pipelines (GitLab CI, Jenkins, or equivalent) with quality gates, parallel execution, and automated reporting. Performance testing — practical experience with at least one load testing tool (Gatling, k6, JMeter, or equivalent) and ability to design realistic load scenarios and analyse results. 6+ years in software quality engineering or test development roles with a strong development focus. What is nice to have: Financial services or payments — high-throughput transaction processing, batch processing pipelines, or similar volume-sensitive domains. Kubernetes and cloud-native — experience with EKS/GKE/AKS, containerised test execution, and understanding of cloud-native deployment patterns. Java/JVM performance — understanding of JVM profiling, garbage collection, thread pool management, and common performance anti-patterns. Observability platforms — experience with APM tools (Dynatrace, Datadog), metrics platforms (Prometheus/Grafana), and log aggregation (Splunk, ELK). Database testing — PostgreSQL or similar RDBMS, including data integrity validation, migration testing, and query performance analysis. Infrastructure as Code — Terraform, Helm charts, or similar for provisioning test infrastructure on-demand. Security testing — familiarity with SAST/DAST tools (Fortify, WebInspect, OWASP ZAP) and compliance automation. AI-assisted testing — experience with AI copilots and tooling for test generation, maintenance, and failure analysis. Contract testing — Pact or similar consumer-driven contract testing frameworks. #LI-1IB Thank you for considering employment with Fiserv. Please: Apply using your legal name Complete the step-by-step profile and attach your resume (either is acceptable, both are preferable). Our commitment to Diversity and Inclusion: Fiserv is proud to be an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, gender, gender identity, sexual orientation, age, disability, protected veteran status, or any other category protected by law. Note to agencies: Fiserv does not accept resume submissions from agencies outside of existing agreements. Please do not send resumes to Fiserv associates. Fiserv is not responsible for any fees associated with unsolicited resume submissions. Warning about fake job posts: Please be aware of fraudulent job postings that are not affiliated with Fiserv. Fraudulent job postings may be used by cyber criminals to target your personally identifiable information and/or to steal money or financial information. Any communications from a Fiserv representative will come from a legitimate Fiserv email address.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 85,
+        "reasons": [
+          "Java",
+          "BDD / Cucumber",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "AI-assisted QA",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "fae29c97578f76242ab2": {
+      "title": "Senior Software Quality Engineer",
+      "company": "Fidelity Investments",
+      "url": "https://hiringcafe.com/job/senior-software-quality-engineer-fidelity-investments-galway-galway-ibdjs81jhkoq8qic",
+      "verified": false,
+      "location": "Galway, Galway, Ireland",
+      "employment": "Full Time",
+      "datePosted": "2026-10-09T00:00:00.000Z",
+      "description": "Job Description: Fidelity Investments Workplace Investing (WI) is seeking a Senior Software Quality Engineer (QE). This role will be part of the Plan Sponsor WorkStation (PSW) organization within the Digital QE organization. Working closely with a number of other development and Quality Engineers, Systems analysts and Business Analysts you will deliver features and functionality to ensure quality is deeply embedded in every stage of the development lifecycle. You will be responsible for testing and supporting business-critical applications and services within a product delivery team contributing to the successful delivery of scalable, resilient, secure, and maintainable solutions. You will play a key role in the delivery of product capabilities to a high quality while contributing to technical discussions, solution design, and quality engineering improvements across the team Beyond your team, you will partner with your peers across the wider Ireland and global quality engineering space for your domain, influencing quality engineering practices, and driving initiatives that raise the bar for test automation, tooling, and continuous quality. You will collaborate with the quality leadership team to explore and validate new technologies, lead technical initiatives, and help shape the future of quality engineering within the organization. The Expertise we’re looking for · 6+ years Software Quality Engineering experience · Experience with test automation tools and frameworks · The ability to develop and execute automation tests and strategies · Expertise in both front end and API automation, experience using established frameworks like Playwright and Karate · Experience with JavaScript/TypeScript · Experience with requirement analysis, defect tracking, coordinating with team members in different locations, and test reporting and signoff · Experience with continuous integration practices and automated deployment tools · Ability to adapt to new environments and learn in-house developed tools and practices The Skills you will bring · Strong analytical and technical skills to address complex issues and the ability to perform root cause analysis on defects · Excellent communication skills · Jira and Xray a plus · Experience with GitHub Copilot or other AI-assisted development tools · Hands-on experience using GitHub Copilot to generate, optimize, and maintain test automation code and engineering documentation · Experience reviewing AI-generated automation code and test artifacts to validate accuracy, maintainability, security, and adherence to engineering standards. · Familiarity with prompt engineering techniques to improve GitHub Copilot output quality and consistency · The ability to mine and manipulate data to create test data and test cases for projects The Purpose of your role and value you will deliver Actively drive a quality mindset across the team, influencing the broader team in quality engineering behaviours and practices Work collaboratively with the team to determine suitable test automation frameworks and strategies within the realm of the company approved tools and standards Actively participate in all team meetings including planning, refinement, planning, sprint demos, reviews and retrospectives Work collaboratively with engineering and business colleagues to define acceptance criteria Analyze and report test results and articulate product release readiness from a QE perspective Develop a strong understanding of the business domain you are working on and actively contribute to technology discussions with business partners and other external parties Actively contribute to test automation code and practices Actively contribute to engineering practices such as code and design reviews and the definition of source control strategy, environment strategy, and build and deployment pipeline Company Overview At Fidelity, we are focused on making our financial expertise broadly accessible and effective in helping people live the lives they want. We are a privately held company that places a high degree of value in creating and nurturing a work environment that attracts the best talent and reflects our commitment to our associates. Fidelity established an Ireland presence in 1996 and we currently employ 1000 staff across IT and shared services, with offices in Dublin (City West) and Galway (Parkmore East). For information about working at Fidelity, visit www.fidelityinvestments.ie . Fidelity Investments is an equal opportunity employer. Category: Information Technology",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 51,
+        "reasons": [
+          "API testing",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
+    },
+    "fac9904ae09d948e8daf": {
+      "title": "Senior QA Automation Engineer (AI-First)",
+      "company": "Storyful",
+      "url": "https://hiringcafe.com/job/senior-qa-automation-engineer-ai-first-storyful-dublin-leinster-7m7vxx82x5z00b3i",
+      "verified": false,
+      "location": "Dublin, Leinster, Ireland",
+      "employment": "Full Time",
+      "datePosted": "2026-09-14T19:52:08.452Z",
+      "description": "Job Description: Founded by pioneering journalists as the first social media newswire, Storyful was created out of the need to break the news faster and utilize social content to add context to reporting. Acquired by News Corp in 2013, Storyful has evolved into a premium service for media, business leaders and investors. Our goal is to help our partners understand the attitudes, behaviors and emotions shaping the world. Powered by a unique ability to gather and streamline data from all corners of an increasingly complex information environment, our teams deliver clarity in a world of confusion. Our mission is to dig deeper into the nuance inherent in digital media to establish context, verify the truth and help our partners make sense of the world. Storyful is building AI-native products on top of complex, high-volume, multi-source content. We are looking for a hands-on Senior QA Automation Engineer to raise the quality bar while increasing delivery speed through AI-augmented engineering. This is a senior individual contributor role for someone who treats AI as a core part of their craft — using coding agents, LLMs, and evaluation frameworks to scale quality faster than headcount. You will design and build the automation, evaluation, and quality foundations that enable engineers to own quality, while ensuring our products remain reliable, explainable, and trusted — even as they become increasingly probabilistic. You will work closely with software engineers, data scientists, product managers, and SRE to embed quality into every stage of the development lifecycle. What you will do Design and build AI-augmented automation systems Build and evolve scalable automation frameworks across web UI, APIs, and data pipelines (Playwright / TypeScript) Use AI coding agents (e.g. Claude Code) to generate, refactor, and maintain test suites at scale Translate natural-language acceptance criteria into executable, maintainable tests Define reusable testing patterns that enable engineers to own automation within their domains Continuously reduce flakiness using trace analysis, observability, and AI-assisted failure triage Enable shift-left, engineering-led quality Partner with engineers to embed testing early in the development lifecycle Define pragmatic, risk-based test strategies across unit, integration, contract, and E2E layers Establish clear definitions of done, quality gates, and release readiness standards Build tooling and frameworks that allow teams to move fast without relying on central QA Build QA practices for AI/LLM-powered features Design evaluation pipelines for LLM-driven features using: Golden datasets and regression harnesses Semantic similarity scoring LLM-as-a-judge evaluation patterns Detect and prevent issues such as prompt drift, hallucinations, retrieval failures, and schema regressions Test agentic workflows end-to-end (tool use, multi-step reasoning, failure modes) Partner with data science to define measurable quality signals (precision, recall, grounding, drift) Integrate quality into CI/CD and delivery Embed automation and evaluation into CI/CD pipelines for fast, reliable feedback Define and tune meaningful quality gates based on real metrics (not ceremony) Support release processes with high-confidence signals and rollback readiness Drive debugging, observability, and defect excellence Investigate complex issues across distributed systems using logs, traces, and metrics Improve observability, including LLM trace visibility (e.g. Langfuse) Establish strong defect triage, categorisation, and reporting practices Use data (leakage, flake rate, MTTR, escape rate) to continuously improve quality Own non-functional and AI-specific risk testing Embed security testing into automation (OWASP, API security, auth flows) Test AI-specific risks (prompt injection, jailbreaks, unsafe tool use, data leakage) Collaborate on performance, resilience, and scalability testing where it matters most What good looks like in this role Engineers own quality by default, supported by strong frameworks and AI tooling Automation is fast, reliable, and trusted as a release signal LLM-powered features ship with measurable, repeatable quality evaluation Regression risk is proactively managed across both deterministic and probabilistic systems Delivery speed increases without compromising trust or stability Quality becomes a competitive advantage, not a bottleneck What we’re looking for Proven experience as a Senior QA Automation Engineer / SDET in production environments Strong hands-on experience with Playwright (or equivalent) using TypeScript Demonstrated use of AI coding tools (e.g. Claude Code) as part of daily workflow Strong software engineering fundamentals and ability to write maintainable production-grade code Experience designing automation frameworks and test strategies end-to-end Deep understanding of CI/CD and integrating automation into delivery pipelines Strong debugging and observability skills across distributed systems Experience driving shift-left practices and enabling engineers to own quality Solid understanding of databases, APIs, and test data validation (SQL, REST/GraphQL) Security-aware mindset (OWASP, secure test design) Particularly valuable experience Testing AI/LLM-powered systems (evaluation frameworks, prompt regression, drift detection) Experience with LLM evaluation patterns (LLM-as-a-judge, semantic scoring, golden sets) Exposure to RAG pipelines, vector search, or knowledge graph systems Familiarity with LLM observability and experimentation tools (e.g. Langfuse, MLflow) Experience testing agentic systems and multi-step workflows Performance and load testing at scale Cloud experience (AWS/GCP) and test infrastructure design Experience in high-trust domains (media, intelligence, risk, compliance) Why this role matters This role will define how Storyful delivers quality in an AI-native world. As our products evolve from deterministic systems to probabilistic, agent-driven platforms, traditional QA approaches no longer scale. This role ensures we can move fast while maintaining trust — building the foundations that allow AI-powered features to work reliably at production scale. Equal Opportunity Employer All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, age, national origin, protected veteran status, disability status or any other protected characteristic under applicable law. Reasonable Accommodation We are committed to providing reasonable accommodation for qualified individuals with disabilities in our job application and/or interview process. If you need assistance or accommodation in completing your application or participating in an interview due to a disability, email us at talentresourceteam@dowjones.com. Please put \"Reasonable Accommodation\" in the subject line and provide a brief description of the type of assistance you need. This inbox will not be monitored for application status updates. Please refer to the privacy notice at the bottom of this page for submitting any data access, deletion, or other data subject rights requests, where permitted under your local laws and regulations. Business Area: Dow Jones - Risk Job Category: Software Product Engineering Union Status: Base Pay Range:- We’re committed to offering competitive and flexible compensation to attract top talent. This pay range reflects our good faith estimate for the role and may vary based on a candidate’s experience, skills, location, and other relevant factors. For bonus-eligible roles, targets are determined based on multiple considerations, including market benchmarks and individual contributions. For benefits-eligible roles, we offer a comprehensive and competitive benefits package covering health, retirement, wellbeing, and more, along with optional benefits to meet the diverse needs of our employees. Dow Jones is a global provider of news and business information, delivering content to consumers and organizations around the world across multiple formats, including print, digital, mobile and live events. Dow Jones has produced unrivaled quality content for more than 130 years and today has one of the world’s largest newsgathering operations globally. It is home to leading publications and products including the flagship Wall Street Journal, America’s largest newspaper by paid circulation; Barron’s, MarketWatch, Mansion Global, Financial News, Dow Jones Risk & Compliance and Dow Jones Newswires. Dow Jones is a division of News Corp (Nasdaq: NWS, NWSA; ASX: NWS, NWSLV). Req ID: 52727",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 57,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "101b0b4e52d9c76804cf": {
+      "title": "Senior QA Automation Engineer (AI-First)",
+      "company": "Storyful",
+      "url": "https://hiringcafe.com/job/senior-qa-automation-engineer-ai-first-storyful-dublin-leinster-7oxhmrbtfasmwbr3",
+      "verified": false,
+      "location": "Dublin, Leinster, Ireland",
+      "employment": "Full Time",
+      "datePosted": "2026-09-01T13:19:57.791Z",
+      "description": "Job Description : Founded by pioneering journalists as the first social media newswire, Storyful was created out of the need to break the news faster and utilize social content to add context to reporting. Acquired by News Corp in 2013, Storyful has evolved into a premium service for media, business leaders and investors. Our goal is to help our partners understand the attitudes, behaviors and emotions shaping the world. Powered by a unique ability to gather and streamline data from all corners of an increasingly complex information environment, our teams deliver clarity in a world of confusion. Our mission is to dig deeper into the nuance inherent in digital media to establish context, verify the truth and help our partners make sense of the world. Storyful is building AI-native products on top of complex, high-volume, multi-source content. We are looking for a hands-on Senior QA Automation Engineer to raise the quality bar while increasing delivery speed through AI-augmented engineering. This is a senior individual contributor role for someone who treats AI as a core part of their craft — using coding agents, LLMs, and evaluation frameworks to scale quality faster than headcount. You will design and build the automation, evaluation, and quality foundations that enable engineers to own quality, while ensuring our products remain reliable, explainable, and trusted — even as they become increasingly probabilistic. You will work closely with software engineers, data scientists, product managers, and SRE to embed quality into every stage of the development lifecycle. What you will do Design and build AI-augmented automation systems Build and evolve scalable automation frameworks across web UI, APIs, and data pipelines (Playwright / TypeScript) Use AI coding agents (e.g. Claude Code) to generate, refactor, and maintain test suites at scale Translate natural-language acceptance criteria into executable, maintainable tests Define reusable testing patterns that enable engineers to own automation within their domains Continuously reduce flakiness using trace analysis, observability, and AI-assisted failure triage Enable shift-left, engineering-led quality Partner with engineers to embed testing early in the development lifecycle Define pragmatic, risk-based test strategies across unit, integration, contract, and E2E layers Establish clear definitions of done, quality gates, and release readiness standards Build tooling and frameworks that allow teams to move fast without relying on central QA Build QA practices for AI/LLM-powered features Design evaluation pipelines for LLM-driven features using: Golden datasets and regression harnesses Semantic similarity scoring LLM-as-a-judge evaluation patterns Detect and prevent issues such as prompt drift, hallucinations, retrieval failures, and schema regressions Test agentic workflows end-to-end (tool use, multi-step reasoning, failure modes) Partner with data science to define measurable quality signals (precision, recall, grounding, drift) Integrate quality into CI/CD and delivery Embed automation and evaluation into CI/CD pipelines for fast, reliable feedback Define and tune meaningful quality gates based on real metrics (not ceremony) Support release processes with high-confidence signals and rollback readiness Drive debugging, observability, and defect excellence Investigate complex issues across distributed systems using logs, traces, and metrics Improve observability, including LLM trace visibility (e.g. Langfuse) Establish strong defect triage, categorisation, and reporting practices Use data (leakage, flake rate, MTTR, escape rate) to continuously improve quality Own non-functional and AI-specific risk testing Embed security testing into automation (OWASP, API security, auth flows) Test AI-specific risks (prompt injection, jailbreaks, unsafe tool use, data leakage) Collaborate on performance, resilience, and scalability testing where it matters most What good looks like in this role Engineers own quality by default, supported by strong frameworks and AI tooling Automation is fast, reliable, and trusted as a release signal LLM-powered features ship with measurable, repeatable quality evaluation Regression risk is proactively managed across both deterministic and probabilistic systems Delivery speed increases without compromising trust or stability Quality becomes a competitive advantage, not a bottleneck What we’re looking for Proven experience as a Senior QA Automation Engineer / SDET in production environments Strong hands-on experience with Playwright (or equivalent) using TypeScript Demonstrated use of AI coding tools (e.g. Claude Code) as part of daily workflow Strong software engineering fundamentals and ability to write maintainable production-grade code Experience designing automation frameworks and test strategies end-to-end Deep understanding of CI/CD and integrating automation into delivery pipelines Strong debugging and observability skills across distributed systems Experience driving shift-left practices and enabling engineers to own quality Solid understanding of databases, APIs, and test data validation (SQL, REST/GraphQL) Security-aware mindset (OWASP, secure test design) Particularly valuable experience Testing AI/LLM-powered systems (evaluation frameworks, prompt regression, drift detection) Experience with LLM evaluation patterns (LLM-as-a-judge, semantic scoring, golden sets) Exposure to RAG pipelines, vector search, or knowledge graph systems Familiarity with LLM observability and experimentation tools (e.g. Langfuse, MLflow) Experience testing agentic systems and multi-step workflows Performance and load testing at scale Cloud experience (AWS/GCP) and test infrastructure design Experience in high-trust domains (media, intelligence, risk, compliance) Why this role matters This role will define how Storyful delivers quality in an AI-native world. As our products evolve from deterministic systems to probabilistic, agent-driven platforms, traditional QA approaches no longer scale. This role ensures we can move fast while maintaining trust — building the foundations that allow AI-powered features to work reliably at production scale. Equal Opportunity Employer We are committed to creating an inclusive workplace that values diversity. All qualified applicants will receive consideration for employment without regard to race, colour, religion, gender, gender identity or expression, sexual orientation, age, disability, national origin, or any other protected characteristic under applicable local laws. Reasonable Accommodation We are committed to providing reasonable accommodation for qualified individuals with disabilities in our job application and/or interview process. If you need assistance or accommodation in completing your application or participating in an interview due to a disability, email us at humanresources@newscorp.com. Please put \"Reasonable Accommodation\" in the subject line and provide a brief description of the type of assistance you need. This inbox will not be monitored for application status updates. Please refer to the privacy notice at the bottom of this page for submitting any data access, deletion, or other data subject rights requests, where permitted under your local laws and regulations. Job Category: Storyful - Product & Technology Storyful is a leading reputation intelligence agency for marketing and communications leaders. We leverage proprietary technology, expert analysts, and seasoned strategists to decipher the complexities of the digital landscape. We specialize in measuring and monitoring emerging trends, identifying reputational risks and opportunities, and mapping key spheres of influence. Our mission is to empower our clients to detect, mitigate, and respond effectively to reputational threats and capitalize on brand-building opportunities. If you are a current employee in Workday, please navigate to the Jobs Hub and select Browse Jobs to apply internally.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 57,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "dfe9dfa5f8315a72be98": {
+      "title": "Senior Software Quality Engineer",
+      "company": "Fidelity Investments",
+      "url": "https://hiringcafe.com/job/senior-software-quality-engineer-fidelity-investments-galway-connacht-l62hbypcr2047nhf",
+      "verified": false,
+      "location": "Galway, Connacht, Ireland",
+      "employment": "Full Time",
+      "datePosted": "2026-10-09T00:00:00.000Z",
+      "description": "Job Description: Fidelity Investments Workplace Investing (WI) is seeking a Senior Software Quality Engineer (QE). This role will be part of the Plan Sponsor WorkStation (PSW) organization within the Digital QE organization. Working closely with a number of other development and Quality Engineers, Systems analysts and Business Analysts you will deliver features and functionality to ensure quality is deeply embedded in every stage of the development lifecycle. You will be responsible for testing and supporting business-critical applications and services within a product delivery team contributing to the successful delivery of scalable, resilient, secure, and maintainable solutions. You will play a key role in the delivery of product capabilities to a high quality while contributing to technical discussions, solution design, and quality engineering improvements across the team Beyond your team, you will partner with your peers across the wider Ireland and global quality engineering space for your domain, influencing quality engineering practices, and driving initiatives that raise the bar for test automation, tooling, and continuous quality. You will collaborate with the quality leadership team to explore and validate new technologies, lead technical initiatives, and help shape the future of quality engineering within the organization. The Expertise we’re looking for · 6+ years Software Quality Engineering experience · Experience with test automation tools and frameworks · The ability to develop and execute automation tests and strategies · Expertise in both front end and API automation, experience using established frameworks like Playwright and Karate · Experience with JavaScript/TypeScript · Experience with requirement analysis, defect tracking, coordinating with team members in different locations, and test reporting and signoff · Experience with continuous integration practices and automated deployment tools · Ability to adapt to new environments and learn in-house developed tools and practices The Skills you will bring · Strong analytical and technical skills to address complex issues and the ability to perform root cause analysis on defects · Excellent communication skills · Jira and Xray a plus · Experience with GitHub Copilot or other AI-assisted development tools · Hands-on experience using GitHub Copilot to generate, optimize, and maintain test automation code and engineering documentation · Experience reviewing AI-generated automation code and test artifacts to validate accuracy, maintainability, security, and adherence to engineering standards. · Familiarity with prompt engineering techniques to improve GitHub Copilot output quality and consistency · The ability to mine and manipulate data to create test data and test cases for projects The Purpose of your role and value you will deliver Actively drive a quality mindset across the team, influencing the broader team in quality engineering behaviours and practices Work collaboratively with the team to determine suitable test automation frameworks and strategies within the realm of the company approved tools and standards Actively participate in all team meetings including planning, refinement, planning, sprint demos, reviews and retrospectives Work collaboratively with engineering and business colleagues to define acceptance criteria Analyze and report test results and articulate product release readiness from a QE perspective Develop a strong understanding of the business domain you are working on and actively contribute to technology discussions with business partners and other external parties Actively contribute to test automation code and practices Actively contribute to engineering practices such as code and design reviews and the definition of source control strategy, environment strategy, and build and deployment pipeline Company Overview At Fidelity, we are focused on making our financial expertise broadly accessible and effective in helping people live the lives they want. We are a privately held company that places a high degree of value in creating and nurturing a work environment that attracts the best talent and reflects our commitment to our associates. Fidelity established an Ireland presence in 1996 and we currently employ 1000 staff across IT and shared services, with offices in Dublin (City West) and Galway (Parkmore East). For information about working at Fidelity, visit www.fidelityinvestments.ie . Fidelity Investments is an equal opportunity employer. Category: Information Technology",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 51,
+        "reasons": [
+          "API testing",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -4058,64 +4257,44 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "Agoda",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Airwallex",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Careem",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Delivery Hero",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Canva",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Wise",
+      "source": "cerebras",
       "status": "ok",
       "count": 5
     },
     {
-      "source": "Monzo",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "GitLab",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Remote",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 9
-    },
-    {
-      "source": "www.techtarget.com",
+      "source": "surveymonkey",
       "status": "ok",
       "count": 1
+    },
+    {
+      "source": "standardbots",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "source": "certifyos",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "blooming-health",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "bidgely-inc",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Certa",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hims-and-hers",
+      "status": "ok",
+      "count": 4
     },
     {
       "source": "Cermati",
@@ -4168,62 +4347,117 @@
       "count": 0
     },
     {
-      "source": "Search: Jakarta|QA Engineer",
+      "source": "Agoda",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|QA Automation Engineer",
+      "source": "Airwallex",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|SDET",
+      "source": "Careem",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|Software Tester",
+      "source": "Delivery Hero",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Canva",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|Test Engineer",
+      "source": "Wise",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Monzo",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|Software Engineer in Test",
+      "source": "GitLab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Remote",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|QA Engineer",
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "source": "Search: Singapore|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|QA Automation Engineer",
+      "source": "Search: Singapore|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|SDET",
+      "source": "Search: Singapore|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|Software Tester",
+      "source": "Search: Singapore|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|Test Engineer",
+      "source": "Search: Singapore|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|Software Engineer in Test",
+      "source": "Search: Singapore|Software Engineer in Test",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Malaysia|QA Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Malaysia|QA Automation Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Malaysia|SDET",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Malaysia|Software Tester",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Malaysia|Test Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Malaysia|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -4328,6 +4562,61 @@
       "count": 0
     },
     {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
@@ -4404,61 +4693,6 @@
     },
     {
       "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
       "status": "ok",
       "count": 1
     }
