@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T18:56:36.745Z",
-  "searchCursor": 24,
-  "hiringCafeCursor": 18,
-  "employerCursor": 13,
+  "updatedAt": "2026-12-10T09:32:43.662Z",
+  "searchCursor": 36,
+  "hiringCafeCursor": 19,
+  "employerCursor": 25,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -267,7 +267,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Cermati"
       ],
@@ -296,7 +296,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Cermati"
       ],
@@ -333,7 +333,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "PayPay"
       ],
@@ -368,7 +368,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "PayPay"
       ],
@@ -398,12 +398,12 @@
       "title": "QA Engineer",
       "company": "Justlife",
       "location": "",
-      "description": "Thanks for visiting our Career Page. Please review our open positions and apply to the positions that match your qualifications. Current Openings Field Sales Executive – Speciality Services Dubai, Dubai, United Arab Emirates Operations Support Executive Dubai, Dubai, United Arab Emirates Business and Operations - KSA Operations Executive - Remote Egypt Business and Operations - KSA Business Development Account Executive - Home Cleaning Dubai, Dubai, United Arab Emirates Business Development Account Manager - Home Cleaning Dubai, Dubai, United Arab Emirates Business Development Business Operations Manager Dubai, Dubai, United Arab Emirates Business Development Category Manager Dubai, Dubai, United Arab Emirates Business Development Telesales Executive - Outbound Dubai, Dubai, United Arab Emirates Business Development Engineering QA Engineer Dubai, Dubai, United Arab Emirates Engineering QA Engineer - Remote Turkey Engineering QA Engineer - Remote India Engineering Fulfillment - CX Customer Relations Supervisor Dubai, Dubai, United Arab Emirates Fulfillment - CX Fulfilment Operations Manager – Supply & Fulfilment Dubai, United Arab Emirates Fulfilment Marketing Performance Team Lead Dubai, United Arab Emirates Marketing Social Media Executive Dubai, Dubai, United Arab Emirates Marketing People and Culture Organizational Development & People Analytics Manager Dubai, Dubai, United Arab Emirates People and Culture Quality Head Housekeeping Trainer Dubai, United Arab Emirates Quality",
+      "description": "Thanks for visiting our Career Page. Please review our open positions and apply to the positions that match your qualifications. Current Openings Field Sales Executive – Speciality Services Dubai, Dubai, United Arab Emirates Operations Support Executive Dubai, Dubai, United Arab Emirates Business and Operations - KSA Operations Executive - Remote Egypt Business and Operations - KSA Business Development Account Executive - Home Cleaning Dubai, Dubai, United Arab Emirates Business Development Account Manager - Home Cleaning Dubai, Dubai, United Arab Emirates Business Development Business Operations Manager Dubai, Dubai, United Arab Emirates Business Development Category Manager Dubai, Dubai, United Arab Emirates Business Development Telesales Executive - Outbound Dubai, Dubai, United Arab Emirates Business Development Engineering QA Engineer Dubai, Dubai, United Arab Emirates Engineering QA Engineer - Remote India Engineering QA Engineer - Remote Turkey Engineering Fulfillment - CX Customer Experience Partner Dubai, Dubai, United Arab Emirates Fulfillment - CX Customer Relations Supervisor Dubai, Dubai, United Arab Emirates Fulfillment - CX Fulfilment Operations Manager – Supply & Fulfilment Dubai, United Arab Emirates Fulfilment Marketing Performance Team Lead Dubai, United Arab Emirates Marketing Social Media Executive Dubai, Dubai, United Arab Emirates Marketing People and Culture Organizational Development & People Analytics Manager Dubai, Dubai, United Arab Emirates People and Culture Quality Head Housekeeping Trainer Dubai, United Arab Emirates Quality",
       "url": "https://career.justlife.com",
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Justlife"
       ],
@@ -432,7 +432,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "YouTrip"
       ],
@@ -462,7 +462,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Brankas"
       ],
@@ -491,7 +491,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Stockbit"
       ],
@@ -525,7 +525,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Justlife"
       ],
@@ -559,7 +559,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Justlife"
       ],
@@ -595,7 +595,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Justlife"
       ],
@@ -626,7 +626,7 @@
       "url": "https://careers.idataraya.com/jobs/01a0b207-0680-8009-b084-91fc99cc590d",
       "employment": "FULL_TIME",
       "datePosted": "2026-09-18T09:00:00+08:00",
-      "validThrough": "2026-12-09T23:59:59+08:00",
+      "validThrough": "2026-12-10T00:00:54.061Z",
       "verified": true,
       "salary": {
         "amount": 4500,
@@ -636,7 +636,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "idataraya"
       ],
@@ -694,7 +694,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -720,7 +720,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Wise"
       ],
@@ -748,7 +748,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Wise"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Wise"
       ],
@@ -1105,7 +1105,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1143,7 +1143,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1172,7 +1172,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1205,7 +1205,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1233,7 +1233,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1263,7 +1263,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1292,7 +1292,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1326,7 +1326,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1359,7 +1359,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1974,7 +1974,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Cermati"
       ],
@@ -2008,7 +2008,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "Wise"
       ],
@@ -3513,7 +3513,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-12-07T09:49:15.459Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "YouTrip"
       ],
@@ -4062,7 +4062,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
       "sources": [
         "GitLab"
       ],
@@ -4248,6 +4248,100 @@
         ],
         "rejections": []
       }
+    },
+    "91c2d1d6cc8ab2290e87": {
+      "title": "Quality Assurance Analyst",
+      "company": "Delivery Hero",
+      "location": "Budapest, hu",
+      "employment": "Full-time",
+      "description": "A foodora a Delivery Hero Group, a világ vezető kiszállítási platformjának része. Küldetésünk, hogy fantasztikus rendelési élményt nyújtsunk – gyorsan, egyszerűen és egyenesen az ajtódhoz. Világszerte körülbelül 65 országban működünk. A Delivery Hero Group központja Berlinben, Németországban található, és 2017 óta jegyzik a frankfurti tőzsdén, valamint az MDAX részvényindex része. Job Ref ID: JR0088394We are seeking fluent Czech or German speakers (speaking, reading, and writing) to join our Quality Assurance team. As a Quality Assurance Analyst, you will be responsible for auditing interactions across multiple Line of Business (Service Ops & Vendor Ops) and communication channels (chat, call, and email) to ensure compliance with company policies and standard operating procedures (SOPs). You will play a key role in improving customers, vendors and riders’ experience by providing actionable feedback, identifying process gaps, and partnering with stakeholders to enhance service quality.Key Responsibilities: Audit frontline agent interactions (chat, call, and email) for transaction quality, SOP adherence, and customer / vendor / rider experience.Maintain high levels of productivity and accuracy in all audits.Conduct deep-dive analyses to identify root causes of customer / vendor / rider dissatisfaction and highlight recurring issues.Collaborate with internal stakeholders to design and implement service improvement initiatives that drive SAT performance.Track and report quality trends at both team and individual levels using QA monitoring tools.Provide constructive feedback and coaching support to agents through their team leaders.Participate in regular calibration sessions to ensure consistent evaluation standards across teams. Full professional proficiency in English (written and verbal) is required, alongside fluency in German, Czech, Norwegian or Swedish.Detail-oriented with excellent analytical and problem-solving skills.Ability to provide clear, actionable feedback in a professional and constructive manner.Strong communication and stakeholder management skills.Comfortable working in a fast-paced environment with shifting priorities.Experience in quality assurance, auditing or customer service is a plus. Your BenefitsModern and dog-friendly office in Budapest’s Mill Park – easy to reach, even by bike!International good vibe + strong corporate background = a secure & inspiring place to grow. From day one: life, accident & health insurance (MetLife).SZÉP-card & Medicare health package.foodora PRO & vouchers – tasty meals, even in the home office.Mental health support & relaxing office massages.In-house English lessons + LinkedIn Learning access.Extra days off, AYCM partnership & all tools provided.Social impact matters: we support 6 charities and you can join in!",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000166383539",
+      "datePosted": "2026-12-10T07:19:05.377Z",
+      "verified": true,
+      "source": "Delivery Hero",
+      "firstSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "sources": [
+        "Delivery Hero"
+      ],
+      "triage": {
+        "status": "reject",
+        "score": 40,
+        "reasons": [],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": [
+          "Outside software QA roles"
+        ]
+      }
+    },
+    "e0f08f3b0f320d7768bd": {
+      "title": "Software Quality Assurance  -  Manual Testing (Senior)",
+      "company": "Cermati",
+      "location": "Central Jakarta, id",
+      "employment": "Full-time",
+      "description": "Create detailed, comprehensive and well-structured test plans and test cases.Perform all types of testing to ensure overall quality of the Product like user interface testing, functionality testing, regression testing, integration testing, etc.Create & manage bug reports and communicate with the teamCollaborate with Engineering, UI/UX, Infrastructure and Product Management teams.Be an active part of analysis, design and planning activities.Be an enthusiastic advocate for good Agile practices.Eager to learn and grow as a professional. A formal degree in Computer Science is preferred, but candidates with demonstrable skills and experience are equally valuedMinimum 2 year experience in Quality Assurance (Manual)Experience in working with Web as well as Mobile applications (iOS & Android)Experience in API testing using tools like Postman, Jmeter, SoapUI, etc.Experience related to HTTP debugging on web and mobile based application (iOS & Android) using Developer tools/console.High level of comfort in using SQL for in-depth data testing.Experience in using test case and bug management tools like Phabricator, Test Rail, etc.Experience in working in Agile process methodology.Good analytical and problem-solving skills.Good interpersonal and communication skills. Should be comfortable with written and spoken English.Able to work independently or with limited assistance.Familiarity with banking products, financial systems, or fintech applications is a plus, but not strictly required.Experience in programming languages like NodeJS, Java, Python, Ruby, etc is a plus but not required.Experience in Automation Testing using frameworks like Appium, Selenium, TestNG, Cucumber, TestCafe, NightwatchJS, etc. is a plus but not required.Experience in CI/CD process using Jenkins, Gitlab, etc. is a plus but not required.If you think you're capable, prove to us that you have the ability or portfolio",
+      "url": "https://jobs.smartrecruiters.com/cermaticom/744000166371239",
+      "datePosted": "2026-12-10T04:40:20.916Z",
+      "verified": true,
+      "source": "Cermati",
+      "firstSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "sources": [
+        "Cermati"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 96,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "BDD / Cucumber",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "Mobile testing",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Salary undisclosed",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
+    },
+    "4c48dce18018d4a59831": {
+      "title": "Quality Assurance Manager (AI Datasets)",
+      "company": "Rwazi, Inc.",
+      "url": "https://jobs.ashbyhq.com/rwazi/5bd84902-9aca-48b4-9cfe-ac06fd66240c",
+      "location": "United States; Remote",
+      "employment": "FULL_TIME",
+      "description": "Full-time · Global (Remote) · Reports to: Head of MonetizationWhere this role sitsAI companies buy training data from Rwazi on the condition that it meets their specification: format, content, diversity, consent and provenance. This role is the gate between what contributors capture and what clients receive. It sits outside delivery by design, so volume pressure does not move the bar.The mandateMake Rwazi's data the data clients stop re-checking. Set the standard for every data type, measure reviewers against it, and write what you learn into automated checks so quality is enforced at the moment of capture.How you'll be measuredOne objective, three numbers, reviewed weekly. Targets are set in writing before you start.Client rejection rate on delivered batchesReview turnaround, so payouts and deliveries never wait on QAShare of submissions checked automatically before a person sees themWhat you ownQuality standards per data type: each client spec translated into acceptance criteria, checklists, examples and edge casesThe review operation: reviewers, queues, sampling plans and turnaroundReviewer calibration: accuracy measured, and two trained holders for every standard so no verdict depends on one personAutomated checks: rules for format, duration, duplicates, synthetic or manipulated content and metadata, specified with engineersRejection feedback: every rejection carries a specific reason the contributor can act onFraud and integrity: duplicate participants, fabricated submissions, identity and location mismatchesConsent and provenance checks: no file ships without a consent record and a clear originThe client quality loop: each client rejection traced to its cause and closed in the standardYour first 90 daysDay 30: a written standard and checklist for every live project, and reviewer accuracy measuredDay 60: rejection reasons coded and reported weekly, and the top recurring defect fixed upstream in a guide or a toolDay 90: the first automated checks run before human review, client rejections are falling, and every standard has two trained holdersWho you'll work withProject managers on batches and deadlines. Supply and community teams on contributor feedback. Capture and automation engineers on checks. Monetization on client specifications. Operations QA on shared standards.Who you are4+ years in data quality or QA for AI training data, annotation, content operations or research dataYou have built QA for video, audio, image or sensor data and can show the rejection rate you movedSampling plans, reviewer agreement and defect taxonomies are familiar toolsYou can read a client spec and write rules an engineer can implement. SQL or Python is a plusYou have led reviewers and held the bar under deadline pressureYou know the consent, privacy and provenance requirements for personal data, including images and voiceWhat this role is notA reviewer of last resort. The goal is fewer manual reviews every quarterAnswerable to delivery targets. You can stop a batchA paperwork exercise",
+      "datePosted": "2026-12-07",
+      "verified": true,
+      "source": "Rwazi, Inc.",
+      "firstSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "sources": [
+        "Remotejobify",
+        "Rwazi, Inc."
+      ],
+      "triage": {
+        "status": "review",
+        "score": 40,
+        "reasons": [],
+        "flags": [
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "US schedule / Indonesia eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      },
+      "validThrough": null,
+      "salary": null
     }
   },
   "health": [
@@ -4255,66 +4349,6 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
-    },
-    {
-      "source": "cerebras",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "surveymonkey",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "standardbots",
-      "status": "ok",
-      "count": 3
-    },
-    {
-      "source": "certifyos",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "blooming-health",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "bidgely-inc",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Certa",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hims-and-hers",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "ok",
-      "count": 1
     },
     {
       "source": "YouTrip",
@@ -4377,6 +4411,26 @@
       "count": 5
     },
     {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Monzo",
       "status": "ok",
       "count": 0
@@ -4394,70 +4448,70 @@
     {
       "source": "HiringCafe",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "source": "Remotejobify",
       "status": "ok",
-      "count": 9
+      "count": 10
     },
     {
-      "source": "Search: Singapore|QA Engineer",
+      "source": "Search: United Arab Emirates|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|QA Automation Engineer",
+      "source": "Search: United Arab Emirates|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|SDET",
+      "source": "Search: United Arab Emirates|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Software Tester",
+      "source": "Search: United Arab Emirates|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Test Engineer",
+      "source": "Search: United Arab Emirates|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Software Engineer in Test",
+      "source": "Search: United Arab Emirates|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|QA Engineer",
+      "source": "Search: Australia|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|QA Automation Engineer",
+      "source": "Search: Australia|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|SDET",
+      "source": "Search: Australia|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|Software Tester",
+      "source": "Search: Australia|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|Test Engineer",
+      "source": "Search: Australia|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|Software Engineer in Test",
+      "source": "Search: Australia|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -4562,46 +4616,6 @@
       "count": 0
     },
     {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "Detail: YouTrip",
       "status": "ok",
       "count": 1
@@ -4648,6 +4662,51 @@
     },
     {
       "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Rwazi, Inc.",
       "status": "ok",
       "count": 1
     },
