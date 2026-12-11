@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T09:32:43.662Z",
-  "searchCursor": 36,
-  "hiringCafeCursor": 19,
-  "employerCursor": 25,
+  "updatedAt": "2026-12-11T06:35:49.832Z",
+  "searchCursor": 48,
+  "hiringCafeCursor": 0,
+  "employerCursor": 7,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -267,7 +267,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Cermati"
       ],
@@ -296,7 +296,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Cermati"
       ],
@@ -333,7 +333,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "PayPay"
       ],
@@ -368,7 +368,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "PayPay"
       ],
@@ -403,7 +403,7 @@
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Justlife"
       ],
@@ -432,7 +432,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "YouTrip"
       ],
@@ -462,7 +462,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Brankas"
       ],
@@ -491,7 +491,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Stockbit"
       ],
@@ -525,7 +525,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Justlife"
       ],
@@ -559,7 +559,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Justlife"
       ],
@@ -595,7 +595,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Justlife"
       ],
@@ -636,7 +636,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "idataraya"
       ],
@@ -694,7 +694,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -720,7 +720,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Wise"
       ],
@@ -748,7 +748,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Wise"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Wise"
       ],
@@ -1105,7 +1105,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1143,7 +1143,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1172,7 +1172,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1205,7 +1205,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1233,7 +1233,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1263,7 +1263,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1292,7 +1292,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1326,7 +1326,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1359,7 +1359,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1561,14 +1561,14 @@
     "5c97a065b2072703c7a1": {
       "title": "What are an SDET’s roles and responsibilities?",
       "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
-      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular For banks, post-quantum security presents huge risks Open source AI blossoms with new U.S. and Chinese model releases Anthropic’s AI quantum findings put future encryption under scrutiny Tech giants urge encryption upgrades after NSA warning Webinars December 17, 2026, 1:00 PM ET Before the Storm Hits: Better Decisions, Faster Recovery December 15, 2026, 2:00 PM ET Data Quality: The Hidden Risk Behind Your Customer-Facing AI December 9, 2026, 3:00 PM ET Stop Hiring PQC Experts. Fix Your PKI First. December 9, 2026, 11:00 AM ET Automate or Outage: Mastering PKI and Certificate Lifecycle Management from Issuance to Renewal View all What We're Reading The New York Times Scams, Lawsuits and Data Centers: The Man Married to Alice Huang Fast Forward AI speed is creating new bottlenecks Cybersecurity Dive Cybersecurity experts urge calm as government encryption warnings spark confusion View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure F5 makes a splash in AI agent security with $700M Zenity buy By Beth Pariseau WD TrackFlex offers storage buyers capacity flexibility amid AI growth By Sean Michael Kerner Can engineers fix the software AI writes? Let the debate begin By Tim Murphy This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
+      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search Searching our publications… People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular HashiCorp tells users to pause upgrades after signing keys stolen Admins urged to patch critical ASP.NET flaw amid active exploitation HashiCorp takes HCP Terraform offline after confirmed intrusion Experts question FAA ground stop narrative as more details emerge Webinars December 17, 2026, 1:00 PM ET Before the Storm Hits: Better Decisions, Faster Recovery December 15, 2026, 2:00 PM ET Data Quality: The Hidden Risk Behind Your Customer-Facing AI On-demand 48 min Ask Your Infrastructure: Using AI to Find Risk Before It Finds You with Presidio and NetApp On-demand 45 min Key Management as Code with Azure Managed HSM View all What We're Reading CNN Politics Jensen Huang’s testimony called into question by Nvidia lawyer CIO Dive Tech hiring jumped in November alongside AI skills demand The New Stack Alibaba’s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure Apollo GraphQL CEO says MCP is missing a key ingredient By Beth Pariseau EU makes leaving AWS and Azure cheaper, but not easier By Agam Shah Experts question FAA ground stop narrative as more details emerge By Ben Lutkevich This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
       "company": "www.techtarget.com",
       "location": "",
       "verified": true,
       "source": "www.techtarget.com",
       "searchMarket": "Netherlands",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "web-search",
         "www.techtarget.com"
@@ -1974,7 +1974,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Cermati"
       ],
@@ -2008,7 +2008,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Wise"
       ],
@@ -2392,14 +2392,14 @@
     "4ad9c0c5f345186b2fdf": {
       "title": "AI Inference Core - Senior SDET, Release Integration Testing",
       "url": "https://jobs.ashbyhq.com/cerebras/08ffd14b-cb60-4916-9946-735e49594308",
-      "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nAbout the Role\n\nWe are looking for an experienced, hands-on Senior Software Development Engineer in Test (SDET) to join the Release Integration Testing (RIT) function within Release & Feature Qualification for AI Inference Core.\n\nThe Production Engine for Inference Core — turning integrated features into reliable production releases.\n\nIn this role, you will develop sophisticated test automation, validate complex AI inference systems, investigate cross-stack failures, and drive improvements in release quality and reliability. You will work across AI frameworks, runtime, compiler, kernels, distributed systems, infrastructure, and hardware to identify integration risks and ensure production readiness.\n\nThis is a highly technical, hands-on engineering role requiring strong software development, automation, and debugging skills. You will independently own complex testing initiatives, contribute to test architecture and release qualification strategies, and collaborate closely with engineering teams to improve system reliability.\n\nRelease Integration Testing (RIT) is the bridge between feature qualification and release qualification. Feature teams retain ownership of feature design, feature-level qualification, and feature regression. RIT focuses on integration readiness, cross-stack validation, regression stability, and first-pass rollout triage for AI Inference Core.\n\n\n\nWhat Makes This Role Distinct\n\n - Software engineering applied to quality: Design and develop scalable test automation, frameworks, diagnostics, and tooling to validate complex AI inference systems—not just execute test cases.\n\n - Cross-stack technical challenges: Debug and validate interactions across AI frameworks, runtime, compiler, kernels, distributed systems, infrastructure, and hardware.\n\n - Integration and release ownership: Independently drive integration testing, regression validation, and release qualification activities for complex inference-core features.\n\n - Inference-path validation: Identify and test high-risk interactions across runtime, host, device programming, memory, scheduling, and model execution.\n\n - Production reliability: Improve master and release-branch stability through robust automation, failure analysis, and actionable quality metrics.\n\n - Technical collaboration: Partner with SDETs, software engineers, infrastructure teams, and release owners to resolve complex issues and improve engineering efficiency.\n\n\n\nWhat You Will Do\n\n - Design, develop, and maintain automated test frameworks, tools, and infrastructure to validate AI inference software across multiple components and system layers.\n\n - Independently own integration testing and qualification activities for complex inference-core features, identifying dependencies, interaction risks, and potential coverage gaps.\n\n - Develop and execute comprehensive end-to-end, integration, regression, and system-level tests across AI frameworks, runtime, compiler, kernels, infrastructure, and hardware.\n\n - Analyze unit, simulation, benchmark, feature-test, and integration results to assess readiness, identify gaps, and provide evidence-based recommendations for release qualification.\n\n - Investigate and debug complex cross-stack failures, perform root cause analysis, collaborate with engineering teams on fixes, and implement automated tests to prevent regressions.\n\n - Improve master and release-branch stability by identifying regressions, triaging failures, validating fixes, and contributing to release-quality metrics and reporting.\n\n - Build and enhance internal tooling for test automation, diagnostics, monitoring, dashboards, CI/CD workflows, and release qualification pipelines.\n\n - Collaborate with feature engineering, Integration, Core Infrastructure, and release teams to improve test coverage, accelerate debugging, and support coordinated feature rollouts.\n\n - Contribute to test architecture, risk-based testing strategies, and continuous improvements in automation efficiency, system observability, and release reliability.\n\n - Provide technical guidance and mentorship to junior engineers through code reviews, debugging sessions, and sharing testing best practices.\n\n\n\nMinimum Skills & Qualifications\n\n - Strong software engineering fundamentals with professional experience developing software, automated testing frameworks, or test infrastructure.\n\n - Proficiency in Python, Go, or a similar programming language, with demonstrated experience writing maintainable, production-quality code.\n\n - Experience designing, developing, and maintaining automated tests and frameworks for complex software systems.\n\n - Strong debugging and problem-solving skills, including the ability to investigate failures across multiple components, analyze logs and system behavior, and identify root causes.\n\n - Solid understanding of software testing methodologies, including integration testing, system testing, regression testing, and end-to-end validation.\n\n - Experience working with CI/CD pipelines, test automation infrastructure, and software development workflows.\n\n - Working knowledge of operating systems, networking, distributed systems, or systems-level software concepts.\n\n - Ability to independently own complex technical problems, prioritize testing efforts, and drive issues through resolution.\n\n - Strong communication and collaboration skills, with experience working across multiple engineering teams to deliver reliable software.\n\n\n\nPreferred Skills\n\n - Experience testing or developing distributed systems, infrastructure software, runtime systems, compilers, kernels, or other low-level software.\n\n - Experience with AI/ML infrastructure, LLM inference, model deployment, multimodal workloads, or large-scale compute environments.\n\n - Exposure to hardware accelerators, GPU systems, software/hardware integration, or high-performance computing.\n\n - Experience building scalable test frameworks, distributed test systems, release pipelines, or internal developer tools.\n\n - Familiarity with performance testing, profiling, observability, fault injection, reliability engineering, or production failure analysis.\n\n - Experience with containers, Kubernetes, cloud infrastructure, cluster orchestration, or large-scale distributed computing environments.\n\n - Experience using debugging and observability tools to diagnose complex system-level issues.\n\n - Experience working in fast-paced engineering environments, including startups or teams developing complex systems software.\n\n\n\nWhat Success Looks Like\n\n - You independently deliver robust, scalable automation and test infrastructure that improves integration and release qualification.\n\n - Complex cross-stack defects are identified and resolved earlier in the development cycle, reducing issues discovered during final release qualification or production.\n\n - Regression testing provides reliable, actionable signals that improve master and release-branch stability.\n\n - Debugging cycles are shorter through improved diagnostics, automation, and effective collaboration across engineering teams.\n\n - Test coverage and qualification processes evolve to support increasingly complex AI inference features and workloads.\n\n - Your technical contributions improve release predictability, engineering efficiency, and overall system reliability.\n\n - You are a trusted technical contributor who helps raise engineering quality through strong code, sound judgment, and mentorship.\n\n\n\nLocation\n\n - This role follows a hybrid schedule and requires in-office presence at least three days per week. Fully remote work is not available.\n\n - Office locations: Sunnyvale, CA or Toronto, ON.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
+      "description": "ABOUT CEREBRAS\n\nCerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nAbout the Role\n\nWe are looking for an experienced, hands-on Senior Software Development Engineer in Test (SDET) to join the Release Integration Testing (RIT) function within Release & Feature Qualification for AI Inference Core.\n\nThe Production Engine for Inference Core — turning integrated features into reliable production releases.\n\nIn this role, you will develop sophisticated test automation, validate complex AI inference systems, investigate cross-stack failures, and drive improvements in release quality and reliability. You will work across AI frameworks, runtime, compiler, kernels, distributed systems, infrastructure, and hardware to identify integration risks and ensure production readiness.\n\nThis is a highly technical, hands-on engineering role requiring strong software development, automation, and debugging skills. You will independently own complex testing initiatives, contribute to test architecture and release qualification strategies, and collaborate closely with engineering teams to improve system reliability.\n\nRelease Integration Testing (RIT) is the bridge between feature qualification and release qualification. Feature teams retain ownership of feature design, feature-level qualification, and feature regression. RIT focuses on integration readiness, cross-stack validation, regression stability, and first-pass rollout triage for AI Inference Core.\n\n\n\nWhat Makes This Role Distinct\n\n - Software engineering applied to quality: Design and develop scalable test automation, frameworks, diagnostics, and tooling to validate complex AI inference systems—not just execute test cases.\n\n - Cross-stack technical challenges: Debug and validate interactions across AI frameworks, runtime, compiler, kernels, distributed systems, infrastructure, and hardware.\n\n - Integration and release ownership: Independently drive integration testing, regression validation, and release qualification activities for complex inference-core features.\n\n - Inference-path validation: Identify and test high-risk interactions across runtime, host, device programming, memory, scheduling, and model execution.\n\n - Production reliability: Improve master and release-branch stability through robust automation, failure analysis, and actionable quality metrics.\n\n - Technical collaboration: Partner with SDETs, software engineers, infrastructure teams, and release owners to resolve complex issues and improve engineering efficiency.\n\n\n\nWhat You Will Do\n\n - Design, develop, and maintain automated test frameworks, tools, and infrastructure to validate AI inference software across multiple components and system layers.\n\n - Independently own integration testing and qualification activities for complex inference-core features, identifying dependencies, interaction risks, and potential coverage gaps.\n\n - Develop and execute comprehensive end-to-end, integration, regression, and system-level tests across AI frameworks, runtime, compiler, kernels, infrastructure, and hardware.\n\n - Analyze unit, simulation, benchmark, feature-test, and integration results to assess readiness, identify gaps, and provide evidence-based recommendations for release qualification.\n\n - Investigate and debug complex cross-stack failures, perform root cause analysis, collaborate with engineering teams on fixes, and implement automated tests to prevent regressions.\n\n - Improve master and release-branch stability by identifying regressions, triaging failures, validating fixes, and contributing to release-quality metrics and reporting.\n\n - Build and enhance internal tooling for test automation, diagnostics, monitoring, dashboards, CI/CD workflows, and release qualification pipelines.\n\n - Collaborate with feature engineering, Integration, Core Infrastructure, and release teams to improve test coverage, accelerate debugging, and support coordinated feature rollouts.\n\n - Contribute to test architecture, risk-based testing strategies, and continuous improvements in automation efficiency, system observability, and release reliability.\n\n - Provide technical guidance and mentorship to junior engineers through code reviews, debugging sessions, and sharing testing best practices.\n\n\n\nMinimum Skills & Qualifications\n\n - Strong software engineering fundamentals with professional experience developing software, automated testing frameworks, or test infrastructure.\n\n - Proficiency in Python, Go, or a similar programming language, with demonstrated experience writing maintainable, production-quality code.\n\n - Experience designing, developing, and maintaining automated tests and frameworks for complex software systems.\n\n - Strong debugging and problem-solving skills, including the ability to investigate failures across multiple components, analyze logs and system behavior, and identify root causes.\n\n - Solid understanding of software testing methodologies, including integration testing, system testing, regression testing, and end-to-end validation.\n\n - Experience working with CI/CD pipelines, test automation infrastructure, and software development workflows.\n\n - Working knowledge of operating systems, networking, distributed systems, or systems-level software concepts.\n\n - Ability to independently own complex technical problems, prioritize testing efforts, and drive issues through resolution.\n\n - Strong communication and collaboration skills, with experience working across multiple engineering teams to deliver reliable software.\n\n\n\nPreferred Skills\n\n - Experience testing or developing distributed systems, infrastructure software, runtime systems, compilers, kernels, or other low-level software.\n\n - Experience with AI/ML infrastructure, LLM inference, model deployment, multimodal workloads, or large-scale compute environments.\n\n - Exposure to hardware accelerators, GPU systems, software/hardware integration, or high-performance computing.\n\n - Experience building scalable test frameworks, distributed test systems, release pipelines, or internal developer tools.\n\n - Familiarity with performance testing, profiling, observability, fault injection, reliability engineering, or production failure analysis.\n\n - Experience with containers, Kubernetes, cloud infrastructure, cluster orchestration, or large-scale distributed computing environments.\n\n - Experience using debugging and observability tools to diagnose complex system-level issues.\n\n - Experience working in fast-paced engineering environments, including startups or teams developing complex systems software.\n\n\n\nWhat Success Looks Like\n\n - You independently deliver robust, scalable automation and test infrastructure that improves integration and release qualification.\n\n - Complex cross-stack defects are identified and resolved earlier in the development cycle, reducing issues discovered during final release qualification or production.\n\n - Regression testing provides reliable, actionable signals that improve master and release-branch stability.\n\n - Debugging cycles are shorter through improved diagnostics, automation, and effective collaboration across engineering teams.\n\n - Test coverage and qualification processes evolve to support increasingly complex AI inference features and workloads.\n\n - Your technical contributions improve release predictability, engineering efficiency, and overall system reliability.\n\n - You are a trusted technical contributor who helps raise engineering quality through strong code, sound judgment, and mentorship.\n\n\n\nLocation\n\n - This role follows a hybrid schedule and requires in-office presence at least three days per week. Fully remote work is not available.\n\n - Office locations: Sunnyvale, CA or Toronto, ON.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
       "company": "cerebras",
       "location": "Sunnyvale, CA; Toronto, CAN",
       "verified": true,
       "source": "cerebras",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "web-search",
         "cerebras"
@@ -2434,7 +2434,7 @@
       "source": "surveymonkey",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "web-search",
         "surveymonkey"
@@ -2514,7 +2514,7 @@
       "source": "certifyos",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "web-search",
         "certifyos"
@@ -2583,7 +2583,7 @@
       "source": "bidgely-inc",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "web-search",
         "bidgely-inc"
@@ -2876,11 +2876,11 @@
       "verified": true,
       "source": "cerebras",
       "location": "Sunnyvale, CA",
-      "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nIn AI infrastructure organization, simplifying large hardware deployments with push button, single pane of glass for observability/monitoring and software capabilities for build-in resiliency are some of the key focus areas. As senior software development engineer in Test, we are looking for a candidate who can make a big impact on how we test and validate thousands of nodes in large deployments to ensure the cluster is 99.999% reliable. \n \nResponsibilities\n \n\n - You will be hired to innovate and execute tests on cutting edge AI infrastructure. Be a thinker, define optimized test strategies and methodologies.\n\n - Cerebras is growing and innovating at a rapid pace and so is the ML community and AI models. Be a quick learner, adapt to new technologies, and bring your expertise. We are looking to hire a team with a diverse skill set.\n\n - Deep understanding of how large-scale distributed ML training and inference works. Build a strong understanding of how to break these large distributed systems challenge into smaller components that can be unit tested.\n\n - Automate first approach - In large scale deployment, automation drives efficiency and scalability. Aim for 100% automated tests to test all cluster features in areas of high availability, failure scenarios, performance, stress and security.\n\n - Champion cluster security, reliability for uptime of 99.9999% and ease of use with observability.\n\n - Test all components of AI cluster including but not limited to cluster software involving kubernetes, prometheus and grafana. Cluster hardware components like ML wafer scale accelerators, CPU runtime nodes, High speed swarmx interconnect, High speed data transfer of weights through memoryx interconnect.\n\n Qualifications\n\n \n\n - Bachelor's or master's degree in engineering in computer science, electrical, AI, data science or related field.\n\n - 5+ years of experience in testing one of areas like enterprise software, distributed systems, datacenter hardware and software.\n\n - Strong coding skills in one of the programming languages like python, golang and C/C++.\n\n - Strong debugging skills to debug issues in large distributed systems, hardware, and software. Experience with debugging tools like pdb, gdb, strace and network monitors.\n\n - Strong understanding of operating systems internals like memory management, file system working, security and performance.\n\n - Strong understanding of datacenter layout, device performance characteristics like Servers, Memory, BIOS, PCIe, networking and storage.\n\n - Experience with cloud technologies like AWS, kubernetes and dockers. Monitoring tools like grafana, prometheus is huge plus.\n\n - Understanding and experience of ML model training and inference is a huge plus.\n\n - Understand of ML hardware accelerators like GPU, custom accelerator ASIC is a huge plus.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
+      "description": "ABOUT CEREBRAS\n\nCerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nIn AI infrastructure organization, simplifying large hardware deployments with push button, single pane of glass for observability/monitoring and software capabilities for build-in resiliency are some of the key focus areas. As senior software development engineer in Test, we are looking for a candidate who can make a big impact on how we test and validate thousands of nodes in large deployments to ensure the cluster is 99.999% reliable. \n \nResponsibilities\n \n\n - You will be hired to innovate and execute tests on cutting edge AI infrastructure. Be a thinker, define optimized test strategies and methodologies.\n\n - Cerebras is growing and innovating at a rapid pace and so is the ML community and AI models. Be a quick learner, adapt to new technologies, and bring your expertise. We are looking to hire a team with a diverse skill set.\n\n - Deep understanding of how large-scale distributed ML training and inference works. Build a strong understanding of how to break these large distributed systems challenge into smaller components that can be unit tested.\n\n - Automate first approach - In large scale deployment, automation drives efficiency and scalability. Aim for 100% automated tests to test all cluster features in areas of high availability, failure scenarios, performance, stress and security.\n\n - Champion cluster security, reliability for uptime of 99.9999% and ease of use with observability.\n\n - Test all components of AI cluster including but not limited to cluster software involving kubernetes, prometheus and grafana. Cluster hardware components like ML wafer scale accelerators, CPU runtime nodes, High speed swarmx interconnect, High speed data transfer of weights through memoryx interconnect.\n\n Qualifications\n\n \n\n - Bachelor's or master's degree in engineering in computer science, electrical, AI, data science or related field.\n\n - 5+ years of experience in testing one of areas like enterprise software, distributed systems, datacenter hardware and software.\n\n - Strong coding skills in one of the programming languages like python, golang and C/C++.\n\n - Strong debugging skills to debug issues in large distributed systems, hardware, and software. Experience with debugging tools like pdb, gdb, strace and network monitors.\n\n - Strong understanding of operating systems internals like memory management, file system working, security and performance.\n\n - Strong understanding of datacenter layout, device performance characteristics like Servers, Memory, BIOS, PCIe, networking and storage.\n\n - Experience with cloud technologies like AWS, kubernetes and dockers. Monitoring tools like grafana, prometheus is huge plus.\n\n - Understanding and experience of ML model training and inference is a huge plus.\n\n - Understand of ML hardware accelerators like GPU, custom accelerator ASIC is a huge plus.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
       "datePosted": "2026-07-15T10:44:57.830+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "cerebras"
       ],
@@ -2905,11 +2905,11 @@
       "verified": true,
       "source": "cerebras",
       "location": "Sunnyvale, CA; Toronto, CAN",
-      "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nAbout the Role\nAs a Staff GPU Inference SDET, you will be the founding quality, reliability, and validation lead for a new GPU Inference Development team. Working closely with engineering leads and cross-functional systems infrastructure teams, you will design, build, and scale the end-to-end release qualification and automated test ecosystem for our GPU inference stack and rack-scale accelerated compute fleets. In this high-impact role, you will be responsible for building automated test suites to validate multi-node GPU cluster bring-up, verifying prefill worker optimizations, testing open-source and custom serving engines, and ensuring numerical correctness and performance stability under real-world streaming workloads. You will be the primary technical anchor ensuring production-grade reliability, fault isolation, and peak inference performance across accelerated GPU infrastructure. \n\nWHAT YOU’LL DO \n\nBuild GPU Release Qualification Systems: \n\nDesign and implement automated test automation frameworks, regression gates, and release qualification pipelines for the complete GPU inference stack—spanning custom API services, model-serving workers, container runtimes, serving engines, driver stacks, and firmware.\n\nInference Serving & Workload Validation:\n\nBenchmark and stress-test distributed LLM serving frameworks, focusing on prefill vs. decode worker performance, continuous batching, prefix caching, KV-cache efficiency, and tensor/expert parallelism. \n\nPerformance & Performance Modeling Verification: \n\nBuild automated workload replay and benchmarking tools to validate GPU performance models. Track critical serving metrics including Time-to-First-Token (TTFT), Inter-Token Latency (ITL), request throughput, tail latency (P99), and capacity efficiency. \n\nNumerical Correctness & Quality Gates: \n\nBuild validation infrastructure to ensure model accuracy, precision stability (FP16/FP8/quantization), determinism, and output correctness across software updates, kernel fusions, and hardware revisions. \n\nFault Injection & Fleet Resilience: \n\nEngineer chaos engineering and fault-injection suites to simulate node failures, inter-node network degradation, GPU memory leaks, driver/firmware mismatches, and automated recovery paths for multi-node GPU clusters. \n\nObservability & CI/CD Integration: \n\nIntegrate automated test pipelines with telemetry tools (e.g., Prometheus, Grafana) to turn one-off investigations into repeatable engineering gates and continuous performance monitoring. \n\nREQUIREMENTS:\n\n8+ years of software engineering experience as an SDET, Infrastructure Quality Lead, or Systems Test Engineer. \n\nGPU & Cluster Infrastructure Expertise: \n\nHands-on experience bringing up, provisioning, and validating multi-node GPU clusters (NVIDIA or AMD ecosystem) across public cloud infrastructure or enterprise data center environments. \n\nInference Stack Knowledge: \n\nDeep understanding of LLM serving engines and distributed runtimes, including prefill vs. decode disaggregation, KV-cache management, and dynamic batching. \n\nAutomation & Scripting: \n\nExpert-level Python programming skills with extensive experience designing custom test automation frameworks, diagnostic tooling, and CI/CD integration.  \n\nOrchestration & Networking: \n\nStrong proficiency with container orchestration tools (e.g., Kubernetes, Slurm, Ray) and high-performance cluster interconnects (e.g., InfiniBand, RoCE, NCCL). \n\nFailure Analysis & Debugging: \n\nProven background in root-cause analysis across software/hardware boundaries, stress testing, and node failure simulation in distributed systems. \n\nNICE TO HAVES: \n\n - Direct experience with either AMD (ROCm / HIP) or NVIDIA software stacks. \n\n - Experience building workload replay tools, ML evaluation pipelines, or MLPerf Inference benchmark suites. \n\n - Familiarity with low-level kernel profiling tools (PyTorch Profiler, NVTX, ROCm profilers) or C++\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
+      "description": "ABOUT CEREBRAS\n\nCerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nAbout the Role\nAs a Staff GPU Inference SDET, you will be the founding quality, reliability, and validation lead for a new GPU Inference Development team. Working closely with engineering leads and cross-functional systems infrastructure teams, you will design, build, and scale the end-to-end release qualification and automated test ecosystem for our GPU inference stack and rack-scale accelerated compute fleets. In this high-impact role, you will be responsible for building automated test suites to validate multi-node GPU cluster bring-up, verifying prefill worker optimizations, testing open-source and custom serving engines, and ensuring numerical correctness and performance stability under real-world streaming workloads. You will be the primary technical anchor ensuring production-grade reliability, fault isolation, and peak inference performance across accelerated GPU infrastructure. \n\nWHAT YOU’LL DO \n\nBuild GPU Release Qualification Systems: \n\nDesign and implement automated test automation frameworks, regression gates, and release qualification pipelines for the complete GPU inference stack—spanning custom API services, model-serving workers, container runtimes, serving engines, driver stacks, and firmware.\n\nInference Serving & Workload Validation:\n\nBenchmark and stress-test distributed LLM serving frameworks, focusing on prefill vs. decode worker performance, continuous batching, prefix caching, KV-cache efficiency, and tensor/expert parallelism. \n\nPerformance & Performance Modeling Verification: \n\nBuild automated workload replay and benchmarking tools to validate GPU performance models. Track critical serving metrics including Time-to-First-Token (TTFT), Inter-Token Latency (ITL), request throughput, tail latency (P99), and capacity efficiency. \n\nNumerical Correctness & Quality Gates: \n\nBuild validation infrastructure to ensure model accuracy, precision stability (FP16/FP8/quantization), determinism, and output correctness across software updates, kernel fusions, and hardware revisions. \n\nFault Injection & Fleet Resilience: \n\nEngineer chaos engineering and fault-injection suites to simulate node failures, inter-node network degradation, GPU memory leaks, driver/firmware mismatches, and automated recovery paths for multi-node GPU clusters. \n\nObservability & CI/CD Integration: \n\nIntegrate automated test pipelines with telemetry tools (e.g., Prometheus, Grafana) to turn one-off investigations into repeatable engineering gates and continuous performance monitoring. \n\nREQUIREMENTS:\n\n8+ years of software engineering experience as an SDET, Infrastructure Quality Lead, or Systems Test Engineer. \n\nGPU & Cluster Infrastructure Expertise: \n\nHands-on experience bringing up, provisioning, and validating multi-node GPU clusters (NVIDIA or AMD ecosystem) across public cloud infrastructure or enterprise data center environments. \n\nInference Stack Knowledge: \n\nDeep understanding of LLM serving engines and distributed runtimes, including prefill vs. decode disaggregation, KV-cache management, and dynamic batching. \n\nAutomation & Scripting: \n\nExpert-level Python programming skills with extensive experience designing custom test automation frameworks, diagnostic tooling, and CI/CD integration.  \n\nOrchestration & Networking: \n\nStrong proficiency with container orchestration tools (e.g., Kubernetes, Slurm, Ray) and high-performance cluster interconnects (e.g., InfiniBand, RoCE, NCCL). \n\nFailure Analysis & Debugging: \n\nProven background in root-cause analysis across software/hardware boundaries, stress testing, and node failure simulation in distributed systems. \n\nNICE TO HAVES: \n\n - Direct experience with either AMD (ROCm / HIP) or NVIDIA software stacks. \n\n - Experience building workload replay tools, ML evaluation pipelines, or MLPerf Inference benchmark suites. \n\n - Familiarity with low-level kernel profiling tools (PyTorch Profiler, NVTX, ROCm profilers) or C++\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
       "datePosted": "2026-09-09T22:33:33.947+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "cerebras"
       ],
@@ -2936,11 +2936,11 @@
       "verified": true,
       "source": "cerebras",
       "location": "Sunnyvale, CA",
-      "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\n\nABOUT THE ROLE\n\nWe are looking for a New College Graduate Supplier Quality Engineer to support supplier quality for the components, printed circuit board assemblies, subassemblies, and system-level products used in Cerebras systems.\n\nIn this role, you will work with experienced Supplier Quality Engineers and collaborate with Design Engineering, Manufacturing Engineering, Reliability Engineering, Operations, Strategic Sourcing, and suppliers. You will review supplier quality documentation, monitor supplier performance, investigate manufacturing issues, and help ensure suppliers are ready to support new-product introduction and production.\n\nAs you develop technical knowledge and experience, you will take increasing ownership of First Article Inspection reviews, routine supplier corrective actions, supplier-performance analysis, and qualification activities. Complex, high-risk, or business-critical decisions will be handled in partnership with senior members of the Supplier Quality team.\n\n\n\nKEY RESPONSIBILITIES\n\n - Review First Article Inspection packages against engineering drawings, specifications, dimensional results, and material and process certifications. Identify gaps in supplier evidence and, after appropriate training, approve packages within an assigned level of authority.\n\n - Maintain First Article, supplier-qualification, audit, and quality records in Product Lifecycle Management and quality-management systems using established document, revision, and change-control practices.\n\n - Monitor supplier scorecards and quality trends, including defects, parts per million, supplier escapes, audit findings, repeat nonconformances, and corrective-action aging. Summarize risks and escalate adverse trends.\n\n - Issue and manage routine Supplier Corrective Action Requests with guidance as needed. Review supplier containment and 8D responses, track commitments and due dates, and help verify corrective-action effectiveness using objective evidence.\n\n - Support new-supplier assessments and qualification activities, including reviews of technical capability, quality systems, manufacturing controls, inspection methods, traceability, capacity, and risk.\n\n - Participate in supplier quality-system and manufacturing-process audits. Document observations, track assigned corrective actions, and help drive findings to closure.\n\n - Support supplier readiness for new-product-introduction and pilot builds by reviewing inspection plans, process flows, process failure mode and effects analyses, control plans, measurement methods, and capability data where applicable.\n\n - Assist with incoming-quality issues, nonconformance investigations, material disposition, deviations, supplier change notifications, and changes involving processes, tooling, manufacturing sites, or sub-tier suppliers.\n\n - Use structured problem-solving methods such as 8D, 5 Whys, and fishbone analysis to investigate supplier and manufacturing-quality issues.\n\n - Work with Engineering, Operations, Strategic Sourcing, and suppliers to communicate requirements, resolve quality issues, and drive assigned actions to closure.\n\n\nSKILLS AND QUALIFICATIONS\n\n - 2026 new graduate available for an immediate start. \n\n - Bachelor's degree in Mechanical Engineering, Electrical Engineering, Manufacturing Engineering, Industrial Engineering, Materials Science, or a related technical field, completed or expected before the position's start date.\n\n - Zero to two years of relevant experience. Internships, co-op assignments, research, laboratory work, and hands-on engineering projects are valued.\n\n - Foundational understanding of manufacturing, inspection, quality engineering, statistics, and structured problem-solving.\n\n - Ability to read engineering drawings and specifications, with foundational knowledge of tolerances and geometric dimensioning and tolerancing.\n\n - Familiarity with First Article Inspection and quality tools such as statistical process control, Cp/Cpk, measurement-system analysis, process failure mode and effects analysis, control plans, 8D, and 5 Whys through coursework, internships, or project experience.\n\n - Exposure to one or more relevant manufacturing processes, such as printed circuit board assembly, cables, machining, sheet metal, plastics, or system assembly.\n\n - Proficiency with Excel or similar tools for organizing, analyzing, and presenting quality data.\n\n - Familiarity with, or the ability to learn, Product Lifecycle Management and quality-management systems, including document control, revision control, engineering changes, approval workflows, and configuration traceability.\n\n - Ability to evaluate technical evidence, distinguish facts from assumptions, document findings accurately, and communicate risks clearly.\n\n - Strong attention to detail, organization, curiosity, initiative, and willingness to learn from experienced engineers and manufacturing partners.\n\n - Ability to work effectively across internal engineering and operations teams and with external suppliers.\n\n - Willingness to travel to domestic and international supplier sites as needed for assessments, production support, training, and issue resolution.\n\n\nPREFERRED QUALIFICATIONS\n\n - Internship, co-op, project, or research experience in supplier quality, manufacturing, hardware development, quality engineering, or operations.\n\n - Familiarity with ISO 9001, AS9100, Advanced Product Quality Planning, Production Part Approval Process, or another relevant quality standard or product-qualification framework.\n\n - Hands-on participation in an engineering organization or project such as Formula SAE, robotics, aerospace, electronics, or a university manufacturing laboratory.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
+      "description": "ABOUT CEREBRAS\n\nCerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\n\nABOUT THE ROLE\n\nWe are looking for a New College Graduate Supplier Quality Engineer to support supplier quality for the components, printed circuit board assemblies, subassemblies, and system-level products used in Cerebras systems.\n\nIn this role, you will work with experienced Supplier Quality Engineers and collaborate with Design Engineering, Manufacturing Engineering, Reliability Engineering, Operations, Strategic Sourcing, and suppliers. You will review supplier quality documentation, monitor supplier performance, investigate manufacturing issues, and help ensure suppliers are ready to support new-product introduction and production.\n\nAs you develop technical knowledge and experience, you will take increasing ownership of First Article Inspection reviews, routine supplier corrective actions, supplier-performance analysis, and qualification activities. Complex, high-risk, or business-critical decisions will be handled in partnership with senior members of the Supplier Quality team.\n\n\n\nKEY RESPONSIBILITIES\n\n - Review First Article Inspection packages against engineering drawings, specifications, dimensional results, and material and process certifications. Identify gaps in supplier evidence and, after appropriate training, approve packages within an assigned level of authority.\n\n - Maintain First Article, supplier-qualification, audit, and quality records in Product Lifecycle Management and quality-management systems using established document, revision, and change-control practices.\n\n - Monitor supplier scorecards and quality trends, including defects, parts per million, supplier escapes, audit findings, repeat nonconformances, and corrective-action aging. Summarize risks and escalate adverse trends.\n\n - Issue and manage routine Supplier Corrective Action Requests with guidance as needed. Review supplier containment and 8D responses, track commitments and due dates, and help verify corrective-action effectiveness using objective evidence.\n\n - Support new-supplier assessments and qualification activities, including reviews of technical capability, quality systems, manufacturing controls, inspection methods, traceability, capacity, and risk.\n\n - Participate in supplier quality-system and manufacturing-process audits. Document observations, track assigned corrective actions, and help drive findings to closure.\n\n - Support supplier readiness for new-product-introduction and pilot builds by reviewing inspection plans, process flows, process failure mode and effects analyses, control plans, measurement methods, and capability data where applicable.\n\n - Assist with incoming-quality issues, nonconformance investigations, material disposition, deviations, supplier change notifications, and changes involving processes, tooling, manufacturing sites, or sub-tier suppliers.\n\n - Use structured problem-solving methods such as 8D, 5 Whys, and fishbone analysis to investigate supplier and manufacturing-quality issues.\n\n - Work with Engineering, Operations, Strategic Sourcing, and suppliers to communicate requirements, resolve quality issues, and drive assigned actions to closure.\n\n\nSKILLS AND QUALIFICATIONS\n\n - 2026 new graduate available for an immediate start. \n\n - Bachelor's degree in Mechanical Engineering, Electrical Engineering, Manufacturing Engineering, Industrial Engineering, Materials Science, or a related technical field, completed or expected before the position's start date.\n\n - Zero to two years of relevant experience. Internships, co-op assignments, research, laboratory work, and hands-on engineering projects are valued.\n\n - Foundational understanding of manufacturing, inspection, quality engineering, statistics, and structured problem-solving.\n\n - Ability to read engineering drawings and specifications, with foundational knowledge of tolerances and geometric dimensioning and tolerancing.\n\n - Familiarity with First Article Inspection and quality tools such as statistical process control, Cp/Cpk, measurement-system analysis, process failure mode and effects analysis, control plans, 8D, and 5 Whys through coursework, internships, or project experience.\n\n - Exposure to one or more relevant manufacturing processes, such as printed circuit board assembly, cables, machining, sheet metal, plastics, or system assembly.\n\n - Proficiency with Excel or similar tools for organizing, analyzing, and presenting quality data.\n\n - Familiarity with, or the ability to learn, Product Lifecycle Management and quality-management systems, including document control, revision control, engineering changes, approval workflows, and configuration traceability.\n\n - Ability to evaluate technical evidence, distinguish facts from assumptions, document findings accurately, and communicate risks clearly.\n\n - Strong attention to detail, organization, curiosity, initiative, and willingness to learn from experienced engineers and manufacturing partners.\n\n - Ability to work effectively across internal engineering and operations teams and with external suppliers.\n\n - Willingness to travel to domestic and international supplier sites as needed for assessments, production support, training, and issue resolution.\n\n\nPREFERRED QUALIFICATIONS\n\n - Internship, co-op, project, or research experience in supplier quality, manufacturing, hardware development, quality engineering, or operations.\n\n - Familiarity with ISO 9001, AS9100, Advanced Product Quality Planning, Production Part Approval Process, or another relevant quality standard or product-qualification framework.\n\n - Hands-on participation in an engineering organization or project such as Formula SAE, robotics, aerospace, electronics, or a university manufacturing laboratory.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
       "datePosted": "2026-09-18T16:27:48.837+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "cerebras"
       ],
@@ -2964,11 +2964,11 @@
       "verified": true,
       "source": "cerebras",
       "location": "Sunnyvale, CA",
-      "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nAbout the Role:\n\nWe are looking for a hands-on Senior Quality Engineer to drive PCBA manufacturing quality across our contract manufacturers (CMs) and suppliers. Printed circuit board assembly quality is central to this role: you will own assembly process control and board-level defect resolution from NPI through aggressive volume ramps. You will set the bar for structured root cause analysis and corrective action, working with Reliability Engineering, Manufacturing Operations, and our CMs to build a quality-first culture.\n\nResponsibilities:\n\nPCBA Quality:\n\n· Own PCBA quality at our CMs across SMT, through-hole, press-fit, and rework, enforcing IPC Class 3 workmanship where required.\n\n· Use SPI, AOI, X-ray, ICT, and functional test data to drive defect Pareto and DPMO reduction and catch process drift early.\n\n· Lead board-level failure analysis of solder and assembly defects (voiding, head-in-pillow, opens, BGA/LGA joint failures) with FA labs.\n\n· Partner with Design and Supplier Quality on incoming material and PCB fabrication issues that affect assembly yield.\n\nManufacturing Quality:\n\n· Serve as the primary quality interface with CMs: audits, line walks, quality gates, and outgoing checks.\n\n· Drive containment, corrective action, and verification to closure; own the quality alert and non-conformance disposition process.\n\n· Track and report key metrics (first-pass yield, DPMO, escape rate) to stakeholders.\n\nNPI Quality:\n\n· Establish control plans, quality gates, and test and inspection coverage for new products, using PFMEA and PCBA DFM/DFA reviews.\n\n· Lead first-article inspection and ensure a stable handoff from prototype to volume production.\n\nContinuous Improvement:\n\n· Drive consistent use of 8D, 5 Whys, and PFMEA across functions, and mentor others in structured problem solving.\n\n· Combine manufacturing and field data with Reliability Engineering to detect systemic issues early.\n\n· Review manufacturing and supplier changes for risk before implementation, and feed audit learnings back into the process.\n\nSkills and Qualifications:\n\n· 5–8 years in manufacturing or product quality engineering, including 3+ years of hands-on PCBA quality on complex, high-density boards (large-format, high layer count, fine-pitch BGA). Datacenter, semiconductor, networking, or automotive electronics background preferred.\n\n· Working knowledge of IPC-A-600, IPC-A-610, J-STD-001, IPC-7711/7721, J-STD-033, and ANSI/ESD S20.20; IPC CIS or CIT certification strongly preferred.\n\n· Proven record managing CM quality, including containment, corrective action, yield improvement, and NPI launches.\n\n· Strong in SPC, DOE, and control plans; able to read assembly drawings, BOMs, and Gerber/ODB++ data.\n\n· Hands-on 8D, 5 Whys, and PFMEA/DFMEA experience; a go-to problem solver and mentor.\n\n· Data fluency in Excel, Python, or SQL, with the ability to present findings in clear dashboards.\n\n· B.S. in Mechanical, Electrical, Industrial, or Manufacturing Engineering, or a related field.\n\n· Strong interpersonal skills and a sense of humor; thrives in a fast-paced, inclusive environment.\n\nThe base salary range for this position is $175,000 to $250,000 annually. Actual compensation may include bonus and equity, and will be determined based on factors such as experience, skills, and qualifications.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
+      "description": "ABOUT CEREBRAS\n\nCerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nAbout the Role:\n\nWe are looking for a hands-on Senior Quality Engineer to drive PCBA manufacturing quality across our contract manufacturers (CMs) and suppliers. Printed circuit board assembly quality is central to this role: you will own assembly process control and board-level defect resolution from NPI through aggressive volume ramps. You will set the bar for structured root cause analysis and corrective action, working with Reliability Engineering, Manufacturing Operations, and our CMs to build a quality-first culture.\n\nResponsibilities:\n\nPCBA Quality:\n\n· Own PCBA quality at our CMs across SMT, through-hole, press-fit, and rework, enforcing IPC Class 3 workmanship where required.\n\n· Use SPI, AOI, X-ray, ICT, and functional test data to drive defect Pareto and DPMO reduction and catch process drift early.\n\n· Lead board-level failure analysis of solder and assembly defects (voiding, head-in-pillow, opens, BGA/LGA joint failures) with FA labs.\n\n· Partner with Design and Supplier Quality on incoming material and PCB fabrication issues that affect assembly yield.\n\nManufacturing Quality:\n\n· Serve as the primary quality interface with CMs: audits, line walks, quality gates, and outgoing checks.\n\n· Drive containment, corrective action, and verification to closure; own the quality alert and non-conformance disposition process.\n\n· Track and report key metrics (first-pass yield, DPMO, escape rate) to stakeholders.\n\nNPI Quality:\n\n· Establish control plans, quality gates, and test and inspection coverage for new products, using PFMEA and PCBA DFM/DFA reviews.\n\n· Lead first-article inspection and ensure a stable handoff from prototype to volume production.\n\nContinuous Improvement:\n\n· Drive consistent use of 8D, 5 Whys, and PFMEA across functions, and mentor others in structured problem solving.\n\n· Combine manufacturing and field data with Reliability Engineering to detect systemic issues early.\n\n· Review manufacturing and supplier changes for risk before implementation, and feed audit learnings back into the process.\n\nSkills and Qualifications:\n\n· 5–8 years in manufacturing or product quality engineering, including 3+ years of hands-on PCBA quality on complex, high-density boards (large-format, high layer count, fine-pitch BGA). Datacenter, semiconductor, networking, or automotive electronics background preferred.\n\n· Working knowledge of IPC-A-600, IPC-A-610, J-STD-001, IPC-7711/7721, J-STD-033, and ANSI/ESD S20.20; IPC CIS or CIT certification strongly preferred.\n\n· Proven record managing CM quality, including containment, corrective action, yield improvement, and NPI launches.\n\n· Strong in SPC, DOE, and control plans; able to read assembly drawings, BOMs, and Gerber/ODB++ data.\n\n· Hands-on 8D, 5 Whys, and PFMEA/DFMEA experience; a go-to problem solver and mentor.\n\n· Data fluency in Excel, Python, or SQL, with the ability to present findings in clear dashboards.\n\n· B.S. in Mechanical, Electrical, Industrial, or Manufacturing Engineering, or a related field.\n\n· Strong interpersonal skills and a sense of humor; thrives in a fast-paced, inclusive environment.\n\nThe base salary range for this position is $175,000 to $250,000 annually. Actual compensation may include bonus and equity, and will be determined based on factors such as experience, skills, and qualifications.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
       "datePosted": "2026-11-20T21:50:46.517+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "cerebras"
       ],
@@ -2994,7 +2994,7 @@
       "datePosted": "2026-09-22T22:10:37.248+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "standardbots"
       ],
@@ -3051,7 +3051,7 @@
       "datePosted": "2026-11-04T10:04:01.243+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "bidgely-inc"
       ],
@@ -3513,7 +3513,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-12-07T09:49:15.459Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "YouTrip"
       ],
@@ -3865,7 +3865,7 @@
       "datePosted": "2026-12-07T16:47:07.609+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-08T02:58:38.378Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "standardbots"
       ],
@@ -4062,7 +4062,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "GitLab"
       ],
@@ -4260,7 +4260,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4288,7 +4288,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Cermati"
       ],
@@ -4323,7 +4323,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-10T09:32:43.662Z",
+      "lastSeen": "2026-12-11T06:35:49.832Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4349,6 +4349,86 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
+    },
+    {
+      "source": "Monzo",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "GitLab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Remote",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "www.techtarget.com",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "cerebras",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "surveymonkey",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "standardbots",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "certifyos",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "blooming-health",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "bidgely-inc",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "ok",
+      "count": 1
     },
     {
       "source": "YouTrip",
@@ -4411,107 +4491,62 @@
       "count": 5
     },
     {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
+      "source": "Search: Japan|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Monzo",
+      "source": "Search: Japan|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "GitLab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Remote",
+      "source": "Search: Japan|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "HiringCafe",
+      "source": "Search: Japan|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "source": "Search: United Arab Emirates|QA Engineer",
+      "source": "Search: Japan|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|QA Automation Engineer",
+      "source": "Search: Japan|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|SDET",
+      "source": "Search: United Kingdom|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Software Tester",
+      "source": "Search: United Kingdom|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Test Engineer",
+      "source": "Search: United Kingdom|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Software Engineer in Test",
+      "source": "Search: United Kingdom|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|QA Engineer",
+      "source": "Search: United Kingdom|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|QA Automation Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|Software Engineer in Test",
+      "source": "Search: United Kingdom|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -4616,96 +4651,6 @@
       "count": 0
     },
     {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Justlife",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "Detail: Rwazi, Inc.",
       "status": "ok",
       "count": 1
@@ -4752,6 +4697,96 @@
     },
     {
       "source": "Detail: Binance",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Justlife",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
       "status": "ok",
       "count": 1
     }
