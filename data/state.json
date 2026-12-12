@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T06:35:49.832Z",
-  "searchCursor": 48,
-  "hiringCafeCursor": 0,
-  "employerCursor": 7,
+  "updatedAt": "2026-12-12T02:27:06.485Z",
+  "searchCursor": 60,
+  "hiringCafeCursor": 1,
+  "employerCursor": 19,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -267,7 +267,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Cermati"
       ],
@@ -296,7 +296,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Cermati"
       ],
@@ -333,7 +333,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "PayPay"
       ],
@@ -368,7 +368,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "PayPay"
       ],
@@ -403,7 +403,7 @@
       "verified": true,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Justlife"
       ],
@@ -432,7 +432,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "YouTrip"
       ],
@@ -462,7 +462,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Brankas"
       ],
@@ -491,7 +491,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Stockbit"
       ],
@@ -525,7 +525,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Justlife"
       ],
@@ -559,7 +559,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Justlife"
       ],
@@ -595,7 +595,7 @@
       "salary": null,
       "source": "Justlife",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Justlife"
       ],
@@ -636,7 +636,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "idataraya"
       ],
@@ -694,7 +694,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -720,7 +720,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Wise"
       ],
@@ -748,7 +748,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Wise"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Wise"
       ],
@@ -895,7 +895,7 @@
       "description": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings. To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries. Role Overview As a Sr. SDET I at Ajaib, Indonesia's leading fintech platform empowering millions of retail investors, you help redefine how quality engineering is done at scale. You design automation systems, performance frameworks and shift-left quality practices for our high-growth microservices platform. Within your first 6 months, you will be driving test strategy for critical services that process millions of transactions daily and mentoring engineers on best-in-class automation practices, shaping the future of quality engineering at Ajaib. Own test strategy for assigned modules and services from requirements to deployment, ensuring zero-defect releases at scale. Design and develop robust, scalable automation frameworks for APIs, UI and end-to-end workflows supporting millions of transactions per day. Partner with backend and frontend teams to create integration, contract and resilience tests that guarantee seamless functionality across microservices. Temporarily lead frontend test automation, transitioning ownership to the frontend engineering team while maintaining high coverage. Drive shift-left quality practices: integrate automated checks into CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI) to reduce pipeline run time and flakiness. Mentor and coach junior engineers (SDET and manual QAs), upskilling them in automation, API testing and engineering productivity. Contribute to non-functional testing (performance, load, security, chaos) to harden Ajaib's platform against scale and fintech-specific risks. Champion continuous improvement by bringing new tools, metrics and methodologies to raise the bar for quality across the company. Requirements Education: Bachelor's degree in Computer Science, Software Engineering, or a related field. Experience: 4-6 years of experience in software development or test automation, owning test design and implementation for complex modules or services. Languages: Strong programming skills in Python, Java, or JavaScript/TypeScript, with a focus on maintainable test code. Automation Frameworks: Deep expertise in modern automation frameworks such as WebdriverIO, Selenium, Appium, Cypress, Playwright, or REST Assured. API & Microservices Testing: Proficiency in API and microservices testing tools and best practices (Postman/Newman, contract testing). CI/CD & Version Control: Experience with CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI, CircleCI) and Git. Database Testing: Solid database testing skills, including writing and executing complex SQL queries. Non-functional Testing: Exposure to performance or security testing (JMeter, Gatling, k6, OWASP) is a plus. Mindset: Exceptional analytical, debugging and problem-solving skills with a keen eye for detail; excellent communication and collaboration skills in a fast-paced, cross-functional environment. AI-assisted Testing: Experience with AI-assisted automation tools, or integrating AI to optimize test coverage and efficiency. Benefits Performance Bonus - Get rewarded for the impact you make Private Insurance - Comprehensive health coverage for you Paid Time Off - Take the time you need to recharge and come back stronger Learning & Development - Company-sponsored training, courses, and professional certifications Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office Career Growth - Work closely with experienced leaders and take on meaningful ownership as we scale Employee Perks - Enjoy exclusive discounts, partnerships, and lifestyle perks Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
       "source": "HiringCafe",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "HiringCafe"
       ],
@@ -967,7 +967,7 @@
       "description": "About The Job: Write test scripts to automate complex test cases and scenarios for mobile apps and/or web apps Analyze user stories to define test plan, including test scenarios and test cases, that will ensure the acceptance criteria of the story are being fulfilled Execute all relevant testing types for the story, including user interface testing, functionality testing, performance testing, regression testing, unit testing, system testing, or integration testing Document your analysis and test reports About You: Minimum 5+ years’ experience in test planning, design, development, execution, and management of automation tests for mobile apps(android and ios). Proficiency in Web testing and API test Automation. Should have good experience in Selenium, Serenity, Appium, Java Programming, and sufficient Knowledge of other Automation Tools. Expertise in implementing TestNG and BDD frameworks. Good Knowledge working and running automation tests on Browserstack. Establish an automated test environment for UI and non-UI testing. Define the standards for automation and Create Documentation. Train and mentor Automation Testers on best coding practices, review existing code and suggest the improvements and ensure that they have necessary skills to perform their job effectively. Clearly Understanding Business Requirements and cross collaboration with multiple teams and stakeholders. Well Versed with Test Management Tools like TestRail . Expertise with Agile, DevOps Methodologies & Continuous Testing. Expertise in using Git, BitBucket, Jenkins, Jira. Experience in implementing automation pipelines for continuous testing is added advantage Identify and establish Automation Metrics and share them with stakeholders. #LI-AF1",
       "source": "HiringCafe",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-11-30T06:52:32.788Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1105,7 +1105,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1143,7 +1143,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1172,7 +1172,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1205,7 +1205,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1228,12 +1228,12 @@
       "url": "https://yallaplay.breezy.hr/p/0db094911afc-mobile-games-qa",
       "location": "",
       "employment": "Full-time",
-      "description": "%HEADER_COMPANY_WEBSITE%Mobile Games QAWorldwide%LABEL_POSITION_TYPE_REMOTE%%LABEL_POSITION_TYPE_FULL_TIME%%BREADCRUMB_JOB_OPENINGS%Mobile Games QA%BUTTON_APPLY_TO_POSITION%%BUTTON_APPLY_USING_LINKED_IN%Who We Are At YallaPlay, We are a rapidly growing startup mobile gaming studio on a mission to bring people together through play, we create exciting mobile games that bring joy to millions of players worldwide. Founded in Austin, Texas, we’ve since expanded to Brazil and the UAE, growing our diverse and talented team of creators. We pride ourselves on a fun and collaborative work environment, with a remote-friendly culture and a dedication to producing high-quality, engaging games. Our current titles, including “Spades Masters” (iOS/Android), have been enjoyed by millions of players globally. Our passion lies in reinventing card games infusing them with fresh mechanics, beautiful design, and social features that spark connection and excitement. As we continue to scale, we’re looking for creative, driven individuals who are excited to help shape the future of multiplayer mobile gaming in a fast-paced, collaborative environment. Join us and be part of building something big from the ground up. The Opportunity We’re looking for a detail-oriented Mobile Games QA to help deliver polished, stable, and enjoyable gaming experiences to millions of players. Reporting to the QA Lead or Production team, you’ll work closely with developers, designers, artists, and producers to identify issues early, validate new features, and ensure every release meets our quality standards. This role spans the full game development lifecycle, from prototype validation to live operations, helping maintain high quality across gameplay, user experience, performance, and platform compliance. A passion for mobile games, curiosity, and a relentless attention to detail are essential for success. This position can be remote or based at our state-of-the-art offices in Yas Island, Abu Dhabi, UAE. What You’ll Be Doing Execute functional, regression, smoke, exploratory, and compatibility testing across Android and iOS devices.Test gameplay mechanics, game economy, UI/UX, live events, monetization features, and backend integrations.Identify, document, prioritize, and track bugs with clear reproduction steps using Jira.Verify bug fixes and perform regression testing before releases.Collaborate closely with developers, designers, artists, and producers to ensure features meet quality expectations.Validate game balance, player progression, rewards, and overall player experience.Perform device compatibility and performance testing across a range of mobile devices.Test localization and ensure high-quality player experiences across supported languages.Support release validation, hotfix verification, and post-release quality monitoring.Contribute to improving QA processes, test cases, checklists, and documentation.Provide feedback from a player perspective to help improve gameplay quality and usability. What We’re Looking For What you need to have: 5+ years of professional QA experience in free-to-play mobile games.Experience testing multiplayer or real-time online games.Experience testing Android and iOS applications across multiple devices.Strong understanding of software QA methodologies, bug life cycles, and testing techniques.Experience using bug tracking and project management tools such as Jira.Excellent attention to detail and ability to consistently identify edge cases.Strong analytical and problem-solving skills.Good written and verbal communication skills in English.Ability to manage multiple priorities in a fast-paced Agile environment.Genuine passion for mobile games and delivering exceptional player experiences. Nice to have: Familiarity with live operations, game economy, and monetization systems.Experience using Android Studio, Xcode, ADB, or device profiling/debugging tools.Basic understanding of client-server architecture, APIs, and networking.Experience with automated testing tools or scripting.Familiarity with Unity-based games and common Unity workflows. Why YallaPlay What You Get Real Impact – You’ll work on meaningful projects that reach a global audience.Collaborative Culture – Small team, big ambition. We keep things fun, respectful, and feedback-driven. Benefits & Perks Competitive salaryRemote-first and flexible schedule- Digital nomad friendlyGenerous paid time offPaid birthdays offUAE visa sponsorship (if applicable)Growth opportunities and access to learning resourcesA team that actually loves games—and each other Next Steps Ready to join the team? We’d love to hear from you! ApplyShare sample projects/portfolio We review every application carefully and will be in touch if there’s a fit. Good luck! %BUTTON_APPLY_TO_POSITION%%BUTTON_APPLY_USING_LINKED_IN%%FOOTER_POWERED_BY%breezy",
+      "description": "Company WebsiteMobile Games QAWorldwideRemote OKFull-TimeJob OpeningsMobile Games QAApply To PositionApply Using LinkedInWho We Are At YallaPlay, We are a rapidly growing startup mobile gaming studio on a mission to bring people together through play, we create exciting mobile games that bring joy to millions of players worldwide. Founded in Austin, Texas, we’ve since expanded to Brazil and the UAE, growing our diverse and talented team of creators. We pride ourselves on a fun and collaborative work environment, with a remote-friendly culture and a dedication to producing high-quality, engaging games. Our current titles, including “Spades Masters” (iOS/Android), have been enjoyed by millions of players globally. Our passion lies in reinventing card games infusing them with fresh mechanics, beautiful design, and social features that spark connection and excitement. As we continue to scale, we’re looking for creative, driven individuals who are excited to help shape the future of multiplayer mobile gaming in a fast-paced, collaborative environment. Join us and be part of building something big from the ground up. The Opportunity We’re looking for a detail-oriented Mobile Games QA to help deliver polished, stable, and enjoyable gaming experiences to millions of players. Reporting to the QA Lead or Production team, you’ll work closely with developers, designers, artists, and producers to identify issues early, validate new features, and ensure every release meets our quality standards. This role spans the full game development lifecycle, from prototype validation to live operations, helping maintain high quality across gameplay, user experience, performance, and platform compliance. A passion for mobile games, curiosity, and a relentless attention to detail are essential for success. This position can be remote or based at our state-of-the-art offices in Yas Island, Abu Dhabi, UAE. What You’ll Be Doing Execute functional, regression, smoke, exploratory, and compatibility testing across Android and iOS devices.Test gameplay mechanics, game economy, UI/UX, live events, monetization features, and backend integrations.Identify, document, prioritize, and track bugs with clear reproduction steps using Jira.Verify bug fixes and perform regression testing before releases.Collaborate closely with developers, designers, artists, and producers to ensure features meet quality expectations.Validate game balance, player progression, rewards, and overall player experience.Perform device compatibility and performance testing across a range of mobile devices.Test localization and ensure high-quality player experiences across supported languages.Support release validation, hotfix verification, and post-release quality monitoring.Contribute to improving QA processes, test cases, checklists, and documentation.Provide feedback from a player perspective to help improve gameplay quality and usability. What We’re Looking For What you need to have: 5+ years of professional QA experience in free-to-play mobile games.Experience testing multiplayer or real-time online games.Experience testing Android and iOS applications across multiple devices.Strong understanding of software QA methodologies, bug life cycles, and testing techniques.Experience using bug tracking and project management tools such as Jira.Excellent attention to detail and ability to consistently identify edge cases.Strong analytical and problem-solving skills.Good written and verbal communication skills in English.Ability to manage multiple priorities in a fast-paced Agile environment.Genuine passion for mobile games and delivering exceptional player experiences. Nice to have: Familiarity with live operations, game economy, and monetization systems.Experience using Android Studio, Xcode, ADB, or device profiling/debugging tools.Basic understanding of client-server architecture, APIs, and networking.Experience with automated testing tools or scripting.Familiarity with Unity-based games and common Unity workflows. Why YallaPlay What You Get Real Impact – You’ll work on meaningful projects that reach a global audience.Collaborative Culture – Small team, big ambition. We keep things fun, respectful, and feedback-driven. Benefits & Perks Competitive salaryRemote-first and flexible schedule- Digital nomad friendlyGenerous paid time offPaid birthdays offUAE visa sponsorship (if applicable)Growth opportunities and access to learning resourcesA team that actually loves games—and each other Next Steps Ready to join the team? We’d love to hear from you! ApplyShare sample projects/portfolio We review every application carefully and will be in touch if there’s a fit. Good luck! Apply To PositionApply Using LinkedInPowered bybreezy",
       "datePosted": null,
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1246,7 +1246,6 @@
         ],
         "flags": [
           "Location unverified",
-          "Remote country eligibility unverified",
           "Salary undisclosed"
         ],
         "rejections": []
@@ -1263,7 +1262,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1292,7 +1291,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1326,7 +1325,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1359,7 +1358,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1974,7 +1973,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Cermati"
       ],
@@ -2008,7 +2007,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Wise"
       ],
@@ -2649,7 +2648,7 @@
       "source": "hims-and-hers",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "web-search",
         "hims-and-hers"
@@ -3086,7 +3085,7 @@
       "datePosted": "2026-09-02T12:05:06.175+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Certa"
       ],
@@ -3121,7 +3120,7 @@
       "datePosted": "2026-11-18T20:58:05.988+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3177,7 +3176,7 @@
       "datePosted": "2026-10-30T14:45:35.163+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-09T18:56:36.745Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3513,7 +3512,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-12-07T09:49:15.459Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "YouTrip"
       ],
@@ -4062,7 +4061,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "GitLab"
       ],
@@ -4260,7 +4259,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4288,7 +4287,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Cermati"
       ],
@@ -4323,7 +4322,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-11T06:35:49.832Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4342,6 +4341,78 @@
       },
       "validThrough": null,
       "salary": null
+    },
+    "429d12b1cd6d6271e7fb": {
+      "title": "Software Development Engineer in Test",
+      "company": "Ajaib",
+      "url": "https://hiringcafe.com/job/software-development-engineer-in-test-ajaib-jakarta-jakarta-4m74icq7d10qgc1l",
+      "verified": false,
+      "location": "Jakarta, Jakarta, Indonesia",
+      "employment": "Full Time",
+      "datePosted": "2026-11-30T07:55:53.448Z",
+      "description": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings. To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries. Role Overview As an SDET Engineer at Ajaib, Indonesia's leading fintech platform empowering millions of retail investors, you help keep our microservices platform safe for every release. You build and maintain automated tests for the features of your squad, working on well-defined tasks with guidance from senior SDETs. You write clean test code, learn how to design tests for systems that move money, and grow quickly toward owning test strategy for a module or service on your own. Design, write and maintain automated tests for APIs, user interfaces and end-to-end workflows for your squad's features. Create test cases from requirements and acceptance criteria, and take part in refinement sessions to ask questions early. Run and maintain integration tests with backend and frontend engineers, and learn contract testing with the team. Run automated tests in CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI), investigate failures and fix flaky tests. Verify data with SQL queries and keep test data clean and repeatable. Perform exploratory testing on new features and report defects with clear steps, evidence and severity. Take part in performance and security checks with guidance from senior engineers. Take part in code reviews of test code, give and receive feedback and learn from it. Suggest improvements to tests, tools and processes, and share what you learn with the team. Requirements Education: Bachelor's degree in Computer Science, Software Engineering, or a related field. Experience: 2-3 years of experience in software development or test automation, including writing automated tests that run in a pipeline. Languages: Solid programming skills in Python, Java, or JavaScript/TypeScript, with attention to readable and maintainable test code. Automation Frameworks: Hands-on experience with at least one modern automation framework such as Playwright, Cypress, Selenium, WebdriverIO, Appium, or REST Assured. API Testing: Good working knowledge of API testing tools (Postman/Newman) and an understanding of how microservices work together. CI/CD & Version Control: Experience running tests in CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI) and using Git. Database Testing: Ability to write and run SQL queries, including joins, to verify data. Mindset: Strong analytical and debugging skills with attention to detail, clear communication and a strong wish to learn. AI-assisted Testing: Familiarity with AI-assisted tools for writing or improving tests, and the judgment to check their output. Benefits Performance Bonus - Get rewarded for the impact you make Private Insurance - Comprehensive health coverage for you Paid Time Off - Take the time you need to recharge and come back stronger Learning & Development - Company-sponsored training, courses, and professional certifications Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office Career Growth - Work closely with experienced leaders and take on meaningful ownership as we scale Employee Perks - Enjoy exclusive discounts, partnerships, and lifestyle perks Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-12T02:27:06.485Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 86,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "AI-assisted QA",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
+    },
+    "e842e1d632100467229e": {
+      "title": "Software Engineer In Test Automation Testing (junior- senior level)",
+      "company": "Cermati Fintech Group",
+      "url": "https://hiringcafe.com/job/software-engineer-in-test-automation-testing-junior-senior-level-dynkgdfwpe3760yh",
+      "verified": false,
+      "location": "Jakarta, Jakarta, Indonesia",
+      "employment": "Full Time",
+      "datePosted": "2026-12-03T04:43:15.541Z",
+      "description": "Job Description: Create detailed, comprehensive and well-structured test plans and test cases Design, develop and execute automation scripts using open source tools that is fast, scalable, easy to monitor and maintain Create code that's easy to read Able to perform Test Automation and set up frameworks on multiple application platforms like Web, Mobile - Android and API Work with the team to maintain, improve and clean your code Review each other's code and learn the software engineering best practices Work with deployments teams and resolve issues for the system Build and manage automated build/test/deployment environments Qualifications: A formal degree in Computer Science is preferred, but junior candidates with demonstrable skills and experience are equally valued 3 - 5 years of overall experience in software testing for Mid to Senior level, with strong focus on automation. Hands-on experience in Web, Mobile, and API automation using tools like Selenium, Appium, and REST-based tools. Strong programming skills in at least one language (Java, Python, or JavaScript) with the ability to write clean and maintainable automation code. Experience working with automation frameworks such as WebdriverIO and BDD frameworks (e.g., Cucumber), including contributing to framework improvements. Good understanding of SDLC and STLC, with experience in Agile development environments. Experience in designing test strategies, writing test cases (positive, negative, edge cases), and identifying automation opportunities. Practical exposure to CI/CD pipelines (e.g., Jenkins, GitHub Actions), including integrating and maintaining automation suites. Experience in maintaining and scaling automation suites, ensuring stability and reliability of test execution. Ability to take ownership of features/modules and collaborate with cross-functional teams",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-12T02:27:06.485Z",
+      "lastSeen": "2026-12-12T02:27:06.485Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 90,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "BDD / Cucumber",
+          "API testing",
+          "CI/CD",
+          "Mobile testing",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Salary undisclosed",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -4351,64 +4422,14 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "Monzo",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "GitLab",
+      "source": "Certa",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Remote",
+      "source": "hims-and-hers",
       "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "source": "www.techtarget.com",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "cerebras",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "surveymonkey",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "standardbots",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "certifyos",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "blooming-health",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "bidgely-inc",
-      "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "source": "Cermati",
@@ -4491,62 +4512,87 @@
       "count": 5
     },
     {
-      "source": "Search: Japan|QA Engineer",
+      "source": "Monzo",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|QA Automation Engineer",
+      "source": "GitLab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Remote",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|SDET",
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "Search: Germany|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Software Tester",
+      "source": "Search: Germany|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Test Engineer",
+      "source": "Search: Germany|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Software Engineer in Test",
+      "source": "Search: Germany|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|QA Engineer",
+      "source": "Search: Germany|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|QA Automation Engineer",
+      "source": "Search: Germany|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|SDET",
+      "source": "Search: Netherlands|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|Software Tester",
+      "source": "Search: Netherlands|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|Test Engineer",
+      "source": "Search: Netherlands|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|Software Engineer in Test",
+      "source": "Search: Netherlands|Software Tester",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Netherlands|Test Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Netherlands|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -4651,56 +4697,6 @@
       "count": 0
     },
     {
-      "source": "Detail: Rwazi, Inc.",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Trust Wallet",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: BTSE",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Welo Global",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: CoverGo",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "Detail: YallaPlay",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Fuelerate",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Alpaca",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: EULER",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "Detail: Cermati",
       "status": "ok",
       "count": 1
@@ -4787,6 +4783,56 @@
     },
     {
       "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Rwazi, Inc.",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Trust Wallet",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: BTSE",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Welo Global",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: CoverGo",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "Detail: YallaPlay",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Fuelerate",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Alpaca",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: EULER",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Binance",
       "status": "ok",
       "count": 1
     }
