@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T19:26:30.421Z",
-  "searchCursor": 24,
-  "hiringCafeCursor": 8,
-  "employerCursor": 13,
+  "updatedAt": "2026-12-17T01:46:59.292Z",
+  "searchCursor": 36,
+  "hiringCafeCursor": 9,
+  "employerCursor": 25,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -297,7 +297,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Cermati"
       ],
@@ -326,7 +326,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Cermati"
       ],
@@ -363,7 +363,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "PayPay"
       ],
@@ -398,7 +398,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "PayPay"
       ],
@@ -462,7 +462,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "YouTrip"
       ],
@@ -492,7 +492,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Brankas"
       ],
@@ -521,7 +521,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Stockbit"
       ],
@@ -666,7 +666,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "idataraya"
       ],
@@ -724,7 +724,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -750,7 +750,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Wise"
       ],
@@ -778,7 +778,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Wise"
       ],
@@ -837,7 +837,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Wise"
       ],
@@ -865,7 +865,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Wise"
       ],
@@ -1135,7 +1135,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1173,7 +1173,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1202,7 +1202,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1235,7 +1235,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1263,7 +1263,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1292,7 +1292,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1321,7 +1321,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1355,7 +1355,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1387,7 +1387,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2002,7 +2002,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Cermati"
       ],
@@ -2036,7 +2036,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Wise"
       ],
@@ -2677,7 +2677,7 @@
       "source": "hims-and-hers",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-15T13:18:33.606Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "web-search",
         "hims-and-hers"
@@ -2717,7 +2717,7 @@
       "description": "What is Leapsome? Leapsome is the AI-powered people platform revolutionizing HR for modern teams . Leapsome drives HR excellence and empowers high-performing teams by automating, connecting, and simplifying every HR process across the employee lifecycle: from onboarding and performance management to engagement and development. Built with ease of use in mind, our platform ensures high adoption by employees, managers, and People teams alike. Our purpose is to make work fulfilling for everyone , and our vision is to reshape the future of work by being the leading People platform for HR excellence and high-performing teams. We enable companies to create environments where people can achieve their goals, learn and grow together, and build genuine motivation & engagement. Trusted by thousands of organizations globally, Leapsome secured $60 million in Series A funding led by Insight Partners in March 2022. This funding allowed us to further develop our intelligent platform, create exceptional employee experiences, and expand into the US market. It’s an incredibly exciting time to join Leapsome and be part of reshaping the future of work! Your Opportunity: Join a highly collaborative and product-focused engineering team that’s redefining how quality assurance integrates with software development. At Leapsome, QA is not a separate silo - it’s an integral part of the engineering process. As a Senior Test Automation Engineer/Software Development Engineer in Test, you will work closely with developers, product managers, customer success and designers to ensure every feature delivers exceptional quality and user satisfaction. This role combines hands-on testing, automation, and innovative problem-solving. You’ll have the opportunity to drive automation efforts with tools like Playwright, screen and refine incoming tasks, and support scheduled release processes with manual testing where needed. Beyond this, you’ll play a key role in holding the engineering team to our quality standards, championing best practices, and exploring innovative approaches, such as leveraging AI in testing. You will: Drive the design and implementation of automation frameworks using tools like Playwright, ensuring scalable, reliable, and maintainable test coverage Collaborate closely with engineers during the development lifecycle to identify edge cases and potential pitfalls early Screen and refine incoming tasks, ensuring clear requirements and testability before development begins Conduct exploratory testing for complex workflows and manual testing during scheduled release cycles to ensure seamless launches Challenge engineers to uphold high-quality standards in code, functionality, and user experience, contributing to a culture of engineering excellence Experiment with AI-driven testing approaches , identifying opportunities to enhance the speed and depth of QA processes Monitor production systems and implement automated checks to maintain platform reliability and detect regressions proactively Contribute to cross-functional projects, offering insights into testing strategies for smarter platform initiatives or AI-powered features Document QA strategies and findings, fostering a learning environment and helping scale QA knowledge across the team What is the Technology Stack? Core Technologies: TypeScript, Node.js, Vue.js, and MongoDB for building scalable, maintainable, and high-performing applications Automation Frameworks : Playwright, Vitest, and Mocha/Chai for comprehensive automated testing Infrastructure : Docker, Github Actions and AWS for scalable CI/CD pipelines and production systems Collaboration : GitHub, Notion, and async communication tools to work transparently with the engineering team Analytics : Mixpanel, Sentry, and Datadog to track feature performance and identify issues AI/LLMs : Leveraging modern AI technologies with LangGraph, multi-agent architectures, RAG-based knowledge retrieval, and evaluation workflows using Evals for continuous improvement and smarter automation You’ll be a good fit if you: Share our belief that QA is a core part of engineering , not a separate process, and are passionate about ensuring quality across the entire product lifecycle Have 5+ years of experience in quality assurance or software testing, with a strong focus on automation Are proficient in TypeScript and familiar with Page Object Model patterns Are proficient with automation tools like Playwright or Cypress and have experience designing reusable frameworks Have experience with Vue.js or similar modern frontend frameworks (React, Angular) Understand API and integration testing and have experience with MongoDB or other NoSQL databases Familiar with testing AI/ML features that produce non-deterministic outputs Thrive in a fast-paced, agile environment where priorities shift, and enjoy collaborating with engineers, product managers, and designers Are skilled in exploratory and manual testing , with an eye for spotting edge cases and understanding complex workflows Are excited by the opportunity to experiment with AI/LLMs to redefine traditional QA approaches Value pragmatic excellence , balancing speed with a commitment to delivering reliable, high-quality features Enjoy mentoring teammates and fostering a collaborative environment where quality is a shared responsibility Benefits Learning and development: Grow your skills with a €2,000 yearly development budget and full access to the Good Habitz platform. Work-from-home stipend: A one-time €1,000 stipend to set up your home workspace. Competitive pay and equity: Competitive salary plus a pre-IPO equity package, so you share in the company's growth. Corporate benefits: Exclusive discounts and deals from our partner network. Vacation: 30 vacation days a year plus public holidays, with the option to upgrade to 40 days at adjusted pay. After 5 years at Leapsome, take a month-long paid sabbatical. Wellness benefits: Stay active with a fully sponsored Urban Sports Club M membership, and support your mental health with an Oliva subscription that includes 1:1 therapy sessions, plus company workshops on mindfulness and digital wellness. Hybrid and flexible work: Spend 2 days a week with the team in our Berlin office, Tuesdays and Thursdays. Impact: Join a fast-growing HR platform trusted by more than 2,000 companies worldwide: you'll help shape how companies run HR and grow their people in one connected system. Culture: A diverse, international team that values open feedback and celebrates wins, big and small. Sponsored lunch: Lunch is on us every Tuesday and Thursday. Work from anywhere: Work from a different location for up to 2 months a year. Monthly team activities: Join Feierabend , a monthly budget to get-together in Berlin — hosted by employees, for employees. This role is based in Berlin and the salary range for this position is €70,000 - €105,000 + Bonus + Equity . View our full compensation framework here. Leapsome aims to pay generously and fairly. If the listed range isn’t working for your situation, please tell us early in the process, we’d rather have that conversation than lose a great candidate over a number we may be able to address. If your role or skillset isn’t covered in our compensation framework, it’s likely because we haven’t hired enough in that area yet. We’ll build a data-backed range before we make you an offer, and we’ll share our thinking with you as early as we can. This note is published for transparency. It reflects our compensation philosophy as of June 2026 and describes our general global approach — it is not a contract, offer, or entitlement to any salary, increase, or bonus, and may change at any time. Individual compensation is always governed solely by your written employment agreement and applicable local law. Don’t meet every single requirement? Studies have shown that women and people of color are less likely to apply for jobs unless they meet every qualification. If you’re excited about this role but your experience doesn’t align perfectly with every qualification in the job description, we encourage you to apply anyways. You may be just the right candidate for this or other roles. Compensation philosophy At Leapsome, salary bands aren't a black box. We benchmark at the 75th percentile (90th for senior ICs) against tech companies at our stage, publish the bands publicly, and don't negotiate offers, because negotiation rewards unfairly. If salary is the only blocker to you joining, tell us; we'd rather fix that than lose you over it. Read our full Compensation Philosophy: https://leapsome.notion.site/Leapsome-s-Compensation-Philosophy-3752d67fede180ea8727fea999e97dcc",
       "source": "HiringCafe",
       "firstSeen": "2026-12-05T09:00:13.629Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2750,7 +2750,7 @@
       "description": "We are looking for a Senior QA Automation Engineer to drive quality for our AI infrastructure platform. We build scheduler and simulator products that work directly with customer datacenter infrastructure for GPUs, helping customers operate and simulate usage across mostly heterogeneous environments. This role requires strong test automation, practical manual testing judgment, Kubernetes and infrastructure understanding, and CI/CD experience. You will help define how we test scheduler and simulator behavior, what we automate, and how quality gates become part of everyday development and release workflows. Design, build, and maintain automated tests across scheduler, simulator, APIs, backend services, frontend workflows, integrations, and system-level scenarios. Develop reliable regression, smoke, integration, end-to-end, and release test suites that run in CI/CD pipelines and validate Kubernetes-based deployments. Test AI infrastructure workflows for GPU datacenters, heterogeneous resource allocation, configuration changes, failure scenarios, monitoring signals, and rollback behavior. Perform manual exploratory, functional, and regression testing where automation is not yet available or where senior judgment is required for complex infrastructure behavior. Collaborate with engineers, product managers, and platform teams to define test strategy, quality criteria, release readiness, reproducible simulation scenarios, and customer-environment risk areas. Analyze test results, investigate failures, distinguish product defects from environment, infrastructure, data, or test issues, and drive root-cause resolution. Improve CI/CD quality gates, test reporting, flaky-test handling, test data management, environment validation, and automated checks for Kubernetes deployments. Contribute to test framework architecture, tooling choices, Python coding standards, and maintainable automation practices. Document test plans, risks, coverage gaps, simulation assumptions, infrastructure constraints, and release recommendations clearly for technical and non-technical stakeholders. Mentor engineers and QA colleagues on automation best practices, testability, infrastructure-aware QA, and quality ownership. What this role is not This is not a purely manual QA execution role and not a role focused only on clicking through predefined test cases. We are looking for a senior profile who can design automation strategy, understand technical systems, and actively improve the quality of our delivery process. Manual testing is still important, but it should complement strong automation, technical investigation, and CI/CD-driven quality practices. Your profile 5+ years of professional QA, SDET, or test automation experience, ideally in infrastructure, platform, cloud, developer tooling, distributed systems, or deep-tech product environments. Strong hands-on test automation experience, especially with Java or Python/Pytest; ability to write clean, maintainable test code and tooling. Experience building automated tests across APIs, services, integrations, UI workflows, and end-to-end or system-level scenarios. Solid understanding of Kubernetes, containers, Linux environments, deployments, configuration, logs, metrics, monitoring, and CI/CD pipelines. Ability to test complex infrastructure products where behavior depends on resource allocation, workload characteristics, environment configuration, and distributed system interactions. Experience with manual exploratory testing, defect isolation, risk-based release decisions, and investigating ambiguous failures in technical systems. Practical experience integrating automated tests into CI/CD pipelines such as GitHub Actions, GitLab CI, Jenkins, CircleCI, or similar. Experience debugging failures using logs, metrics, traces, screenshots, test artifacts, Kubernetes events, container logs, and developer tools. Strong communication skills and the ability to work closely with backend, platform, infrastructure, and product teams to improve testability and prevent defects early. Senior-level ownership: able to define priorities, challenge assumptions, improve processes, and deliver without detailed supervision. Nice to have Experience testing AI infrastructure, GPU platforms, schedulers, simulators, cloud platforms, infrastructure products, developer tools, data platforms, or complex distributed systems. Experience with Docker, Kubernetes, Terraform, Helm, observability tooling, Linux, networking basics, or platform engineering workflows. Experience testing heterogeneous environments with different GPU types, node configurations, workloads, tenants, quotas, or capacity constraints. Experience with performance, load, scalability, reliability, contract, security, or chaos testing. Experience building test frameworks, internal QA tooling, synthetic workload generators, simulators, or test data pipelines from scratch. Experience with test management, reporting, quality analytics, and release dashboards. Experience coaching teams toward better quality ownership, shift-left testing, and infrastructure-aware QA practices. Why us? Build something big: Help build and scale a fast-growing AI infrastructure startup. Pay & perks: Competitive compensation, performance-based incentives, a subsidized Deutschlandticket, and access to a discount portal. Work your way: Flexible hours with hybrid and remote-friendly options. Fast lanes, no red tape: Flat hierarchies and rapid decision-making mean ideas move quickly. Global team: Work with a diverse, international team across Germany and the US. Modern offices: Well-equipped locations near Heidelberg Hauptbahnhof and in the San Francisco Bay Area. Top setup: Your choice of high-quality hardware and equipment. About us Turba Labs builds infrastructure that helps organizations make better use of GPU compute for AI workloads. Our international team works across systems engineering, simulation, and platform software to solve complex infrastructure challenges. You’ll work closely with colleagues across disciplines, take ownership of meaningful problems, and help shape how we build and scale our products. Turba Labs is committed to providing a respectful, safe, and inclusive workplace. Diversity means fostering an environment where individual differences are recognized, valued, and respected, enabling everyone to fully contribute their talents and strengths. This commitment begins with our recruitment process. If you require any accommodations to support your application or interview, please let us know as we are happy to assist. Legal Data Privacy",
       "source": "HiringCafe",
       "firstSeen": "2026-12-05T09:00:13.629Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2782,7 +2782,7 @@
       "description": "Senior QA Automation Engineer Wir suchen eine erfahrene Senior QA Automation Engineer (m/w/d) , die/der die Qualität unserer AI-Infrastrukturplattform maßgeblich vorantreibt. Wir entwickeln Scheduler- und Simulator-Produkte, die direkt mit der Rechenzentrumsinfrastruktur unserer Kunden für GPUs arbeiten und es unseren Kunden ermöglichen, die Nutzung in überwiegend heterogenen Umgebungen zu betreiben und zu simulieren. Diese Rolle erfordert fundierte Kenntnisse in der Testautomatisierung, ein gutes praktisches Urteilsvermögen bei manuellen Tests, Verständnis für Kubernetes und Infrastruktur sowie Erfahrung mit CI/CD. Du wirst dabei helfen, zu definieren, wie wir das Verhalten unserer Scheduler- und Simulator-Produkte testen, welche Tests wir automatisieren und wie Quality Gates zu einem festen Bestandteil unserer täglichen Entwicklungs- und Release-Prozesse werden. Deine Aufgaben Konzeption, Entwicklung und Wartung automatisierter Tests für Scheduler, Simulator, APIs, Backend-Services, Frontend-Workflows, Integrationen sowie System- und End-to-End-Szenarien. Entwicklung zuverlässiger Regression-, Smoke-, Integrations-, End-to-End- und Release-Test-Suites, die in CI/CD-Pipelines ausgeführt werden und Kubernetes-basierte Deployments validieren. Testen von AI-Infrastruktur-Workflows für GPU-Rechenzentren, heterogene Ressourcenverteilung, Konfigurationsänderungen, Fehlerszenarien, Monitoring-Signale und Rollback-Verhalten. Durchführung manueller explorativer, funktionaler und Regressionstests, wenn noch keine Automatisierung vorhanden ist oder bei komplexem Infrastrukturverhalten erfahrenes Urteilsvermögen erforderlich ist. Zusammenarbeit mit Engineers, Product Managern und Platform-Teams bei der Definition von Teststrategien, Qualitätskriterien, Release-Bereitschaft, reproduzierbaren Simulationsszenarien und Risikobereichen in Kundenumgebungen. Analyse von Testergebnissen und Untersuchung von Fehlern; Unterscheidung zwischen Produktfehlern und Problemen in Umgebung, Infrastruktur, Daten oder Tests sowie Vorantreiben der Ursachenanalyse und Fehlerbehebung. Verbesserung von CI/CD Quality Gates, Test-Reporting, dem Umgang mit instabilen Tests (Flaky Tests), Testdatenmanagement, Umgebungsvalidierung und automatisierten Prüfungen für Kubernetes-Deployments. Mitwirkung an der Architektur von Test-Frameworks, der Auswahl geeigneter Tools, Python-Coding-Standards und nachhaltigen Automatisierungspraktiken. Klare Dokumentation von Testplänen, Risiken, Testabdeckungslücken, Simulationsannahmen, Infrastrukturabhängigkeiten und Release-Empfehlungen für technische und nicht-technische Stakeholder. Unterstützung und Mentoring von Engineers und QA-Kolleg:innen in den Bereichen Best Practices für Testautomatisierung, Testbarkeit, infrastrukturbewusstes QA und gemeinschaftliche Qualitätsverantwortung. Das bringst du mit Mindestens 5 Jahre Berufserfahrung im Bereich QA, SDET oder Testautomatisierung, idealerweise in den Bereichen Infrastruktur, Plattformen, Cloud, Developer Tools, verteilte Systeme oder Deep-Tech-Produkte. Umfangreiche praktische Erfahrung in der Testautomatisierung, insbesondere mit Java oder Python/Pytest ; Fähigkeit, sauberen, wartbaren Testcode und Test-Tools zu entwickeln. Erfahrung beim Aufbau automatisierter Tests für APIs, Services, Integrationen, UI-Workflows sowie End-to-End- und System-Level-Szenarien. Solides Verständnis von Kubernetes, Containern, Linux-Umgebungen, Deployments, Konfigurationen, Logs, Metriken, Monitoring und CI/CD-Pipelines. Fähigkeit, komplexe Infrastrukturprodukte zu testen, deren Verhalten von Ressourcenverteilung, Workload-Eigenschaften, Umgebungskonfiguration und Interaktionen verteilter Systeme abhängt. Erfahrung mit manuellem explorativem Testing, Fehlerisolierung, risikobasierten Release-Entscheidungen und der Untersuchung nicht eindeutiger Fehler in technischen Systemen. Praktische Erfahrung bei der Integration automatisierter Tests in CI/CD-Pipelines wie GitHub Actions, GitLab CI, Jenkins, CircleCI oder vergleichbare Lösungen. Erfahrung bei der Fehleranalyse mithilfe von Logs, Metriken, Traces, Screenshots, Testartefakten, Kubernetes-Events, Container-Logs und Developer Tools. Ausgeprägte Kommunikationsfähigkeiten und die Fähigkeit, eng mit Backend-, Platform-, Infrastructure- und Product-Teams zusammenzuarbeiten, um die Testbarkeit zu verbessern und Fehler frühzeitig zu vermeiden. Senior-Level-Verantwortungsbewusstsein: Du kannst Prioritäten definieren, Annahmen hinterfragen, Prozesse verbessern und selbstständig Ergebnisse liefern, ohne detaillierte Vorgaben zu benötigen. Von Vorteil Erfahrung im Testen von AI-Infrastruktur, GPU-Plattformen, Schedulern, Simulatoren, Cloud-Plattformen, Infrastrukturprodukten, Developer Tools, Datenplattformen oder komplexen verteilten Systemen. Erfahrung mit Docker, Kubernetes, Terraform, Helm, Observability-Tools, Linux, grundlegenden Netzwerkkenntnissen oder Workflows aus dem Platform Engineering. Erfahrung mit dem Testen heterogener Umgebungen mit unterschiedlichen GPU-Typen, Node-Konfigurationen, Workloads, Tenants, Quotas oder Kapazitätsbeschränkungen. Erfahrung mit Performance-, Last-, Skalierbarkeits-, Reliability-, Contract-, Security- oder Chaos-Testing. Erfahrung beim eigenständigen Aufbau von Test-Frameworks, internen QA-Tools, Generatoren für synthetische Workloads, Simulatoren oder Testdaten-Pipelines. Erfahrung mit Testmanagement, Reporting, Quality Analytics und Release-Dashboards. Erfahrung darin, Teams zu einer stärkeren Qualitätsverantwortung, frühzeitigem Testing („Shift Left“) und infrastrukturbewussten QA-Praktiken zu befähigen. Was diese Rolle nicht ist Dies ist keine rein manuelle QA-Ausführungsrolle und auch keine Position, die sich ausschließlich auf das Abarbeiten vordefinierter Testfälle konzentriert. Wir suchen ein Senior-Profil, das eine Automatisierungsstrategie entwickeln, technische Systeme verstehen und die Qualität unseres gesamten Delivery-Prozesses aktiv verbessern kann. Manuelles Testing bleibt wichtig, sollte jedoch eine starke Testautomatisierung, technische Fehleranalyse und CI/CD-basierte Qualitätssicherung ergänzen. turba labs ist ein aufstrebendes, innovatives Startup, welches KI neu denkt. Wir sind ein Team von leidenschaftlichen Problemlösern, die an das glauben, was wir aufbauen. Wir verschieben ständig Grenzen und umarmen unsere \"inneren Nerds\", während wir neue Wege finden, um komplexe Herausforderungen zu meistern. Bei uns erwartet dich ein dynamisches Arbeitsumfeld, flache/keine Hierarchien und die Chance, von Anfang an Verantwortung zu übernehmen. Turba Labs setzt sich für ein respektvolles, sicheres und inklusives Arbeitsumfeld ein. Vielfalt bedeutet für uns, ein Umfeld zu schaffen, in dem individuelle Unterschiede anerkannt, wertgeschätzt und respektiert werden – damit jede und jeder die eigenen Talente und Stärken bestmöglich einbringen kann. Dieses Selbstverständnis beginnt bereits im Bewerbungsprozess. Sollten Sie Unterstützung oder individuelle Anpassungen im Rahmen Ihrer Bewerbung oder Ihres Interviews benötigen, lassen Sie es uns bitte wissen – wir helfen Ihnen gerne weiter.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-05T09:00:13.629Z",
-      "lastSeen": "2026-12-05T09:00:13.629Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "HiringCafe"
       ],
@@ -3114,7 +3114,7 @@
       "datePosted": "2026-09-02T12:05:06.175+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-15T13:18:33.606Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Certa"
       ],
@@ -3149,7 +3149,7 @@
       "datePosted": "2026-11-18T20:58:05.988+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-15T13:18:33.606Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3205,7 +3205,7 @@
       "datePosted": "2026-10-30T14:45:35.163+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-15T13:18:33.606Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -4090,7 +4090,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "GitLab"
       ],
@@ -4288,7 +4288,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4316,7 +4316,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Cermati"
       ],
@@ -4351,7 +4351,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4591,7 +4591,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Grab"
       ],
@@ -4622,7 +4622,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
       "sources": [
         "Grab"
       ],
@@ -4937,6 +4937,42 @@
         ],
         "rejections": []
       }
+    },
+    "f18a21574cfb88db5a81": {
+      "title": "Staff Test Automation Engineer (3628)",
+      "company": "TeamViewer",
+      "url": "https://hiringcafe.com/job/staff-test-automation-engineer-3628-teamviewer-germany-fl7t23q03cixollm",
+      "verified": false,
+      "location": "Germany",
+      "employment": "Full Time",
+      "datePosted": "2026-12-07T07:45:47.000Z",
+      "description": "Requisition ID 3628 - Posted - Full-Time Join TeamViewer, the leader in remote connectivity software. We harness the potential of cutting-edge technologies such as Augmented Reality and Artificial Intelligence to push the boundaries of innovation and shape the future of digitalization. Our team of more than 1,500 employees spans different continents, cultures and disciplines. With our inclusive values, we celebrate the unique perspectives and talents each individual brings to the table and foster a dynamic work environment where new ideas thrive. Become part of our winning team and help us create a world that works better. Responsibilities Managed devices is one of the most impactful and technically demanding parts of our product. It touches many other features and runs across a huge variety of devices, operating systems and environments, so making sure it works reliably takes more than writing tests. It takes someone who can break down complex problems, understand how the whole system fits together, and lead several teams toward a shared standard of quality. As a Staff Test Automation Engineer, you’ll be the technical leader for quality in managed devices. You’ll design and own our test automation strategy and frameworks, built mainly in Java and Python with Selenium, covering a product built with C++/C# backend services, device agents and TypeScript/React interfaces. You’ll also lead how we use AI in quality engineering, and make test artifacts a core part of our artifact-driven development process. You’ll report to the Team Lead Software Development and work closely with software engineers, product owners, QA, DevOps and UX. Own the test automation strategy and architecture for our managed devices solution, covering UI, API, integration, end-to-end and device-level testing Design and build scalable, maintainable test frameworks in Java and Python, using Selenium WebDriver for web UI automation Set up and run large-scale, parallel test execution with Selenium Grid or cloud-based browser and device platforms Analyze complex, cross-cutting areas such as device state, policies, permissions and scale, and turn them into clear test strategies with the right balance of test levels and coverage Lead cross-team quality initiatives: align feature teams on shared test approaches, environments and quality gates, and make sure the work lands Build and improve automated testing in our CI/CD pipelines so teams get fast, reliable feedback on every change Design test environments that reflect real-world conditions, including many operating systems, browsers, device types, network conditions and a very large install base (more than 2.5 billion installations) Drive performance, load, reliability and resilience testing for features that must work at scale Investigate flaky tests, production issues and quality trends, find root causes, and drive lasting fixes Use AI tools and agents to speed up test automation, for example generating and maintaining tests, analyzing failures, finding flaky tests and choosing which tests to run Define test artifacts, such as test strategies, test plans, acceptance criteria and quality gates, that are clear enough for both engineers and AI agents to build and verify against Propose and drive improvements to the AI-enabled development process from a quality point of view, including how AI-generated code is tested and reviewed Advise product owners and engineering teams on testability, quality risks and test effort early in the design process Mentor QA and software engineers, and help build a culture where quality is shared by the whole team Requirements 10+ years of professional experience in test automation or software development, including significant work on complex, distributed or large-scale systems Deep experience designing and building test automation frameworks from the ground up, not only writing tests Expert-level programming skills in Java and/or Python, with strong experience in both Extensive hands-on experience with Selenium WebDriver and Selenium Grid, including design patterns such as the Page Object Model and strategies for stable, maintainable UI tests Experience with test frameworks and libraries such as JUnit or TestNG, pytest, and API testing tools such as REST Assured or Python requests Solid experience integrating automated tests into CI/CD pipelines and managing test environments, including virtualization or containers Experience with performance, load or reliability testing for systems at scale Hands-on experience using AI tools in test automation or quality engineering Experience defining quality standards and review practices for code written with AI assistance, or a strong interest in building that expertise A strongly analytical mindset: you dig into root causes, reason from data, and know where testing adds the most value A proven track record of leading quality initiatives across several teams or stakeholders Clear communication skills, including explaining quality risks and trade-offs to both engineers and non-technical stakeholders Experience mentoring other engineers and improving how teams approach quality Fluency in English A degree in computer science, software engineering or a related field, or equivalent practical experience Nice to have: the ability to read C#, C++ or TypeScript code; experience with Playwright or Appium; experience testing device management, endpoint management or remote connectivity products; and testing across Windows, macOS, Linux and mobile platforms TeamViewer is an equal opportunities employer and is committed to building an inclusive culture where everyone feels welcome and supported. We C-A-R-E and understand that our diverse, values-driven culture makes us stronger. As we continue to grow as a company, we also focus on enabling our employees to grow both personally and professionally. We are proud to have an open and embracing workplace environment that will empower you to be your best no matter your gender, civil or family status, sexual orientation, religion, age, disability, education level, or race.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-17T01:46:59.292Z",
+      "lastSeen": "2026-12-17T01:46:59.292Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 74,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -4946,64 +4982,14 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "jobs.lever.co",
+      "source": "Certa",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "error",
-      "message": "HTTP 404"
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "www.techtarget.com",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "cerebras",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "surveymonkey",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "standardbots",
+      "source": "hims-and-hers",
       "status": "ok",
       "count": 3
-    },
-    {
-      "source": "certifyos",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "blooming-health",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "bidgely-inc",
-      "status": "ok",
-      "count": 2
     },
     {
       "source": "Cermati",
@@ -5103,7 +5089,7 @@
     {
       "source": "HiringCafe",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "source": "Remotejobify",
@@ -5111,62 +5097,62 @@
       "count": 10
     },
     {
-      "source": "Search: Singapore|QA Engineer",
+      "source": "Search: United Arab Emirates|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|QA Automation Engineer",
+      "source": "Search: United Arab Emirates|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|SDET",
+      "source": "Search: United Arab Emirates|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Software Tester",
+      "source": "Search: United Arab Emirates|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Test Engineer",
+      "source": "Search: United Arab Emirates|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Software Engineer in Test",
+      "source": "Search: United Arab Emirates|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|QA Engineer",
+      "source": "Search: Australia|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|QA Automation Engineer",
+      "source": "Search: Australia|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|SDET",
+      "source": "Search: Australia|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|Software Tester",
+      "source": "Search: Australia|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|Test Engineer",
+      "source": "Search: Australia|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|Software Engineer in Test",
+      "source": "Search: Australia|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
