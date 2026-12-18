@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T06:32:37.058Z",
-  "searchCursor": 84,
-  "hiringCafeCursor": 13,
-  "employerCursor": 37,
+  "updatedAt": "2026-12-18T15:45:03.393Z",
+  "searchCursor": 96,
+  "hiringCafeCursor": 14,
+  "employerCursor": 6,
   "sources": [
     {
       "name": "hitmarker.net",
@@ -332,7 +332,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Cermati"
       ],
@@ -361,7 +361,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Cermati"
       ],
@@ -398,7 +398,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "PayPay"
       ],
@@ -433,7 +433,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "PayPay"
       ],
@@ -497,7 +497,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "YouTrip"
       ],
@@ -527,7 +527,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Brankas"
       ],
@@ -556,7 +556,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Stockbit"
       ],
@@ -701,7 +701,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "idataraya"
       ],
@@ -759,7 +759,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -785,7 +785,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Wise"
       ],
@@ -813,7 +813,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Wise"
       ],
@@ -872,7 +872,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Wise"
       ],
@@ -900,7 +900,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Wise"
       ],
@@ -1170,7 +1170,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1208,7 +1208,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1237,7 +1237,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1270,7 +1270,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1298,7 +1298,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1327,7 +1327,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1356,7 +1356,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1390,7 +1390,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1422,7 +1422,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2037,7 +2037,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Cermati"
       ],
@@ -2071,7 +2071,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Wise"
       ],
@@ -3611,7 +3611,7 @@
       "description": "Axos Business Center, Corp About This Job As a member of the Quality Engineering team, the Software Development Engineer in Test (SDET) designs, develops, and maintains scalable test software and automation frameworks that validate Axos core banking capabilities across Web UI, APIs, databases, mobile applications, and integrated services. The SDET applies software engineering practices to improve testability, reliability, and delivery speed throughout the software development lifecycle. This role partners closely with Product, Development, DevOps, Project, and Production Support teams to define quality strategies, prevent defects, and deliver secure, resilient, and maintainable solutions. Responsibilities Works as part of an Agile cross-functional team to define the test strategy, acceptance criteria, and automation approach for new features and enhancements. Designs, develops, reviews, and maintains reliable automated tests and reusable test components using sound software engineering principles. Builds and evolves automation frameworks, test utilities, data-management solutions, and service mocks that support Web UI, API, database, integration, and mobile testing. Integrates automated tests into CI/CD pipelines and establishes fast, actionable quality feedback at appropriate stages of delivery. Reviews requirements, architecture, technical designs, and code changes to identify risks, improve testability, and prevent defects early. Develops effective functional, integration, contract, regression, and end-to-end tests based on product and technical risk. Investigates test failures and production defects using logs, queries, traces, and other diagnostic data; documents findings and partners with engineers through resolution. Improves automation reliability, execution time, maintainability, observability, and coverage while reducing flaky tests and redundant manual validation. Contributes to coding standards, peer reviews, technical documentation, and engineering practices for quality-related code and tooling. Uses quality metrics and defect trends to identify systemic risks and recommend improvements to product design, development, testing, and release processes. Minimum Qualifications Bachelor’s degree in Computer Science, Software Engineering, Information Technology, or a related field, or equivalent practical experience. 3+ years of experience in software development, quality engineering, or test automation, including ownership of production-grade automated test solutions. Strong programming skills in JavaScript or TypeScript; experience with an additional language such as Java, C#, or Python is preferred. Experience designing or extending test automation frameworks using tools such as Playwright, Cypress, Selenium WebDriver, Appium, or equivalent technologies. Experience testing REST APIs and distributed integrations, including authentication, data validation, error handling, and service contracts. Proficiency in writing and troubleshooting SQL queries in Oracle and/or Microsoft SQL Server. Experience integrating automated tests with source control, build systems, and CI/CD pipelines. Working knowledge of software design, object-oriented or modular programming, data structures, debugging, and code-review practices. Strong understanding of Agile delivery, the software development lifecycle, test levels, risk-based testing, and defect-prevention practices. Strong analytical, written, and verbal communication skills, with the ability to explain technical risks and influence quality decisions across teams. Additional Qualifications Financial services, fintech, or consumer banking experience, including familiarity with security, privacy, auditability, and regulatory expectations. Experience with cloud platforms, containerized environments, service virtualization, messaging systems, or microservice architectures. Experience with performance, accessibility, security, resilience, or reliability testing. Experience using observability and diagnostic tools for logs, metrics, traces, and production troubleshooting. Experience with low-code/no-code automation tools and the judgment to select code-based or low-code approaches appropriately. Demonstrated ability to mentor peers, champion engineering standards, and drive continuous improvement across teams. Key Knowledge, Skills, and Abilities Applies an engineering mindset to quality by building maintainable solutions, designing for testability, and addressing root causes rather than relying on repetitive manual validation. Demonstrates strong coding, debugging, systems-thinking, and problem-solving skills across user interfaces, services, databases, and integrated platforms. Balances test depth, execution speed, maintainability, and business risk when selecting automation approaches. Takes ownership of quality outcomes, proactively identifies risks, and constructively challenges requirements, designs, and release decisions when evidence warrants it. Collaborates effectively with engineers and non-technical stakeholders while communicating defects, risks, tradeoffs, and recommendations clearly. Plans, prioritizes, and delivers independently in a fast-paced environment with changing priorities. About Axos Born digital-first, Axos delivers financial tools and services that allow individuals, small businesses, and companies to access and manage their money how, when, and where they want. We’re a diverse team of dynamic, insightful, and independent innovators who are excited to provide technology-driven solutions that offer unbeatable value to our customers. Axos Financial is our holding company and is publicly traded on the New York Stock Exchange under the symbol \"AX\" (NYSE: AX). Learn More about working at Axos Business Center Pre-Employment Background Check, Medical, and Drug Test: All offers are contingent upon the candidate successfully passing a credit check, criminal background check, and pre-employment medical and drug screening. Equal Employment Opportunity: Axos is an Equal Opportunity employer. We are committed to providing equal employment opportunities to all employees and applicants without regard to race, religious creed, color, sex (including pregnancy, breast feeding and related medical conditions), gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship status, military and veteran status, marital status, age, protected medical condition, genetic information, physical disability, mental disability, or any other protected status in accordance with all applicable federal, state, and local laws. Job Functions and Work Environment: While performing the duties of this position, the employee is required to sit for extended periods of time. Manual dexterity and coordination are required while operating standard office equipment such as computer keyboard and mouse, calculator, telephone, copiers, etc. The work environment characteristics described here are representative of those an employee may encounter while performing the essential functions of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions of this position.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-07T09:49:15.459Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "HiringCafe"
       ],
@@ -3648,7 +3648,7 @@
       "description": "Bitdefender is a cybersecurity leader delivering best-in-class threat prevention, detection, and response solutions worldwide. Guardian over millions of consumer, enterprise, and government environments, Bitdefender is one of the industry’s most trusted experts for eliminating threats, protecting privacy, digital identity and data, and enabling cyber resilience. With deep investments in research and development, Bitdefender Labs discovers hundreds of new threats each minute and validates billions of threat queries daily. The company has pioneered breakthrough innovations in antimalware, IoT security, behavioral analytics, and artificial intelligence and its technology is licensed by more than 180 of the world’s most recognized technology brands. Founded in 2001, Bitdefender has customers in 170+ countries with offices around the world. For more information, visit https://www.bitdefender.com We are looking for a motivated QA Automation Engineer to join our growing QA team in APAC region and build the software, frameworks, and engineering practices that improve the quality, reliability, and scalability of GravityZone products. Reporting to the QA Lead, you will design and develop automated test systems for web, API, micro-services, and backend processing workflows. You will work closely with software engineers, product managers, tech leads, and QA engineers across different countries, cultures, and time zones to improve testability and deliver high-quality software in an Agile environment. This position is ideal for Software Engineer in Test with strong software engineering skills and quality-engineering judgment who can work independently, solve complex technical problems, and build maintainable automation at scale. Manual and exploratory testing may be performed when needed, but the primary focus is software development for testing, automation architecture, and continuous quality feedback. You will have the opportunity to gain insight into how Bitdefender protects millions of users worldwide, from small businesses to large enterprises and law enforcement organizations, against constantly evolving cyber threats. About the Role Automation Framework and Tooling Development : Design, develop, and maintain reusable Java-based automation components, API clients, Page Object Models, test-data utilities, and diagnostic tools using Maven, TestNG, and Selenium. Automated Test Development and Coverage : Build reliable automated coverage for GravityZone UI, REST/JSON-RPC APIs, backend processing, and system integrations, prioritizing critical workflows and regression risks. CI/CD and Test Reliability : Integrate automated suites into Bamboo, investigate failures, reduce flaky tests, and improve execution speed and reporting. Connect automated results to TestRail for coverage and execution tracking. Testability and Technical Mentorship : Collaborate with developers on testable designs, review automation code, define engineering standards, and mentor QA engineers in coding and automation practices. Release Validation and Targeted Manual Testing : Support release readiness through acceptance, smoke, and exploratory testing where automation is unavailable or unsuitable. Investigate defects and contribute to release-owner activities. Environment and Infrastructure Support : Provision and troubleshoot cloud and on-premise test environments and contribute to the maintenance of QA virtualization infrastructure, including Proxmox. About You 8+ years in software development, test automation, or quality engineering, with substantial hands-on experience building automated test systems. Strong Java programming, object-oriented design, and debugging skills, with hands-on experience using Maven, TestNG, and Selenium WebDriver. Proven ownership of automation framework architecture, including reusable libraries and Page Object Models, with maintainable test code supported by code reviews and engineering standards. Experience automating web interfaces, including Web Components and Shadow DOM, alongside REST/JSON-RPC APIs, asynchronous backend workflows, and integrations; able to validate data using SQL or NoSQL queries. Experience reducing flaky tests, improving execution speed, and building reliable test-data setup and cleanup. Able to integrate and troubleshoot automated suites in CI/CD pipelines, preferably Bamboo. Experience with AI-assisted software development and testing, including LLM-based tools, AI-generated test cases, automation code generation, test analysis, and debugging. Ability to read application code, improve testability with developers, and distinguish product defects from automation or environment failures; comfortable with Git and pull-request workflows. Hands-on TestRail experience managing test cases, runs, results, and Jira traceability. Experience integrating automated results through the TestRail is highly desirable. Experience testing on Windows and Linux, with practical networking knowledge and familiarity with virtualized environments such as VMware or Proxmox. Strong testing fundamentals and risk-based judgment, with an automation-first approach and manual or exploratory testing when needed for release validation. Ability to lead technical improvements, mentor QA engineers, and collaborate across time zones, with clear written and spoken English and effective documentation in Jira and Confluence. Bonus Points if You Have ISTQB or other software testing certifications Hands-on experience testing and validating applications deployed in cloud-based environments, including AWS and GCP. Hands-on experience with Playwright, Cypress, or similar automation tools Demonstrated maturity in adopting and applying AI technologies to improve software quality, test automation, debugging, and engineering productivity. #LI-JW1",
       "source": "HiringCafe",
       "firstSeen": "2026-12-07T09:49:15.459Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "HiringCafe"
       ],
@@ -3685,7 +3685,7 @@
       "description": "WHO WE ARE Apex Fintech Solutions (Apex) powers innovation and the future of digital wealth management by building tech-forward solutions that help simplify, automate, and facilitate access to financial markets for all. Our robust suite of fintech software enables us to support clients such as Stash, Betterment, SoFi, Webull, and eToro, amongst many others; collectively, Apex powers access to the stock market for over 22+ million end customers. At Apex, we are changing how the securities industry operates by reinventing the status quo, which was manual, slow, and accessible only by the ultra-wealthy. We're digitizing and democratizing systems so that everyone has an opportunity to invest. When you're at Apex, you drive this change. You're part of a global team with a clear vision: to be the trusted technology that powers the digital economy. Our offices in Austin, Dallas, Chicago, New York, Portland, Belfast, and Manila are home to over 1,000 employees. Together, we’re shaping the future of financial innovation. Embrace change. Solve big. Win together. And be G.R.E.A.T. — grit, results, empathy, accountability, and teamwork — with Apex. We’re proud to be recognized for the innovative work we do, the purpose-driven nature of our work, and the collaborative culture we’ve created. Here are just a few of the many awards we’ve recently received: Best Places to Work 2026, 2025, 2024, 2023 - Presented by BuiltIn WealthTech of the Year 2025 - Presented by US FinTech Awards The World’s Top 250 Fintech Companies 2024 - Presented by CNBC ABOUT THIS ROLE We are seeking a highly skilled Senior QA Automation Engineer to join our team working on a comprehensive web-based application platform. You will be responsible for ensuring the quality and reliability of complex, multi-module applications across various business domains. As a Senior QA Automation Engineer, you will be responsible for designing, developing, and maintaining automated test suites for our multi-application platform. You will work with modern testing technologies to ensure the quality and reliability of web applications with complex user workflows and integrations. Duties/Responsibilities Design, develop, and maintain automated test scripts for web interfaces using Playwright framework and/or Selenium (WebDriver) with Java. Build and maintain robust Page Object Models (POM) for complex web applications. Design and execute performance testing strategies to identify bottlenecks and ensure application scalability. Develop and maintain automated test suites for mobile applications (iOS and Android). Collaborate with development and DevOps teams to integrate automated testing within CI/CD pipelines. Perform manual, exploratory testing, and usability validation for areas not suitable for automation. Create comprehensive test cases for both manual and automated testing scenarios Collaborate with cross-functional teams including developers, designers, and product managers to understand project requirements and ensure comprehensive test coverage. Create reusable test fixtures and utilities for data management. Execute automated tests and analyze results to identify defects and areas for improvement. Develop and maintain API testing capabilities for web service integrations Conduct load, stress, and endurance testing to validate system performance under various conditions. Monitor and analyze performance metrics to provide actionable recommendations. Participate in test planning, test case creation, and test strategy development. Review and maintain test documentation including test plans, test cases, and testing procedures. Execute comprehensive test suites across multiple environments. Conduct automated smoke, functional, sanity, and regression testing cycles. Document test cases, test results, and defects in a clear and organized manner. Stay updated with industry trends and best practices in UI automation testing. Education and/or Experience Bachelor's degree in Computer Science, Engineering, or related field. 5+ years of prior work experience in QA Automation, with demonstrated expertise in test framework design and development. 3+ years of experience in UI automation testing using tools like Playwright, Selenium (WebDriver) with Java, or similar frameworks (e.g. Cypress). Proven experience working with complex, multi-module applications and architectures. Experience leading test automation initiatives and mentoring junior team members. Applied knowledge of enterprise-level software testing methodologies and best practices. Experience developing and implementing test strategies across multiple projects and teams. Industry-recognized certifications in software testing (ISTQB, ASTQB, etc.) are a plus. Required Skills/Abilities Advanced expertise in automating tests for complex web applications using Playwright, and Selenium (WebDriver) with Java Proficiency in TypeScript/JavaScript and Node.js for building and maintaining test automation solutions. Skilled in designing, developing, and maintaining robust test frameworks with Page Object Model architecture. Skilled in testing RESTful services and GraphQL APIs for integration and end-to-end scenarios. Strong communication and teamwork skills for working effectively within Agile, cross-functional teams. Applied knowledge of software testing methodologies, including test planning, strategy, and creation of comprehensive test cases. Ability to troubleshoot complex testing issues and ensure application reliability. Excellent documentation skills for test cases, results, procedures, and defect reporting. Desired Skills Basic business knowledge in Cost Basis and Tax. Experience with performance testing tools such as JMeter or similar frameworks (e.g. K6, OctoPerf, Gatling, or LoadRunner). Proficiency in analyzing performance metrics and identifying system bottlenecks. Experience with mobile test automation frameworks like Appium or similar frameworks (e.g. Detox, XCUITest, Espresso). Experience with performance monitoring and APM tools (New Relic, Datadog, Dynatrace). Understanding of performance testing methodologies including load, stress, spike, and endurance testing. Work Environment This job operates in a hybrid, office environment 2 days per week. ​ Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties, or responsibilities required of the employee for this job. Duties, responsibilities, and activities may change at any time with or without notice. Our Rewards We offer a robust package of employee perks and benefits, including a market-leading salary with an annual bonus, 20 days of vacation leave plus regular and special non-working holidays, and a training and development budget. Our benefits also cover private health insurance for medical and dental, as well as life insurance. We emphasize work-life balance with flexible working hours, parental leave, a modern city center office, and a hybrid work schedule that allows for greater flexibility by partially working from home. Additional perks include monthly team lunch-outs, unlimited drinks and snacks, and company recognition & rewards. EEO Statement Apex Fintech Solutions is an equal opportunity employer that does not discriminate on the basis of race, color, religion, sex (including pregnancy, sexual orientation, and gender identity), national origin, age, disability, veteran status, marital status, or any other protected characteristic. Our hiring practices ensure that all qualified applicants receive fair consideration without regard to these characteristics. Disability Statement Apex Fintech Solutions is committed to creating an inclusive and accessible workplace for all candidates, including those with disabilities. We are dedicated to ensuring equal employment opportunities and providing reasonable accommodations to qualified individuals with disabilities. If you require reasonable accommodations to participate in the application or interview process, please submit your request via the Candidate Accommodation Requests Form. We will work with you to provide the necessary accommodations to ensure your full participation in our hiring process.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-07T09:49:15.459Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4125,7 +4125,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "GitLab"
       ],
@@ -4323,7 +4323,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4351,7 +4351,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Cermati"
       ],
@@ -4386,7 +4386,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4626,7 +4626,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Grab"
       ],
@@ -4657,7 +4657,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "Grab"
       ],
@@ -5084,14 +5084,14 @@
     "c67d5fc2405d9bb7b254": {
       "title": "Sr. QA Tester",
       "url": "https://hitmarker.net/jobs/electronic-arts-sr-qa-tester-5496122",
-      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → This job is closed · E Electronic Arts · 254 open roles Sr. QA Tester 🇺🇸Orlando, FL, USA Senior (5+ years) Full Time Salary not listed Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing E Electronic Arts Privately Held Electronic Arts (EA) is one of the largest video game publishers globally, and is the parent company of many studios. Headquarters Redwood City, CA, USA Headcount 5,001+ people Founded 1982 ea.com Electronic Arts on LinkedIn Electronic Arts on X Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. American Football is looking for a Sr. QA Tester role on the Quality Verification Team who will work on an embedded Game Team, working together with producers, engineers, artists, and designers to test and analyze the game product. You will define and execute the test strategy for the team and champion quality for the product. This is a hybrid role, working at least 3 days a week in our Orlando office.Temporary Position, 12 month contractResponsibilities:You will build working relationships with members of the development, production, and design teams to find bugs & identify opportunities to improve overall quality.Consider the game from a player's perspective to identify ways to improve the player experienceGood English Language skills (written and verbal) are necessary to effectively communicate testing progress and status through verbal or written communication with appropriate managers and other team members.Use a Player First approach while thinking about the Quality our players receive. Be the voice of quality.Required Qualifications:Associate’s degree or equivalent industry experience in an embedded environment, preferably in Quality AssuranceExperience with testing and defect tracking software, preferably JiraExperience writing test documentation including test cases, test plans, etc.Experience with different gaming platformsUnderstanding of white/gray/black box testing practicesKnowledge of software development methodology and stages (milestones/sprints, Alpha, Beta)Strong knowledge of American FootballDesired Qualifications:Experience with collaboration tools, preferably Confluence, Miro, Slack, etc.Experience working with off site teamsExperience working LLMs (Gemini, Chat GPT etc.)A desire to use innovative testing means such as automation and data About Electronic ArtsWe’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth.We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do.Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Quality Assurance (QA) Game Development Jira Confluence Miro Slack +3 more+1 more categories and skills E Electronic Arts · Sr. QA Tester Enable JavaScript to use Hitmarker",
+      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → This job is closed · E Electronic Arts · 250 open roles Sr. QA Tester 🇺🇸Orlando, FL, USA Senior (5+ years) Full Time Salary not listed Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing E Electronic Arts Privately Held Electronic Arts (EA) is one of the largest video game publishers globally, and is the parent company of many studios. Headquarters Redwood City, CA, USA Headcount 5,001+ people Founded 1982 ea.com Electronic Arts on LinkedIn Electronic Arts on X Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. American Football is looking for a Sr. QA Tester role on the Quality Verification Team who will work on an embedded Game Team, working together with producers, engineers, artists, and designers to test and analyze the game product. You will define and execute the test strategy for the team and champion quality for the product. This is a hybrid role, working at least 3 days a week in our Orlando office.Temporary Position, 12 month contractResponsibilities:You will build working relationships with members of the development, production, and design teams to find bugs & identify opportunities to improve overall quality.Consider the game from a player's perspective to identify ways to improve the player experienceGood English Language skills (written and verbal) are necessary to effectively communicate testing progress and status through verbal or written communication with appropriate managers and other team members.Use a Player First approach while thinking about the Quality our players receive. Be the voice of quality.Required Qualifications:Associate’s degree or equivalent industry experience in an embedded environment, preferably in Quality AssuranceExperience with testing and defect tracking software, preferably JiraExperience writing test documentation including test cases, test plans, etc.Experience with different gaming platformsUnderstanding of white/gray/black box testing practicesKnowledge of software development methodology and stages (milestones/sprints, Alpha, Beta)Strong knowledge of American FootballDesired Qualifications:Experience with collaboration tools, preferably Confluence, Miro, Slack, etc.Experience working with off site teamsExperience working LLMs (Gemini, Chat GPT etc.)A desire to use innovative testing means such as automation and data About Electronic ArtsWe’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth.We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do.Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Quality Assurance (QA) Game Development Jira Confluence Miro Slack +3 more+1 more categories and skills E Electronic Arts · Sr. QA Tester Enable JavaScript to use Hitmarker",
       "company": "hitmarker.net",
       "location": "",
       "verified": true,
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5122,7 +5122,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5155,7 +5155,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5187,7 +5187,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5214,56 +5214,62 @@
       "salary": null
     },
     "6ccf5ed18780eb1ab97f": {
-      "title": "QA Manager - PlayStation | Hitmarker",
+      "title": "QA Manager",
       "url": "https://hitmarker.net/jobs/playstation-qa-manager-5427111",
-      "description": "At PlayStation Studios Quality Assurance (QA), we believe that our people are what make us exceptional. We foster a playfully positive culture and are always seeking new and diverse faces to help us grow. Join us and be a part of a world-class team that crafts outstanding entertainment experiences.",
-      "company": "Unverified",
-      "location": "",
-      "verified": false,
-      "source": "web-search",
+      "description": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand. As a subsidiary of Sony Group Corporation, we’re part of a proud legacy of innovation and excellence. SIE is a dynamic technology company, delivering cutting-edge hardware and network services to more than 100 million people and an entertainment leader, home to some of the most beloved and recognizable intellectual properties (IP) in the world. Our role at SIE is to create and nurture the experiences under the PlayStation brand, a name synonymous with entertainment excellence and creativity.At PlayStation Studios Quality Assurance (QA), we believe that our people are what make us exceptional. We foster a playfully positive culture and are always seeking new and diverse faces to help us grow. Join us and be a part of a world-class team that crafts outstanding entertainment experiences. Quality Assurance is not only a great way to enter the gaming industry, but it also offers the potential for growth within the department or even into other positions and roles. As part of PlayStation Studios QA, you will have the chance to support the full library of PlayStation Studios, including Naughty Dog, Insomniac Games, Polyphony Digital, Guerilla Games, and many more. Collaborate with world-class developers and contribute to the next great PlayStation Studios release. Role Overview As a QA Manager, you will play a key role in overseeing the delivery of high-quality QA services across multiple PlayStation Studios titles. You will build strong relationships with development studios and internal stakeholders, ensuring QA services meet project requirements, agreed service levels and business expectations. You will be responsible for resource planning, budget oversight and operational efficiency while supporting the performance, development and growth of QA teams. Working closely with QA leadership, Service Owners and Production teams, you will anticipate studio needs, manage delivery risks and drive continuous improvements across QA operations. This role offers the opportunity to collaborate with world-class development teams and contribute to the successful delivery of PlayStation Studios titles. Work Ratio & Service Ownership Manage a portfolio of approximately 2–6 titles, depending on project requirements and operational needs, sometimes with the support of an Assistant Manager (AM). QA Managers who also undertake Service Owner responsibilities may have a reduced title commitment to accommodate their additional responsibilities. Responsibilities QA Service Delivery: Oversee the delivery of high-quality QA testing services across assigned PlayStation Studios titles, ensuring alignment with project requirements, timelines and agreed service levels. Studio Relationship Management: Build and maintain strong relationships with PlayStation Studios development teams and internal stakeholders, understanding their testing needs, expectations and operational priorities. Service Engagement & Planning: Develop and execute service engagement strategies for assigned studios and partners, coordinating testing requirements, schedules, communication and service improvements. Resource & Budget Management: Collaborate with QA leadership and Production teams to develop resource plans, oversee budgets, monitor operational requirements and ensure effective allocation of testing resources. Operational Efficiency: Identify opportunities to improve testing efficiency, resource utilisation and service delivery processes, implementing improvements that support departmental and studio objectives. People Leadership & Development: Lead, coach and mentor QA team members, supporting performance management, regular feedback, career development and succession planning. Service Level Management: Manage Service Level Agreements (SLAs) and Operational Level Agreements (OLAs), monitoring service performance and addressing delivery risks or concerns. Stakeholder Communication & Reporting: Facilitate regular studio engagement meetings, providing clear updates on testing progress, risks, budgets, schedules, resource requirements and operational performance. Risk & Escalation Management: Act as a key escalation point for assigned studios throughout the Software Development Lifecycle (SDLC), proactively identifying and addressing testing challenges before and after launch. Continuous Improvement & Collaboration: Partner with QA leadership, Service Owners and cross-functional teams to improve QA methodologies, promote knowledge sharing and support future service capabilities, tools and technologies. Skills & Qualifications Essential Requirements 3+ years of experience in a management role, demonstrating proven leadership capabilities, team management and people development. Strong understanding of QA testing methodologies, frameworks, processes and Software Development Lifecycle (SDLC) practices. Experience managing QA service delivery, including testing operations, project requirements and stakeholder expectations. Proven experience in resource planning, budget oversight and operational performance management. Demonstrated ability to lead, coach and develop teams, including performance management and staff development. Strong stakeholder relationship management skills, with the ability to collaborate effectively with development teams, leadership and cross-functional partners. Experience identifying operational challenges, managing delivery risks and driving process improvements. Excellent communication, organisational and problem-solving skills, with the ability to manage competing priorities across multiple projects. Experience working within the interactive media, gaming or video game development industry. Preferred Qualifications Experience working with global or cross-cultural teams in a matrix organisational structure. Familiarity with Testing as a Service (TaaS), IT service management or service delivery operations. Knowledge of ITIL best practices and continuous service improvement principles. Relevant professional certifications such as PMP, PRINCE2, ITIL, ISTQB or Lean Six Sigma. Experience developing training programmes, succession plans and team capability-building initiatives. A bachelor's degree in a relevant discipline or equivalent professional experience. Training Relevant training or professional development in the following areas would be advantageous: ISTQB or other industry-standard testing qualifications. Project management certification (PRINCE2, PMP). Continuous Service Improvement certification (such as Lean Six Sigma, ITIL). Insights and team-building training. Staff development training. Recruitment and interviewing techniques for team leaders and managers. Why Join Us?At PlayStation Studios Malaysia, we believe in encouraging a diverse and inclusive work environment. We are committed to providing our employees with opportunities for professional growth and development. By joining our team, you will have the chance to work on exciting projects, collaborate with dedicated professionals, and contribute to delivering world-class gaming experiences.Please note, Sony Interactive Entertainment conducts background checks at the offer stage for all new employees (which may include criminal background checks for some roles) and will need to process personal information to support these checks. Please refer to our Candidate Privacy Notice for more information about what personal information we collect, how we use it, who we share it with, and your data protection rights. Equal Opportunity Statement: Sony is an Equal Opportunity Employer. All persons will receive consideration for employment without regard to gender (including gender identity, gender expression and gender reassignment), race (including colour, nationality, ethnic or national origin), religion or belief, marital or civil partnership status, disability, age, sexual orientation, pregnancy, maternity or parental status, trade union membership or membership in any other legally protected category. We strive to create an inclusive environment, empower employees and embrace diversity. We encourage everyone to respond. Sony Interactive Entertainment is a Fair Chance employer and qualified applicants with arrest and conviction records will be considered for employment.",
+      "company": "PlayStation",
+      "location": "Petaling Jaya, Selangor, MY",
+      "verified": true,
+      "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
-        "web-search"
+        "web-search",
+        "hitmarker.net"
       ],
       "triage": {
         "status": "review",
-        "score": 45,
+        "score": 51,
         "reasons": [
-          "Mobile testing"
+          "Mobile testing",
+          "Preferred geography"
         ],
         "flags": [
-          "Employment type unverified",
-          "Employer details not verified",
-          "Location unverified",
           "Visa / relocation support unverified",
           "Salary undisclosed"
         ],
         "rejections": []
-      }
+      },
+      "employment": "FULL_TIME",
+      "datePosted": "2026-10-29T08:19:46+00:00",
+      "validThrough": null,
+      "salary": null
     },
     "c13e7f14e9bbc3b17683": {
-      "title": "Lead QA - Kwalee | Hitmarker",
+      "title": "Lead QA",
       "url": "https://hitmarker.net/jobs/kwalee-lead-qa-5681019",
-      "description": "Organize, mentor, and develop QA Testers while driving continuous improvement in testing practices, tools, and team capability. This role is based in our Bangalore studio, working onsite 5 days per week, where our daily in-office collaboration fuels creativity and innovation.",
-      "company": "Unverified",
+      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → This job is closed · K Kwalee · 20 open roles Lead QA 🇮🇳Bengaluru, KA, India Senior (5+ years) Full Time Salary not listed Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing K Kwalee Privately Held We develop and publish games that millions love. Working on the next global hit? Your chart-topping story starts here. Headquarters Royal Leamington Spa, UK Headcount 251-500 people Workplace Hybrid Founded 2011 kwalee.com Kwalee on LinkedIn Kwalee on X Level Up Your Career! At Kwalee, you’ll join a gaming powerhouse that boasts a mobile empire with 1.5 billion+ downloads alongside a thriving PC & Console division that has achieved numerous global chart-topping releases across Steam, Consoles, and Amazon, driving millions of Wishlists. Most recently publishing breakout hits such as The Precinct and Town to City. It’s a unique chance to bring your expertise to a global studio that dominates both the mobile and the indie PC and Console space. As well as a competitive salary we also offer; Private Medical Insurance, door-to-door transport scheme, free food & drinks, free game codes & merch, LinkedIn Learning, 20 annual leave days + bank holidays, and 1 day extra day for each year of service capped at 5. Join the team!Kwalee’s QA team is looking for a Lead QA Manager to champion product quality across our portfolio while keeping our games completely bug-free. Lead day-to-day QA execution for assigned projects or feature areas and ensure testing is planned, tracked, and delivered to the required quality standard. Support high product quality, customer experience, and release readiness through effective test coverage, clear reporting, and strong defect management. Align stakeholders and heads of department on priorities, expectations, risks, and quality status for releases and updates. Organize, mentor, and develop QA Testers while driving continuous improvement in testing practices, tools, and team capability.This role is based in our Bangalore studio, working onsite 5 days per week, where our daily in-office collaboration fuels creativity and innovation. Responsibility • Lead day-to-day QA execution for assigned project(s), features, or workstreams. • Work with stakeholders and heads of department to ensure priorities are understood and expectations are aligned for game releases, updates, and testing deliverables. • Participate in project kickoffs and planning discussions to understand feature scope, delivery timelines, risks, and priorities. • Build, maintain, and improve test plans, test strategies, regression packs, smoke checklists, test cases, and execution trackers. • Assign daily tasks to QA Testers and organize team activity based on project needs, priorities, and timelines. • Support and organize the day-to-day activities of QA Testers to ensure strong execution and productivity. • Train, mentor, and develop QA Testers, improving all aspects of their testing knowledge, process understanding, and reporting quality. • Provide ongoing support to the QA team, including training and professional development where required. • Oversee and validate smoke testing, regression testing, sprint testing, changelog validation, exploratory testing, and other assigned test activities. • Review and vet bug reports to ensure high quality, including clear descriptions, accurate reproduction steps, correct evidence, severity rating, and proper Jira hygiene. • Manage bug flow and retesting activities, ensuring defects are properly tracked, updated, and communicated. • Maintain Jira dashboards, defect tracking quality, and testing records to support clear visibility of project quality status. • Communicate testing progress, quality concerns, blockers, and risks through daily updates, status reporting, milestone reporting, and stakeholder communication. • Escalate major risks, blockers, or build-quality concerns in a timely and professional manner. • Support release readiness by validating build stability, quality risks, and test coverage before milestones and releases. • Work closely with Designers, Artists, Programmers, Producers, and other stakeholders to improve the overall player experience by identifying issues, suggesting improvements, and recommending changes. • Offer constant feedback to help products achieve their potential in terms of quality, usability, and customer experience. • Think creatively to generate new ideas, improve testing approaches, and strengthen QA effectiveness. • Research and keep up to date with industry trends, testing practices, and emerging technologies in order to support modern, efficient QA delivery. • Contribute to process improvement initiatives, tooling improvements, and opportunities for automation or AI-assisted QA workflows. • Carry out other ad hoc duties that may arise from time to time and be assigned by the line manager. SKILLS & EXPERIENCE • At least 4+ years of experience in QA, or equivalent experience as a Senior QA Tester or similar role. • Experience leading day-to-day QA activities for projects, features, or teams. • Demonstrated proficiency in bug tracking and test management tools such as Jira. • Strong experience in test strategy development, test plan development, and test case design. • Good understanding of project management, risk assessment, and quality metrics analysis. • Should have a good understanding of Regression Testing Performance Testing Compatibility Testing Network Testing User Experience (UX) Testing Exploratory Testing Smoke Testing Sanity Testing • Good understanding of the software and game development lifecycle. • Excellent understanding of Agile and Waterfall methodologies. • Strong attention to detail in defect identification, reproduction, prioritization, and reporting. • Demonstrated leadership ability to guide, motivate, support, and effectively manage high-performing QA team members. • Strong decision-making skills, with the ability to make timely, informed, and practical judgments. • Strong stakeholder communication skills, including the ability to align expectations, provide updates, and manage conflict constructively. • Excellent communication and collaboration skills, with strong problem-solving ability. • Proven ability in mentorship, coaching, and training. • Creative thinking and a proactive mindset toward continuous improvement. Why Kwalee? Generous Holiday: Start with 20 days of annual leave, plus bank holidays. You'll also earn an extra day for every year of service, up to 5 years! Flexible Working: We offer core hours that allow you to work flexibly around your life, and a bank of 'Work From Home' days to use when you need them. Health Cover: Private Medical Insurance covering you and your family Free Food & Drink: Fuel your day with unlimited free snacks and drinks. Gaming Goodies: Receive Steam codes for all our game releases! Transport: Save on your commute with our budget-friendly, door-to-door transport facility. Office Location: Work from our Bangalore office immersing yourself in the dynamic heart of India's Silicon Valley, where explosive career opportunities seamlessly blend with a vibrant, cosmopolitan lifestyle and fantastic year-round weather. Professional Development: Take advantage of our corporate LinkedIn Learning subscription to enhance your skill set Merch & Events: Get exclusive Kwalee merch, enjoy fun seasonal events, and stay informed with regular town halls. Our Commitment to Diversity & Inclusion At Kwalee, we take pride in being an equal opportunity employer, where we believe that diversity and inclusion are essential to driving creativity. We are committed to creating a safe, welcoming, and supportive environment where everyone can thrive. Our culture is built on celebrating the diverse voices of our team members, fuelling innovation and strengthening our connection to our players. We are dedicated to advancing equity, diversity, and inclusion across all areas of life, including age, disability, gender identity, marriage and civil partnership, pregnancy and maternity, race, religion or belief, sex, and sexual orientation. We recognise the importance of self-development, career progression, and well-being in retaining our talented team. At Kwalee, we celebrate individuality and encourage everyone to bring their authentic selves to work. Quality Assurance (QA) Game Development Game Production Jira Regression Testing Performance Testing Exploratory Testing Smoke Testing Agile +6 more+4 more+2 more categories and skills K Kwalee · Lead QA Enable JavaScript to use Hitmarker",
+      "company": "hitmarker.net",
       "location": "",
-      "verified": false,
-      "source": "web-search",
+      "verified": true,
+      "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
       "sources": [
-        "web-search"
+        "web-search",
+        "hitmarker.net"
       ],
       "triage": {
         "status": "review",
-        "score": 40,
-        "reasons": [],
+        "score": 50,
+        "reasons": [
+          "Fintech / commerce",
+          "AI-assisted QA"
+        ],
         "flags": [
           "Employment type unverified",
-          "Employer details not verified",
           "Location unverified",
           "Visa / relocation support unverified",
           "Salary undisclosed"
@@ -5333,6 +5339,76 @@
         ],
         "rejections": []
       }
+    },
+    "ccbad643d57159c5990b": {
+      "title": "Quality Assurance Automation Engineer",
+      "company": "CAI",
+      "url": "https://hiringcafe.com/job/quality-assurance-automation-engineer-cai-makati-city-metro-manila-afumsevkw6vga8hs",
+      "verified": false,
+      "location": "Makati City, Metro Manila, Philippines",
+      "employment": "Full Time",
+      "datePosted": "2026-11-26T00:00:00.000Z",
+      "description": "Quality Assurance Automation Engineer Req number: R9044 Employment type: Full time Worksite flexibility: Hybrid Who we are CAI is a global services firm with over 9,000 associates worldwide and a yearly revenue of $1.3 billion+. We have over 40 years of excellence in uniting talent and technology to power the possible for our clients, colleagues, and communities. As a privately held company, we have the freedom and focus to do what is right—whatever it takes. Our tailor-made solutions create lasting results across the public and commercial sectors, and we are trailblazers in bringing neurodiversity to the enterprise. Job Summary As a Quality Assurance Automation Engineer, you will develop and maintain automated tests for web applications, with a focus on e-commerce platforms. You will help ensure product quality through UI, API, regression, integration, and performance testing. Job Description We are seeking for a Quality Assurance Automation Engineer with at least three years of software quality assurance experience and a strong focus on automation testing for web applications, particularly e-commerce platforms. The ideal candidate has experience building automation scripts and frameworks, understands testing methodologies and software development lifecycles, and works well with cross-functional teams. This position will be full-time and hybrid in Makati City. What You’ll Do Develop and maintain automated test suites for web applications, including UI and API testing Create and execute test scripts for user registration, login, product search, shopping cart, checkout, and other functionalities Test APIs using HTTP methods such as GET, POST, PUT, and DELETE, and verify responses Design and run performance tests, including concurrent user simulations and load testing Ensure test suites are maintainable, well documented, and built to support code quality Apply automation best practices and design patterns such as the Page Object Model Collaborate with product, development, and operations teams to identify and prioritize bugs and issues Perform regression, integration, and performance testing to support software stability and reliability Investigate defects, work with developers to identify root causes, and help resolve issues Review requirements and provide feedback to help ensure products meet quality standards Keep up with testing tools and technologies and recommend improvements to test processes and methods What You’ll Need Required: At least three years of software quality assurance experience, focused on automation testing Proficiency with automation frameworks such as Selenium, Cypress, Playwright, or Puppeteer, with Playwright preferred Experience with API testing and performance testing Familiarity with version control systems such as Git and managing code repositories Strong knowledge of software QA methodologies, tools, and processes Experience writing clear, concise, and comprehensive test plans and test cases Hands-on experience with white box and black box testing Solid knowledge of SQL and scripting Experience working in an Agile or Scrum development process Strong analytical and problem-solving skills Excellent documentation skills Physical Demands Ability to safely and successfully perform the essential job functions Sedentary work that involves sitting or remaining stationary most of the time with occasional need to move around the office to attend meetings, etc. Ability to conduct repetitive tasks on a computer, utilizing a mouse, keyboard, and monitor Reasonable accommodation statement If you require a reasonable accommodation in completing this application, interviewing, completing any pre-employment testing, or otherwise participating in the employment selection process, please direct your inquiries to application.accommodations@cai.io or (888) 824 – 8111.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-18T15:45:03.393Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 62,
+        "reasons": [
+          "Selenium",
+          "API testing",
+          "Fintech / commerce"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
+    },
+    "4516ba448d0be4383106": {
+      "title": "Sr QA Automation Engineer",
+      "company": "Apex Fintech Philippines Inc",
+      "url": "https://hiringcafe.com/job/sr-qa-automation-engineer-apex-fintech-philippines-inc-manila-metro-p7891gkjjp1np907",
+      "verified": false,
+      "location": "Manila, Metro Manila, Philippines",
+      "employment": "Full Time",
+      "datePosted": "2026-11-20T11:03:19.000Z",
+      "description": "WHO WE ARE Apex Fintech Solutions (Apex) powers innovation and the future of digital wealth management by building tech-forward solutions that help simplify, automate, and facilitate access to financial markets for all. Our robust suite of fintech software enables us to support clients such as Stash, Betterment, SoFi, Webull, and eToro, amongst many others; collectively, Apex powers access to the stock market for over 22+ million end customers. At Apex, we are changing how the securities industry operates by reinventing the status quo, which was manual, slow, and accessible only by the ultra-wealthy. We're digitizing and democratizing systems so that everyone has an opportunity to invest. When you're at Apex, you drive this change. You're part of a global team with a clear vision: to be the trusted technology that powers the digital economy. Our offices in Austin, Dallas, Chicago, New York, Portland, Belfast, and Manila are home to over 1,000 employees. Together, we’re shaping the future of financial innovation. Embrace change. Solve big. Win together. And be G.R.E.A.T. — grit, results, empathy, accountability, and teamwork — with Apex. We’re proud to be recognized for the innovative work we do, the purpose-driven nature of our work, and the collaborative culture we’ve created. Here are just a few of the many awards we’ve recently received: Best Places to Work 2026, 2025, 2024, 2023 - Presented by BuiltIn WealthTech of the Year 2025 - Presented by US FinTech Awards The World’s Top 250 Fintech Companies 2024 - Presented by CNBC ABOUT THIS ROLE We are seeking a highly skilled Senior QA Automation Engineer to join our team working on a comprehensive web-based application platform. You will be responsible for ensuring the quality and reliability of complex, multi-module applications across various business domains. As a Senior QA Automation Engineer, you will be responsible for designing, developing, and maintaining automated test suites for our multi-application platform. You will work with modern testing technologies to ensure the quality and reliability of web applications with complex user workflows and integrations. Duties/Responsibilities Design, develop, and maintain automated test scripts for web interfaces using Playwright framework and/or Selenium (WebDriver) with Java. Build and maintain robust Page Object Models (POM) for complex web applications. Design and execute performance testing strategies to identify bottlenecks and ensure application scalability. Develop and maintain automated test suites for mobile applications (iOS and Android). Collaborate with development and DevOps teams to integrate automated testing within CI/CD pipelines. Perform manual, exploratory testing, and usability validation for areas not suitable for automation. Create comprehensive test cases for both manual and automated testing scenarios Collaborate with cross-functional teams including developers, designers, and product managers to understand project requirements and ensure comprehensive test coverage. Create reusable test fixtures and utilities for data management. Execute automated tests and analyze results to identify defects and areas for improvement. Develop and maintain API testing capabilities for web service integrations Conduct load, stress, and endurance testing to validate system performance under various conditions. Monitor and analyze performance metrics to provide actionable recommendations. Participate in test planning, test case creation, and test strategy development. Review and maintain test documentation including test plans, test cases, and testing procedures. Execute comprehensive test suites across multiple environments. Conduct automated smoke, functional, sanity, and regression testing cycles. Document test cases, test results, and defects in a clear and organized manner. Stay updated with industry trends and best practices in UI automation testing. Education and/or Experience Bachelor's degree in Computer Science, Engineering, or related field. 5+ years of prior work experience in QA Automation, with demonstrated expertise in test framework design and development. 3+ years of experience in UI automation testing using tools like Playwright, Selenium (WebDriver) with Java, or similar frameworks (e.g. Cypress). Proven experience working with complex, multi-module applications and architectures. Experience leading test automation initiatives and mentoring junior team members. Applied knowledge of enterprise-level software testing methodologies and best practices. Experience developing and implementing test strategies across multiple projects and teams. Industry-recognized certifications in software testing (ISTQB, ASTQB, etc.) are a plus. Required Skills/Abilities Advanced expertise in automating tests for complex web applications using Playwright, and Selenium (WebDriver) with Java Proficiency in TypeScript/JavaScript and Node.js for building and maintaining test automation solutions. Skilled in designing, developing, and maintaining robust test frameworks with Page Object Model architecture. Skilled in testing RESTful services and GraphQL APIs for integration and end-to-end scenarios. Strong communication and teamwork skills for working effectively within Agile, cross-functional teams. Applied knowledge of software testing methodologies, including test planning, strategy, and creation of comprehensive test cases. Ability to troubleshoot complex testing issues and ensure application reliability. Excellent documentation skills for test cases, results, procedures, and defect reporting. Desired Skills Basic business knowledge in Cost Basis and Tax. Experience with performance testing tools such as JMeter or similar frameworks (e.g. K6, OctoPerf, Gatling, or LoadRunner). Proficiency in analyzing performance metrics and identifying system bottlenecks. Experience with mobile test automation frameworks like Appium or similar frameworks (e.g. Detox, XCUITest, Espresso). Experience with performance monitoring and APM tools (New Relic, Datadog, Dynatrace). Understanding of performance testing methodologies including load, stress, spike, and endurance testing. Work Environment This job operates in a hybrid, office environment 2 days per week. ​ Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties, or responsibilities required of the employee for this job. Duties, responsibilities, and activities may change at any time with or without notice. Our Rewards We offer a robust package of employee perks and benefits, including a market-leading salary with an annual bonus, 20 days of vacation leave plus regular and special non-working holidays, and a training and development budget. Our benefits also cover private health insurance for medical and dental, as well as life insurance. We emphasize work-life balance with flexible working hours, parental leave, a modern city center office, and a hybrid work schedule that allows for greater flexibility by partially working from home. Additional perks include monthly team lunch-outs, unlimited drinks and snacks, and company recognition & rewards. EEO Statement Apex Fintech Solutions is an equal opportunity employer that does not discriminate on the basis of race, color, religion, sex (including pregnancy, sexual orientation, and gender identity), national origin, age, disability, veteran status, marital status, or any other protected characteristic. Our hiring practices ensure that all qualified applicants receive fair consideration without regard to these characteristics. Disability Statement Apex Fintech Solutions is committed to creating an inclusive and accessible workplace for all candidates, including those with disabilities. We are dedicated to ensuring equal employment opportunities and providing reasonable accommodations to qualified individuals with disabilities. If you require reasonable accommodations to participate in the application or interview process, please submit your request via the Candidate Accommodation Requests Form. We will work with you to provide the necessary accommodations to ensure your full participation in our hiring process.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-18T15:45:03.393Z",
+      "lastSeen": "2026-12-18T15:45:03.393Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 81,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -5340,6 +5416,81 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
+    },
+    {
+      "source": "Wise",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Monzo",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "GitLab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Remote",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
     },
     {
       "source": "Justlife",
@@ -5402,107 +5553,62 @@
       "count": 0
     },
     {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
+      "source": "Search: Taiwan|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Wise",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Monzo",
+      "source": "Search: Taiwan|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "GitLab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Remote",
+      "source": "Search: Taiwan|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "source": "Search: Vietnam|QA Engineer",
+      "source": "Search: Taiwan|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|QA Automation Engineer",
+      "source": "Search: Taiwan|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|SDET",
+      "source": "Search: Taiwan|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|Software Tester",
+      "source": "Search: Hong Kong|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|Test Engineer",
+      "source": "Search: Hong Kong|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|Software Engineer in Test",
+      "source": "Search: Hong Kong|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|QA Engineer",
+      "source": "Search: Hong Kong|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|QA Automation Engineer",
+      "source": "Search: Hong Kong|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Philippines|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Philippines|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Philippines|Software Engineer in Test",
+      "source": "Search: Hong Kong|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -5607,61 +5713,6 @@
       "count": 0
     },
     {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "Detail: Wise",
       "status": "ok",
       "count": 1
@@ -5733,6 +5784,66 @@
     },
     {
       "source": "Detail: Binance",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: hitmarker.net",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
     }
