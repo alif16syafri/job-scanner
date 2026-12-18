@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T00:31:46.163Z",
-  "searchCursor": 72,
-  "hiringCafeCursor": 12,
-  "employerCursor": 25,
+  "updatedAt": "2026-12-18T06:32:37.058Z",
+  "searchCursor": 84,
+  "hiringCafeCursor": 13,
+  "employerCursor": 37,
   "sources": [
     {
       "name": "hitmarker.net",
@@ -332,7 +332,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Cermati"
       ],
@@ -361,7 +361,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Cermati"
       ],
@@ -398,7 +398,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "PayPay"
       ],
@@ -433,7 +433,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "PayPay"
       ],
@@ -497,7 +497,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "YouTrip"
       ],
@@ -527,7 +527,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Brankas"
       ],
@@ -556,7 +556,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Stockbit"
       ],
@@ -701,7 +701,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "idataraya"
       ],
@@ -759,7 +759,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -785,7 +785,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Wise"
       ],
@@ -813,7 +813,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Wise"
       ],
@@ -872,7 +872,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Wise"
       ],
@@ -900,7 +900,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Wise"
       ],
@@ -1170,7 +1170,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1208,7 +1208,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1237,7 +1237,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1270,7 +1270,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Remotejobify"
       ],
@@ -1298,7 +1298,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1327,7 +1327,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1356,7 +1356,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1390,7 +1390,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1422,7 +1422,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1799,7 +1799,7 @@
       "description": "What You’ll Do Collaboration: Work closely with Engineering and Product teams to develop comprehensive test strategies for new features and releases across WEB, API, and MOBILE (iOS, Android) platforms Test Management: Create and update automated tests when feature changes. Incrementally expand automation coverage based on the backlog, continuously reducing the scope of manual regression Test Execution: Actively contribute to increasing automated test coverage for end-to-end, smoke, and regression tests across UI, BE and MOBILE components. Develop ad-hoc testing scripts as necessary. Test Optimization: Address flaky tests by prioritizing their fixes and cover manually caught or customer-reported bugs with automated tests What We’re Looking For (Core Requirements) Trading Workflow Familiarity: Understanding of trading workflows, including order matching, order lifecycle, market data, trade data, and risk Protocol Familiarity: Experience testing REST API, Web-Sockets, GraphQL, and JSON-RPC protocols, especially in the context of trading systems Tool Proficiency: Familiarity with some of the following: UI Automation: Selenium WebDriver, Playwright, Cypress, BDD Cucumber BE Automation: Rest-Assured, Karate, PyTest, Postman, SOAPUI Mobile Automation: Appium, Detox, Katalon Test Management: Testrail, Jira Xray, Zephyr, Allure CI/CD: Github Actions, Jenkins, AWS Codebuild Log Analysis: Grafana, Splunk, Datadog, ELK stack Others: Firebase, AWS Device Farm, Browserstack, Lambdatest Programming Proficiency: Proficient in Python/Golang and Typescript. Preferred Qualifications Domain Experience: Prior experience with cryptocurrency exchanges, trading platforms, or fintech Blockchain/DeFi Exposure: Familiarity with Blockchain or DeFi applications, including interactions with Web-3 wallets like Metamask Performance and Load Testing: Experience with tools like K6, JMeter, Locust Security Testing: Experience with tools like OWASP ZAP, BurpSuite",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T23:50:28.708Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2037,7 +2037,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Cermati"
       ],
@@ -2071,7 +2071,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Wise"
       ],
@@ -3438,7 +3438,7 @@
       "description": "The Job In Short As a Senior SDET, you don't just find bugs; you prevent them. You act as a quality architect for a complex business domain, partnering with Product and Engineering to \"shift left\" and bake quality into the design. You combine deep technical expertise with mentorship, driving test automation, AI adoption, and a culture of quality ownership across your team. Meet the Job Drive Strategy: Champion the \"Shift Left\" approach, utilizing the V-Model to map acceptance criteria to unit, integration, and regression levels. Automate Everything: Build and own the test infrastructure, coding robust automation for all acceptance suites within our CI/CD pipelines. Innovate: Implement AI-driven testing tools to accelerate test case generation and visual regression checks. Coach & Mentor: Guide engineers on TDD/BDD practices, ensuring the entire team writes high-quality, testable code. Quality Gatekeeper: Challenge requirements early to ensure they are unambiguous, complete, and fully testable before a single line of code is written. How About You Tech Stack: .Senior-level proficiency in Java is mandatory, along with proficiency in at least one other language (Python or JavaScript), with the ability to code complex automation. Tooling Expert: Hands-on mastery of frameworks (Selenium, Playwright, Cypress) and CI/CD configuration (Jenkins, GitHub Actions). Methodology: Deep understanding of the SDLC, the V-Model, and how to define provable acceptance criteria. Forward-Thinking: Experience with or a strong desire to apply AI testing techniques to modern quality challenges. Mindset: A proactive collaborator who takes full ownership of domain quality and thrives on solving impediments independently.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-06T23:20:16.244Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "HiringCafe"
       ],
@@ -3472,7 +3472,7 @@
       "description": "Great to Meet You! We are Ascenda Ascenda powers the growth of leading financial services brands worldwide with premium rewards programs that differentiate their products, drive profitable customer behaviors, and create sustained engagement. We are behind the world-class rewards propositions of major banks and fintechs around the globe, including brands like American Express, Capital One, Brex, Revolut, Ramp, HSBC, Bank of New Zealand, Virgin Money (Australia), Bradesco (Brazil), ANZ (Australia), HDFC (India) and many others. We are a thriving global Loyalty as a Service company and experiencing rapid expansion. Join our dynamic team as one of its earliest leaders, contributing to the development of our financial planning strategies as we strive for hypergrowth. Our team spans 20 cities worldwide, with dual headquarters in Singapore and New York, totaling 250 team members. Join us as a Senior/Staff Platform Quality Engineer in our Singapore or Vietnam (HCMC) office! The Senior Platform QE builds and evolves the engineering capabilities that enable Product QEs and software engineers to deliver quality at scale. This role focuses on reusable test automation, QE tooling, CI/CD integration, performance engineering, and AI-enabled testing. The ideal candidate combines strong hands-on engineering with systems thinking, enabling teams to improve delivery speed, test effectiveness, and production confidence without introducing unnecessary process overhead. If you’re enthusiastic about developing strong testing strategies, guiding top-notch QE teams, and fostering quality through technology and teamwork, we’d love to have you on board to help us build a top-tier quality engineering function. Your Impact Automation frameworks and tooling Design, develop, and maintain scalable automation frameworks, shared libraries, test utilities, and reusable accelerators. Integrate automated tests and quality gates into CI/CD pipelines to provide fast, reliable feedback. Evaluate and improve testing tools, framework architecture, execution efficiency, test data management, and reporting. Reduce duplicated engineering effort by making reusable capabilities easy to adopt and maintain. AI adoption and intelligent testing Identify and validate practical AI use cases across test design, automation development, exploratory testing support, defect analysis, and test maintenance. Develop repeatable AI-assisted testing workflows, with appropriate human review and validation. Assess AI-generated test quality, reliability, security, privacy, and maintainability before recommending broader adoption. Establish measurable baselines to determine whether AI adoption improves engineering productivity and test effectiveness. Performance, reliability, and specialist practices Define reusable approaches for load, stress, endurance, scalability, and resilience testing. Develop workload models, performance baselines, reusable scripts, and engineering guidance for high-volume systems. Enable teams to validate service-level objectives, critical user journeys, API latency, and production-like workloads. Provide guidance on accessibility automation, observability validation, and resilience testing. Enablement and continuous improvement Advise and enable Product QEs and software engineers on automation design, testability, risk-based approaches, and quality engineering practices. Maintain technical documentation, reference implementations, and practical adoption guides. Measure adoption and effectiveness of platform capabilities and use delivery feedback to prioritize improvements. Investigate emerging technologies and recommend adoption based on evidence of business value. What We're Looking Out For Strong programming skills in at least one language such as TypeScript, JavaScript, Java, or Python. Hands-on experience designing maintainable automation frameworks for APIs, services, and/or web applications. Experience with tools such as Playwright, REST API testing frameworks, or equivalent technologies. Practical CI/CD experience using platforms such as GitHub Actions, GitLab CI, Jenkins, or equivalent. Strong understanding of software architecture, micro-services, distributed systems, APIs, testability, and integration patterns. Experience with performance testing tools such as k6, JMeter, Gatling, or equivalent. Demonstrated ability to troubleshoot complex technical problems and improve engineering practices across teams. Strong communication, technical documentation, and coaching skills. Experience in SaaS, fintech, banking, loyalty platforms, or other high-volume transaction systems. Practical exposure to AI-assisted software development or testing tools and the ability to evaluate their limitations. Knowledge of contract testing, accessibility standards such as WCAG, security testing, resilience testing, and test data management. Experience defining quality metrics, engineering standards, or reusable testing accelerators adopted by multiple teams. Why Join Ascenda? Ascenda offers the unique opportunity to lead in the loyalty ecosystem space, shaping the future of rewards programs. We are passionate, we keep things simple, we focus on results, we work together & we innovate! We have a rewarding working place that provides a: High growth environment & exponential career development Mobile & flexible work environment WFH office equipment allowance Medical insurance coverage Employee recognition programs Competitive compensation Travel perks & Employee rewards Ascenda is dedicated to diversity and inclusion, welcoming candidates from all backgrounds. Join us on our mission to make loyalty simple and rewarding for everyone, everywhere. Ready to power growth for the financial services industry? Apply now! Together, we'll redefine what's possible.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-06T23:20:16.244Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "HiringCafe"
       ],
@@ -3507,7 +3507,7 @@
       "description": "What You’ll Do Collaboration: Work closely with Engineering and Product teams to develop comprehensive test strategies for new features and releases across WEB, API, and MOBILE (iOS, Android) platforms Test Management: Create and update automated tests when feature changes. Incrementally expand automation coverage based on the backlog, continuously reducing the scope of manual regression Test Execution: Actively contribute to increasing automated test coverage for end-to-end, smoke, and regression tests across UI, BE and MOBILE components. Develop ad-hoc testing scripts as necessary. Test Optimization: Address flaky tests by prioritizing their fixes and cover manually caught or customer-reported bugs with automated tests What We’re Looking For (Core Requirements) Trading Workflow Familiarity: Understanding of trading workflows, including order matching, order lifecycle, market data, trade data, and risk Protocol Familiarity: Experience testing REST API, Web-Sockets, GraphQL, and JSON-RPC protocols, especially in the context of trading systems Tool Proficiency: Familiarity with some of the following: UI Automation: Selenium WebDriver, Playwright, Cypress, BDD Cucumber BE Automation: Rest-Assured, Karate, PyTest, Postman, SOAPUI Mobile Automation: Appium, Detox, Katalon Test Management: Testrail, Jira Xray, Zephyr, Allure CI/CD: Github Actions, Jenkins, AWS Codebuild Log Analysis: Grafana, Splunk, Datadog, ELK stack Others: Firebase, AWS Device Farm, Browserstack, Lambdatest Programming Proficiency: Proficient in Python/Golang and Typescript. Preferred Qualifications Domain Experience: Prior experience with cryptocurrency exchanges, trading platforms, or fintech Blockchain/DeFi Exposure: Familiarity with Blockchain or DeFi applications, including interactions with Web-3 wallets like Metamask Performance and Load Testing: Experience with tools like K6, JMeter, Locust Security Testing: Experience with tools like OWASP ZAP, BurpSuite",
       "source": "HiringCafe",
       "firstSeen": "2026-12-06T23:20:16.244Z",
-      "lastSeen": "2026-12-06T23:20:16.244Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4125,7 +4125,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "GitLab"
       ],
@@ -4323,7 +4323,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4351,7 +4351,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Cermati"
       ],
@@ -4386,7 +4386,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4626,7 +4626,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Grab"
       ],
@@ -4657,7 +4657,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
       "sources": [
         "Grab"
       ],
@@ -5298,6 +5298,41 @@
         ],
         "rejections": []
       }
+    },
+    "d25d64c566db8b9a2773": {
+      "title": "Senior Automation Test Engineer",
+      "company": "Hansen Technologies Vietnam, LLC",
+      "url": "https://hiringcafe.com/job/senior-automation-test-engineer-hansen-technologies-vietnam-llc-ho-591usehtlxbzwadn",
+      "verified": false,
+      "location": "Ho Chi Minh City, Ho Chi Minh City (HCMC), Vietnam",
+      "employment": "Full Time",
+      "datePosted": "2026-12-09T03:25:42.000Z",
+      "description": "Who Are We Hansen Technologies is a leading global provider of software and services that enable organisations to transform customer experiences and streamline critical business processes. With a rich history of innovation and a footprint that spans over 80 countries, Hansen empowers utilities, energy, and communications companies to thrive in an ever-evolving digital landscape. Our commitment to excellence, customer focus, and collaborative culture makes Hansen a place where passionate professionals can make a meaningful impact, drive real change, and help shape the future of industries worldwide. We are proud to be an equal opportunities employer. Hansen prides itself on celebrating diversity and is committed to creating an inclusive environment for all employees, even extending this to how we work with our customers, partners, and suppliers. We welcome applications from all qualified candidates, regardless of age, disability, gender identity or expression, marital status, race, ethnicity, religion or belief, sexual orientation, or any other protected characteristic. If you require any adjustments or accommodation during the recruitment process, please let us know. Why This Role Matters Lead automation, deliver quality and make impact. As a Senior Automation Test Engineer, you will play a key role in shaping how quality is engineered across our enterprise platforms. This is not just about writing tests—you’ll own automation frameworks, mentor engineers, and embed modern quality practices throughout the delivery lifecycle. Your work will directly impact the reliability and performance of mission ‑ critical systems used by utility providers worldwide. *Note: This is a 5-day office-based role in An Khanh (Thao Dien), HCMC What You’ll Do Own and evolve automation frameworks across UI, API, and integration layers Design and maintain scalable, reliable automated test suites Embed automation into CI/CD pipelines and drive shift ‑ left testing Provide technical leadership, mentoring, and code reviews for automation engineers Collaborate closely with Developers, DevOps, and Test Leads in Agile teams Drive continuous improvement, including AI ‑ assisted testing approaches What You Bring Strong experience in test automation using Java Hands ‑ on expertise with tools such as Selenium, Playwright, Cucumber, Rest Assured Solid understanding of API, integration, and database testing (SQL) Experience working in Agile/Scrum environments with CI/CD pipelines Proven ability to mentor engineers and lift team capability Excellent communication skills and a quality ‑ first mindset Nice to have: Ex posure to AI ‑ assisted testing, cloud platforms (AWS), or DevOps practices Experience with performance or non ‑ functional testing Benefits and Perks Join us for a rewarding career with competitive compensation, leave entitlements, health coverage, and financial security. Enjoy work-life balance, growth, and recognition for your exceptional performance. Our team will unveil the intricacies of our benefit package during the selection process.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 79,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "BDD / Cucumber",
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -5305,31 +5340,6 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
-    },
-    {
-      "source": "Certa",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hims-and-hers",
-      "status": "ok",
-      "count": 3
-    },
-    {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
     },
     {
       "source": "Justlife",
@@ -5392,6 +5402,21 @@
       "count": 0
     },
     {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
       "source": "Wise",
       "status": "ok",
       "count": 5
@@ -5422,189 +5447,164 @@
       "count": 10
     },
     {
-      "source": "Search: APAC remote|QA Engineer",
-      "status": "ok",
-      "count": 7
-    },
-    {
-      "source": "Search: APAC remote|QA Automation Engineer",
-      "status": "ok",
-      "count": 7
-    },
-    {
-      "source": "Search: APAC remote|SDET",
+      "source": "Search: Vietnam|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|Software Tester",
+      "source": "Search: Vietnam|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|Test Engineer",
+      "source": "Search: Vietnam|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|Software Engineer in Test",
+      "source": "Search: Vietnam|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|QA Engineer",
-      "status": "ok",
-      "count": 7
-    },
-    {
-      "source": "Search: Thailand|QA Automation Engineer",
-      "status": "ok",
-      "count": 7
-    },
-    {
-      "source": "Search: Thailand|SDET",
+      "source": "Search: Vietnam|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|Software Tester",
+      "source": "Search: Vietnam|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|Test Engineer",
+      "source": "Search: Philippines|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|Software Engineer in Test",
+      "source": "Search: Philippines|QA Automation Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Philippines|SDET",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Philippines|Software Tester",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Philippines|Test Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Philippines|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
       "source": "Search: Jakarta|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Indonesia remote|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Singapore|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Malaysia|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: United Arab Emirates|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Australia|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Japan|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: United Kingdom|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Germany|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Netherlands|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: APAC remote|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Thailand|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Vietnam|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Philippines|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Taiwan|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Hong Kong|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: France|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Ireland|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Europe remote|direct boards",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "source": "Search: Worldwide remote|direct boards",
       "status": "ok",
-      "count": 7
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "source": "Detail: YouTrip",
@@ -5633,6 +5633,31 @@
     },
     {
       "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
       "status": "ok",
       "count": 1
     },
@@ -5708,26 +5733,6 @@
     },
     {
       "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: hitmarker.net",
       "status": "ok",
       "count": 1
     }
