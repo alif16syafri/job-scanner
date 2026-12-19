@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:58:44.528Z",
-  "searchCursor": 24,
-  "hiringCafeCursor": 18,
-  "employerCursor": 11,
+  "updatedAt": "2026-12-19T20:15:14.914Z",
+  "searchCursor": 36,
+  "hiringCafeCursor": 19,
+  "employerCursor": 23,
   "sources": [
     {
       "name": "hitmarker.net",
@@ -332,7 +332,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Cermati"
       ],
@@ -361,7 +361,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Cermati"
       ],
@@ -398,7 +398,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "PayPay"
       ],
@@ -433,7 +433,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "PayPay"
       ],
@@ -497,7 +497,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "YouTrip"
       ],
@@ -527,7 +527,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Brankas"
       ],
@@ -556,7 +556,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Stockbit"
       ],
@@ -701,7 +701,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "idataraya"
       ],
@@ -759,7 +759,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -785,7 +785,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Wise"
       ],
@@ -813,7 +813,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Wise"
       ],
@@ -872,7 +872,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Wise"
       ],
@@ -900,7 +900,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Wise"
       ],
@@ -1170,7 +1170,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1208,7 +1208,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1237,7 +1237,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1298,7 +1298,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1327,7 +1327,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1356,7 +1356,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1390,7 +1390,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1422,7 +1422,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2037,7 +2037,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Cermati"
       ],
@@ -2071,7 +2071,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Wise"
       ],
@@ -2300,7 +2300,7 @@
       "description": "This role is based in the UK. You will be required to interview in person. About SailPoint SailPoint is the leader in identity security for the cloud enterprise. Our identity security solutions secure and enable thousands of companies worldwide, giving our customers unmatched visibility into the entirety of their digital workforce, ensuring workers have the right access to do their job – no more, no less. Built on a foundation of AI and ML, our Identity Security Cloud Platform delivers the right level of access to the right identities and resources at the right time—matching the scale, velocity, and changing needs of today’s cloud-oriented, modern enterprise. About the Role Join the team building SailPoint Observability & Insights, an industry-leading visualization capability for identity governance that shows every access path from identities to sensitive data and enables fast, policy-driven action from a unified view. As a Software Development Engineer in Test, you will take ownership of the quality and reliability of our platform. You will develop and implement automated testing frameworks, create extensive test plans, and ensure that processes consistently meet established quality standards across all layers of the testing trophy. Your day-to-day will involve utilizing a modern tech stack including Cypress, Selenium, Playwright, Pactflow, TestNG, PyTest, k6, Datadog, and CI/CD tools to drive several projects to completion from a quality perspective. About the Team You will be joining the dynamic and collaborative SailPoint Observability & Insights team, working closely with engineers, engineering managers, and product managers. In addition to our core visualization platform, our team owns Response & Remediation—an incident response capability that allows admins to detect and respond to threats from external systems—along with an exciting new product slated for release this year. We are a team that values quality, cross-functional collaboration, and continuous improvement, and we rely on our SDETs to act as technical mentors and customer advocates. Roadmap for Success 30 Days Ramp up on existing Observability & Insights testing, key pipelines, and operational practices. Deliver scoped testing improvements to fill missing gaps in the testing trophy and production deployment monitoring for Observability & Insights, Response and Remediation, and our new product. Build effective working relationships within the team and with immediate partner teams. Gain foundational knowledge in the Identity Governance domain via hands-on learning and formal training sessions. 60 Days Own the majority of the testing process and infrastructure with absolute confidence in quality and coverage. Propose and implement broader improvements to testing, including establishing new tests run as part of CI pipelines. Mentor other members of the team on testing best practices and framework adoption. Write comprehensive test plans that provide thorough test coverage for both critical and edge case scenarios based on business requirements. 6 Months Operate as the trusted test owner of the product, with your test improvements making a considerable impact on the quality and reliability of releases. Collaborate in a well-honed and efficient manner with the whole team to ensure all new and existing features receive a solid level of testing coverage. Strengthen team practices through rigorous code reviews, tooling enhancements, mentorship, and clear documentation. Verify the quality of features added or enhanced in the product, acting as a customer advocate to ensure offerings are well-designed and easy to use. 1 Year Drive the long-term automation testing strategy and framework architecture across the entire Observability & Insights suite. Ensure testing processes scale alongside the growth of the team and the introduction of new features and product lines. Participate actively in on-call rotations for data systems and drive incident learnings into lasting, automated quality fixes. Requirements Bachelors degree in related field, or equivalent professional experience 5+ years of experience in a SDET/Automation Test Engineering role. 5+ years of designing, developing, and maintaining functional UI test framework with frameworks such as Cypress, Selenium, or Playwright. 3+ years of experience designing, developing, and maintaining automated integration testing of APIs with tools such as Pactflow, TestNG, PyTest, or Selenium. 2+ years developing and/or maintaining performance tests with frameworks such as k6, karate, or loadster. Experience acting as a technical mentor to help drive adoption of new frameworks and automation testing best practices. Experience working with monitoring and system logs utilizing tools like Datadog to help identify potential defects. Experience working with CI/CD to help drive parallel development of test coverage alongside release code to optimize deployment quality. Experience working in agile environments and proficiency with project management tools such as Jira and Confluence. Have excellent written and oral English communication skills. Experience testing graph-based visualization products is preferred. Experience with security testing and accessibility testing is preferred. Experience working with a distributed team is preferred. Benefits At SailPoint, we empower businesses to take control of identity security—and we do the same for our people. Whether you're engineering solutions, advising customers, or accelerating business growth, you’ll expand your skills, collaborate with top talent, and grow with purpose. Benefits are dependent upon your country location however SailPoint provides: Competitive pay Medical, dental and vision plans Paid Holidays Career and growth opportunities SailPoint is an equal opportunity employer and we welcome all qualified candidates to apply to join our team. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or any other category protected by applicable law. Alternative methods of applying for employment are available to individuals unable to submit an application through this site because of a disability. Contact applicationassistance@sailpoint.com or mail to 11120 Four Points Dr, Suite 100, Austin, TX 78726, to discuss reasonable accommodations. NOTE: Any unsolicited resumes sent by candidates or agencies to this email will not be considered for current openings at SailPoint.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2462,7 +2462,7 @@
       "source": "cerebras",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "web-search",
         "cerebras"
@@ -2577,7 +2577,7 @@
       "source": "certifyos",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "web-search",
         "certifyos"
@@ -2646,7 +2646,7 @@
       "source": "bidgely-inc",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "web-search",
         "bidgely-inc"
@@ -2712,7 +2712,7 @@
       "source": "hims-and-hers",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "web-search",
         "hims-and-hers"
@@ -2943,7 +2943,7 @@
       "datePosted": "2026-07-15T10:44:57.830+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "cerebras"
       ],
@@ -2972,7 +2972,7 @@
       "datePosted": "2026-09-09T22:33:33.947+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "cerebras"
       ],
@@ -3027,11 +3027,11 @@
       "verified": true,
       "source": "cerebras",
       "location": "Sunnyvale, CA",
-      "description": "ABOUT CEREBRAS\n\nCerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nAbout the Role:\n\nWe are looking for a hands-on Senior Quality Engineer to drive PCBA manufacturing quality across our contract manufacturers (CMs) and suppliers. Printed circuit board assembly quality is central to this role: you will own assembly process control and board-level defect resolution from NPI through aggressive volume ramps. You will set the bar for structured root cause analysis and corrective action, working with Reliability Engineering, Manufacturing Operations, and our CMs to build a quality-first culture.\n\nResponsibilities:\n\nPCBA Quality:\n\n· Own PCBA quality at our CMs across SMT, through-hole, press-fit, and rework, enforcing IPC Class 3 workmanship where required.\n\n· Use SPI, AOI, X-ray, ICT, and functional test data to drive defect Pareto and DPMO reduction and catch process drift early.\n\n· Lead board-level failure analysis of solder and assembly defects (voiding, head-in-pillow, opens, BGA/LGA joint failures) with FA labs.\n\n· Partner with Design and Supplier Quality on incoming material and PCB fabrication issues that affect assembly yield.\n\nManufacturing Quality:\n\n· Serve as the primary quality interface with CMs: audits, line walks, quality gates, and outgoing checks.\n\n· Drive containment, corrective action, and verification to closure; own the quality alert and non-conformance disposition process.\n\n· Track and report key metrics (first-pass yield, DPMO, escape rate) to stakeholders.\n\nNPI Quality:\n\n· Establish control plans, quality gates, and test and inspection coverage for new products, using PFMEA and PCBA DFM/DFA reviews.\n\n· Lead first-article inspection and ensure a stable handoff from prototype to volume production.\n\nContinuous Improvement:\n\n· Drive consistent use of 8D, 5 Whys, and PFMEA across functions, and mentor others in structured problem solving.\n\n· Combine manufacturing and field data with Reliability Engineering to detect systemic issues early.\n\n· Review manufacturing and supplier changes for risk before implementation, and feed audit learnings back into the process.\n\nSkills and Qualifications:\n\n· 5–8 years in manufacturing or product quality engineering, including 3+ years of hands-on PCBA quality on complex, high-density boards (large-format, high layer count, fine-pitch BGA). Datacenter, semiconductor, networking, or automotive electronics background preferred.\n\n· Working knowledge of IPC-A-600, IPC-A-610, J-STD-001, IPC-7711/7721, J-STD-033, and ANSI/ESD S20.20; IPC CIS or CIT certification strongly preferred.\n\n· Proven record managing CM quality, including containment, corrective action, yield improvement, and NPI launches.\n\n· Strong in SPC, DOE, and control plans; able to read assembly drawings, BOMs, and Gerber/ODB++ data.\n\n· Hands-on 8D, 5 Whys, and PFMEA/DFMEA experience; a go-to problem solver and mentor.\n\n· Data fluency in Excel, Python, or SQL, with the ability to present findings in clear dashboards.\n\n· B.S. in Mechanical, Electrical, Industrial, or Manufacturing Engineering, or a related field.\n\n· Strong interpersonal skills and a sense of humor; thrives in a fast-paced, inclusive environment.\n\nThe base salary range for this position is $175,000 to $250,000 annually. Actual compensation may include bonus and equity, and will be determined based on factors such as experience, skills, and qualifications.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
+      "description": "ABOUT CEREBRAS\n\nCerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.\n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nAbout the Role:\n\nWe are looking for a hands-on Senior Quality Engineer to drive PCBA manufacturing quality across our contract manufacturers (CMs) and suppliers. Printed circuit board assembly quality is central to this role: you will own assembly process control and board-level defect resolution from NPI through aggressive volume ramps. You will set the bar for structured root cause analysis and corrective action, working with Reliability Engineering, Manufacturing Operations, and our CMs to build a quality-first culture.\n\nWhat You'll Do\n\nPCBA Quality:\n\nOwn PCBA quality at our CMs across SMT, through-hole, press-fit, and rework, enforcing IPC Class 3 workmanship where required.\n\nUse SPI, AOI, X-ray, ICT, and functional test data to drive defect Pareto and DPMO reduction and catch process drift early.\n\nLead board-level failure analysis of solder and assembly defects (voiding, head-in-pillow, opens, BGA/LGA joint failures) with FA labs.\n\nPartner with Design and Supplier Quality on incoming material and PCB fabrication issues that affect assembly yield.\n\nManufacturing Quality:\n\nServe as the primary quality interface with CMs: audits, line walks, quality gates, and outgoing checks.\n\nDrive containment, corrective action, and verification to closure; own the quality alert and non-conformance disposition process.\n\nTrack and report key metrics (first-pass yield, DPMO, escape rate) to stakeholders.\n\nNPI Quality:\n\nEstablish control plans, quality gates, and test and inspection coverage for new products, using PFMEA and PCBA DFM/DFA reviews.\n\nLead first-article inspection and ensure a stable handoff from prototype to volume production.\n\nContinuous Improvement:\n\nDrive consistent use of 8D, 5 Whys, and PFMEA across functions, and mentor others in structured problem solving.\n\nCombine manufacturing and field data with Reliability Engineering to detect systemic issues early.\n\nReview manufacturing and supplier changes for risk before implementation, and feed audit learnings back into the process.\n\nWhat We're Looking For\n\n5–8 years in manufacturing or product quality engineering, including 3+ years of hands-on PCBA quality on complex, high-density boards (large-format, high layer count, fine-pitch BGA). Datacenter, semiconductor, networking, or automotive electronics background preferred.\n\nWorking knowledge of IPC-A-600, IPC-A-610, J-STD-001, IPC-7711/7721, J-STD-033, and ANSI/ESD S20.20; IPC CIS or CIT certification strongly preferred.\n\nProven record managing CM quality, including containment, corrective action, yield improvement, and NPI launches.\n\nStrong in SPC, DOE, and control plans; able to read assembly drawings, BOMs, and Gerber/ODB++ data.\n\nHands-on 8D, 5 Whys, and PFMEA/DFMEA experience; a go-to problem solver and mentor.\n\nData fluency in Excel, Python, or SQL, with the ability to present findings in clear dashboards.\n\nB.S. in Mechanical, Electrical, Industrial, or Manufacturing Engineering, or a related field.\n\nStrong interpersonal skills and a sense of humor; thrives in a fast-paced, inclusive environment.\n\nThe base salary range for this position is $175,000 to $250,000 annually. Actual compensation may include bonus and equity, and will be determined based on factors such as experience, skills, and qualifications.\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
       "datePosted": "2026-11-20T21:50:46.517+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "cerebras"
       ],
@@ -3057,7 +3057,7 @@
       "datePosted": "2026-09-22T22:10:37.248+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "standardbots"
       ],
@@ -3114,7 +3114,7 @@
       "datePosted": "2026-11-04T10:04:01.243+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "bidgely-inc"
       ],
@@ -3149,7 +3149,7 @@
       "datePosted": "2026-09-02T12:05:06.175+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Certa"
       ],
@@ -3184,7 +3184,7 @@
       "datePosted": "2026-11-18T20:58:05.988+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3240,7 +3240,7 @@
       "datePosted": "2026-10-30T14:45:35.163+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3928,7 +3928,7 @@
       "datePosted": "2026-12-07T16:47:07.609+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-08T02:58:38.378Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "standardbots"
       ],
@@ -4125,7 +4125,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "GitLab"
       ],
@@ -4323,7 +4323,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4351,7 +4351,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Cermati"
       ],
@@ -4386,7 +4386,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4626,7 +4626,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Grab"
       ],
@@ -4657,7 +4657,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "Grab"
       ],
@@ -4828,7 +4828,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4889,7 +4889,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4925,7 +4925,7 @@
       "datePosted": "2026-12-16T18:13:43.603+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-16T19:26:30.421Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "cerebras"
       ],
@@ -4956,7 +4956,7 @@
       "datePosted": "2026-12-15T16:43:08.571+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-16T19:26:30.421Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
       "sources": [
         "standardbots"
       ],
@@ -5549,6 +5549,133 @@
         ],
         "rejections": []
       }
+    },
+    "d86f2ffb2d921c178d3b": {
+      "title": "Software Development Engineer in Test II",
+      "company": "Akamai Technologies",
+      "url": "https://hiringcafe.com/job/software-development-engineer-in-test-ii-akamai-technologies-czech-ow05owp4anj163hw",
+      "verified": false,
+      "location": "Czech Republic or Poland · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-10-21T09:48:57.000Z",
+      "description": "Do you want to lead automated quality engineering for next-generation cloud infrastructure? Are you passionate about Automation Developing? Join our Compute Team! Akamai's Compute Team aims to simplify, scale, and make cloud computing accessible and affordable globally, driving innovation. Hosting extensive virtual machines and data, the Software Development Engineer in Test (SDET) II supports automated testing, framework upkeep, and quality assurance. Responsibilities include software platform maintenance and hypervisor upgrades within the expanding infrastructure. Partner with the best This role involves creating and running automated tests for the Fleet Ops project to support backend services, APIs, and tools. Responsibilities include developing and maintaining test suites to verify hypervisor upgrades and ensure consistent service functionality. As a SDET II on the Fleet Operations Team, you will be responsible for: Developing and maintaining automated test cases with Python and Pytest to validate backend control plane services, REST APIs, and CLI utilities. Developing functional and integration tests for virtual machine lifecycle operations, live migrations, and KVM hypervisor updates within host stack validation. CI/CD & Automation Integration: Integrate test suites into continuous integration pipelines to ensure regular automated regression execution. Investigating test failures, identifying root causes, and collaborating with developers to resolve issues efficiently and effectively. Do what you love To be successful in this role you will: Possess relevant experience in software test automation or quality engineering, totaling two or more, with education in technical fields. Demonstrate expertise in Python programming and practical experience using test automation frameworks such as Pytest effectively. Demonstrate expertise in Linux environments and foundational CI/CD pipeline integration using tools like Jenkins or GitHub Actions effectively. Validate frontend test automation using TypeScript and web testing tools like Cypress or Playwright for unified control pane UI accuracy. - nice to have. Utilize Linux hypervisors, KVM, VM live migrations, and low-level host stack operationsknowledge in these areas is advantageous. Utilize tools like SaltStack, Ansible, or ArgoCD for infrastructure configuration management; experience with these is advantageous. About us At Akamai, we make life better for billions of people, trillions of times a day. Whether you're streaming live events, scrolling social media, watching your favorite series, or managing your savings, we're the engine behind the scenes. We provide the world's most distributed platform from Cloud to Edge to help the giants of the digital world work faster and stay more secure, making the internet a better experience for everyone. Our focus is simple: Cloud and Edge: Running apps closer to users for instant performance. Security : Neutralizing threats before they ever reach your data. Content Delivery : Scaling the world's biggest moments without a glitch. AI : Enabling our customers to build, secure, and scale AI apps on the world's most distributed cloud platform. At Akamai, we don't just support the internet; we power and protect it, because behind every great digital experience is a massive hidden challenge. And we're the ones who solve it. When millions of people hit play or pay, Akamai ensures it just works. Benefits at Akamai: We support your health, well-being, finances, and life beyond work. See our benefits. FlexBase adapts to your job's needs Akamai's FlexBase program is yet another way we show our commitment to providing employees with an exceptional workplace experience. It's not about telling employees where to work; it's about supporting employees to do their best work. We trust our incredible employees to work in ways that suit them best: at home, in an office, or a combination of both. Connect with us on social and see what life at Akamai is like!",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 46,
+        "reasons": [
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
+    },
+    "f3dc81276f959d90703a": {
+      "title": "Senior Software Development Engineer in Test",
+      "company": "Akamai Technologies",
+      "url": "https://hiringcafe.com/job/senior-software-development-engineer-in-test-akamai-technologies-azbvi5bzm83cx25r",
+      "verified": false,
+      "location": "Czech Republic or Poland · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-10-21T08:52:59.000Z",
+      "description": "Do you want to lead automated quality engineering for next-generation cloud infrastructure? Are you passionate about Automation Developing? Join our Compute Team! Akamai's Compute Team aims to simplify, scale, and make cloud computing accessible and affordable globally. Hosting vast virtual machines and data, the Senior Software Development Engineer in Test (SDET) on the Fleet Operations Team leads automated test strategies, framework architecture, and quality assurance for software platform maintenance and hypervisor upgrades across ARM and x86 compute infrastructure. Partner with the best This role involves offering technical expertise, architectural leadership, and automation development for the Fleet Ops project using modern tools. Responsibilities include researching, proposing, and integrating open-source test frameworks while building continuous validation suites for backend services, APIs, and orchestration tools. The work ensures seamless hypervisor upgrades and hardware maintenance with zero customer disruption, high availability, and robust fault tolerance. As a Senior SDET on the Fleet Operations Team, you will be responsible for: Designing scalable, high-performance automated test frameworks and harnesses to validate fleet hypervisor upgrades, REST APIs, UI, and system CLI tools. Designing, scaling, and optimizing CI/CD pipelines to ensure continuous integration, automated regression, and performance testing across infrastructure components. Automating intricate functional, integration, performance, and resilience testing for virtual machine lifecycle operations and comprehensive fleet-wide maintenance tasks. Designing SQL schema queries and state-tracking tests in relational databases to ensure data integrity, hardware monitoring, and automated fallback processes. Collaborating with developers, SRE, and datacenter ops teams to assess software architectures, enhance test systems, and remove quality bottlenecks. Do what you love To be successful in this role you will: Demonstrate expertise in software development, quality engineering, or backend automation, paired with formal education in Computer Science or related fields. Demonstrate expertise in Python and experience with Go, Linux/Bash scripting for backend automation, system tools, and test suites. Show expertise using Pytest, unittest, or nosetests, designing modular, maintainable API, CLI, and end-to-end integration test harnesses. Implement CI/CD and DevOps integration, utilizing Jenkins or GitHub Actions for pipeline scaling and advanced Git workflows expertise. Demonstrate extensive practical expertise with Linux-based operating systems. Demonstrate expertise in relational databases, SQL schema queries, state tracking, and applying analytical techniques for thorough data evaluation. About us At Akamai, we make life better for billions of people, trillions of times a day. Whether you're streaming live events, scrolling social media, watching your favorite series, or managing your savings, we're the engine behind the scenes. We provide the world's most distributed platform from Cloud to Edge to help the giants of the digital world work faster and stay more secure, making the internet a better experience for everyone. Our focus is simple: Cloud and Edge: Running apps closer to users for instant performance. Security : Neutralizing threats before they ever reach your data. Content Delivery : Scaling the world's biggest moments without a glitch. AI : Enabling our customers to build, secure, and scale AI apps on the world's most distributed cloud platform. At Akamai, we don't just support the internet; we power and protect it, because behind every great digital experience is a massive hidden challenge. And we're the ones who solve it. When millions of people hit play or pay, Akamai ensures it just works. Benefits at Akamai: We support your health, well-being, finances, and life beyond work. See our benefits. FlexBase adapts to your job's needs Akamai's FlexBase program is yet another way we show our commitment to providing employees with an exceptional workplace experience. It's not about telling employees where to work; it's about supporting employees to do their best work. We trust our incredible employees to work in ways that suit them best: at home, in an office, or a combination of both. Connect with us on social and see what life at Akamai is like!",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 53,
+        "reasons": [
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "e32f20029eadd58ca4f7": {
+      "title": "Software Development Engineer in Test",
+      "company": "Akamai Technologies",
+      "url": "https://hiringcafe.com/job/software-development-engineer-in-test-akamai-technologies-krakow-vx1edjvtlwkgpr52",
+      "verified": false,
+      "location": "Poland or Krakow · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-12-02T22:16:03.000Z",
+      "description": "Are you excited by the prospect of working and developing tests for UI and web services? Would you like the opportunity to work on a wide range of technical challenges for our prestigious customers? Join a truly global team Our Cloud Experience Quality Engineering group is a team of dedicated professionals shaping Akamai's aspirations to create an industry-leading user experience. We take ownership for the design and development for core interfaces, applications, APIs, and services. We create an experience that allows customers and internal stakeholders to build software using the best of internal and third-party technologies. Partner with the best You will be joining a talented QA team that delivers critical components that allow our customer to securely run their business. You will support engineering and product teams and directly influence and shape Akamai's Core platform capabilities. You will use agile methodologies and Python, TypeScript or Java tech stacks to develop exceptional testing frameworks. As a Software Development Engineer in Test, you will be responsible for: Developing automation code in Python or TypeScript to build test frameworks, improve functionality and automate testing infrastructures Overseeing the scope of release changes and owning the responsibility of E2E testing Bringing innovation from the marketplace, contributing to the wider community, and striving for AI innovation Being a collaborative and proactive member of the teams in Poland, US and other global teams Do what you love To be successful in this role you will: Demonstrate an understanding of the internet, including TCP/IP, DNS, HTTP, HTML, and SSL protocols Demonstrate working knowledge of integration, end-to-end testing as well as regression testing Be familiar with Kubernetes concepts (such as Pods, Deployments, and Services) and basic kubectl commands. Have a knowledge of software development lifecycle and testing methodology Demonstrate good written and verbal communications skills About us At Akamai, we make life better for billions of people, trillions of times a day. Whether you're streaming live events, scrolling social media, watching your favorite series, or managing your savings, we're the engine behind the scenes. We provide the world's most distributed platform from Cloud to Edge to help the giants of the digital world work faster and stay more secure, making the internet a better experience for everyone. Our focus is simple: Cloud and Edge: Running apps closer to users for instant performance. Security : Neutralizing threats before they ever reach your data. Content Delivery : Scaling the world's biggest moments without a glitch. AI : Enabling our customers to build, secure, and scale AI apps on the world's most distributed cloud platform. At Akamai, we don't just support the internet; we power and protect it, because behind every great digital experience is a massive hidden challenge. And we're the ones who solve it. When millions of people hit play or pay, Akamai ensures it just works. Benefits at Akamai: We support your health, well-being, finances, and life beyond work. See our benefits. FlexBase adapts to your job's needs Akamai's FlexBase program is yet another way we show our commitment to providing employees with an exceptional workplace experience. It's not about telling employees where to work; it's about supporting employees to do their best work. We trust our incredible employees to work in ways that suit them best: at home, in an office, or a combination of both. Connect with us on social and see what life at Akamai is like!",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 48,
+        "reasons": [
+          "Java"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "5adb15e7ea71e18a0b5d": {
+      "title": "Sr. Software Development Engineer in Test (Snr SDET)",
+      "company": "Collinson Group",
+      "url": "https://hiringcafe.com/job/sr-software-development-engineer-in-test-snr-sdet-collinson-group-ep0anw0kz0au7iol",
+      "verified": false,
+      "location": "Poland · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-11-12T00:00:00.000Z",
+      "description": "Job Description Key Responsibilities — Senior SDET Take ownership of test automation frameworks, building them from the ground up where needed and improving existing ones. Be the go-to person for framework design, good standards testing practices. Help shape the test strategy across products and services, making clear, practical decisions about coverage, risk and release readiness. Write reliable, maintainable integration and end-to-end tests to the same engineering standards as production code. Build reusable utilities, mocks and simulators that make testing easier for the wider team. Embed automated testing into CI/CD pipelines, giving engineers fast, meaningful feedback and confidence in their changes. Keep test suites and regression packs healthy by tackling flaky tests, removing duplication and ensuring coverage stays relevant as products evolve. Test across front-end applications, back-end services, APIs and distributed microservices, using tools such as Playwright, Cypress, REST Assured and Postman where appropriate. Plan and carry out performance and load testing using tools such as k6, Grafana k6 Cloud or JMeter, working with engineers to investigate bottlenecks and validate improvements. Use AI tools such as Claude, GitHub Copilot or similar to support test design, scaffold and maintain frameworks, generate test cases and investigate failures. Apply engineering judgement to review and validate AI-generated code and test results. Explore practical uses of AI agents for exploratory testing, fuzz testing and anomaly detection, alongside hands-on investigation and risk-based testing. Where products include AI-powered features, develop evaluation approaches covering prompt regression, output quality and safety, and variability in model responses. Work closely with engineers, product managers and delivery leads to build quality into requirements and design decisions from the outset. Coordinate across squads to test shared journeys, service contracts and integrations. Stay hands-on throughout delivery: investigate defects and production issues, carry out targeted manual testing, validate fixes and add automated coverage to prevent repeat failures. Bring an independent quality perspective to architecture and release decisions. Ask difficult questions, challenge assumptions and raise concerns when the evidence does not support a release. Mentor engineers and other testers, share knowledge and help create an environment where people can question decisions, surface risks and learn from failures without blame. \"Desirable Experience” Evidence of testing craft through frameworks you have built, improvements you have delivered, open-source contributions or examples you can discuss. Practical experience using AI coding assistants or agents, including writing effective prompts and critically evaluating their output. Experience with cloud-native testing, AWS environments, infrastructure as code such as AWS CDK, and consumer-driven contract testing with Pact. Experience evaluating AI-powered features and building repeatable checks for model behaviour.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 50,
+        "reasons": [
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -5558,49 +5685,14 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 9
-    },
-    {
-      "source": "hitmarker.net",
+      "source": "jobs.lever.co",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "www.techtarget.com",
-      "status": "ok",
-      "count": 1
+      "source": "jobs.lever.co",
+      "status": "error",
+      "message": "HTTP 404"
     },
     {
       "source": "jobs.lever.co",
@@ -5608,14 +5700,44 @@
       "count": 1
     },
     {
-      "source": "jobs.lever.co",
+      "source": "cerebras",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "surveymonkey",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "standardbots",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "source": "certifyos",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "jobs.lever.co",
+      "source": "blooming-health",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "bidgely-inc",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Certa",
       "status": "ok",
       "count": 1
+    },
+    {
+      "source": "hims-and-hers",
+      "status": "ok",
+      "count": 3
     },
     {
       "source": "Cermati",
@@ -5718,62 +5840,67 @@
       "count": 5
     },
     {
-      "source": "Search: Singapore|QA Engineer",
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "source": "Search: United Arab Emirates|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|QA Automation Engineer",
+      "source": "Search: United Arab Emirates|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|SDET",
+      "source": "Search: United Arab Emirates|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Software Tester",
+      "source": "Search: United Arab Emirates|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Test Engineer",
+      "source": "Search: United Arab Emirates|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Software Engineer in Test",
+      "source": "Search: United Arab Emirates|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|QA Engineer",
+      "source": "Search: Australia|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|QA Automation Engineer",
+      "source": "Search: Australia|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|SDET",
+      "source": "Search: Australia|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|Software Tester",
+      "source": "Search: Australia|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|Test Engineer",
+      "source": "Search: Australia|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|Software Engineer in Test",
+      "source": "Search: Australia|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -5878,56 +6005,6 @@
       "count": 0
     },
     {
-      "source": "Detail: Rwazi, Inc.",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Trust Wallet",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: BTSE",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Welo Global",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YallaPlay",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Fuelerate",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Alpaca",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: EULER",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: hitmarker.net",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
       "source": "Detail: Cermati",
       "status": "ok",
       "count": 1
@@ -6004,6 +6081,51 @@
     },
     {
       "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Rwazi, Inc.",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Trust Wallet",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: BTSE",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Welo Global",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YallaPlay",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Fuelerate",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Alpaca",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: EULER",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Binance",
       "status": "ok",
       "count": 1
     }
