@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T00:28:16.790Z",
-  "searchCursor": 0,
-  "hiringCafeCursor": 16,
-  "employerCursor": 30,
+  "updatedAt": "2026-12-19T06:10:45.716Z",
+  "searchCursor": 12,
+  "hiringCafeCursor": 17,
+  "employerCursor": 42,
   "sources": [
     {
       "name": "hitmarker.net",
@@ -332,7 +332,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Cermati"
       ],
@@ -361,7 +361,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Cermati"
       ],
@@ -398,7 +398,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "PayPay"
       ],
@@ -433,7 +433,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "PayPay"
       ],
@@ -497,7 +497,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "YouTrip"
       ],
@@ -527,7 +527,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Brankas"
       ],
@@ -556,7 +556,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Stockbit"
       ],
@@ -701,7 +701,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "idataraya"
       ],
@@ -759,7 +759,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -785,7 +785,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Wise"
       ],
@@ -813,7 +813,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Wise"
       ],
@@ -872,7 +872,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Wise"
       ],
@@ -900,7 +900,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Wise"
       ],
@@ -1170,7 +1170,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1208,7 +1208,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1237,7 +1237,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1298,7 +1298,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1327,7 +1327,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1356,7 +1356,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1390,7 +1390,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1422,7 +1422,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2037,7 +2037,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Cermati"
       ],
@@ -2071,7 +2071,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Wise"
       ],
@@ -3992,7 +3992,7 @@
       "description": "We currently have a vacancy for a Test Automation Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that will closely cooperate with a major client’s IT team. Tasks: Define test automation approaches and patterns fit for products in scope (UI, backend and data driven); Create test automation frameworks, patterns which support are reliable, provide fast feedback and easy to maintain test suites; Create and review test cases and test automation suites to efficiently increase test coverage; Mentor test engineers in understanding and applying test automation frameworks, patterns when creating automated tests; Drive proof of concepts and adoption of test automation frameworks and patterns. Requirements University degree in IT combined with relevant IT professional experience of at least 5 years; Minimum 5 years of experience in testing automation patterns and frameworks (UI, backend and data driven); Experience (Java, Java/TypeScript, python preferred) and common automation tools like Tosca, Playwright, Selenium and Appium; Experience in test automation framework creation and maintenance; Experience in test automation suite creation and maintenance; Experience in embedding automated test suites as part of CI/CD pipelines and leveraging the results as quality and promotion gates; Experience in integration of test automation suite results into test management tools; Experience in complex, enterprise system integration; Experience in agile software development and testing methodologies; Excellent command of the English language. Benefits If you are seeking a career in an exciting and dynamic company, where you will offer your services as part of a team of a major European Institution, operating in an international, multilingual and multicultural environment where you can expect real chances to make a difference, please send us your detailed CV in English, quoting reference: (ST/TAE/12/2026). We offer a competitive remuneration (either on contract basis or remuneration with full benefits package), based on qualifications and experience. All applications will be treated as confidential. You may also consider all our other open vacancies by visiting the career section of our web site (www.eurodyn.com) and follow us on Twitter (@EURODYN_Careers) and LinkedIn. EUROPEAN DYNAMICS ( www.eurodyn.com ) is a leading Software, Information and Communication Technologies company, operating internationally (Athens, Brussels, Luxembourg, Copenhagen, Stockholm, London, Nicosia, Hong-Kong, Valetta, etc). The company employs over 1000 engineers, IT experts and consultants (around 3% PhD, 36% MSc and 53% BSc or equivalent). We design and develop software applications using state-of-the-art technology. The group generates annual revenues in the range of EURO 40 million, with an EBITDA in the range of 20%. The value of our contract portfolio exceeds EURO 300 million. EUROPEAN DYNAMICS is a renowned supplier of IT services to government institutions, multinational corporations, public administrations and multinational companies, research and academic institutes. As part of our dedication to the diversity of our workforce, we are committed to Equal Employment Opportunity without regard for race, color, national origin, ethnicity, gender, disability, sexual orientation, gender identity, or religion EUROPEAN DYNAMICS (ED) adheres to the General Data Protection Regulation principles by applying its Privacy Policy as published in www.eurodyn.com/privacy. By submitting an application to this position and by sharing your personal data with ED, you acknowledge and accept its Policy and authorize ED to process your personal data for the purposes of the company's recruitment opportunities, in line to the Policy.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-09T02:35:55.627Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4026,7 +4026,7 @@
       "description": "Who we are CryptoNext Security is a deeptech startup specializing in post-quantum cryptography. Our solutions help businesses and institutions prepare for a future where quantum computers will challenge traditional data security. We work with leading clients in finance, defense, and telecommunications. On a daily basis, you will • Design and run integration, end-to-end and regression tests. • Use AI throughout your work: test design, generation, maintenance, log analysis. Review its output like a colleague's, and help us push its use further. • Prioritise by risk: what to test first, how deep, and what not to test. • Contract-test our third-party integrations and internal APIs. • Explore new features and risky areas, and automate what is worth it. • Turn user stories and acceptance criteria into test cases and test data, before merge. • Automate in TypeScript and Python with Playwright, gating merges and releases in GitLab CI. • Test upgrade paths, including data and configuration migration. • Reproduce client environments (on-premise, air-gapped) and maintain the compatibility matrix. • Qualify defects, track them to closure, and give developers actionable feedback. • Contribute to performance and load testing. • Run release acceptance. How we work You will form a two-person QA team with our QA Lead, within our 15-person R&D department. A single monorepo holds all our code, and the test suites that cover it, with shared tooling and one CI. Three days a week in our Paris office, the rest remote. Short feedback loops, high standards. Developers write unit tests. Integration tests and everything above them are QA's, along with test automation and release acceptance. Our products ship on-premise, sometimes into air-gapped environments, and integrate with many third-party systems. What we test has to match what clients actually run, and every release has to be reproducible. We build software our clients rely on for security: tested code, reviewed dependencies and secure defaults are part of shipping, not a later phase. We care more about a test you can justify than a coverage number. Requirements The skills you'll need • Test design: test cases, test data, entry/exit criteria, risk-based prioritisation. • Integration, end-to-end and regression testing. • Contract testing: third-party and internal APIs, OpenAPI. • Exploratory testing. • Test automation: TypeScript, Python, Playwright. • CI/CD: GitLab CI, flaky test management. • Linux, Docker, reproducible test environments. • SQL, PostgreSQL basics. • Defect qualification, test reporting, quality metrics. • AI-assisted testing, with critical review of what it produces. • Problem solver: you dig until you understand. • Proactive: you raise risks and gaps before someone asks. • Clear communicator: you say what you know and what you don't, and go get the help you need. Bonus skills • Performance, load and stress testing. • Release engineering: packaging, versioning, branching. • On-premise, air-gapped or regulated-sector products (finance, defense, telecom). • Cryptography and cybersecurity basics. • Startup or deeptech experience. Benefits The team you'll be joining You will form a two-person QA team with our QA Lead, to whom you report, inside our 15-person R&D department, working closely with developers and Product. Our recruitment process 1. Initial discussion with our HR team to explore your background and motivations. 2. Technical interview with our QA Lead and a developer: a 1 to 1.5-hour live session where you design the tests for a feature and automate part of them. AI tools are required, not merely allowed. We are interested in how you direct and review them. No take-home assignment. 3. Meeting with a manager to ensure alignment with our company culture. 4. If successful, you'll receive a final offer! What's in it for you at CryptoNext • A stimulating work environment with cutting-edge technological challenges. • A competitive salary, aligned with our compensation philosophy. • A deep dive into the exciting world of post-quantum cryptography and cybersecurity. Ready to join the adventure? Apply now!",
       "source": "HiringCafe",
       "firstSeen": "2026-12-09T02:35:55.627Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4058,7 +4058,7 @@
       "description": "Job Summary TEAM: Mesh Unified Management (MUM) CONTRACT: CDI LOCATION: Lyon REMOTE WORK: 3 days per week Automation QA Engineer: at a glance Stormshield, the leading French publisher and a reference European player in cybersecurity, is a subsidiary of Airbus Defence and Space Cyber Programmes and offers innovative, certified and European‑level qualified security products for protecting networks and data. To support our growth, we are looking for an Automation QA Engineer with solid technical knowledge, autonomy, team spirit and passion. The ideal candidate has a strong interest in IT security, a sense of responsibility and several years of experience in software quality—especially test automation—and is motivated to contribute to the excellence of our products. What are the responsibilities of the Automation QA Engineer? Participate in defining the product test strategy; Design test scenarios and automate them; Analyse test results; Characterise, prioritise and report all anomalies encountered during testing phases; Propose improvements to the testing process; Act as the go‑to person for test automation and help other QAs ramp up their skills in this area. What is the technical environment? Repositories: Jira, XRay, Confluence Automated tests: Python, Cucumber, Playwright, Typescript Continuous integration: GitLab CI, Git Methodology: Agile, Scrum, BDD Which team? You will join the MUM team, managed by Nina. The team consists of more than 30 people (Developers, QAs, Technical Leaders, Scrum Masters, Product Owners, Product Quality Manager and Support Leads), split into four sub‑teams and organised in two‑week sprints. Which product? MUM, a unified SaaS cybersecurity solution, provides an integrated, cloud‑based platform designed to deliver comprehensive protection against digital threats. It enables organisations to manage and control the security of their digital assets, whichever the access point—on‑premises, in the cloud or on mobile devices. The + Stormshield Innovation Time Off Holiday bonuses, profit‑sharing & incentive participation Airbus ESOP Sick child leave Positive Company‑labelled enterprise with two stars Discover our social policy Recruitment Process 1 A first conversation with William, the recruiter, to get to know you and discuss your background. 2 A phone interview with Nina, accompanied by the architect, to present the team’s way of working and the vision for the role. 3 A technical interview with Nina and part of your future team, including development exercises. 4 A final HR interview with Marie. Stormshield's commitments Stormshield is committed to creating an inclusive work environment. We welcome all applications , regardless of social or cultural background, age, gender, disability, sexual orientation or religious beliefs of the candidates.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-09T02:35:55.627Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4090,7 +4090,7 @@
       "description": "At FDJ UNITED, we don't just follow the game, we reinvent it. FDJ UNITED is one of Europe’s leading betting and gaming operators, with a vast portfolio of iconic brands and a reputation for technological excellence. With more than 5,000 employees and a presence in around fifteen regulated markets, the Group offers a diversified, responsible range of games, both under exclusive rights and open to competition. We set new standards, proving that entertainment and safety can go hand in hand. Here, you’ll work alongside a team of passionate individuals dedicated to delivering the best and safest entertaining experiences for our customers every day. We’re looking for bold people who are eager to succeed and ready to level-up the game. If you thrive on innovation, embrace challenges, and want to make a real impact at all levels, FDJ UNITED is your playing field. Join us in shaping the future of gaming. Are you ready to LEVEL-UP THE GAME? A PROPOS DE VOTRE FUTURE FONCTION Dans le cadre de la modernisation et de l’internationalisation de notre plateforme de paris sportifs, nous recherchons un QA Lead Automatisation en CDI. Au sein de l’équipe Sportbook Client QA, vous êtes responsable de la définition et de la mise en œuvre de la stratégie d’automatisation des tests sur l’ensemble de la chaîne applicative : middleware, applications web ainsi qu’applications mobiles iOS et Android. Dans un environnement Agile et international, vous accompagnez techniquement les QA Engineers et collaborez étroitement avec les équipes Produit, Développement, DevOps et Operations. Votre objectif : garantir la fiabilité et la maintenabilité des solutions de test sur des services à fort trafic, où la disponibilité, la sécurité et l’expérience joueur sont essentielles CE QUE VOUS FEREZ Vous définissez et pilotez la stratégie et la roadmap d’automatisation sur les périmètres middleware, web et mobile. Vous priorisez les parcours critiques et définissez une stratégie de couverture adaptée aux risques métier et aux objectifs de mise en production. Vous concevez, développez et maintenez les frameworks et suites de tests automatisés fiables et maintenables. Vous définissez les standards d’automatisation, de revue de code, de gestion des données de test et de maintenance. Vous encadrez techniquement les QA automaticiens, répartissez les activités, accompagnez leur montée en compétences et animez la communauté QA Automation. Vous intégrez les tests dans les pipelines CI/CD et contribuez à la mise en place de quality gates. Vous améliorez la stabilité des campagnes, notamment en réduisant le flaky testing et les faux positifs. Vous contribuez à la démarche shift-left, à l’analyse des anomalies et à l’investigation des tests flacky et failed. Vous suivez les indicateurs de qualité, de couverture et de fiabilité de l’automatisation. Vous assurez une veille sur les pratiques, outils et technologies de test. POURQUOI REJOINDRE L’EQUIPE Vous occupez un rôle central dans la définition de la stratégie et des standards d’automatisation d’une plateforme de paris sportifs à fort trafic. Vous contribuez à une transformation technologique autour de l’automatisation, de l’intelligence artificielle, du Cloud et de l’intégration continue. Vous rejoignez une équipe d’environ 15 experts QA, fonctionnels et automaticiens, qui travaillent en Scrum dans un environnement international et collaboratif. POUR PERFORMER DANS CETTE FONCTION NOUS PENSONS QUE VOUS DEVEZ AVOIR … Une expérience significative dans la définition et la mise en œuvre d’une stratégie d’automatisation, idéalement dans un environnement web, mobile ou transactionnel à fort trafic. Au moins 7 ans d’expérience en automatisation des tests, qualité logicielle ou développement, avec une expérience avérée de lead technique. Une solide maîtrise des frameworks d’automatisation front-end, API, middleware et mobile. Une expérience avec des outils tels que Playwright, Cypress, Selenium, Appium, Maestro, XCUITest, Espresso ou REST Assured. Une bonne maîtrise d’un langage de programmation : Java, JavaScript/TypeScript, Python ou C#. Une expérience dans la conception ou l’évolution de frameworks de tests et l’intégration CI/CD. Une compréhension des architectures distribuées, des API/Webhooks, des services CMS et des échanges middleware/BFF. Une expérience des tests multi-navigateurs, multi-devices et des problématiques de scalabilité. Un leadership naturel, de bonnes capacités de communication et un goût pour le mentoring. Un esprit analytique, de la rigueur, de l’autonomie et une capacité à prioriser. Un anglais courant, à l’écrit comme à l’oral, obligatoire. Salaire fixe en fonction de l'expérience sur 13 mois, part variable, prime de participation et d'intéressement (environ 18%). VOUS AVEZ TOUT A GAGNER EN REJOIGNANT FDJ UNITED Profiter de nombreux avantages : 13ème mois, primes individuelles, plan d'épargne groupe, politique parentale, mutuelle, 100 jours de télétravail par an, carte restaurant… Bénéficier de formations et d’un accompagnement qui assurent votre employabilité. #LI-DNI We believe talent knows no boundaries. Our hiring process focuses solely on your skills, experience, and potential to contribute to our team. We welcome applicants from all backgrounds and evaluate each candidate based on merit, regardless of personal characteristics as the age, gender, origin, religion, sexual orientation, neurodiversity or disability.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-09T02:35:55.627Z",
-      "lastSeen": "2026-12-09T02:35:55.627Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4125,7 +4125,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "GitLab"
       ],
@@ -4323,7 +4323,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4351,7 +4351,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Cermati"
       ],
@@ -4386,7 +4386,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4626,7 +4626,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Grab"
       ],
@@ -4657,7 +4657,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-19T00:28:16.790Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
       "sources": [
         "Grab"
       ],
@@ -5448,6 +5448,38 @@
         ],
         "rejections": []
       }
+    },
+    "a319a342c477c0d50b34": {
+      "title": "QA Engineer confirmé(e) – Tests manuels & automatisés – H/F",
+      "company": "imagino",
+      "url": "https://hiringcafe.com/job/qa-engineer-confirme-e-tests-manuels-and-automatises-h-f-imagino-sgi1b1ab8p2mgrwj",
+      "verified": false,
+      "location": "Cachan or Larmor-Plage",
+      "employment": "Full Time",
+      "datePosted": "2026-12-14T16:50:27.000Z",
+      "description": "Qui sommes-nous ? Chez imagino, nous développons une plateforme SaaS low-code qui permet aux marques d’unifier leurs données clients et de créer des expériences personnalisées en temps réel. Fondée en 2017 par les créateurs de Neolane, imagino accompagne aujourd’hui plus de 100 entreprises et réunit plus de 130 personnes entre Cachan, Londres et Boston. Après une levée de fonds de 25 M€ en 2024, nous accélérons notre développement international et faisons évoluer notre organisation. Dans ce contexte, nous recherchons une ou un QA Engineer confirmé(e) pour contribuer à la qualité et à la fiabilité de notre plateforme. Vous travaillerez au cœur de l’équipe R&D, en lien étroit avec les équipes Backend, Frontend et Produit. Votre rôle : tester les fonctionnalités, automatiser les contrôles utiles et aider les équipes à anticiper les risques qualité tout au long du développement. Missions principales Concevoir et automatiser les tests Concevoir, développer et maintenir des tests automatisés avec Playwright et JavaScript. Réaliser des tests manuels, fonctionnels, exploratoires et de non-régression. Définir les scénarios et les niveaux de couverture adaptés aux fonctionnalités et aux risques. Contribuer à intégrer les tests dans notre pipeline CI/CD. Analyser les anomalies et fiabiliser la plateforme Identifier et analyser les anomalies fonctionnelles ou techniques. Documenter les anomalies avec des étapes de reproduction claires et les éléments utiles au diagnostic. Vérifier les corrections et suivre les problèmes jusqu’à leur résolution. Utiliser SQL pour contrôler la cohérence des données et investiguer les résultats observés. Participer aux tests d’API et à l’analyse des échanges entre services. Faire progresser les pratiques QA Structurer et améliorer notre stratégie d’automatisation des tests. Collaborer avec les équipes Produit et R&D pour anticiper les risques qualité dès la conception des fonctionnalités. Partager les bonnes pratiques et contribuer à faire progresser la culture QA au sein de l’équipe R&D. Identifier les pistes d’amélioration de nos pratiques et outils de test. Profil recherché Nous recherchons une personne expérimentée en QA, à l’aise aussi bien dans les tests manuels que dans l’automatisation. Vous vous reconnaîtrez probablement dans plusieurs de ces éléments : Vous avez une expérience concrète de l’automatisation de tests avec Playwright . Vous savez utiliser SQL pour vérifier la cohérence des données et mener des investigations. Vous êtes à l’aise avec les tests fonctionnels, exploratoires et de non-régression. Vous savez analyser et documenter une anomalie de manière claire et exploitable. Vous comprenez le fonctionnement des API et des applications web. Vous avez déjà travaillé avec un pipeline CI/CD et un outil de suivi des anomalies. Vous appréciez de collaborer avec des équipes de développement et Produit. Une expérience sur une plateforme SaaS B2B ou un produit complexe est appréciée. Des connaissances en Go ou une expérience préalable en développement constituent un plus. Environnement technique Frontend : ReactJS Backend : Go Automatisation des tests : Playwright, JavaScript API : Postman, WireMock CI/CD : GitLab Données : SQL Infrastructure : Kubernetes Vous hésitez à postuler ? Vous ne cochez pas toutes les cases ? Ce n’est pas un problème 😊 Nous recherchons avant tout une personne qui maîtrise Playwright et SQL, aime comprendre les fonctionnalités en profondeur et souhaite contribuer à la qualité d’un produit. Si vous avez une expérience solide en QA et l’envie de faire évoluer les pratiques avec les équipes, nous vous encourageons à postuler. Les parcours moins linéaires et les expériences acquises dans d’autres environnements sont les bienvenus. Les métiers de la tech restent encore insuffisamment représentatifs de la diversité de la société. Nous souhaitons contribuer à faire évoluer cette réalité en accueillant davantage de parcours, d’expériences et de points de vue. Toutes les candidatures seront étudiées selon les mêmes critères : les compétences, le potentiel, la motivation et la capacité à contribuer au collectif. Perspectives d’évolution Ce poste vous permettra de contribuer à la structuration de la démarche QA chez imagino et d’avoir un impact direct sur la qualité de notre plateforme. Selon vos aspirations et l’évolution de l’organisation, votre périmètre pourra progressivement s’élargir vers la stratégie d’automatisation, les pratiques de quality engineering ou l’accompagnement des équipes R&D sur la qualité dès la conception. Processus de recrutement Un premier échange en visioconférence avec Clément, Talent Acquisition , pour découvrir votre parcours, comprendre ce que vous recherchez et vous présenter le contexte imagino en toute transparence. Un exercice technique avec Debdatta , Manager QA , centré sur les tests et l’analyse QA, pour mieux comprendre votre approche et votre raisonnement. Un échange complémentaire avec Stéphane, notre CEO, afin d’approfondir votre expérience et de vous présenter les enjeux du poste. Avant chaque étape, vous saurez qui vous allez rencontrer, ce qui sera évalué et comment vous y préparer. Si vous avez besoin d’un aménagement particulier pour participer au processus, vous pourrez simplement nous le signaler. Avantages 💰 Rémunération : 50–55 k€ brut annuel, selon l’expérience 💸 BSPCE 🍔 Tickets restaurant : 11 € par jour travaillé 🏠 Télétravail : jusqu’à deux jours par semaine après la période d’intégration 🏥 Mutuelle et régime de prévoyance 🚋 Transport : remboursement d’au moins 50 % de l’abonnement de transport en commun 📍 Localisation : Cachan, à proximité immédiate du RER B Arcueil–Cachan",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-19T06:10:45.716Z",
+      "lastSeen": "2026-12-19T06:10:45.716Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 58,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -5455,66 +5487,6 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
-    },
-    {
-      "source": "blooming-health",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "bidgely-inc",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Certa",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hims-and-hers",
-      "status": "ok",
-      "count": 3
-    },
-    {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "YouTrip",
-      "status": "error",
-      "message": "Workable HTTP 429"
-    },
-    {
-      "source": "Marex",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "idataraya",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Brankas",
-      "status": "ok",
-      "count": 1
     },
     {
       "source": "Xendit",
@@ -5574,70 +5546,110 @@
     {
       "source": "HiringCafe",
       "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
       "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Marex",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "idataraya",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Brankas",
+      "status": "ok",
+      "count": 1
     },
     {
       "source": "Remotejobify",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
-      "source": "Search: Europe remote|QA Engineer",
+      "source": "Search: Jakarta|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|QA Automation Engineer",
+      "source": "Search: Jakarta|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|SDET",
+      "source": "Search: Jakarta|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|Software Tester",
+      "source": "Search: Jakarta|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|Test Engineer",
+      "source": "Search: Jakarta|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|Software Engineer in Test",
+      "source": "Search: Jakarta|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|QA Engineer",
+      "source": "Search: Indonesia remote|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|QA Automation Engineer",
+      "source": "Search: Indonesia remote|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|SDET",
+      "source": "Search: Indonesia remote|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|Software Tester",
+      "source": "Search: Indonesia remote|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|Test Engineer",
+      "source": "Search: Indonesia remote|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|Software Engineer in Test",
+      "source": "Search: Indonesia remote|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -5742,6 +5754,51 @@
       "count": 0
     },
     {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: Cermati",
       "status": "ok",
       "count": 1
@@ -5767,52 +5824,12 @@
       "count": 1
     },
     {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
       "status": "ok",
       "count": 1
     },
@@ -5835,11 +5852,6 @@
       "source": "Detail: Welo Global",
       "status": "ok",
       "count": 1
-    },
-    {
-      "source": "Detail: CoverGo",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
     },
     {
       "source": "Detail: YallaPlay",
