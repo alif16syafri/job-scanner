@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T15:14:14.156Z",
-  "searchCursor": 72,
-  "hiringCafeCursor": 2,
-  "employerCursor": 16,
+  "updatedAt": "2026-12-20T20:34:25.533Z",
+  "searchCursor": 84,
+  "hiringCafeCursor": 3,
+  "employerCursor": 28,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -332,7 +332,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Cermati"
       ],
@@ -361,7 +361,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Cermati"
       ],
@@ -398,7 +398,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "PayPay"
       ],
@@ -433,7 +433,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "PayPay"
       ],
@@ -497,7 +497,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "YouTrip"
       ],
@@ -527,7 +527,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Brankas"
       ],
@@ -556,7 +556,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Stockbit"
       ],
@@ -701,7 +701,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "idataraya"
       ],
@@ -759,7 +759,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -785,7 +785,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Wise"
       ],
@@ -813,7 +813,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Wise"
       ],
@@ -872,7 +872,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Wise"
       ],
@@ -900,7 +900,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Wise"
       ],
@@ -1170,7 +1170,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1208,7 +1208,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1237,7 +1237,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1298,7 +1298,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1327,7 +1327,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1356,7 +1356,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1390,7 +1390,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1422,7 +1422,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1459,7 +1459,7 @@
       "description": "Hungry, Humble, Honest, with Heart. The Opportunity The NDB team operates like a startup — fast-moving, passionate, and collaborative. We are solving complex problems in database management and automation. If you enjoy working on challenging problems, owning quality, and collaborating in an engineering-driven culture, this is the team for you. About the Team Known for strong collaboration, innovation, and continuous learning. Solving challenging problems in the data management and automation space. Hybrid work environment: 3 day/week in the office Uses modern tools and technologies for efficient collaboration across geographies. Your Role Collaborate with developers and product managers to understand feature requirements and customer use cases. Design and execute test plans to ensure functional, integration, and regression coverage. Develop and maintain automated test scripts using Python within existing frameworks. Contribute to enhancing automation frameworks for scalability and maintainability. Perform manual and exploratory testing for complex scenarios when needed. Debug issues, analyze logs, and work closely with engineering teams to resolve defects. Participate in Agile ceremonies and own quality for assigned features end-to-end. What You Will Bring 2–4 years of experience in QA and test automation for enterprise-grade software. Strong programming skills in Python for writing automation scripts. Good understanding of QA methodologies, test design techniques, and SDLC. Hands-on experience in at least one of the following is a big plus: Databases (Postgres, MongoDB, MySQL, Oracle, SQL Server) Storage systems or Virtualization technologies Familiarity with Linux environments and basic troubleshooting skills. Exposure to cloud platforms (AWS/Azure) is a plus. Ability to work in a fast-paced Agile environment with strong collaboration skills. Bachelor's degree in computer science or related field. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. Cambridge, San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-17T11:39:33.478Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1494,7 +1494,7 @@
       "description": "Hungry, Humble, Honest, with Heart. The Opportunity Nutanix is a global leader in cloud software and a pioneer in hyperconverged infrastructure solutions, making computing invisible anywhere. Companies around the world use Nutanix software to leverage a single platform to manage any app, at any location, at any scale for their private, hybrid and multi-cloud environments. About the Team Microservices Platform (MSP) Functional Test team is tasked with test planning, test scenario design, test case development and test automation suite development, to assess and improve the overall quality of our Kubernetes-based platform products. The role encompasses influencing product design by leveraging the wide knowledge of the product portfolio, continuous improvement using a keen eye for system performance, scalability aspects and ensuring that a quality-first mindset is instituted within our development practices. Also, automation of complex tests that mimic customer environments and workloads to ensure performance and scalability baselines. Your Role Develop comprehensive test plans, convert them into high-quality test cases, automate and execute the tests to validate the functionality and performance of products and services. Build and enhance automation framework(s) both from functional and non-functional perspectives. Collaborate closely with developers and other customer-facing stakeholders to comprehend design and implementations, ensuring thorough testing of all features. Perform both manual and automated testing both from an API and UI perspective to ensure the high quality of the feature(s) under development. Support the regression teams by keeping the Quality Index of released features intact and ensuring the stability of existing automation test suites. Identify, document, and track defects until resolution, upholding software quality and integrity. Measure product quality in terms of functionality, scalability, high availability and usability of the product features What You Will Bring Bachelors or Masters in Computer Science or related field. 5+ years of Enterprise software QA and test automation experience. Experience in Software Development or Test Automation in one of the following programming languages:Python/Java/C++/Go (Python preferred) - (Must Have). Strong fundamentals in Linux Operating systems, Object-Oriented Programming, Algorithms, Data Structures, and Problem-Solving (Must Have). Solid understanding and working knowledge of virtualization concepts — Compute/storage/network virtualization and Docker, Kubernetes (Must Have). Excellent skills in debugging complex distributed applications. Background in API and UI test automation. Experience in using AI-assisted tools for coding, analysis and debugging, Prompt engineering for enhanced productivity. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-17T11:39:33.478Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2037,7 +2037,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Cermati"
       ],
@@ -2071,7 +2071,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Wise"
       ],
@@ -2577,7 +2577,7 @@
       "source": "certifyos",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "web-search",
         "certifyos"
@@ -2646,7 +2646,7 @@
       "source": "bidgely-inc",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "web-search",
         "bidgely-inc"
@@ -2712,7 +2712,7 @@
       "source": "hims-and-hers",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "web-search",
         "hims-and-hers"
@@ -3057,7 +3057,7 @@
       "datePosted": "2026-09-22T22:10:37.248+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "standardbots"
       ],
@@ -3114,7 +3114,7 @@
       "datePosted": "2026-11-04T10:04:01.243+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "bidgely-inc"
       ],
@@ -3149,7 +3149,7 @@
       "datePosted": "2026-09-02T12:05:06.175+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Certa"
       ],
@@ -3184,7 +3184,7 @@
       "datePosted": "2026-11-18T20:58:05.988+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3240,7 +3240,7 @@
       "datePosted": "2026-10-30T14:45:35.163+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3472,7 +3472,7 @@
       "description": "Great to Meet You! We are Ascenda Ascenda powers the growth of leading financial services brands worldwide with premium rewards programs that differentiate their products, drive profitable customer behaviors, and create sustained engagement. We are behind the world-class rewards propositions of major banks and fintechs around the globe, including brands like American Express, Capital One, Brex, Revolut, Ramp, HSBC, Bank of New Zealand, Virgin Money (Australia), Bradesco (Brazil), ANZ (Australia), HDFC (India) and many others. We are a thriving global Loyalty as a Service company and experiencing rapid expansion. Join our dynamic team as one of its earliest leaders, contributing to the development of our financial planning strategies as we strive for hypergrowth. Our team spans 20 cities worldwide, with dual headquarters in Singapore and New York, totaling 250 team members. Join us as a Senior/Staff Platform Quality Engineer in our Singapore or Vietnam (HCMC) office! The Senior Platform QE builds and evolves the engineering capabilities that enable Product QEs and software engineers to deliver quality at scale. This role focuses on reusable test automation, QE tooling, CI/CD integration, performance engineering, and AI-enabled testing. The ideal candidate combines strong hands-on engineering with systems thinking, enabling teams to improve delivery speed, test effectiveness, and production confidence without introducing unnecessary process overhead. If you’re enthusiastic about developing strong testing strategies, guiding top-notch QE teams, and fostering quality through technology and teamwork, we’d love to have you on board to help us build a top-tier quality engineering function. Your Impact Automation frameworks and tooling Design, develop, and maintain scalable automation frameworks, shared libraries, test utilities, and reusable accelerators. Integrate automated tests and quality gates into CI/CD pipelines to provide fast, reliable feedback. Evaluate and improve testing tools, framework architecture, execution efficiency, test data management, and reporting. Reduce duplicated engineering effort by making reusable capabilities easy to adopt and maintain. AI adoption and intelligent testing Identify and validate practical AI use cases across test design, automation development, exploratory testing support, defect analysis, and test maintenance. Develop repeatable AI-assisted testing workflows, with appropriate human review and validation. Assess AI-generated test quality, reliability, security, privacy, and maintainability before recommending broader adoption. Establish measurable baselines to determine whether AI adoption improves engineering productivity and test effectiveness. Performance, reliability, and specialist practices Define reusable approaches for load, stress, endurance, scalability, and resilience testing. Develop workload models, performance baselines, reusable scripts, and engineering guidance for high-volume systems. Enable teams to validate service-level objectives, critical user journeys, API latency, and production-like workloads. Provide guidance on accessibility automation, observability validation, and resilience testing. Enablement and continuous improvement Advise and enable Product QEs and software engineers on automation design, testability, risk-based approaches, and quality engineering practices. Maintain technical documentation, reference implementations, and practical adoption guides. Measure adoption and effectiveness of platform capabilities and use delivery feedback to prioritize improvements. Investigate emerging technologies and recommend adoption based on evidence of business value. What We're Looking Out For Strong programming skills in at least one language such as TypeScript, JavaScript, Java, or Python. Hands-on experience designing maintainable automation frameworks for APIs, services, and/or web applications. Experience with tools such as Playwright, REST API testing frameworks, or equivalent technologies. Practical CI/CD experience using platforms such as GitHub Actions, GitLab CI, Jenkins, or equivalent. Strong understanding of software architecture, micro-services, distributed systems, APIs, testability, and integration patterns. Experience with performance testing tools such as k6, JMeter, Gatling, or equivalent. Demonstrated ability to troubleshoot complex technical problems and improve engineering practices across teams. Strong communication, technical documentation, and coaching skills. Experience in SaaS, fintech, banking, loyalty platforms, or other high-volume transaction systems. Practical exposure to AI-assisted software development or testing tools and the ability to evaluate their limitations. Knowledge of contract testing, accessibility standards such as WCAG, security testing, resilience testing, and test data management. Experience defining quality metrics, engineering standards, or reusable testing accelerators adopted by multiple teams. Why Join Ascenda? Ascenda offers the unique opportunity to lead in the loyalty ecosystem space, shaping the future of rewards programs. We are passionate, we keep things simple, we focus on results, we work together & we innovate! We have a rewarding working place that provides a: High growth environment & exponential career development Mobile & flexible work environment WFH office equipment allowance Medical insurance coverage Employee recognition programs Competitive compensation Travel perks & Employee rewards Ascenda is dedicated to diversity and inclusion, welcoming candidates from all backgrounds. Join us on our mission to make loyalty simple and rewarding for everyone, everywhere. Ready to power growth for the financial services industry? Apply now! Together, we'll redefine what's possible.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-06T23:20:16.244Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "HiringCafe"
       ],
@@ -3928,7 +3928,7 @@
       "datePosted": "2026-12-07T16:47:07.609+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-08T02:58:38.378Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "standardbots"
       ],
@@ -4125,7 +4125,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "GitLab"
       ],
@@ -4323,7 +4323,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4351,7 +4351,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Cermati"
       ],
@@ -4386,7 +4386,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4626,7 +4626,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Grab"
       ],
@@ -4657,7 +4657,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "Grab"
       ],
@@ -4956,7 +4956,7 @@
       "datePosted": "2026-12-15T16:43:08.571+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-16T19:26:30.421Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
       "sources": [
         "standardbots"
       ],
@@ -5708,6 +5708,76 @@
         ],
         "rejections": []
       }
+    },
+    "c6fb20209a96d908cf0a": {
+      "title": "Software Quality Engineer - A26478",
+      "company": "Activate Interactive",
+      "url": "https://hiringcafe.com/job/software-quality-engineer-a26478-activate-interactive-singapore-4g9hdmod3qtlledu",
+      "verified": false,
+      "location": "Singapore",
+      "employment": "Full Time, Contract",
+      "datePosted": "2026-12-04T03:22:01.702Z",
+      "description": "Activate Interactive Pte Ltd (“Activate”) is a leading technology consultancy headquartered in Singapore with a presence in Malaysia and Indonesia. Our clients are empowered with quality, cost-effective, and impactful end-to-end application development, like mobile and web applications, and cloud technology that remove technology roadblocks and increase their business efficiency. We believe in positively impacting the lives of people around us and the environment we live in through the use of technology. Hence, we are committed to providing a conducive environment for all employees to realise their full potential, who in turn have the opportunity to continuously drive innovation. We are searching for our next team members to join our growing team. If you love the idea of being part of a growing company with exciting prospects in mobile and web technologies that create positive impact on people’s lives, then we would love to hear from you. Co-Development Business Unit is hiring You will work in Singapore Government Agencies Internal Code: A26478 This is a fixed term contract role. The engagement is 1 year. What will you do? The Quality Engineer is responsible for ensuring software reliability, test automation, and continuous quality improvement across the software development lifecycle. The role requires strong analytical skills, test automation expertise, and collaboration with product and development teams to implement robust testing strategies. Engineers must work in an agile, DevOps-driven environment, ensuring fast feedback loops, risk-based testing, and high software quality. Collaborate with Product Owners and Business Analysts to define clear and actionable user story acceptance criteria. Work with Software Engineers to ensure automated test coverage and prevent bugs and defects in production. Analyze and decompose complex software systems to design holistic, riskbased test strategies. Develop and maintain test automation frameworks using industry-standard tools Design, implement, and execute comprehensive test suites covering functional, regression, exploratory, and performance testing. Take a risk-based approach to test automation, prioritizing critical functionality for maximum impact. Perform time-boxed exploratory testing to uncover edge cases and usability issues. Maintain a stable regression test suite integrated into QA nightly builds. Continuously refine smoke tests in the Development CI environment for early issue detection. Lead system integration testing with other system owners to validate cross system interactions. Oversee User Acceptance Testing (UAT), coordinating with stakeholders to ensure business requirements are met. Manage the defect lifecycle, test artifacts, and test repositories to ensure clear tracking and reporting. Drive continuous improvement in agile testing practices, tools, and methodologies. Take on a secondary role as an Application Performance Engineer or Application Security Engineer to expand testing coverage beyond functional aspects. Requirements What are we looking for? Strong knowledge of test automation strategies and risk-based testing. Experience designing and executing test cases, test plans, and test suites. Hands-on experience with manual and automated testing for web, mobile, and API services. Familiarity with cross-browser, cross-platform, and responsive UI testing Experience with test automation frameworks such as Selenium, Playwright, Robot Framework, Cypress, SikuliX, or EggPlant. Knowledge of test scripting and automation programming using Python, Java, JavaScript, or C#. Experience integrating test automation into CI/CD pipelines (GitHub Actions, GitLab CI, Jenkins, Bamboo). Ability to design maintainable, scalable, and reusable test automation suites. Experience managing defect tracking and test repositories using tools such as JIRA, TestRail, Micro Focus ALM (QC/Sprinter). Certified Software Testing Professional (CSTP) and/or Certified Software Quality Analyst (CSQA) is an advantage Degree or Diploma in Computer Science, Computer or Electronics Engineering, Information Technology, or related disciplines. Benefits What do we offer in return? Competitive Compensation: Market competitive salary and variable performance bonus aligned to your skills, impact, and contribution. Benefits: Outpatient medical, specialist medical coverage and generous customisable flexi benefits, or flexi allowance; life and health insurance, thoughtful perks like special occasions “red packet” and CNY goodies, etc. Employee Wellness: Support for your physical, mental, and overall well-being through year-round initiatives. Growth & Development: Learning programmes, certification support, and a dedicated staff development budget. (We are a “SHRI 2025 Gold winner” in “Learning & Development; Coaching & Mentoring”) Career Progression: Structured career pathways that enable you to grow along a technical/domain expert track or a leadership track. Competency Framework: A structured and practical framework to support you to develop, perform, and succeed. Flexible Work Arrangement: Staff may choose to work flexi-place, flexi-time, and flexi-load based on existing framework Why you'll love working with us? If you are looking for opportunities to collaborate with leading industry experts and be surrounded by highly motivated and talented peers, we welcome you to join us. We provide all employees with equal opportunities to grow and develop with us. We believe your success is our success. Does it sound like something you are interested in exploring further? Please be in touch with our team for an initial chat at careers@activate.sg Activate Interactive Singapore is an equal opportunity employer. Employment decisions will be based on merit, qualifications and abilities. Activate Interactive Pte Ltd does not discriminate in employment opportunities or practices on the basis of race, colour, religion, gender, sexuality, national origin, age, disability, marital status or any other characteristics protected by law. Protecting your privacy and the security of your data are longstanding top priorities for Activate Interactive Pte Ltd. Your personal data will be processed for the purposes of managing Activate Interactive Pte Ltd’s recruitment related activities, which include setting up and conducting interviews and tests for applicants, evaluating and assessing the results, and as is otherwise needed in the recruitment and hiring processes. Please consult our Privacy Notice (https://www.activate.sg/privacy-policy) to know more about how we collect, use, and transfer the personal data of our candidates. Here you can find how you can request for access, correction and/or withdrawal of your Personal Data.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-20T20:34:25.533Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 76,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
+    },
+    "c6d4a52b9f26cd890de7": {
+      "title": "Software Quality Engineer - A27003",
+      "company": "Activate Interactive",
+      "url": "https://hiringcafe.com/job/software-quality-engineer-a27003-activate-interactive-singapore-hb8kfisjg2h2ce02",
+      "verified": false,
+      "location": "Singapore",
+      "employment": "Full Time, Contract",
+      "datePosted": "2026-11-05T08:16:27.569Z",
+      "description": "Activate Interactive Pte Ltd (“Activate”) is a leading technology consultancy headquartered in Singapore with a presence in Malaysia and Indonesia. Our clients are empowered with quality, cost-effective, and impactful end-to-end application development, like mobile and web applications, and cloud technology that remove technology roadblocks and increase their business efficiency. We believe in positively impacting the lives of people around us and the environment we live in through the use of technology. Hence, we are committed to providing a conducive environment for all employees to realise their full potential, who in turn have the opportunity to continuously drive innovation. We are searching for our next team members to join our growing team. If you love the idea of being part of a growing company with exciting prospects in mobile and web technologies that create positive impact on people’s lives, then we would love to hear from you. Co-Development Business Unit is hiring You will work in Singapore Government Agencies Internal Code: A27003 This is a fixed term contract role. The engagement is 1 year. What will you do? The Quality Engineer is responsible for ensuring software reliability, test automation, and continuous quality improvement across the software development lifecycle. The role requires strong analytical skills, test automation expertise, and collaboration with product and development teams to implement robust testing strategies. Engineers must work in an agile, DevOps-driven environment, ensuring fast feedback loops, risk-based testing, and high software quality. Collaborate with Product Owners and Business Analysts to define clear and actionable user story acceptance criteria. Work with Software Engineers to ensure automated test coverage and prevent bugs and defects in production. Analyze and decompose complex software systems to design holistic, riskbased test strategies. Develop and maintain test automation frameworks using industry-standard tools Design, implement, and execute comprehensive test suites covering functional, regression, exploratory, and performance testing. Take a risk-based approach to test automation, prioritizing critical functionality for maximum impact. Perform time-boxed exploratory testing to uncover edge cases and usability issues. Maintain a stable regression test suite integrated into QA nightly builds. Continuously refine smoke tests in the Development CI environment for early issue detection. Lead system integration testing with other system owners to validate cross system interactions. Oversee User Acceptance Testing (UAT), coordinating with stakeholders to ensure business requirements are met. Manage the defect lifecycle, test artifacts, and test repositories to ensure clear tracking and reporting. Drive continuous improvement in agile testing practices, tools, and methodologies. Take on a secondary role as an Application Performance Engineer or Application Security Engineer to expand testing coverage beyond functional aspects. Requirements What are we looking for? Strong knowledge of test automation strategies and risk-based testing. Experience designing and executing test cases, test plans, and test suites. Hands-on experience with manual and automated testing for web, mobile, and API services. Familiarity with cross-browser, cross-platform, and responsive UI testing Experience with test automation frameworks such as Selenium, Playwright, Robot Framework, Cypress, SikuliX, or EggPlant. Knowledge of test scripting and automation programming using Python, Java, JavaScript, or C#. Experience integrating test automation into CI/CD pipelines (GitHub Actions, GitLab CI, Jenkins, Bamboo). Ability to design maintainable, scalable, and reusable test automation suites. Experience managing defect tracking and test repositories using tools such as JIRA, TestRail, Micro Focus ALM (QC/Sprinter). Certified Software Testing Professional (CSTP) and/or Certified Software Quality Analyst (CSQA) is an advantage Degree or Diploma in Computer Science, Computer or Electronics Engineering, Information Technology, or related disciplines. Benefits What do we offer in return? Competitive Compensation: Market competitive salary and variable performance bonus aligned to your skills, impact, and contribution. Benefits: Outpatient medical, specialist medical coverage and generous customisable flexi benefits, or flexi allowance; life and health insurance, thoughtful perks like special occasions “red packet” and CNY goodies, etc. Employee Wellness: Support for your physical, mental, and overall well-being through year-round initiatives. Growth & Development: Learning programmes, certification support, and a dedicated staff development budget. (We are a “SHRI 2025 Gold winner” in “Learning & Development; Coaching & Mentoring”) Career Progression: Structured career pathways that enable you to grow along a technical/domain expert track or a leadership track. Competency Framework: A structured and practical framework to support you to develop, perform, and succeed. Flexible Work Arrangement: Staff may choose to work flexi-place, flexi-time, and flexi-load based on existing framework Why you'll love working with us? If you are looking for opportunities to collaborate with leading industry experts and be surrounded by highly motivated and talented peers, we welcome you to join us. We provide all employees with equal opportunities to grow and develop with us. We believe your success is our success. Does it sound like something you are interested in exploring further? Please be in touch with our team for an initial chat at careers@activate.sg Activate Interactive Singapore is an equal opportunity employer. Employment decisions will be based on merit, qualifications and abilities. Activate Interactive Pte Ltd does not discriminate in employment opportunities or practices on the basis of race, colour, religion, gender, sexuality, national origin, age, disability, marital status or any other characteristics protected by law. Protecting your privacy and the security of your data are longstanding top priorities for Activate Interactive Pte Ltd. Your personal data will be processed for the purposes of managing Activate Interactive Pte Ltd’s recruitment related activities, which include setting up and conducting interviews and tests for applicants, evaluating and assessing the results, and as is otherwise needed in the recruitment and hiring processes. Please consult our Privacy Notice (https://www.activate.sg/privacy-policy) to know more about how we collect, use, and transfer the personal data of our candidates. Here you can find how you can request for access, correction and/or withdrawal of your Personal Data.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-20T20:34:25.533Z",
+      "lastSeen": "2026-12-20T20:34:25.533Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 76,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -5717,64 +5787,34 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "hitmarker.net",
+      "source": "standardbots",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "source": "certifyos",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "error",
-      "message": "HTTP 404"
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "cerebras",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "surveymonkey",
+      "source": "blooming-health",
       "status": "ok",
       "count": 0
+    },
+    {
+      "source": "bidgely-inc",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Certa",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hims-and-hers",
+      "status": "ok",
+      "count": 3
     },
     {
       "source": "Cermati",
@@ -5874,7 +5914,7 @@
     {
       "source": "HiringCafe",
       "status": "ok",
-      "count": 0
+      "count": 5
     },
     {
       "source": "Remotejobify",
@@ -5882,62 +5922,62 @@
       "count": 9
     },
     {
-      "source": "Search: APAC remote|QA Engineer",
+      "source": "Search: Vietnam|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|QA Automation Engineer",
+      "source": "Search: Vietnam|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|SDET",
+      "source": "Search: Vietnam|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|Software Tester",
+      "source": "Search: Vietnam|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|Test Engineer",
+      "source": "Search: Vietnam|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|Software Engineer in Test",
+      "source": "Search: Vietnam|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|QA Engineer",
+      "source": "Search: Philippines|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|QA Automation Engineer",
+      "source": "Search: Philippines|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|SDET",
+      "source": "Search: Philippines|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|Software Tester",
+      "source": "Search: Philippines|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|Test Engineer",
+      "source": "Search: Philippines|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|Software Engineer in Test",
+      "source": "Search: Philippines|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6040,11 +6080,6 @@
       "source": "Search: Worldwide remote|direct boards",
       "status": "ok",
       "count": 0
-    },
-    {
-      "source": "Detail: hitmarker.net",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
     },
     {
       "source": "Detail: Cermati",
