@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T06:16:08.221Z",
-  "searchCursor": 60,
-  "hiringCafeCursor": 1,
-  "employerCursor": 4,
+  "updatedAt": "2026-12-20T15:14:14.156Z",
+  "searchCursor": 72,
+  "hiringCafeCursor": 2,
+  "employerCursor": 16,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -332,7 +332,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Cermati"
       ],
@@ -361,7 +361,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Cermati"
       ],
@@ -398,7 +398,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "PayPay"
       ],
@@ -433,7 +433,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "PayPay"
       ],
@@ -497,7 +497,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "YouTrip"
       ],
@@ -527,7 +527,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Brankas"
       ],
@@ -556,7 +556,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Stockbit"
       ],
@@ -701,7 +701,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "idataraya"
       ],
@@ -759,7 +759,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -785,7 +785,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Wise"
       ],
@@ -813,7 +813,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Wise"
       ],
@@ -872,7 +872,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Wise"
       ],
@@ -900,7 +900,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Wise"
       ],
@@ -1170,7 +1170,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1208,7 +1208,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1237,7 +1237,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1298,7 +1298,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1327,7 +1327,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1356,7 +1356,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1390,7 +1390,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1422,7 +1422,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2037,7 +2037,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Cermati"
       ],
@@ -2071,7 +2071,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Wise"
       ],
@@ -2462,7 +2462,7 @@
       "source": "cerebras",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "web-search",
         "cerebras"
@@ -2943,7 +2943,7 @@
       "datePosted": "2026-07-15T10:44:57.830+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "cerebras"
       ],
@@ -2972,7 +2972,7 @@
       "datePosted": "2026-09-09T22:33:33.947+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "cerebras"
       ],
@@ -3031,7 +3031,7 @@
       "datePosted": "2026-11-20T21:50:46.517+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "cerebras"
       ],
@@ -4125,7 +4125,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "GitLab"
       ],
@@ -4323,7 +4323,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4351,7 +4351,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Cermati"
       ],
@@ -4386,7 +4386,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4626,7 +4626,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Grab"
       ],
@@ -4657,7 +4657,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "Grab"
       ],
@@ -4720,7 +4720,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4754,7 +4754,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4793,7 +4793,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4828,7 +4828,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4889,7 +4889,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4925,7 +4925,7 @@
       "datePosted": "2026-12-16T18:13:43.603+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-16T19:26:30.421Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "cerebras"
       ],
@@ -5187,7 +5187,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5223,7 +5223,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5249,14 +5249,14 @@
     "c13e7f14e9bbc3b17683": {
       "title": "Lead QA",
       "url": "https://hitmarker.net/jobs/kwalee-lead-qa-5681019",
-      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → This job is closed · K Kwalee · 20 open roles Lead QA 🇮🇳Bengaluru, KA, India Senior (5+ years) Full Time Salary not listed Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing K Kwalee Privately Held We develop and publish games that millions love. Working on the next global hit? Your chart-topping story starts here. Headquarters Royal Leamington Spa, UK Headcount 251-500 people Workplace Hybrid Founded 2011 kwalee.com Kwalee on LinkedIn Kwalee on X Level Up Your Career! At Kwalee, you’ll join a gaming powerhouse that boasts a mobile empire with 1.5 billion+ downloads alongside a thriving PC & Console division that has achieved numerous global chart-topping releases across Steam, Consoles, and Amazon, driving millions of Wishlists. Most recently publishing breakout hits such as The Precinct and Town to City. It’s a unique chance to bring your expertise to a global studio that dominates both the mobile and the indie PC and Console space. As well as a competitive salary we also offer; Private Medical Insurance, door-to-door transport scheme, free food & drinks, free game codes & merch, LinkedIn Learning, 20 annual leave days + bank holidays, and 1 day extra day for each year of service capped at 5. Join the team!Kwalee’s QA team is looking for a Lead QA Manager to champion product quality across our portfolio while keeping our games completely bug-free. Lead day-to-day QA execution for assigned projects or feature areas and ensure testing is planned, tracked, and delivered to the required quality standard. Support high product quality, customer experience, and release readiness through effective test coverage, clear reporting, and strong defect management. Align stakeholders and heads of department on priorities, expectations, risks, and quality status for releases and updates. Organize, mentor, and develop QA Testers while driving continuous improvement in testing practices, tools, and team capability.This role is based in our Bangalore studio, working onsite 5 days per week, where our daily in-office collaboration fuels creativity and innovation. Responsibility • Lead day-to-day QA execution for assigned project(s), features, or workstreams. • Work with stakeholders and heads of department to ensure priorities are understood and expectations are aligned for game releases, updates, and testing deliverables. • Participate in project kickoffs and planning discussions to understand feature scope, delivery timelines, risks, and priorities. • Build, maintain, and improve test plans, test strategies, regression packs, smoke checklists, test cases, and execution trackers. • Assign daily tasks to QA Testers and organize team activity based on project needs, priorities, and timelines. • Support and organize the day-to-day activities of QA Testers to ensure strong execution and productivity. • Train, mentor, and develop QA Testers, improving all aspects of their testing knowledge, process understanding, and reporting quality. • Provide ongoing support to the QA team, including training and professional development where required. • Oversee and validate smoke testing, regression testing, sprint testing, changelog validation, exploratory testing, and other assigned test activities. • Review and vet bug reports to ensure high quality, including clear descriptions, accurate reproduction steps, correct evidence, severity rating, and proper Jira hygiene. • Manage bug flow and retesting activities, ensuring defects are properly tracked, updated, and communicated. • Maintain Jira dashboards, defect tracking quality, and testing records to support clear visibility of project quality status. • Communicate testing progress, quality concerns, blockers, and risks through daily updates, status reporting, milestone reporting, and stakeholder communication. • Escalate major risks, blockers, or build-quality concerns in a timely and professional manner. • Support release readiness by validating build stability, quality risks, and test coverage before milestones and releases. • Work closely with Designers, Artists, Programmers, Producers, and other stakeholders to improve the overall player experience by identifying issues, suggesting improvements, and recommending changes. • Offer constant feedback to help products achieve their potential in terms of quality, usability, and customer experience. • Think creatively to generate new ideas, improve testing approaches, and strengthen QA effectiveness. • Research and keep up to date with industry trends, testing practices, and emerging technologies in order to support modern, efficient QA delivery. • Contribute to process improvement initiatives, tooling improvements, and opportunities for automation or AI-assisted QA workflows. • Carry out other ad hoc duties that may arise from time to time and be assigned by the line manager. SKILLS & EXPERIENCE • At least 4+ years of experience in QA, or equivalent experience as a Senior QA Tester or similar role. • Experience leading day-to-day QA activities for projects, features, or teams. • Demonstrated proficiency in bug tracking and test management tools such as Jira. • Strong experience in test strategy development, test plan development, and test case design. • Good understanding of project management, risk assessment, and quality metrics analysis. • Should have a good understanding of Regression Testing Performance Testing Compatibility Testing Network Testing User Experience (UX) Testing Exploratory Testing Smoke Testing Sanity Testing • Good understanding of the software and game development lifecycle. • Excellent understanding of Agile and Waterfall methodologies. • Strong attention to detail in defect identification, reproduction, prioritization, and reporting. • Demonstrated leadership ability to guide, motivate, support, and effectively manage high-performing QA team members. • Strong decision-making skills, with the ability to make timely, informed, and practical judgments. • Strong stakeholder communication skills, including the ability to align expectations, provide updates, and manage conflict constructively. • Excellent communication and collaboration skills, with strong problem-solving ability. • Proven ability in mentorship, coaching, and training. • Creative thinking and a proactive mindset toward continuous improvement. Why Kwalee? Generous Holiday: Start with 20 days of annual leave, plus bank holidays. You'll also earn an extra day for every year of service, up to 5 years! Flexible Working: We offer core hours that allow you to work flexibly around your life, and a bank of 'Work From Home' days to use when you need them. Health Cover: Private Medical Insurance covering you and your family Free Food & Drink: Fuel your day with unlimited free snacks and drinks. Gaming Goodies: Receive Steam codes for all our game releases! Transport: Save on your commute with our budget-friendly, door-to-door transport facility. Office Location: Work from our Bangalore office immersing yourself in the dynamic heart of India's Silicon Valley, where explosive career opportunities seamlessly blend with a vibrant, cosmopolitan lifestyle and fantastic year-round weather. Professional Development: Take advantage of our corporate LinkedIn Learning subscription to enhance your skill set Merch & Events: Get exclusive Kwalee merch, enjoy fun seasonal events, and stay informed with regular town halls. Our Commitment to Diversity & Inclusion At Kwalee, we take pride in being an equal opportunity employer, where we believe that diversity and inclusion are essential to driving creativity. We are committed to creating a safe, welcoming, and supportive environment where everyone can thrive. Our culture is built on celebrating the diverse voices of our team members, fuelling innovation and strengthening our connection to our players. We are dedicated to advancing equity, diversity, and inclusion across all areas of life, including age, disability, gender identity, marriage and civil partnership, pregnancy and maternity, race, religion or belief, sex, and sexual orientation. We recognise the importance of self-development, career progression, and well-being in retaining our talented team. At Kwalee, we celebrate individuality and encourage everyone to bring their authentic selves to work. Quality Assurance (QA) Game Development Game Production Jira Regression Testing Performance Testing Exploratory Testing Smoke Testing Agile +6 more+4 more+2 more categories and skills K Kwalee · Lead QA Enable JavaScript to use Hitmarker",
+      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → This job is closed · K Kwalee · 19 open roles Lead QA 🇮🇳Bengaluru, KA, India Senior (5+ years) Full Time Salary not listed Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing K Kwalee Privately Held We develop and publish games that millions love. Working on the next global hit? Your chart-topping story starts here. Headquarters Royal Leamington Spa, UK Headcount 251-500 people Workplace Hybrid Founded 2011 kwalee.com Kwalee on LinkedIn Kwalee on X Level Up Your Career! At Kwalee, you’ll join a gaming powerhouse that boasts a mobile empire with 1.5 billion+ downloads alongside a thriving PC & Console division that has achieved numerous global chart-topping releases across Steam, Consoles, and Amazon, driving millions of Wishlists. Most recently publishing breakout hits such as The Precinct and Town to City. It’s a unique chance to bring your expertise to a global studio that dominates both the mobile and the indie PC and Console space. As well as a competitive salary we also offer; Private Medical Insurance, door-to-door transport scheme, free food & drinks, free game codes & merch, LinkedIn Learning, 20 annual leave days + bank holidays, and 1 day extra day for each year of service capped at 5. Join the team!Kwalee’s QA team is looking for a Lead QA Manager to champion product quality across our portfolio while keeping our games completely bug-free. Lead day-to-day QA execution for assigned projects or feature areas and ensure testing is planned, tracked, and delivered to the required quality standard. Support high product quality, customer experience, and release readiness through effective test coverage, clear reporting, and strong defect management. Align stakeholders and heads of department on priorities, expectations, risks, and quality status for releases and updates. Organize, mentor, and develop QA Testers while driving continuous improvement in testing practices, tools, and team capability.This role is based in our Bangalore studio, working onsite 5 days per week, where our daily in-office collaboration fuels creativity and innovation. Responsibility • Lead day-to-day QA execution for assigned project(s), features, or workstreams. • Work with stakeholders and heads of department to ensure priorities are understood and expectations are aligned for game releases, updates, and testing deliverables. • Participate in project kickoffs and planning discussions to understand feature scope, delivery timelines, risks, and priorities. • Build, maintain, and improve test plans, test strategies, regression packs, smoke checklists, test cases, and execution trackers. • Assign daily tasks to QA Testers and organize team activity based on project needs, priorities, and timelines. • Support and organize the day-to-day activities of QA Testers to ensure strong execution and productivity. • Train, mentor, and develop QA Testers, improving all aspects of their testing knowledge, process understanding, and reporting quality. • Provide ongoing support to the QA team, including training and professional development where required. • Oversee and validate smoke testing, regression testing, sprint testing, changelog validation, exploratory testing, and other assigned test activities. • Review and vet bug reports to ensure high quality, including clear descriptions, accurate reproduction steps, correct evidence, severity rating, and proper Jira hygiene. • Manage bug flow and retesting activities, ensuring defects are properly tracked, updated, and communicated. • Maintain Jira dashboards, defect tracking quality, and testing records to support clear visibility of project quality status. • Communicate testing progress, quality concerns, blockers, and risks through daily updates, status reporting, milestone reporting, and stakeholder communication. • Escalate major risks, blockers, or build-quality concerns in a timely and professional manner. • Support release readiness by validating build stability, quality risks, and test coverage before milestones and releases. • Work closely with Designers, Artists, Programmers, Producers, and other stakeholders to improve the overall player experience by identifying issues, suggesting improvements, and recommending changes. • Offer constant feedback to help products achieve their potential in terms of quality, usability, and customer experience. • Think creatively to generate new ideas, improve testing approaches, and strengthen QA effectiveness. • Research and keep up to date with industry trends, testing practices, and emerging technologies in order to support modern, efficient QA delivery. • Contribute to process improvement initiatives, tooling improvements, and opportunities for automation or AI-assisted QA workflows. • Carry out other ad hoc duties that may arise from time to time and be assigned by the line manager. SKILLS & EXPERIENCE • At least 4+ years of experience in QA, or equivalent experience as a Senior QA Tester or similar role. • Experience leading day-to-day QA activities for projects, features, or teams. • Demonstrated proficiency in bug tracking and test management tools such as Jira. • Strong experience in test strategy development, test plan development, and test case design. • Good understanding of project management, risk assessment, and quality metrics analysis. • Should have a good understanding of Regression Testing Performance Testing Compatibility Testing Network Testing User Experience (UX) Testing Exploratory Testing Smoke Testing Sanity Testing • Good understanding of the software and game development lifecycle. • Excellent understanding of Agile and Waterfall methodologies. • Strong attention to detail in defect identification, reproduction, prioritization, and reporting. • Demonstrated leadership ability to guide, motivate, support, and effectively manage high-performing QA team members. • Strong decision-making skills, with the ability to make timely, informed, and practical judgments. • Strong stakeholder communication skills, including the ability to align expectations, provide updates, and manage conflict constructively. • Excellent communication and collaboration skills, with strong problem-solving ability. • Proven ability in mentorship, coaching, and training. • Creative thinking and a proactive mindset toward continuous improvement. Why Kwalee? Generous Holiday: Start with 20 days of annual leave, plus bank holidays. You'll also earn an extra day for every year of service, up to 5 years! Flexible Working: We offer core hours that allow you to work flexibly around your life, and a bank of 'Work From Home' days to use when you need them. Health Cover: Private Medical Insurance covering you and your family Free Food & Drink: Fuel your day with unlimited free snacks and drinks. Gaming Goodies: Receive Steam codes for all our game releases! Transport: Save on your commute with our budget-friendly, door-to-door transport facility. Office Location: Work from our Bangalore office immersing yourself in the dynamic heart of India's Silicon Valley, where explosive career opportunities seamlessly blend with a vibrant, cosmopolitan lifestyle and fantastic year-round weather. Professional Development: Take advantage of our corporate LinkedIn Learning subscription to enhance your skill set Merch & Events: Get exclusive Kwalee merch, enjoy fun seasonal events, and stay informed with regular town halls. Our Commitment to Diversity & Inclusion At Kwalee, we take pride in being an equal opportunity employer, where we believe that diversity and inclusion are essential to driving creativity. We are committed to creating a safe, welcoming, and supportive environment where everyone can thrive. Our culture is built on celebrating the diverse voices of our team members, fuelling innovation and strengthening our connection to our players. We are dedicated to advancing equity, diversity, and inclusion across all areas of life, including age, disability, gender identity, marriage and civil partnership, pregnancy and maternity, race, religion or belief, sex, and sexual orientation. We recognise the importance of self-development, career progression, and well-being in retaining our talented team. At Kwalee, we celebrate individuality and encourage everyone to bring their authentic selves to work. Quality Assurance (QA) Game Development Game Production Jira Regression Testing Performance Testing Exploratory Testing Smoke Testing Agile +6 more+4 more+2 more categories and skills K Kwalee · Lead QA Enable JavaScript to use Hitmarker",
       "company": "hitmarker.net",
       "location": "",
       "verified": true,
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5287,7 +5287,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-19T14:58:44.528Z",
+      "lastSeen": "2026-12-20T15:14:14.156Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5717,64 +5717,64 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "Delivery Hero",
+      "source": "hitmarker.net",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
-      "source": "Canva",
+      "source": "hitmarker.net",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
-      "source": "Wise",
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "error",
+      "message": "HTTP 404"
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "cerebras",
       "status": "ok",
       "count": 5
     },
     {
-      "source": "Monzo",
+      "source": "surveymonkey",
       "status": "ok",
       "count": 0
-    },
-    {
-      "source": "GitLab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Remote",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 9
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
     },
     {
       "source": "Cermati",
@@ -5842,62 +5842,102 @@
       "count": 0
     },
     {
-      "source": "Search: Germany|QA Engineer",
+      "source": "Delivery Hero",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Canva",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Germany|QA Automation Engineer",
+      "source": "Wise",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Monzo",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Germany|SDET",
+      "source": "GitLab",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Search: Germany|Software Tester",
+      "source": "Remote",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Germany|Test Engineer",
+      "source": "HiringCafe",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Germany|Software Engineer in Test",
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "source": "Search: APAC remote|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Netherlands|QA Engineer",
+      "source": "Search: APAC remote|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Netherlands|QA Automation Engineer",
+      "source": "Search: APAC remote|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Netherlands|SDET",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Search: Netherlands|Software Tester",
+      "source": "Search: APAC remote|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Netherlands|Test Engineer",
+      "source": "Search: APAC remote|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Netherlands|Software Engineer in Test",
+      "source": "Search: APAC remote|Software Engineer in Test",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Thailand|QA Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Thailand|QA Automation Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Thailand|SDET",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Thailand|Software Tester",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Thailand|Test Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Thailand|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6002,6 +6042,56 @@
       "count": 0
     },
     {
+      "source": "Detail: hitmarker.net",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
@@ -6078,61 +6168,6 @@
     },
     {
       "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: hitmarker.net",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: www.techtarget.com",
       "status": "ok",
       "count": 1
     }
