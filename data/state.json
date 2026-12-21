@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T00:23:28.897Z",
-  "searchCursor": 96,
-  "hiringCafeCursor": 4,
-  "employerCursor": 40,
+  "updatedAt": "2026-12-21T07:14:56.378Z",
+  "searchCursor": 108,
+  "hiringCafeCursor": 5,
+  "employerCursor": 9,
   "sources": [
     {
       "name": "www.techtarget.com",
@@ -332,7 +332,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Cermati"
       ],
@@ -361,7 +361,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Cermati"
       ],
@@ -398,7 +398,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "PayPay"
       ],
@@ -433,7 +433,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "PayPay"
       ],
@@ -497,7 +497,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "YouTrip"
       ],
@@ -527,7 +527,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Brankas"
       ],
@@ -556,7 +556,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Stockbit"
       ],
@@ -701,7 +701,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "idataraya"
       ],
@@ -759,7 +759,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -785,7 +785,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Wise"
       ],
@@ -813,7 +813,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Wise"
       ],
@@ -872,7 +872,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Wise"
       ],
@@ -900,7 +900,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Wise"
       ],
@@ -1170,7 +1170,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1208,7 +1208,7 @@
       "verified": true,
       "source": "Welo Global",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1237,7 +1237,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1298,7 +1298,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1327,7 +1327,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1356,7 +1356,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1390,7 +1390,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1422,7 +1422,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1624,14 +1624,14 @@
     "5c97a065b2072703c7a1": {
       "title": "What are an SDET’s roles and responsibilities?",
       "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
-      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search Searching our publications… People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Lowe’s website hack shows Magecart still alive and skimming Nscale weighs sale of flagship West Virginia data center: report HashiCorp’s sparse crisis comms erode customer trust Nvidia to retain ownership of AI systems sold to regional cloud providers Webinars December 22, 2026, 1:00 PM ET Infrastructure Threat Update: Firewalls, AI, & The Edge On-demand 55 min VMware vSphere in Modern Data Centers - Why It's More Crucial Than Ever On-demand 40 min Closing the IT/OT Gap: Building Visibility Both Teams Can Trust On-demand 18 min Institutional Consequences, Episode 4 View all What We're Reading AP News Stolen Nvidia chips worth over $200M found in California, police say WIRED Meta’s Big Data Center Push Is Off to a Rocky Start The New York Times The Deepening Challenges Facing A.I. Data Center Companies View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure IT tool consolidation: Reducing complexity and cost By Stephen Bigelow Where AI data costs ramp up and how to control them By Damon Garn 13 states take PJM governance fight to FERC as data center demand grows By Shane Snider This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
+      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search Searching our publications… People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Lowe’s website hack shows Magecart still alive and skimming HashiCorp’s sparse crisis comms erode customer trust Nscale weighs sale of flagship West Virginia data center: report Microsoft offers some buyers E7 at E5 prices as renewal costs rise Webinars December 22, 2026, 1:00 PM ET Infrastructure Threat Update: Firewalls, AI, & The Edge On-demand 40 min Closing the IT/OT Gap: Building Visibility Both Teams Can Trust On-demand 18 min Institutional Consequences, Episode 4 On-demand 42 min Manufacturing Cyber Resilience: Preparing for What Comes Next View all What We're Reading AP News Stolen Nvidia chips worth over $200M found in California, police say WIRED Meta’s Big Data Center Push Is Off to a Rocky Start The New York Times The Deepening Challenges Facing A.I. Data Center Companies View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure IT tool consolidation: Reducing complexity and cost By Stephen Bigelow Where AI data costs ramp up and how to control them By Damon Garn 13 states take PJM governance fight to FERC as data center demand grows By Shane Snider This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
       "company": "www.techtarget.com",
       "location": "",
       "verified": true,
       "source": "www.techtarget.com",
       "searchMarket": "Netherlands",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "web-search",
         "www.techtarget.com"
@@ -1840,7 +1840,7 @@
       "description": "Role Summary We are looking for a QA Automation Engineer – Mobile & AI-Assisted Testing to join our engineering team in Abu Dhabi. You will play a key role in developing, maintaining and improving our mobile test automation platform across Android and iOS, while leveraging AI-assisted testing to increase automation coverage and efficiency. Key Responsibilities Design, develop and maintain automated UI test cases for BOTIM's Android and iOS applications. Build and execute multi-device testing scenarios, including voice/video calls and chat interactions between multiple devices. Execute and stabilise automated smoke and regression testing suites, identifying application defects, flaky tests and environmental issues. Investigate test failures, perform root-cause analysis and log defects using Jira. Improve automated test coverage by mapping automation cases to Zephyr test cases and ensuring comprehensive functional validation. Operate and maintain AI-assisted test case generation pipelines, reviewing AI-generated test cases and improving assertions to ensure test quality. Manage and maintain the mobile device farm, including Android devices using ADB/scrcpy and iOS devices using WebDriverAgent/go-ios. Oversee device health, application installations, test accounts and test data management. Contribute to the development and enhancement of the automation platform, including its Spring Boot backend, Vue.js web console and reporting capabilities. Generate automation reports, maintain technical documentation and support business-line QA teams in adopting automation practices. Requirements Bachelor's degree in Computer Science, Software Engineering or a related technical discipline. Minimum 4 years of experience in Quality Assurance, with at least 2 years of hands-on mobile UI automation experience. Strong practical experience with mobile automation frameworks such as Appium, UiAutomator2, XCUITest or WebDriverAgent. Strong programming skills in Java or Python. Good understanding of Android and iOS environments, including ADB, application permissions, system pop-ups and UI element locators (XPath and Accessibility IDs). Experience troubleshooting flaky automated tests and analysing test execution results at scale. Familiarity with Jira, Zephyr, SQL/MySQL, Docker and CI/CD pipelines. Comfortable working with shell scripting, Git and REST APIs. Strong analytical and problem-solving skills, with the ability to investigate complex testing issues. Fluent English communication skills, both written and verbal.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-02T22:43:13.829Z",
-      "lastSeen": "2026-12-14T15:37:35.481Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1873,7 +1873,7 @@
       "description": "Senior Software Engineer-SDET Date: 29 Sept 2026 Senior Software Engineer-SDET Company: IT & Digital Solutions Job Purpose Provides development expertise across the various streams in the software development domain. Responsible for implementation and quality automation of the software products of ISA. Assists in the delivery of software projects and implementation of technologies. Understands industry best practices and adopts the emerging technologies agreed. Key Result Responsibilities Delivers software products and components for ISA provides technology expertise and contributes to technology stack, design, development, deployment and automated testing. In collaboration with product team, project managers, and IT solutions managers, assists in translating business needs into technical implementations in line with the architectural principles laid down for ISA products. Assists in testing and implementation of technical solutions reviews technical documentation, user guides, training manuals, and system specifications ensuring quality, compliance, and completeness. Assists in reviewing giving feedback on specifications and information of the architectural design provided by product team. Co identifies the technical tools and languages needed for the design execution in line with the adopted technical and quality standards. Ensures the User Interfaces used for the product are in line with requirements and rightly implemented. Key Result Responsibilities-Continued Assists in identifying and implementing best practices, new trends, and emerging technologies that bring best value to ISA clients partners with cross functional teams to explore ways and means to adopt such technologies. Assists in Implementing agreed remedies and preventative measures in compliance with the architecture. Assists ISA teams to meet agreed service levels provides needed status reports to specialists, users, and managers as requested. Acts provactively to ensure continuous knowledge sharing within ISA to empower other team members. Maintains effective working relationships with a variety of stakeholders, including project managers, product, operations, governance and enterprise development teams. Participates and influences thinking and decision making with respect to technology to the best of ISA. Performs any other additional responsibilities as directed by the line manager. Qualifications (Academic, training, languages) Bachelors degree in IT Engineering,Computer Science,Information Technology or equivalent. Fluent in English Language. Work Experience 3+ years of hands-on experience in software test automation, with proven delivery in agile squads. Travel, airline, or transactional/e-commerce platform experience is preferred. Strong proficiency in modern test automation frameworks (Selenium, Playwright, Cypress, RestAssured, or equivalent). Proficient in at least one programming language used for automation (Java, C#, Python, or JavaScript/TypeScript). Solid working knowledge of CI/CD pipelines and quality gate design (Azure DevOps, Jenkins, GitHub Actions). Good understanding of software architecture, APIs, microservices, and databases. Fluent in English Language. Able to analyze telemetry, flake data, and defect trends and translate them into actions. Exposure to performance testing, load testing, and non-functional testing. Working knowledge of observability tools (Datadog, Dynatrace, or equivalent). Strong debugging, problem-solving, and risk-assessment skills. Demonstrates ownership, coaches peers, and delivers consistently against squad KPIs.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-02T22:43:13.829Z",
-      "lastSeen": "2026-12-14T15:37:35.481Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1907,7 +1907,7 @@
       "description": "Now we're looking for an Automation QA Engineer with Typescript to join our team and make his own contribution to our products. Responsibilities Design, implement, and maintain end-to-end automated tests in TypeScript, developed and maintained alongside the application code Collaborate closely with developers throughout the feature lifecycle, including design, implementation, and defect resolution Participate in defining test strategies at both feature and system levels Contribute to the development and continuous improvement of the automation testing framework Make informed decisions on the appropriate use of mocks, stubs, or real integrations depending on testing goals Ensure automated tests are reliable, maintainable, and suitable for execution in CI/CD pipelines Participate in code reviews for test code and, when appropriate, application code Provide fast, clear, and actionable feedback on quality and defects to the development team Promote a built-in quality mindset and continuous improvement of testing practices across the team Requirements 3–5+ years of experience in test automation within product or platform teams Strong hands-on experience with TypeScript / JavaScript Experience writing end-to-end tests alongside application code (near-code / monorepo approach) Proven experience working in cross-functional teams with close collaboration with Backend, Frontend, and DevOps engineers Practical experience with modern E2E testing frameworks (Playwright or equivalent) Strong understanding of testing principles and strategies, including the test pyramid, shift-left approach, and contract testing Experience with REST API testing, data validation, and system-level testing Ability to design and implement mocks, stubs, and other test doubles to ensure stable and isolated tests Solid understanding of object-oriented and/or functional programming concepts as applied to test code and frameworks Experience working with CI/CD pipelines (GitLab CI, Jenkins, GitHub Actions, or similar) Familiarity with test observability and reporting tools (e.g., Allure, TestOps, CI-based reporting) Strong communication skills with the ability to actively participate in technical discussions and challenge requirements constructively English proficiency at Intermediate level or higher, both written and spoken Nice to Have Experience writing and maintaining integration tests (service-to-service, contract-based testing) Experience contributing to the design and evolution of test automation frameworks Practical knowledge of Docker and test environment configuration Experience testing GraphQL APIs Experience with distributed systems or high-load platforms Experience in non-functional testing, including performance, reliability, and resilience testing",
       "source": "HiringCafe",
       "firstSeen": "2026-12-02T22:43:13.829Z",
-      "lastSeen": "2026-12-14T15:37:35.481Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2037,7 +2037,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Cermati"
       ],
@@ -2071,7 +2071,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Wise"
       ],
@@ -4125,7 +4125,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "GitLab"
       ],
@@ -4323,7 +4323,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4351,7 +4351,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Cermati"
       ],
@@ -4386,7 +4386,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4626,7 +4626,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Grab"
       ],
@@ -4657,7 +4657,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "Grab"
       ],
@@ -4720,7 +4720,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -5091,7 +5091,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5122,7 +5122,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5155,7 +5155,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-20T06:16:08.221Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5187,7 +5187,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5223,7 +5223,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5256,7 +5256,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5287,7 +5287,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-20T15:14:14.156Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5814,6 +5814,73 @@
         ],
         "rejections": []
       }
+    },
+    "c69f64fd0c7ccded52e5": {
+      "title": "QA Automation Engineer II",
+      "company": "ClearGrid",
+      "url": "https://hiringcafe.com/job/qa-automation-engineer-ii-cleargrid-dubai-dubai-ivndn41v6at3086f",
+      "verified": false,
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "employment": "Full Time",
+      "datePosted": "2026-12-15T13:18:52.000Z",
+      "description": "About ClearGrid ClearGrid is revolutionizing the debt resolution industry with cutting-edge AI and advanced analytics. We leverage real-time data, machine learning, and automation to optimize debt recovery for financial institutions. As we scale our technology platform, we are building high-performance, resilient systems to support our next phase of hyper-growth. Role Overview As an Automation QA Engineer II, you will own the design, build, and maintenance of our automated testing frameworks from the ground up. This is a technical, code-first engineering role. Manual testing is not part of this position. The ideal candidate has the mindset of a developer who specializes in quality, with a deep passion for catching bugs through code rather than clicks. You will own the automation strategy, drive the transition to fully automated regression, integration, and performance testing pipelines, and mentor junior quality engineers as the team grows. Key Responsibilities Technical Ownership & Architecture Framework Development: Own the design, build, and long-term maintenance of scalable, robust automation frameworks for both APIs and user interfaces. Test Script Engineering: Write clean, maintainable, and efficient automation code covering complex end-to-end business workflows, and set the patterns others follow. Infrastructure as Code (QA): Own test environments and their scaling, ensuring test data generation is automated and reliable. Execution & Strategy Automation Strategy: Own the automation roadmap: decide what gets automated, in what order, and at which layer. CI/CD Integration: Own the integration of automated test suites into deployment pipelines, defining and enforcing quality gates that stop buggy code from reaching production. API Testing: Own automated testing for our Node.js and Python APIs, including contract testing between services. Load & Stress Testing: Own load and stress testing with tools such as k6 or Locust, and analyse results to find and explain performance bottlenecks. AI in the Testing Workflow: Build and own AI-assisted testing, such as generating API, UI, and load tests from specs, AI-driven browser automation with Playwright, and AI triage of CI failures, while keeping AI-written tests reliable. Product Evaluation: Own end-to-end testing of business workflows against acceptance criteria, judging whether the product works for the business, not only whether tests pass. Defect Engineering: Programmatically isolate, replicate, and document complex system bugs, partnering with developers to speed up root-cause analysis. Leadership & Collaboration Quality Advocacy: Work embedded within cross-functional engineering teams and lead a \"shift-left\" testing culture, ensuring testability is considered from early design. Code Reviews: Participate in developer code reviews and own strict review standards for the automation codebase. Mentorship: Guide and review the work of Automation QA Engineer I team members, helping them grow toward framework ownership. Reporting to Leadership Metrics & Product Quality: Own quality dashboards and report to engineering leadership on product quality (coverage, regression trends, defect patterns, and workflow risks), not just pass/fail rates. Requirements Experience Years of Experience: 3–5+ years of dedicated experience as an Automation QA Engineer or Quality Engineer. Focus Area: Proven track record of building automated test suites from scratch, with minimal reliance on manual testing. Industry Context: Experience testing highly secure, data-intensive applications (Fintech or SaaS preferred). Technical Skills Programming Language: Strong proficiency in Python. Our stack is React, Node.js, and Python. UI Automation: Deep experience with modern UI testing tools such as Playwright, Selenium, or Cypress. API Automation: Mastery of automated API testing for Node.js and Python services, including contract testing (e.g. Pact). Load Testing: Hands-on experience running load and stress tests with tools such as k6 or Locust, and analysing results to find bottlenecks. DevOps & CI/CD: Hands-on experience integrating test suites with Docker, Jenkins, GitHub Actions, or similar CI/CD pipelines. Databases: Ability to validate backend data integrity in MongoDB and write complex SQL on BigQuery. AI-Driven Testing: Has built AI into the testing workflow, such as generating API, UI, and load tests from specs, AI-driven browser automation with Playwright, and AI triage of CI failures, while keeping AI-written tests reliable. What We're Looking For Developer Mindset: You treat test code with the same rigor, design patterns, and cleanliness as production code. Relentless Automation Bias: If you have to test something manually more than once, your instinct is to script it. Exceptional Debugging Skills: A sharp analytical mind that can spot flaky tests, isolate race conditions, and diagnose distributed system failures. Ownership: You take end-to-end responsibility for quality outcomes and raise the bar for those around you.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-21T07:14:56.378Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 72,
+        "reasons": [
+          "Selenium",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
+    },
+    "ddd3a58f6a822606b65f": {
+      "title": "Senior Quality Assurance Engineer",
+      "company": "Gama Learn",
+      "url": "https://hiringcafe.com/job/senior-quality-assurance-engineer-gama-learn-abu-dhabi-abu-dhabi-06qt67odqphilyck",
+      "verified": false,
+      "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates",
+      "employment": "Full Time",
+      "datePosted": "2026-12-14T00:00:00.000Z",
+      "description": "Take ownership of QA strategy, quality standards, and risk-based test planning in collaboration with software engineers, product designers, and stakeholders. Lead estimation, prioritization, and coordination of testing across the development lifecycle; define release readiness criteria and communicate quality risks. Design, develop, optimize, and maintain scalable test automation frameworks and scripts; drive automation coverage and integrate automated tests into CI/CD pipelines. Create, document, and maintain detailed, comprehensive test plans and test cases. Maintain and monitor third-party plugins, Nuget Packages, Libraries, JS Plugins, etc., including regular updates, end-of-life, breaking changes, and dependencies. Own monthly QA dashboards and reports covering test and code coverage, defect trends, code quality indicators, adherence to agreed testing practices, and progress against quality KPIs; present actionable findings to management. Conduct AI testing, including model validation, input/output testing, bias testing, and accuracy verification of ML/AI components. Work with external entities, including 3rd party integrations, tech partners, and customers, to identify roles and responsibilities that go beyond the internal tasks. Lead root-cause analysis of critical defects and test failures, coordinate corrective and preventive actions with engineering teams, and escalate release-blocking risks. Conduct regression, integration, unit, usability, and system testing across multi-threaded and multi-component systems. Collaborate with developers, DevOps, product managers, and business stakeholders to ensure software quality. Maintain quality assurance documentation, including test reports, test plans, defect reports, test automation reports, quality metrics reports, compliance reports, configuration management reports, and audit reports. Stay current with QA tools, emerging test methodologies, and industry trends. Establish reusable test documentation, review test cases and automation code, and mentor junior QA engineers on testing methods, defect analysis, and engineering best practices. Troubleshoot quality issues and modify test procedures as needed. Conduct analysis checks on product specifications. Create Quality Assurance reports for management. Ensure the successful deployment of products into the market, and on different environments (Cloud, On-premises, mobile, API, etc...). Respond to requests from the design team and management. Requirements 5 to 8 years of hands-on experience in software quality assurance, including substantial experience owning complex testing activities and automation initiatives. Proficiency in object-oriented programming (C++, C#, .NET). Hands-on experience with scripting languages such as Python, JavaScript, Ruby, or Perl; familiarity with .NET MAUI applications is an advantage. Hands-on experience with test automation frameworks (Selenium, Cypress). Strong knowledge of SQL and experience working with relational databases. Proficient in API testing (REST/SOAP), automation, and integration testing. Experience with testing in cloud environments. Experience with automated load, stress, and performance testing tools (e.g., JMeter, LoadRunner). Experience with security and penetration testing tools (e.g., OWASP ZAP, Burp Suite). Extensive experience with various types of testing including unit, system, integration, user acceptance, regression, usability, and end-to-end testing Knowledge of basic Windows system administration. Debugging and crash log analysis/review. Demonstrated ability to architect and maintain test environments and automation frameworks from scratch, including CI/CD integration and reliable test data management. Experience with virtual environments such as VMWare. Innovative, analytical approach to solving complex test problems and troubleshooting. Strong ability to work in a fast-paced environment and ability to multitask with ease. Strong verbal and written communication skills. ·",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-21T07:14:56.378Z",
+      "lastSeen": "2026-12-21T07:14:56.378Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 62,
+        "reasons": [
+          "Selenium",
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -5821,6 +5888,96 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
+    },
+    {
+      "source": "Remote",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "source": "www.techtarget.com",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Marex",
+      "status": "ok",
+      "count": 0
     },
     {
       "source": "idataraya",
@@ -5883,107 +6040,62 @@
       "count": 1
     },
     {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
+      "source": "Search: France|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Marex",
+      "source": "Search: France|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Remote",
+      "source": "Search: France|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 9
-    },
-    {
-      "source": "Search: Taiwan|QA Engineer",
+      "source": "Search: France|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|QA Automation Engineer",
+      "source": "Search: France|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|SDET",
+      "source": "Search: France|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|Software Tester",
+      "source": "Search: Ireland|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|Test Engineer",
+      "source": "Search: Ireland|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|Software Engineer in Test",
+      "source": "Search: Ireland|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|QA Engineer",
+      "source": "Search: Ireland|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|QA Automation Engineer",
+      "source": "Search: Ireland|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Hong Kong|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Hong Kong|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Hong Kong|Software Engineer in Test",
+      "source": "Search: Ireland|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6088,6 +6200,86 @@
       "count": 0
     },
     {
+      "source": "Detail: Rwazi, Inc.",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Trust Wallet",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Welo Global",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: BTSE",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YallaPlay",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Fuelerate",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Alpaca",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: EULER",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Binance",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: hitmarker.net",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: idataraya",
       "status": "ok",
       "count": 1
@@ -6134,81 +6326,6 @@
     },
     {
       "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Rwazi, Inc.",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Trust Wallet",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: BTSE",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Welo Global",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YallaPlay",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Fuelerate",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Alpaca",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: EULER",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Binance",
       "status": "ok",
       "count": 1
     }
