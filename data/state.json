@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T02:39:56.356Z",
-  "searchCursor": 12,
-  "hiringCafeCursor": 7,
-  "employerCursor": 33,
+  "updatedAt": "2026-12-22T12:39:55.469Z",
+  "searchCursor": 24,
+  "hiringCafeCursor": 8,
+  "employerCursor": 45,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Stockbit"
       ],
@@ -721,7 +721,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "idataraya"
       ],
@@ -779,7 +779,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -805,7 +805,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Wise"
       ],
@@ -833,7 +833,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Wise"
       ],
@@ -892,7 +892,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Wise"
       ],
@@ -920,7 +920,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Wise"
       ],
@@ -1190,7 +1190,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1226,9 +1226,9 @@
       "description": "Crux - Video and Audio QA - Indonesian (Indonesia)IndonesiaWelo Data - AI Services – AI Service General Application /RemoteApply for this job Overview We are hiring Quality Control (QC) evaluators for a project that spans both Search and Linguistic tasks. You will perform quality checks on initial ratings produced by evaluators—validating user intent assessment, query annotation, text classification, and multimedia (video, image, audio) reviews for relevance, accuracy, and guideline adherence. The ideal candidate combines strong language skills with sharp analytical judgment, excellent documentation and feedback skills, and familiarity with short-form video culture What you will do Audit samples of initial ratings for relevance, intent alignment, taxonomy compliance, and linguistic quality. Re-rate items (double-scoring) to verify labels; resolve discrepancies and document decisions. Perform linguistic quality checks (grammar, tone, clarity, local relevance) and media comprehension reviews. Classify and track errors using an agreed error taxonomy; surface trends and edge cases. Provide clear, actionable feedback to evaluators; contribute to guideline clarifications and updates. Participate in and lead calibration sessions to drive inter-rater agreement. Track and report QC metrics (e.g., agreement rates, accuracy, error trends) and meet QC SLAs. Triage escalations, handle ambiguous cases, and ensure data integrity and compliance. Use internal tools to complete, track, and submit QC tasks accurately. Project DetailsEngagement Type: Freelance Rate: USD 5.00/hour Estimated Hours: 15-30 hours/week Requirement English at C1 level or higher. Native or near-native speaker level in Indonesian language with strong reading, writing, and listening comprehension. Excellent grammar, writing, and proofreading skills. Strong video and image comprehension; good hearing ability for audio tasks. Solid understanding of search engines, user intent, and web content. High attention to detail, consistency, and guideline adherence. Ability to deliver clear written feedback and rationale. Preferred qualifications Experience in QC/QA for text classification, query annotation, data labeling, or search quality evaluation. Familiarity with short dramas and local short-drama culture/platforms. Experience with calibrations, sampling, scorecards, and root-cause analysis. Comfortable working with productivity and quality targets; proficient with spreadsheets/QA tools. Background in linguistics, communications, media studies, information science, or related field. $5 - $5 an hourWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.Apply for this jobWelo Global Home PageJobs powered by",
       "datePosted": null,
       "verified": true,
-      "source": "Welo Global",
+      "source": "Remotejobify",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Remotejobify",
         "Welo Global"
@@ -1257,7 +1257,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1318,7 +1318,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1347,7 +1347,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1376,7 +1376,7 @@
       "verified": true,
       "source": "Alpaca",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Remotejobify",
         "Alpaca"
@@ -1410,7 +1410,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1442,7 +1442,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2057,7 +2057,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Cermati"
       ],
@@ -2091,7 +2091,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Wise"
       ],
@@ -2320,7 +2320,7 @@
       "description": "This role is based in the UK. You will be required to interview in person. About SailPoint SailPoint is the leader in identity security for the cloud enterprise. Our identity security solutions secure and enable thousands of companies worldwide, giving our customers unmatched visibility into the entirety of their digital workforce, ensuring workers have the right access to do their job – no more, no less. Built on a foundation of AI and ML, our Identity Security Cloud Platform delivers the right level of access to the right identities and resources at the right time—matching the scale, velocity, and changing needs of today’s cloud-oriented, modern enterprise. About the Role Join the team building SailPoint Observability & Insights, an industry-leading visualization capability for identity governance that shows every access path from identities to sensitive data and enables fast, policy-driven action from a unified view. As a Software Development Engineer in Test, you will take ownership of the quality and reliability of our platform. You will develop and implement automated testing frameworks, create extensive test plans, and ensure that processes consistently meet established quality standards across all layers of the testing trophy. Your day-to-day will involve utilizing a modern tech stack including Cypress, Selenium, Playwright, Pactflow, TestNG, PyTest, k6, Datadog, and CI/CD tools to drive several projects to completion from a quality perspective. About the Team You will be joining the dynamic and collaborative SailPoint Observability & Insights team, working closely with engineers, engineering managers, and product managers. In addition to our core visualization platform, our team owns Response & Remediation—an incident response capability that allows admins to detect and respond to threats from external systems—along with an exciting new product slated for release this year. We are a team that values quality, cross-functional collaboration, and continuous improvement, and we rely on our SDETs to act as technical mentors and customer advocates. Roadmap for Success 30 Days Ramp up on existing Observability & Insights testing, key pipelines, and operational practices. Deliver scoped testing improvements to fill missing gaps in the testing trophy and production deployment monitoring for Observability & Insights, Response and Remediation, and our new product. Build effective working relationships within the team and with immediate partner teams. Gain foundational knowledge in the Identity Governance domain via hands-on learning and formal training sessions. 60 Days Own the majority of the testing process and infrastructure with absolute confidence in quality and coverage. Propose and implement broader improvements to testing, including establishing new tests run as part of CI pipelines. Mentor other members of the team on testing best practices and framework adoption. Write comprehensive test plans that provide thorough test coverage for both critical and edge case scenarios based on business requirements. 6 Months Operate as the trusted test owner of the product, with your test improvements making a considerable impact on the quality and reliability of releases. Collaborate in a well-honed and efficient manner with the whole team to ensure all new and existing features receive a solid level of testing coverage. Strengthen team practices through rigorous code reviews, tooling enhancements, mentorship, and clear documentation. Verify the quality of features added or enhanced in the product, acting as a customer advocate to ensure offerings are well-designed and easy to use. 1 Year Drive the long-term automation testing strategy and framework architecture across the entire Observability & Insights suite. Ensure testing processes scale alongside the growth of the team and the introduction of new features and product lines. Participate actively in on-call rotations for data systems and drive incident learnings into lasting, automated quality fixes. Requirements Bachelors degree in related field, or equivalent professional experience 5+ years of experience in a SDET/Automation Test Engineering role. 5+ years of designing, developing, and maintaining functional UI test framework with frameworks such as Cypress, Selenium, or Playwright. 3+ years of experience designing, developing, and maintaining automated integration testing of APIs with tools such as Pactflow, TestNG, PyTest, or Selenium. 2+ years developing and/or maintaining performance tests with frameworks such as k6, karate, or loadster. Experience acting as a technical mentor to help drive adoption of new frameworks and automation testing best practices. Experience working with monitoring and system logs utilizing tools like Datadog to help identify potential defects. Experience working with CI/CD to help drive parallel development of test coverage alongside release code to optimize deployment quality. Experience working in agile environments and proficiency with project management tools such as Jira and Confluence. Have excellent written and oral English communication skills. Experience testing graph-based visualization products is preferred. Experience with security testing and accessibility testing is preferred. Experience working with a distributed team is preferred. Benefits At SailPoint, we empower businesses to take control of identity security—and we do the same for our people. Whether you're engineering solutions, advising customers, or accelerating business growth, you’ll expand your skills, collaborate with top talent, and grow with purpose. Benefits are dependent upon your country location however SailPoint provides: Competitive pay Medical, dental and vision plans Paid Holidays Career and growth opportunities SailPoint is an equal opportunity employer and we welcome all qualified candidates to apply to join our team. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or any other category protected by applicable law. Alternative methods of applying for employment are available to individuals unable to submit an application through this site because of a disability. Contact applicationassistance@sailpoint.com or mail to 11120 Four Points Dr, Suite 100, Austin, TX 78726, to discuss reasonable accommodations. NOTE: Any unsolicited resumes sent by candidates or agencies to this email will not be considered for current openings at SailPoint.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-19T20:15:14.914Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2354,7 +2354,7 @@
       "description": "Job Title: Senior Software Development Engineer in Test (SDET) Location: Belfast, Northern Ireland Work Arrangement: Hybrid Position Overview: We are seeking an experienced Senior Software Development Engineer in Test (SDET) to act as a catalyst for quality across our engineering organisation. You will be a first-class engineer who builds & maintains our automated testing infrastructure, enabling rapid feedback cycles and the delivery of high-quality software at speed. This is a technical leadership role: you will advocate for quality throughout the software development lifecycle, design test strategies, influence our test architecture, mentor others in test automation, and partner with engineering teams to build quality in from the ground up rather than test it at the end. We are an AI-enabled engineering team, and we believe the future is about empowering engineers with the latest tools, building through custom skills, agents, and harnesses, and we are looking for people who embrace AI, are excited about the future, and want to help shape the way we embed AI tooling throughout our developer experience. If you are passionate about quality engineering, comfortable using AI tooling to work faster and smarter, and want to shape testing practice in a fast-paced fintech environment, we want you on our team. Primary Job Responsibilities: Test Architecture: Design and implement scalable test automation frameworks that enable rapid feedback and continuous testing Quality Engineering: Partner with development teams to build quality into the development process through test automation, code reviews, and best practices Innovation: Research and implement new testing tools and methodologies, including AI and agentic engineering approaches, to improve our testing efficiency and coverage Continuous Improvement: Lead initiatives to enhance our testing infrastructure, practices and metrics to drive quality improvements Technical Leadership: Mentor team members in test automation best practices and quality engineering principles Perform other duties required by Management Essential Criteria: BSc or MSc in Computer Science, Software Engineering or related field OR equivalent commercial experience Minimum 5 years of software testing experience in SaaS environments Strong proficiency in at least one object-oriented programming language, ideally C#, though strong OO fundamentals in Java, Python or a similar language are equally welcome Extensive hands-on experience with test automation frameworks and tools (e.g. NUnit, xUnit, Moq, SpecFlow/Reqnroll, or the equivalents in your language of choice) Experience with API testing tools and techniques (e.g. Postman, RestSharp) Experience with UI/browser automation (e.g. Playwright, Selenium) Practical experience working with AI and agentic engineering processes Working knowledge of SQL and database testing Familiarity with CI/CD pipelines and tools Experience of cloud technologies such as Azure/AWS/GCP Proficient with Git and related workflows Strong attention to detail and work ethic Strong analytical and problem-solving skills Excellent communication (both written and verbal) and interpersonal skills Ability to work effectively with cross-functional teams Legal right to work in the UK Desirable Criteria: Proficient with Claude or Claude Code Experience with performance testing frameworks and tools (e.g. k6, JMeter, NBomber) Knowledge of security testing principles and tools Experience with test data generation and management Experience of LEAN software development practices Experience with Azure Functions and Queues ISTQB Advanced Level or relevant technical certifications Experience in the Financial services industry Experience mentoring engineers or leading a test/QA function What We Offer: Private health insurance Group life death benefit Auto-enrollment pension with employer contributions matched to 5% 25 days holiday per year 10 statutory/bank holidays per year Opportunities for professional growth and development A collaborative and innovative work environment About Us: Biller Genie is an award-winning B2B SaaS platform, recently ranked #516 on the Inc. 5000 list of the fastest-growing companies in the United States. With headquarters in Orlando and a growing Engineering Hub in Belfast, we're scaling fast, with over 100 hires planned through 2028. Our Mission: To provide an automated A/R platform that seamlessly integrates existing business processes for the SMB market. Our Core Values: Get S**t Done Right - We work hard and ensure tasks are completed correctly and on time, every time. Own it - We are subject matter experts who know what we know, and we are confident enough to speak up when we see something wrong. Catch Up - We are high performers and love a fast-paced environment. Believe in the Genie - We are passionate about where we are going as a team, and we show we care. Class Shines - We are articulate professionals who carry ourselves well and speak with purpose. How We Work: Our engineers work with agents and harnesses as a default, not an experiment. Our interview process includes a practical exercise using AI tooling. If that sounds like the way you want to build, you will thrive here; if you would rather write every line by hand, this is likely not the right fit. Biller Genie is an equal opportunities employer. We welcome applications from all suitably qualified persons. Please note we are unable to offer visa sponsorship.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2422,7 +2422,7 @@
       "description": "Description We are looking for a passionate and skilled Software Development Engineer in Test (SDET) to join the Rufus Quality Engineering team. Rufus is Amazon's conversational AI shopping assistant, and as an SDET on this team, you will play a critical role in building scalable test automation frameworks, enabling Continuous Deployment (Full CD), and driving quality excellence across Rufus services. This role is ideal for engineers who thrive at the intersection of software development and quality engineering — building tools, frameworks, and intelligent systems that empower developers to ship high-quality features at speed. Key job responsibilities Test Automation Framework Development: Design, build, and maintain scalable test automation frameworks for Rufus backend services, frontend applications, and GenAI model validation. Tool Development: Build and maintain internal testing tools that enable SDEs to self-serve test execution and quality validation. GenAI Quality Validation: Develop testing strategies and tooling for validating generative AI outputs, including prompt engineering evaluation, model response quality benchmarking, and regression testing. Autonomous Test Generation: Contribute to the development of agentic AI systems for autonomous test generation, intelligent failure analysis, and predictive quality modeling. Collaboration: Partner with feature teams to embed quality earlier in the development lifecycle, reducing production escapes through proactive testing and quality gates. Basic Qualifications - Experience programming with at least one modern language such as Java, C++, or C# including object-oriented design - Experience building test automation frameworks and tools Preferred Qualifications - Knowledge of overall system architecture, scalability, reliability, and performance in a database environment - Experience with security in service-oriented architectures and web services Amazon is an equal opportunities employer. We believe passionately that employing a diverse workforce is central to our success. We make recruiting decisions based on your experience and skills. We value your passion to discover, invent, simplify and build. Protecting your privacy and the security of your data is a longstanding top priority for Amazon. Please consult our Privacy Notice (https://www.amazon.jobs/en/privacy_page) to know more about how we collect, use and transfer the personal data of our candidates. Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-16T19:26:30.421Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4145,7 +4145,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "GitLab"
       ],
@@ -4343,7 +4343,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4371,7 +4371,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Cermati"
       ],
@@ -4406,7 +4406,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4646,7 +4646,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Grab"
       ],
@@ -4677,7 +4677,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
       "sources": [
         "Grab"
       ],
@@ -6039,6 +6039,71 @@
         ],
         "rejections": []
       }
+    },
+    "5533f2aa5158b60b12cb": {
+      "title": "SDET / Automation QA Engineer",
+      "company": "Cirata DevOps solutions Business",
+      "url": "https://hiringcafe.com/job/sdet-automation-qa-engineer-cirata-devops-solutions-business-belfast-r51npfgvex8s7vzt",
+      "verified": false,
+      "location": "Belfast, Northern Ireland, United Kingdom",
+      "employment": "Full Time",
+      "datePosted": "2026-12-21T00:00:00.000Z",
+      "description": "Role Summary We are looking for an SDET/ Automation QA Engineer to build out automated test coverage for Cirata Symphony and its extensions. We are currently building out a containerised test framework across our product stack. Your job is to use it, extend it, and fill it with automated feature tests that run on every change, long before a release reaches user acceptance testing. This is a hands-on engineering role: you will write production-quality test code most days. You will also help decide what needs proving. You will take part in product and engineering discussions, turn requirements into testable acceptance criteria, and keep asking: \"what would we need to trust this feature in a customer's environment?\" Success will be measured by: the confidence in each release going to customers doing what it is meant to do, fewer defects reaching UAT and customers, regression suites that engineers trust and keep green, tests that make change safer, not slower: fast, reliable, and focused on behaviour rather than implementation details, engineers and AI coding agents able to add tests easily on the framework you help shape. Key Responsibilities Feature test automation Design and write automated system tests for Symphony Core and its extensions, including Data Migrator, Iceflow and Observability. Test through the product's APIs (REST, NATS messaging and MCP) first, and through the UI where it adds value. Turn user stories and acceptance criteria into executable tests, before or alongside development. Build and maintain regression suites, and decide what runs on every change, nightly and against each release candidate. Turn defects found in UAT, support and customer environments into regression tests, so they cannot come back unnoticed. Customer-like environments Test against realistic configurations: identity providers (Keycloak, Entra ID, Okta), secret stores (HashiCorp Vault, AWS, GCP), TLS, load balancers, Kerberos, and storage such as HDFS, Ozone, S3, GCS and ADLS2. Work with our UAT engineers to capture known customer environments as repeatable test configurations. Test framework and CI Extend the shared test framework and libraries with the controls your tests need. Integrate suites into Jenkins. Keep suites fast and stable. Make the framework easy for AI coding agents as well as people to use. Quality in product and engineering decisions Take part in refinement and design discussions. Challenge requirements and help define acceptance criteria that can be verified. Coach engineers on test design, and review tests in code review, including AI-generated tests. Report on test coverage and quality for each release. Investigation and defect management Investigate failures across services, containers and clusters using logs, traces and metrics. Raise clear, reproducible defects in Jira, with evidence, and help engineers confirm fixes. Skills, Experience & Qualifications Successful applicants will be able to give examples of these skills in practice. Experience 4+ years as an SDET, test automation engineer, or software engineer with a strong focus on automated testing. Designing and building automated tests for distributed systems, platforms or API-driven products. Owning a test suite over time: keeping it reliable, fast and trusted as the product changes. Technical skills Strong programming experience in at least one of Java, Go or Python. Testing APIs, including REST and messaging, and authentication flows such as OAuth 2.0 and OpenID Connect. Docker, and working knowledge of Kubernetes and Helm. CI pipelines (Jenkins or similar) and Git-based code review. Linux, and debugging failures from logs across several services. Testing practice A clear understanding of the test pyramid: what belongs in unit, integration, contract and end-to-end tests, and why. Test design that covers negative cases, failure modes, boundaries and lifecycle events (upgrade, restart, rollback), not just the happy path. Practical ways to manage test data and environments, and to find and fix flaky tests. Ways of working Effective, critical use of AI coding tools. The ability to challenge requirements, and to explain risk to engineers and product managers in plain terms. Clear written communication: defect reports, test plans and release quality summaries. Qualifications A degree in computer science, software engineering or a related field, or equivalent practical experience. Desirable Testcontainers, JUnit 5, Go's testing tools, and Playwright. Fault injection or chaos testing (for example Toxiproxy). Contract testing (for example Pact) or tests generated from API definitions. NATS or other messaging systems; Keycloak; HashiCorp Vault. Big data platforms: Hadoop/HDFS, Hive, Ozone, Apache Iceberg, Spark, and cloud object storage (S3, ADLS, GCS). Kerberos and TLS configuration. Observability tools such as OpenTelemetry and Grafana. Gradle and Bazel. Basic performance and load testing. Experience with enterprise customers, particularly in financial services. Location Hybrid working; at least 3 days in our Belfast office. About Cirata We are new company with over 45 patents and 15+ years of data science expertise. We specialize in accelerating data-driven revenue growth by automating data transfer and integration to modern cloud analytics and AI platforms without downtime or disruption. With Cirata, data leaders can leverage the power of AI and analytics across their entire enterprise data estate to freely choose analytics technologies, avoid vendor, platform, or cloud lock-in while making AI and analytics faster, cheaper, and more flexible. Cirata’s portfolio of products and technology solutions make strategic adoption of modern data analytics efficient, automated, and risk-free. V isit https://cirata.com/.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-22T12:39:55.469Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 61,
+        "reasons": [
+          "Java",
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "3dd690f26cec198e7c1f": {
+      "title": "Expert Software Quality Engineer",
+      "company": "iPipeline",
+      "url": "https://hiringcafe.com/job/expert-software-quality-engineer-ipipeline-cheltenham-england-e98b3ibisv8c5870",
+      "verified": false,
+      "location": "Cheltenham, England, United Kingdom",
+      "employment": "Full Time",
+      "datePosted": "2026-12-15T16:33:29.787Z",
+      "description": "As a global market leader, iPipeline combines technology, innovation, and expertise to deliver ground-breaking, award-winning software solutions that transform the life insurance, financial services, and protection industries. With one of the industry’s largest data sets, we help advisors/advisers and agents to transform paper and manual operations into a secure, seamless digital experience – from proposal to commission– so they can help better secure the financial futures of their clients. At iPipeline, you’ll play a major role in helping us to provide best-in-class, transformative solutions. We’re passionate, creative, and innovative, and together as a team, we continually strive to advance, accelerate, and expand the reach of our technology. We value different perspectives and are committed to creating an environment that embraces diverse backgrounds and fosters inclusion. We’re proud that we’ve been recognized as a repeat winner of various industry awards, demonstrating our excellence and highlighting us as a top workplace in both the US and the UK. We believe that the culture we’ve built for our nearly 900 employees around the world is exceptional -- and we’ve created a place where our employees love to come to work, every single day. Come join our team! About iPipeline Founded in 1995, iPipeline operates as a business unit of Roper Technologies (Nasdaq: ROP), a constituent of the Nasdaq 100, S&P 500®, and Fortune 1000® indices. iPipeline is a leading global provider of comprehensive and integrated digital solutions for the life insurance and financial services industries in North America, and life insurance and pensions industries in the UK. We couple one of the most expansive digital and automated platforms with one of the industry’s largest data libraries to accelerate, automate, and simplify various applications, processes, and workflows – from quote to commission – with seamless integration. Our vision is to help everyone achieve lasting financial security by delivering innovative solutions that connect, simplify, and transform the industry. iPipeline is proud to be an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to gender, race, color, religious creed, national origin, age, sexual orientation, gender identity, physical or mental disability, and/or protected veteran status . We are committed to building a supportive and inclusive environment for all employees. This is an office-based position. The Expert Quality Engineer is responsible for leading test strategy and automation initiatives, applying advanced testing methodologies, and improving test processes. This role handles complex, cross-functional testing efforts and provides leadership within the testing team. Expert Quality Engineers also play a key role in project-wide reviews, contributing their expertise to architectural decisions and design discussions. Test Planning and Strategy Development: Lead the design and implementation of comprehensive test plans and strategies for complex projects. Define testing methodologies and approaches for automated and manual testing. Ensure test strategies align with architectural decisions and high-level project objectives. Test Automation and Execution: Lead the development of sophisticated automation frameworks for large-scale projects. Continuously enhance and evolve the automation infrastructure to support new testing requirements. Provide technical expertise and mentorship to less experienced engineers in automation best practices. Defect Identification and Resolution: Take ownership and drive resolution of the most critical and complex defects. Drive defect resolution processes, ensuring minimal impact on timelines and product quality. Analyze trends in defect data to recommend improvements in the development or testing processes. Collaboration and Communication: Lead communication efforts with stakeholders to ensure alignment between testing, development, and business teams. Provide expert recommendations during project reviews, helping to refine test plans and strategies. Mentor less experienced engineers and foster a collaborative approach to problem-solving across teams. Continuous Improvement and Process Optimization: Drive process improvements by implementing innovative testing techniques and tools. Mentor less experienced engineers in the application of process optimization techniques. Lead retrospectives and post-mortems to extract valuable lessons and apply them to future projects. Advanced Test Strategy and Architecture: Ability to define and implement testing methodologies that span multiple teams or systems, ensuring thorough coverage. Test Automation Frameworks: Ability to design, build, and maintain advanced test automation frameworks that support multiple platforms or environments. Expertise in scaling automation frameworks for large projects, ensuring they are maintainable and efficient. Deep understanding of CI/CD pipelines and integrating automated tests into them (e.g., Jenkins, CircleCI). Defect Diagnosis and Resolution: Expert proficiency in diagnosing complex defects and providing actionable insights for their resolution. Experience in collaborating with developers to address defects and ensure quality is maintained throughout the development lifecycle. Cross-Functional Leadership: Ability to coordinate testing efforts across multiple platforms, ensuring testing objectives are met on time and within scope. Expertise in defining quality metrics, test reporting, and ensuring that these metrics align with project goals. Programming Skills: Proficient in writing and maintaining automated test scripts in one or more programming languages (Java, Python, JavaScript). Understanding of test-driven development (TDD) or behavior-driven development (BDD) practices. Security, Performance, and Scalability Testing: Experience in non-functional testing, including conducting security, performance, and scalability testing using tools such as OWASP ZAP, JMeter, or LoadRunner. Ability to implement and integrate security and performance testing into the development cycle. Mentorship and Process Improvement: Ability to mentor less experienced engineers and share best practices for test automation, performance testing, and defect resolution. Experience in improving testing processes, proposing and implementing new testing methodologies or tools. Typically requires a bachelor's degree in Computer Science, Information Technology, Software Engineering or a related field (or international equivalent). Typically requires 6+ years of experience in quality engineering, with proven expertise in test strategy, automation, and performance testing. Leadership experience in driving test efforts for complex systems or cross-functional projects. Advanced Testing Techniques: Deep understanding of advanced testing methodologies such as TDD, BDD, security testing, and performance/load testing. Testing Tools: Proficiency in a wide range of testing tools and technologies (e.g., JMeter, Selenium, Postman). Problem Resolution: Strong skills in diagnosing complex defects and providing actionable solutions to development teams. Strategic Thinking: Ability to align testing strategies with organizational goals and ensure that quality practices scale with business needs. Risk Management: Ability to identify, assess, and mitigate risks related to software quality. C ontinuous Improvement: Ability to drive process improvements and optimize testing practices across the organization. Professional certifications (e.g., ISTQB Expert Level, Agile Testing certifications) preferred.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-22T12:39:55.469Z",
+      "lastSeen": "2026-12-22T12:39:55.469Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 72,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "BDD / Cucumber",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -6046,51 +6111,6 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
-    },
-    {
-      "source": "Certa",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hims-and-hers",
-      "status": "ok",
-      "count": 3
-    },
-    {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Marex",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "idataraya",
-      "status": "ok",
-      "count": 0
     },
     {
       "source": "Brankas",
@@ -6153,6 +6173,41 @@
       "count": 0
     },
     {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Marex",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "idataraya",
+      "status": "ok",
+      "count": 0
+    },
+    {
       "source": "HiringCafe",
       "status": "ok",
       "count": 5
@@ -6163,62 +6218,62 @@
       "count": 9
     },
     {
-      "source": "Search: Jakarta|QA Engineer",
+      "source": "Search: Singapore|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|QA Automation Engineer",
+      "source": "Search: Singapore|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|SDET",
-      "status": "ok",
-      "count": 9
-    },
-    {
-      "source": "Search: Jakarta|Software Tester",
+      "source": "Search: Singapore|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|Test Engineer",
+      "source": "Search: Singapore|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|Software Engineer in Test",
+      "source": "Search: Singapore|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|QA Engineer",
+      "source": "Search: Singapore|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|QA Automation Engineer",
+      "source": "Search: Malaysia|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|SDET",
-      "status": "ok",
-      "count": 9
-    },
-    {
-      "source": "Search: Indonesia remote|Software Tester",
+      "source": "Search: Malaysia|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|Test Engineer",
+      "source": "Search: Malaysia|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|Software Engineer in Test",
+      "source": "Search: Malaysia|Software Tester",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Malaysia|Test Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Malaysia|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6323,6 +6378,51 @@
       "count": 0
     },
     {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Delivery Hero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: Cermati",
       "status": "ok",
       "count": 1
@@ -6358,51 +6458,6 @@
       "count": 1
     },
     {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "Detail: Rwazi, Inc.",
       "status": "ok",
       "count": 1
@@ -6414,8 +6469,8 @@
     },
     {
       "source": "Detail: Welo Global",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "message": "HTTP 404"
     },
     {
       "source": "Detail: BTSE",
@@ -6444,31 +6499,6 @@
     },
     {
       "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: jobs.lever.co",
       "status": "ok",
       "count": 1
     }
