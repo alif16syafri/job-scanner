@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T01:22:42.051Z",
-  "searchCursor": 48,
-  "hiringCafeCursor": 10,
-  "employerCursor": 22,
+  "updatedAt": "2026-12-23T12:16:39.800Z",
+  "searchCursor": 60,
+  "hiringCafeCursor": 11,
+  "employerCursor": 34,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Cermati"
       ],
@@ -412,13 +412,13 @@
       "title": "Automation QA Engineer",
       "company": "PayPay",
       "location": "Hybrid",
-      "description": "<h2>&nbsp;</h2> <h2><span style=\"text-decoration: underline;\"><strong><img style=\"max-width: 100%;\" src=\"https://i.imgur.com/fcciXL4.jpg\" alt=\"\" width=\"300\"></strong></span></h2> <h2 class=\"col-sm-9 col-12 content\"><strong>About PayPay</strong></h2> <div class=\"col-sm-9 col-12 content\"> <p>PayPay is a FinTech company that has grown to over 76M (as of November 2026) users since its launch in 2018. Our team is hugely diverse with members from over 50 different countries.</p> <p><strong>OUR VISION IS UNLIMITED_</strong></p> <p>We dare to believe that we do not need a clear vision to create a future beyond our imagination. PayPay will always stay true to our roots and realize a vision (future) that no one else can imagine by constantly taking risks and challenging ourselves. With this mindset, you will be presented with new and exciting opportunities on a daily basis and have the opportunity to grow and reach new dimensions that you could never have imagined. We are looking for people who can embrace this challenge, refresh the product at breakneck speed and promote PayPay with professionalism and passion.</p> <p>※ Please note that you cannot apply or be selected in parallel with PayPay Corporation, PayPay Card Corporation and PayPay Securities Corporation.</p> </div> <h2>&nbsp;</h2> <p><iframe src=\"https://www.youtube.com/embed/hwHBs9V_a4I?si=p-tFLv6DVVsnjCKv\" width=\"301\" height=\"169\"></iframe><iframe src=\"https://www.youtube.com/embed/DxDjFTeyYaU\" width=\"301\" height=\"169\"></iframe></p> <h3><strong>Team Missions</strong></h3> <p>Serving as an autonomous QA organization in Product Group.</p> <ul> <li>To improve the overall quality of PayPay products and services</li> <li>To develop PayPay quality standards and best practices</li> <li>To gain trust in quality from PayPay Users and Merchants</li> </ul> <h2><span style=\"text-decoration: underline;\"><strong>Job Description</strong></span></h2> <h3><strong>Main Responsibilities</strong></h3> <ul> <li>Analyze testing requirements to develop comprehensive test scenarios for various test levels.</li> <li>Design and create detailed test cases that validate conformance to functional and non-functional requirements.</li> <li>Prepare and manage essential test data, tools, and environments for test execution.</li> <li>Execute test cases and scripts, meticulously documenting results.</li> <li>Log, track, and verify defects, ensuring accurate documentation and timely resolution.</li> <li>Collect, organize, and analyze test results to provide thorough reports on all QA activities.</li> <li>Analyze testing outcomes and recommend effective solutions for identified issues.</li> <li>Maintain and update comprehensive test documentation, ensuring coverage for new features and robust regression testing.</li> <li>Support knowledge management and foster collaboration by actively participating in testing discussions and contributing to continuous improvement through lessons learned.</li> <li>Act as a Subject Matter Expert (SME) for designated modules, providing critical domain knowledge and support to the QA team.</li> <li>Provide guidance and support to junior QA engineers, including onboarding and training.</li> <li>Leverage AI tools such as NotebookLM, Gemini, Cursor AI, GitHub Copilot, and OpenAI APIs to accelerate test case design, automation, and exploratory testing.</li> <li>Apply prompt engineering and RAG (Retrieval-Augmented Generation) techniques to validate LLM-driven applications, ensuring accuracy, reliability, and robustness.</li> <li>Work with OpenAI keys, LLM models, and MCP server integrations, automating API-based interactions and securing AI workflows.</li> <li>Test and monitor AI/ML systems for issues such as bias, drift, hallucinations, and performance deviations.</li> </ul> <h3>Qualifications</h3> <ul> <li>Minimum 5+ years of experience in developing, executing, and maintaining automated test cases for mobile applications, web applications, and/or APIs.</li> <li>Proven professional experience with at least one of the following automation frameworks/tools: Appium (for mobile), Selenium (for web), or Rest-Assured (for APIs).</li> <li>Proficient in utilizing Cucumber for defining and executing test cases.</li> <li>Well-versed in Continuous Integration/Continuous Deployment (CI/CD) tools such as Jenkins, Bitrise, or similar platforms.</li> <li>Basic understanding of microservices architecture and its associated testing challenges.</li> <li>Strong ability to analyze technical requirements, design comprehensive test strategies, and create detailed, effective test cases.</li> <li>Exceptional analytical and problem-solving skills, coupled with a meticulous attention to detail.</li> <li>Excellent communication skills, a team-oriented mindset, and the ability to work effectively both independently and collaboratively.</li> <li>Hands-on experience with AI productivity tools (NotebookLM, Gemini, Cursor AI, GitHub Copilot).</li> <li>Knowledge of OpenAI API usage, key management, embeddings, and LLM integration workflows.</li> <li>Familiarity with MCP server concepts and their integration in test automation pipelines.</li> <li>Understanding of AI system validation techniques, including testing for bias, hallucinations, drift, and robustness.</li> </ul> <h3>Preferred Qualifications</h3> <ul> <li>ISTQB or an equivalent QA certification.</li> <li>Experience working in Agile or other fast-paced development environments.</li> <li>Familiarity with the financial or payments domain is highly desirable.</li> <li>Experience in proposing and standardizing QA processes, with a proven ability to collaborate effectively with cross-functional teams.</li> <li>Experience in designing and executing performance tests using tools such as Gatling, wrk, or JMeter.</li> <li>Familiarity with Docker and Kubernetes for containerization and orchestration.</li> <li>Experience with bash or other command-line interface (CLI) scripting.</li> <li>Coding experience in building web or mobile-based applications.</li> <li>A strong sense of curiosity and a passion for continuously learning new technologies are definite plusses!</li> </ul> <h3><strong>PayPay 5 senses</strong></h3> <ul> <li>Please refer <a href=\"https://speakerdeck.com/paypaycorporation/e1f1b5f41d8b3b6f7982ed4ca7619d58\" target=\"_blank\">PayPay 5 senses </a>to learn what we value at work</li> </ul> <hr> <h2><span style=\"text-decoration: underline;\"><strong>Working Conditions&nbsp;</strong></span></h2> <h4 id=\"id-求人票テンプレート一覧-EmploymentStatus\">Employment Status</h4> <ul> <li>Full Time</li> </ul> <p>&nbsp;</p> <h4 id=\"id-求人票テンプレート一覧-OfficeLocation\">Office Location</h4> <ul> <li>Hybrid Workstyle<br>※ You will be expected to work in the office, in alignment with organizational guidelines and team objectives.</li> </ul> <p>&nbsp;</p> <h4 id=\"id-求人票テンプレート一覧-WorkHours\">Work Hours</h4> <ul> <li>Super Flex Time (No Core Time)</li> <li>In principle, 9:00am-5:45pm (actual working hours: 7h45m + 1h break)</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Holidays\">Holidays</h4> <ul> <li>Every Sat/Sun/National holidays (In Japan)/New Year's break/Company-designated Special days</li> </ul> <p><strong>Paid leave</strong></p> <ul> <li>Annual leave (up to 14 days in the first year, granted proportionally according to the month of employment. Can be used from the date of hire)</li> <li>Personal leave (5 days each year, granted proportionally according to the month of employment)<br>＊PayPay's own special paid leave system, which can be used to attend to illnesses, injuries, hospital visits, etc., of the employee, family members, pets, etc.</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Salary\">Salary</h4> <ul> <li>Annual salary paid in 12 installments (monthly)</li> <li>Based on skills, experience, and abilities</li> <li>Reviewed once a year</li> <li>Late overtime allowance<br><br>※Payroll payment can be changed to digital salary payment “PayPay Paycheck” for an amount set by you</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Benefits\">Benefits</h4> <ul> <li>Social Insurance (health insurance, employee pension, employment insurance and compensation insurance)</li> <li>401K</li> <li>Translation/Interpretation support</li> <li>VISA sponsor + Relocation support</li> </ul><div class=\"content-conclusion\"><hr> <p><strong>Other Information:</strong></p> <ul> <li><a href=\"https://insideout.paypay.ne.jp/\" target=\"_blank\">PayPay Inside-Out (Corporate Blog) /JP</a></li> <li><a href=\"https://insideout.paypay.ne.jp/en/\" target=\"_blank\">PayPay Inside-out (Corporate Blog) /ENG</a></li> <li><a href=\"https://blog.paypay.ne.jp/\" target=\"_blank\">PayPay Product Blog&nbsp;/JP</a></li> <li><a href=\"https://blog.paypay.ne.jp/en/\" target=\"_blank\">PayPay Product Blog /ENG</a></li> <li><a href=\"https://www.youtube.com/watch?v=IU0zLh1Qnuk\">PIVOT動画：【PayPayが仕掛ける金融革命】</a></li> </ul></div>",
+      "description": "<h2>&nbsp;</h2> <h2><span style=\"text-decoration: underline;\"><strong><img style=\"max-width: 100%;\" src=\"https://i.imgur.com/fcciXL4.jpg\" alt=\"\" width=\"300\"></strong></span></h2> <h2 class=\"col-sm-9 col-12 content\"><strong>About PayPay</strong></h2> <div class=\"col-sm-9 col-12 content\"> <p>PayPay is a FinTech company that has grown to over 76M (as of November 2026) users since its launch in 2018. Our team is hugely diverse with members from over 50 different countries.</p> <p><strong>OUR VISION IS UNLIMITED_</strong></p> <p>We dare to believe that we do not need a clear vision to create a future beyond our imagination. PayPay will always stay true to our roots and realize a vision (future) that no one else can imagine by constantly taking risks and challenging ourselves. With this mindset, you will be presented with new and exciting opportunities on a daily basis and have the opportunity to grow and reach new dimensions that you could never have imagined. We are looking for people who can embrace this challenge, refresh the product at breakneck speed and promote PayPay with professionalism and passion.</p> <p>※ Please note that you cannot apply or be selected in parallel with PayPay Corporation, PayPay Card Corporation and PayPay Securities Corporation.</p> </div> <h2>&nbsp;</h2> <p><iframe src=\"https://www.youtube.com/embed/hwHBs9V_a4I?si=p-tFLv6DVVsnjCKv\" width=\"301\" height=\"169\"></iframe><iframe src=\"https://www.youtube.com/embed/DxDjFTeyYaU\" width=\"301\" height=\"169\"></iframe></p> <h3><strong>Team Missions</strong></h3> <p>Serving as an autonomous QA organization in Product Group.</p> <ul> <li>To improve the overall quality of PayPay products and services</li> <li>To develop PayPay quality standards and best practices</li> <li>To gain trust in quality from PayPay Users and Merchants</li> </ul> <h2><span style=\"text-decoration: underline;\"><strong>Job Description</strong></span></h2> <h3><strong>Main Responsibilities</strong></h3> <ul> <li>Analyze testing requirements to develop comprehensive test scenarios for various test levels.</li> <li>Design and create detailed test cases that validate conformance to functional and non-functional requirements.</li> <li>Prepare and manage essential test data, tools, and environments for test execution.</li> <li>Execute test cases and scripts, meticulously documenting results.</li> <li>Log, track, and verify defects, ensuring accurate documentation and timely resolution.</li> <li>Collect, organize, and analyze test results to provide thorough reports on all QA activities.</li> <li>Analyze testing outcomes and recommend effective solutions for identified issues.</li> <li>Maintain and update comprehensive test documentation, ensuring coverage for new features and robust regression testing.</li> <li>Support knowledge management and foster collaboration by actively participating in testing discussions and contributing to continuous improvement through lessons learned.</li> <li>Act as a Subject Matter Expert (SME) for designated modules, providing critical domain knowledge and support to the QA team.</li> <li>Provide guidance and support to junior QA engineers, including onboarding and training.</li> <li>Leverage AI tools such as NotebookLM, Gemini, Cursor AI, GitHub Copilot, and OpenAI APIs to accelerate test case design, automation, and exploratory testing.</li> <li>Apply prompt engineering and RAG (Retrieval-Augmented Generation) techniques to validate LLM-driven applications, ensuring accuracy, reliability, and robustness.</li> <li>Work with OpenAI keys, LLM models, and MCP server integrations, automating API-based interactions and securing AI workflows.</li> <li>Test and monitor AI/ML systems for issues such as bias, drift, hallucinations, and performance deviations.</li> </ul> <h3>Qualifications</h3> <ul> <li>Minimum 5+ years of experience in developing, executing, and maintaining automated test cases for mobile applications, web applications, and/or APIs.</li> <li>Proven professional experience with at least one of the following automation frameworks/tools: Appium (for mobile), Selenium (for web), or Rest-Assured (for APIs).</li> <li>Proficient in utilizing Cucumber for defining and executing test cases.</li> <li>Well-versed in Continuous Integration/Continuous Deployment (CI/CD) tools such as Jenkins, Bitrise, or similar platforms.</li> <li>Basic understanding of microservices architecture and its associated testing challenges.</li> <li>Strong ability to analyze technical requirements, design comprehensive test strategies, and create detailed, effective test cases.</li> <li>Exceptional analytical and problem-solving skills, coupled with a meticulous attention to detail.</li> <li>Excellent communication skills, a team-oriented mindset, and the ability to work effectively both independently and collaboratively.</li> <li>Hands-on experience with AI productivity tools (NotebookLM, Gemini, Cursor AI, GitHub Copilot).</li> <li>Knowledge of OpenAI API usage, key management, embeddings, and LLM integration workflows.</li> <li>Familiarity with MCP server concepts and their integration in test automation pipelines.</li> <li>Understanding of AI system validation techniques, including testing for bias, hallucinations, drift, and robustness.</li> </ul> <h3>Preferred Qualifications</h3> <ul> <li>ISTQB or an equivalent QA certification.</li> <li>Experience working in Agile or other fast-paced development environments.</li> <li>Familiarity with the financial or payments domain is highly desirable.</li> <li>Experience in proposing and standardizing QA processes, with a proven ability to collaborate effectively with cross-functional teams.</li> <li>Experience in designing and executing performance tests using tools such as Gatling, wrk, or JMeter.</li> <li>Familiarity with Docker and Kubernetes for containerization and orchestration.</li> <li>Experience with bash or other command-line interface (CLI) scripting.</li> <li>Coding experience in building web or mobile-based applications.</li> <li>A strong sense of curiosity and a passion for continuously learning new technologies are definite plusses!</li> </ul> <h3><strong>PayPay 5 senses</strong></h3> <ul> <li>Please refer <a href=\"https://about.paypay.ne.jp/career/en/work-style/\" target=\"_blank\">PayPay 5 senses </a>to learn what we value at work</li> </ul> <hr> <h2><span style=\"text-decoration: underline;\"><strong>Working Conditions&nbsp;</strong></span></h2> <h4 id=\"id-求人票テンプレート一覧-EmploymentStatus\">Employment Status</h4> <ul> <li>Full Time</li> </ul> <p>&nbsp;</p> <h4 id=\"id-求人票テンプレート一覧-OfficeLocation\">Office Location</h4> <ul> <li>Hybrid Workstyle<br>※ You will be expected to work in the office, in alignment with organizational guidelines and team objectives.</li> </ul> <p>&nbsp;</p> <h4 id=\"id-求人票テンプレート一覧-WorkHours\">Work Hours</h4> <ul> <li>Super Flex Time (No Core Time)</li> <li>In principle, 9:00am-5:45pm (actual working hours: 7h45m + 1h break)</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Holidays\">Holidays</h4> <ul> <li>Every Sat/Sun/National holidays (In Japan)/New Year's break/Company-designated Special days</li> </ul> <p><strong>Paid leave</strong></p> <ul> <li>Annual leave (up to 14 days in the first year, granted proportionally according to the month of employment. Can be used from the date of hire)</li> <li>Personal leave (5 days each year, granted proportionally according to the month of employment)<br>＊PayPay's own special paid leave system, which can be used to attend to illnesses, injuries, hospital visits, etc., of the employee, family members, pets, etc.</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Salary\">Salary</h4> <ul> <li>Annual salary paid in 12 installments (monthly)</li> <li>Based on skills, experience, and abilities</li> <li>Reviewed once a year</li> <li>Late overtime allowance<br><br>※Payroll payment can be changed to digital salary payment “PayPay Paycheck” for an amount set by you</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Benefits\">Benefits</h4> <ul> <li>Social Insurance (health insurance, employee pension, employment insurance and compensation insurance)</li> <li>401K</li> <li>Translation/Interpretation support</li> <li>VISA sponsor + Relocation support</li> </ul><div class=\"content-conclusion\"><hr> <p><strong>Other Information:</strong></p> <ul> <li><a href=\"https://insideout.paypay.ne.jp/\" target=\"_blank\">PayPay Inside-Out (Corporate Blog) /JP</a></li> <li><a href=\"https://insideout.paypay.ne.jp/en/\" target=\"_blank\">PayPay Inside-out (Corporate Blog) /ENG</a></li> <li><a href=\"https://blog.paypay.ne.jp/\" target=\"_blank\">PayPay Product Blog&nbsp;/JP</a></li> <li><a href=\"https://blog.paypay.ne.jp/en/\" target=\"_blank\">PayPay Product Blog /ENG</a></li> <li><a href=\"https://www.youtube.com/watch?v=IU0zLh1Qnuk\">PIVOT動画：【PayPayが仕掛ける金融革命】</a></li> </ul></div>",
       "url": "https://job-boards.greenhouse.io/paypay/jobs/4090172004",
       "verified": true,
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "PayPay"
       ],
@@ -447,13 +447,13 @@
       "title": "Full Stack QA Engineer / フルスタックQAエンジニア",
       "company": "PayPay",
       "location": "Hybrid",
-      "description": "<p><span style=\"text-decoration: underline;\"><strong><img style=\"max-width: 100%;\" src=\"https://i.imgur.com/GF7HrSj.jpg\" alt=\"\" width=\"300\"></strong></span></p> <div class=\"col-sm-9 col-12 content\"> <h2 class=\"col-sm-9 col-12 content\"><strong>About PayPay</strong></h2> <div class=\"col-sm-9 col-12 content\"> <p>PayPay is a FinTech company that has grown to over 76M (as of November 2026) users since its launch in 2018. Our team is hugely diverse with members from over 50 different countries.</p> <p><strong>OUR VISION IS UNLIMITED_ </strong></p> <p>We dare to believe that we do not need a clear vision to create a future beyond our imagination. PayPay will always stay true to our roots and realize a vision (future) that no one else can imagine by constantly taking risks and challenging ourselves. With this mindset, you will be presented with new and exciting opportunities on a daily basis and have the opportunity to grow and reach new dimensions that you could never have imagined. We are looking for people who can embrace this challenge, refresh the product at breakneck speed and promote PayPay with professionalism and passion.<br>※ Please note that you cannot apply or be selected in parallel with PayPay Corporation, PayPay Card Corporation and PayPay Securities Corporation.</p> <p>2018年にサービスを開始してから約8年でユーザー数7600万人を突破したフィンテック企業であるPayPayは約50か国の国と地域から集まった多様なメンバーで構成されています。</p> <p><strong>OUR VISION IS UNLIMITED_</strong></p> <div class=\"col-sm-9 col-12 content\"> <p>我々は自分たちの想像を超える未来を創るためにあえて明確なビジョンは必要ないと考えています。常にDay1であるスタンスを忘れずに、誰もが想像できないようなビジョン（未来）を実現していくのがPayPayです。<br>この壮大なビジョンに前向きに取り組み、他社に真似できない圧倒的なスピードでプロダクトを磨き上げ、日本のキャッシュレス決済、またそれを使用した金融ライフプラットフォームとしての普及を一気に推進することにプロフェッショナルとして情熱を持って取り組み、自ら課題発見し、周囲と協力して新しい価値創出を共に推進する仲間を募集します。</p> <p>※ PayPay株式会社へご応募いただく際にはPayPayカード株式会社、PayPay証券株式会社へ併願応募はご遠慮いただいております。ご了承ください。</p> </div> </div> <div class=\"col-sm-9 col-12 content\">&nbsp;</div> <div class=\"col-sm-9 col-12 content\"><iframe src=\"https://www.youtube.com/embed/hwHBs9V_a4I?si=p-tFLv6DVVsnjCKv\" width=\"301\" height=\"169\"></iframe><iframe src=\"https://www.youtube.com/embed/DxDjFTeyYaU\" width=\"301\" height=\"169\"></iframe></div> </div> <div class=\"col-sm-9 col-12 content\">&nbsp;</div> <h2><span style=\"text-decoration: underline;\"><strong>Job Description</strong></span></h2> <h3>About the Organization/Team・組織/チームについて</h3> <p>The team you will join primarily leads projects related to the renewal of our banking systems. Our in-house engineers take the lead in driving initiatives from scratch — from initial planning and design through to hands-on coding. As a newly established team, you will have the unique opportunity to help shape our development standards and build the engineering environment together from the ground up.<br><br><strong>※ After joining the company, you are expected to be seconded to PayPay Bank as a member of the above project.</strong></p> <p>配属先組織は、銀行システムリニューアルに関わるプロジェクトをメインに進めています。<br>自社エンジニアが中心となって、イチから企画・設計、さらにコーディングまで行います。新しい組織なため自分たちで開発ルールや環境を一緒に作り出すことができます。<br><strong><br>※入社後に上記プロジェクトメンバーとしてPayPay銀行への出向を予定しています。</strong></p> <h3>&nbsp;</h3> <h3>Team Missions・私たちのミッション</h3> <p>Serving as an autonomous QA organization in Product Group</p> <ul> <li>To improve the overall quality of PayPay products and services</li> <li>To develop PayPay quality standards and best practices</li> <li>To gain trust in quality from PayPay Users and Merchants</li> </ul> <p>プロダクトグループにおける独立したQA組織としての役割を担う</p> <ul> <li>PayPayのプロダクトおよびサービス全体の品質向上を推進する</li> <li>PayPayの品質基準およびベストプラクティスを策定・確立する</li> <li>PayPayユーザーおよび加盟店から品質に対する信頼を獲得する</li> </ul> <p>&nbsp;</p> <h3>Job Responsibilities・役割と責任</h3> <ul> <li>Analyze testing requirements to develop comprehensive test scenarios for various test levels</li> <li>Design and create detailed test cases that validate conformance to functional and non-functional requirements</li> <li>Prepare and manage essential test data, tools, and environments for test execution</li> <li>Execute test cases and scripts, meticulously documenting results</li> <li>Drive quality improvement with a strong focus on test automation, while also taking ownership of comprehensive validation activities that include manual testing</li> <li>Log, track, and verify defects, ensuring accurate documentation and timely resolution</li> <li>Collect, organize, and analyze test results to provide thorough reports on all QA activities</li> <li>Analyze testing outcomes and recommend effective solutions for identified issues</li> <li>Maintain and update comprehensive test documentation, ensuring coverage for new features and robust regression testing</li> <li>Support knowledge management and foster collaboration by actively participating in testing discussions and contributing to continuous improvement through lessons learned</li> <li>Act as a Subject Matter Expert (SME) for designated modules, providing critical domain knowledge and support to the QA team</li> <li>Provide guidance and support to junior QA engineers, including onboarding and training</li> <li>Leverage AI tools such as NotebookLM, Gemini, Cursor AI, GitHub Copilot, and OpenAI APIs to accelerate test case design, automation, and exploratory testing</li> <li>Apply prompt engineering and RAG (Retrieval-Augmented Generation) techniques to validate LLM-driven applications, ensuring accuracy, reliability, and robustness</li> <li>Work with OpenAI keys, LLM models, and MCP server integrations, automating API-based interactions and securing AI workflows</li> <li>Test and monitor AI/ML systems for issues such as bias, drift, hallucinations, and performance deviations<br><br></li> <li>各テストレベルに応じた包括的なテストシナリオを策定するため、テスト要件の分析を行います</li> <li>機能要件および非機能要件への適合性を検証する詳細なテストケースの設計・作成を行います</li> <li>テスト実行に必要なテストデータ、ツール、環境の準備および管理を行います</li> <li>テストケースおよびテストスクリプトを実行し、結果を正確に記録します</li> <li>自動化を中心に品質向上を推進しつつ、手動テストも含めた包括的な検証活動を担います</li> <li>不具合の記録・追跡・検証を行い、正確なドキュメント化と迅速な解決を確実にします</li> <li>テスト結果を収集・整理・分析し、QA活動全体に関する包括的なレポートを作成します</li> <li>テスト結果を分析し、特定された課題に対する効果的な解決策を提案します</li> <li>新機能への対応および堅牢な回帰テストを担保するため、テストドキュメントの整備・更新を行います</li> <li>テストに関するディスカッションへ積極的に参加し、ナレッジ共有や振り返りを通じて継続的な改善を推進します</li> <li>担当モジュールにおけるSubject Matter Expert（SME）として、専門知識を活かしQAチームを支援します</li> <li>ジュニアQAエンジニアに対するオンボーディングやトレーニングを含め、指導・サポートを行います</li> <li>NotebookLM、Gemini、Cursor AI、GitHub Copilot、OpenAI APIなどのAIツールを活用し、テストケース設計・自動化・探索的テストを効率化します</li> <li>プロンプトエンジニアリングおよびRAG（Retrieval-Augmented Generation）手法を活用し、LLMを活用したアプリケーションの正確性・信頼性・堅牢性を検証します</li> <li>OpenAIのAPIキー管理、LLMモデル、およびMCPサーバー連携を扱い、APIベースのインタラクションの自動化とAIワークフローの安全性を確保します</li> <li>バイアス、ドリフト、ハルシネーション、性能劣化などの観点からAI／MLシステムのテストおよび監視を行います</li> </ul> <p>&nbsp;</p> <h3>Attractiveness of This Position・本ポジションの魅力</h3> <ul> <li>Gain experience from the design to the introduction of a new system renewal</li> <li>Opportunity to collaboratively build a new organization and environment</li> <li>Acquire high-level planning and proposal capabilities through supporting top management's decision-making and high-level coordination with various departments and affiliated companies, including PayPay</li> <li>Gain frontline work experience in the industry at a company aiming to provide unprecedented financial services during a transformative period in the financial industry</li> <li>Ability to leverage PayPay's service and user base<br><br></li> <li>システムリニューアルの設計から導入まで経験できる</li> <li>新しい組織・環境を一緒に作り上げることができる</li> <li>経営トップの意思決定サポートや各部門・PayPayを始めとした関係会社とのハイレベルな調整を通じ、高い視点に立った企画立案能力を獲得することができる</li> <li>金融業界の変革期のなかで、これまでにない金融サービスの提供を目指す当社において、業界の最前線にて業務経験を積むことができる</li> <li>PayPayのサービス・ユーザー基盤を活用できる</li> </ul> <p>&nbsp;</p> <h3>Project Examples・プロジェクト事例</h3> <ul> <li>Application development for new services and improvements to existing services:<br>・Account opening linked with LINE, inquiry chat<br>・PayPay mini-app integration<br>・Expansion of cardless ATM usage<br>・Improvement of account opening processes<br>・Improvement of various loan services, etc.<br><br></li> <li>新サービスから既存サービスの改善におけるアプリケーション開発を行います。<br>・LINE連携した口座開設、問い合わせチャット<br>・PayPayミニアプリ連携<br>・カードレスATMの利用拡大<br>・口座開設処理の改善<br>・各種ローンサービスの改善 など</li> </ul> <p>&nbsp;</p> <h3>Required Experience/Skills・必要な経験/スキル</h3> <ul> <li>Minimum 3+ years of experience in developing, executing, and maintaining automated test cases for mobile applications, web applications, and/or APIs</li> <li>Proven professional experience with at least one of the following automation frameworks/tools: Appium (for mobile), Playwright/Selenium (for web), or Rest-Assured (for APIs)</li> <li>Proficient in utilizing Cucumber for defining and executing test cases</li> <li>Well-versed in Continuous Integration/Continuous Deployment (CI/CD) tools such as Github actions, Bitrise, or similar platforms</li> <li>Basic understanding of microservices architecture and its associated testing challenges</li> <li>Strong ability to analyze technical requirements, design comprehensive test strategies, and create detailed, effective test cases</li> <li>Exceptional analytical and problem-solving skills, coupled with a meticulous attention to detail</li> <li>Excellent communication skills, a team-oriented mindset, and the ability to work effectively both independently and collaboratively</li> <li>Hands-on experience with AI productivity tools (NotebookLM, Gemini, Cursor AI, GitHub Copilot)</li> <li>Knowledge of OpenAI API usage, key management, embeddings, and LLM integration workflows</li> <li>Familiarity with MCP server concepts and their integration in test automation pipelines</li> <li>Understanding of AI system validation techniques, including testing for bias, hallucinations, drift, and robustness</li> <li>Business level of English<br><br></li> <li>モバイルアプリケーション、Webアプリケーション、および／またはAPIにおける自動テストケースの設計・実行・保守に関する実務経験3年以上</li> <li>以下のいずれかの自動化フレームワーク／ツールを用いた実務経験：Appium（モバイル向け）、Selenium（Web向け）、Rest-Assured（API向け）</li> <li>Cucumberを用いたテストケースの定義および実行に関する知識・経験</li> <li>Jenkins、BitriseなどのCI/CDツール、または同等のプラットフォームに関する十分な理解</li> <li>マイクロサービスアーキテクチャの基礎知識およびそれに伴うテスト上の課題への理解</li> <li>技術要件を分析し、包括的なテスト戦略を設計し、詳細かつ効果的なテストケースを作成する高い能力</li> <li>優れた分析力および問題解決能力、ならびに細部にまで注意を払う姿勢</li> <li>高いコミュニケーション能力とチーム志向を持ち、独立しても協働でも効果的に業務を遂行できる能力</li> <li>AI系生産性向上ツール（NotebookLM、Gemini、Cursor AI、GitHub Copilotなど）の実務使用経験</li> <li>OpenAI APIの利用、キー管理、Embedding、およびLLM統合ワークフローに関する知識</li> <li>MCPサーバーの概念およびテスト自動化パイプラインへの統合に関する理解</li> <li>バイアス、ハルシネーション、ドリフト、ロバストネス検証など、AIシステムのバリデーション手法に関する理解</li> <li>ビジネスレベルの英語力</li> </ul> <p>&nbsp;</p> <h3>Preferred Qualifications/Skills・あると望ましい経験/スキル</h3> <ul> <li>ISTQB or an equivalent QA certification</li> <li>Experience working in Agile or other fast-paced development environments</li> <li>Familiarity with the financial or payments domain is highly desirable</li> <li>Experience in proposing and standardizing QA processes, with a proven ability to collaborate effectively with cross-functional teams</li> <li>Experience in designing and executing performance tests using tools such as Gatling, wrk, or JMeter</li> <li>Familiarity with Docker and Kubernetes for containerization and orchestration</li> <li>Experience with bash or other command-line interface (CLI) scripting</li> <li>Coding experience in building web or mobile-based applications</li> <li>A strong sense of curiosity and a passion for continuously learning new technologies are definite plusses</li> <li>Ability to conduct business in Japanese (native-level proficiency or equivalent to JLPT N1/N2)</li> <li>Proven track record of integrating AI-assisted development into system design and delivery</li> <li>Contributions to AI-related open-source projects or automation of workflows with AI is a plus<br><br></li> <li>ISTQBまたは同等のQA関連資格</li> <li>アジャイル開発、またはその他のスピード感のある開発環境での業務経験</li> <li>金融または決済分野に関する知識・経験があれば尚可</li> <li>QAプロセスの提案および標準化の経験があり、クロスファンクショナルなチームと効果的に連携できる実績</li> <li>Gatling、wrk、JMeterなどのツールを用いたパフォーマンステストの設計および実行経験</li> <li>DockerやKubernetesを用いたコンテナ化およびオーケストレーションに関する知識・経験</li> <li>bash、またはその他のCLI（コマンドラインインターフェース）スクリプトの使用経験</li> <li>Webアプリケーションまたはモバイルアプリケーションの開発におけるコーディング経験</li> <li>新しい技術を継続的に学ぶことへの強い好奇心と情熱をお持ちの方は特に歓迎します</li> <li>日本語での業務遂行が可能な方（母国語、または日本語能力試験N1／N2相当）</li> <li>AI支援開発をシステム設計およびデリバリーに統合した実績</li> <li>AI関連のオープンソースプロジェクトへの貢献、またはAIを活用したワークフロー自動化の経験があれば尚可</li> </ul> <p>&nbsp;</p> <h3>Desired Candidate Profile・求める人物像</h3> <ul> <li>Individuals who can logically structure their thoughts and communicate effectively</li> <li>Individuals who can approach everything with a strong sense of ownership<br><br></li> <li>ものごとを論理的に組み立ててコミュニケーションが取れる方</li> <li>当事者意識をもって何事も取り組むことができる方</li> </ul> <h3>&nbsp;</h3> <h3>PayPay 5 senses</h3> <ul> <li>Please refer&nbsp;<a href=\"https://speakerdeck.com/paypaycorporation/e1f1b5f41d8b3b6f7982ed4ca7619d58\" target=\"_blank\">PayPay 5 senses&nbsp;</a>to learn what we value at work</li> </ul> <p>&nbsp;</p> <h3>Related position in PayPay Group</h3> <ul> <li>PayPay Card: <a href=\"https://grnh.se/d9ffa0e58us\">Backend Engineer</a></li> <li><a href=\"https://speakerdeck.com/paypaycorporation/backend-engineer-comparison\">What is differences with PayPay</a>&nbsp; (Please choose the position that best aligns with your career goals, as we do not allow simultaneous applications for two positions）</li> </ul> <p>&nbsp;</p> <h2><span style=\"text-decoration: underline;\"><strong>Working Conditions&nbsp;</strong></span></h2> <h4 id=\"id-求人票テンプレート一覧-EmploymentStatus\">Employment Status</h4> <ul> <li>Full Time</li> </ul> <h4 id=\"id-求人票テンプレート一覧-OfficeLocation\">Office Location</h4> <ul> <li>Hybrid Workstyle<br>※ You will be expected to work in the office, in alignment with organizational guidelines and team objectives.</li> </ul> <h4 id=\"id-求人票テンプレート一覧-WorkHours\">Work Hours</h4> <ul> <li>Super Flex Time (No Core Time)</li> <li>In principle, 9:00am-5:45pm + 1h break (actual working hours: 7h45m + 1h break)</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Holidays\">Holidays</h4> <ul> <li> <p>Every Sat/Sun/National holidays (In Japan)/New Year's break/Company-designated Special days</p> </li> </ul> <p><strong>Paid leave</strong></p> <ul> <li>Annual leave (up to 14 days in the first year, granted proportionally according to the month of employment. Can be used from the date of hire)</li> <li>Personal leave (5 days each year, granted proportionally according to the month of employment）<br>＊PayPay's own special paid leave system, which can be used to attend to illnesses, injuries, hospital visits, etc., of the employee, family members, pets, etc.</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Salary\">Salary</h4> <ul> <li>Annual salary paid in 12 installments (monthly)</li> <li>Based on skills, experience, and abilities</li> <li>Reviewed once a year</li> <li>Late overtime allowance<br><br>※Payroll payment can be changed to digital salary payment “PayPay Paycheck” for an amount set by you</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Benefits\">Benefits</h4> <ul> <li>Social Insurance (health insurance, employee pension, employment insurance and compensation insurance)</li> <li>401K</li> <li>Translation/Interpretation support</li> <li>VISA sponsor + Relocation support</li> </ul> <p>&nbsp;</p> <h2><strong>待遇・条件</strong></h2> <h4 id=\"id-待遇・条件の記載方法-雇用形態\">雇用形態</h4> <ul> <li>正社員</li> </ul> <h4 id=\"id-待遇・条件の記載方法-勤務地\">勤務地</h4> <ul> <li>Hybrid Workstyle<br>※所属組織のルールおよび業務指示に応じて出社/リモート対応頂きます。</li> </ul> <h4 id=\"id-待遇・条件の記載方法-勤務時間\">勤務時間</h4> <ul> <li>スーパーフレックス制（コアタイム無し）</li> <li>原則：午前9時～午後5時45分（実働7時間45分＋休憩時間 1時間）</li> </ul> <h4 id=\"id-待遇・条件の記載方法-休日・休暇\">休日</h4> <ul> <li> <p>土日祝日、年末年始および会社指定日</p> </li> </ul> <p><strong>休暇（法定</strong><strong>休暇</strong><strong>および会社</strong><strong>福利厚生）</strong></p> <ul> <li>年次有給休暇(初年度14日間、入社月に応じて按分付与。入社日から使用可）</li> <li>パーソナル休暇（毎年度５日間付与/初年度入社月により3日間もしくは5日間付与）<br>※PayPay独自の特別有給休暇制度で、本人/家族/ペットなどの病気/ケガ/通院付き添い等にご使用頂けます。</li> </ul> <h4 id=\"id-待遇・条件の記載方法-給与\">給与</h4> <ul> <li>年俸制（一部固定残業代含む）</li> <li>経験、スキル、業績、貢献度に応じ当社規定により決定</li> <li>毎年1回見直し</li> <li>時間外勤務手当、深夜勤務手当有<br><br>※給与支給について、一部をPayPayアカウントで受け取ることが可能です（給与デジタル支払いに対応）</li> </ul> <h4 id=\"id-待遇・条件の記載方法-ベネフィット\">ベネフィット</h4> <ul> <li>社会保険（健康保険、厚生年金、雇用保険、労災保険）</li> <li>企業型確定拠出年金制度</li> <li>語学学習のサポート</li> </ul><div class=\"content-conclusion\"><hr> <p><strong>Other Information:</strong></p> <ul> <li><a href=\"https://insideout.paypay.ne.jp/\" target=\"_blank\">PayPay Inside-Out (Corporate Blog) /JP</a></li> <li><a href=\"https://insideout.paypay.ne.jp/en/\" target=\"_blank\">PayPay Inside-out (Corporate Blog) /ENG</a></li> <li><a href=\"https://blog.paypay.ne.jp/\" target=\"_blank\">PayPay Product Blog&nbsp;/JP</a></li> <li><a href=\"https://blog.paypay.ne.jp/en/\" target=\"_blank\">PayPay Product Blog /ENG</a></li> <li><a href=\"https://www.youtube.com/watch?v=IU0zLh1Qnuk\">PIVOT動画：【PayPayが仕掛ける金融革命】</a></li> </ul></div>",
+      "description": "<p><span style=\"text-decoration: underline;\"><strong><img style=\"max-width: 100%;\" src=\"https://i.imgur.com/GF7HrSj.jpg\" alt=\"\" width=\"300\"></strong></span></p> <div class=\"col-sm-9 col-12 content\"> <h2 class=\"col-sm-9 col-12 content\"><strong>About PayPay</strong></h2> <div class=\"col-sm-9 col-12 content\"> <p>PayPay is a FinTech company that has grown to over 76M (as of November 2026) users since its launch in 2018. Our team is hugely diverse with members from over 50 different countries.</p> <p><strong>OUR VISION IS UNLIMITED_ </strong></p> <p>We dare to believe that we do not need a clear vision to create a future beyond our imagination. PayPay will always stay true to our roots and realize a vision (future) that no one else can imagine by constantly taking risks and challenging ourselves. With this mindset, you will be presented with new and exciting opportunities on a daily basis and have the opportunity to grow and reach new dimensions that you could never have imagined. We are looking for people who can embrace this challenge, refresh the product at breakneck speed and promote PayPay with professionalism and passion.<br>※ Please note that you cannot apply or be selected in parallel with PayPay Corporation, PayPay Card Corporation and PayPay Securities Corporation.</p> <p>2018年にサービスを開始してから約8年でユーザー数7600万人を突破したフィンテック企業であるPayPayは約50か国の国と地域から集まった多様なメンバーで構成されています。</p> <p><strong>OUR VISION IS UNLIMITED_</strong></p> <div class=\"col-sm-9 col-12 content\"> <p>我々は自分たちの想像を超える未来を創るためにあえて明確なビジョンは必要ないと考えています。常にDay1であるスタンスを忘れずに、誰もが想像できないようなビジョン（未来）を実現していくのがPayPayです。<br>この壮大なビジョンに前向きに取り組み、他社に真似できない圧倒的なスピードでプロダクトを磨き上げ、日本のキャッシュレス決済、またそれを使用した金融ライフプラットフォームとしての普及を一気に推進することにプロフェッショナルとして情熱を持って取り組み、自ら課題発見し、周囲と協力して新しい価値創出を共に推進する仲間を募集します。</p> <p>※ PayPay株式会社へご応募いただく際にはPayPayカード株式会社、PayPay証券株式会社へ併願応募はご遠慮いただいております。ご了承ください。</p> </div> </div> <div class=\"col-sm-9 col-12 content\">&nbsp;</div> <div class=\"col-sm-9 col-12 content\"><iframe src=\"https://www.youtube.com/embed/hwHBs9V_a4I?si=p-tFLv6DVVsnjCKv\" width=\"301\" height=\"169\"></iframe><iframe src=\"https://www.youtube.com/embed/DxDjFTeyYaU\" width=\"301\" height=\"169\"></iframe></div> </div> <div class=\"col-sm-9 col-12 content\">&nbsp;</div> <h2><span style=\"text-decoration: underline;\"><strong>Job Description</strong></span></h2> <h3>About the Organization/Team・組織/チームについて</h3> <p>The team you will join primarily leads projects related to the renewal of our banking systems. Our in-house engineers take the lead in driving initiatives from scratch — from initial planning and design through to hands-on coding. As a newly established team, you will have the unique opportunity to help shape our development standards and build the engineering environment together from the ground up.<br><br><strong>※ After joining the company, you are expected to be seconded to PayPay Bank as a member of the above project.</strong></p> <p>配属先組織は、銀行システムリニューアルに関わるプロジェクトをメインに進めています。<br>自社エンジニアが中心となって、イチから企画・設計、さらにコーディングまで行います。新しい組織なため自分たちで開発ルールや環境を一緒に作り出すことができます。<br><strong><br>※入社後に上記プロジェクトメンバーとしてPayPay銀行への出向を予定しています。</strong></p> <h3>&nbsp;</h3> <h3>Team Missions・私たちのミッション</h3> <p>Serving as an autonomous QA organization in Product Group</p> <ul> <li>To improve the overall quality of PayPay products and services</li> <li>To develop PayPay quality standards and best practices</li> <li>To gain trust in quality from PayPay Users and Merchants</li> </ul> <p>プロダクトグループにおける独立したQA組織としての役割を担う</p> <ul> <li>PayPayのプロダクトおよびサービス全体の品質向上を推進する</li> <li>PayPayの品質基準およびベストプラクティスを策定・確立する</li> <li>PayPayユーザーおよび加盟店から品質に対する信頼を獲得する</li> </ul> <p>&nbsp;</p> <h3>Job Responsibilities・役割と責任</h3> <ul> <li>Analyze testing requirements to develop comprehensive test scenarios for various test levels</li> <li>Design and create detailed test cases that validate conformance to functional and non-functional requirements</li> <li>Prepare and manage essential test data, tools, and environments for test execution</li> <li>Execute test cases and scripts, meticulously documenting results</li> <li>Drive quality improvement with a strong focus on test automation, while also taking ownership of comprehensive validation activities that include manual testing</li> <li>Log, track, and verify defects, ensuring accurate documentation and timely resolution</li> <li>Collect, organize, and analyze test results to provide thorough reports on all QA activities</li> <li>Analyze testing outcomes and recommend effective solutions for identified issues</li> <li>Maintain and update comprehensive test documentation, ensuring coverage for new features and robust regression testing</li> <li>Support knowledge management and foster collaboration by actively participating in testing discussions and contributing to continuous improvement through lessons learned</li> <li>Act as a Subject Matter Expert (SME) for designated modules, providing critical domain knowledge and support to the QA team</li> <li>Provide guidance and support to junior QA engineers, including onboarding and training</li> <li>Leverage AI tools such as NotebookLM, Gemini, Cursor AI, GitHub Copilot, and OpenAI APIs to accelerate test case design, automation, and exploratory testing</li> <li>Apply prompt engineering and RAG (Retrieval-Augmented Generation) techniques to validate LLM-driven applications, ensuring accuracy, reliability, and robustness</li> <li>Work with OpenAI keys, LLM models, and MCP server integrations, automating API-based interactions and securing AI workflows</li> <li>Test and monitor AI/ML systems for issues such as bias, drift, hallucinations, and performance deviations<br><br></li> <li>各テストレベルに応じた包括的なテストシナリオを策定するため、テスト要件の分析を行います</li> <li>機能要件および非機能要件への適合性を検証する詳細なテストケースの設計・作成を行います</li> <li>テスト実行に必要なテストデータ、ツール、環境の準備および管理を行います</li> <li>テストケースおよびテストスクリプトを実行し、結果を正確に記録します</li> <li>自動化を中心に品質向上を推進しつつ、手動テストも含めた包括的な検証活動を担います</li> <li>不具合の記録・追跡・検証を行い、正確なドキュメント化と迅速な解決を確実にします</li> <li>テスト結果を収集・整理・分析し、QA活動全体に関する包括的なレポートを作成します</li> <li>テスト結果を分析し、特定された課題に対する効果的な解決策を提案します</li> <li>新機能への対応および堅牢な回帰テストを担保するため、テストドキュメントの整備・更新を行います</li> <li>テストに関するディスカッションへ積極的に参加し、ナレッジ共有や振り返りを通じて継続的な改善を推進します</li> <li>担当モジュールにおけるSubject Matter Expert（SME）として、専門知識を活かしQAチームを支援します</li> <li>ジュニアQAエンジニアに対するオンボーディングやトレーニングを含め、指導・サポートを行います</li> <li>NotebookLM、Gemini、Cursor AI、GitHub Copilot、OpenAI APIなどのAIツールを活用し、テストケース設計・自動化・探索的テストを効率化します</li> <li>プロンプトエンジニアリングおよびRAG（Retrieval-Augmented Generation）手法を活用し、LLMを活用したアプリケーションの正確性・信頼性・堅牢性を検証します</li> <li>OpenAIのAPIキー管理、LLMモデル、およびMCPサーバー連携を扱い、APIベースのインタラクションの自動化とAIワークフローの安全性を確保します</li> <li>バイアス、ドリフト、ハルシネーション、性能劣化などの観点からAI／MLシステムのテストおよび監視を行います</li> </ul> <p>&nbsp;</p> <h3>Attractiveness of This Position・本ポジションの魅力</h3> <ul> <li>Gain experience from the design to the introduction of a new system renewal</li> <li>Opportunity to collaboratively build a new organization and environment</li> <li>Acquire high-level planning and proposal capabilities through supporting top management's decision-making and high-level coordination with various departments and affiliated companies, including PayPay</li> <li>Gain frontline work experience in the industry at a company aiming to provide unprecedented financial services during a transformative period in the financial industry</li> <li>Ability to leverage PayPay's service and user base<br><br></li> <li>システムリニューアルの設計から導入まで経験できる</li> <li>新しい組織・環境を一緒に作り上げることができる</li> <li>経営トップの意思決定サポートや各部門・PayPayを始めとした関係会社とのハイレベルな調整を通じ、高い視点に立った企画立案能力を獲得することができる</li> <li>金融業界の変革期のなかで、これまでにない金融サービスの提供を目指す当社において、業界の最前線にて業務経験を積むことができる</li> <li>PayPayのサービス・ユーザー基盤を活用できる</li> </ul> <p>&nbsp;</p> <h3>Project Examples・プロジェクト事例</h3> <ul> <li>Application development for new services and improvements to existing services:<br>・Account opening linked with LINE, inquiry chat<br>・PayPay mini-app integration<br>・Expansion of cardless ATM usage<br>・Improvement of account opening processes<br>・Improvement of various loan services, etc.<br><br></li> <li>新サービスから既存サービスの改善におけるアプリケーション開発を行います。<br>・LINE連携した口座開設、問い合わせチャット<br>・PayPayミニアプリ連携<br>・カードレスATMの利用拡大<br>・口座開設処理の改善<br>・各種ローンサービスの改善 など</li> </ul> <p>&nbsp;</p> <h3>Required Experience/Skills・必要な経験/スキル</h3> <ul> <li>Minimum 3+ years of experience in developing, executing, and maintaining automated test cases for mobile applications, web applications, and/or APIs</li> <li>Proven professional experience with at least one of the following automation frameworks/tools: Appium (for mobile), Playwright/Selenium (for web), or Rest-Assured (for APIs)</li> <li>Proficient in utilizing Cucumber for defining and executing test cases</li> <li>Well-versed in Continuous Integration/Continuous Deployment (CI/CD) tools such as Github actions, Bitrise, or similar platforms</li> <li>Basic understanding of microservices architecture and its associated testing challenges</li> <li>Strong ability to analyze technical requirements, design comprehensive test strategies, and create detailed, effective test cases</li> <li>Exceptional analytical and problem-solving skills, coupled with a meticulous attention to detail</li> <li>Excellent communication skills, a team-oriented mindset, and the ability to work effectively both independently and collaboratively</li> <li>Hands-on experience with AI productivity tools (NotebookLM, Gemini, Cursor AI, GitHub Copilot)</li> <li>Knowledge of OpenAI API usage, key management, embeddings, and LLM integration workflows</li> <li>Familiarity with MCP server concepts and their integration in test automation pipelines</li> <li>Understanding of AI system validation techniques, including testing for bias, hallucinations, drift, and robustness</li> <li>Business level of English<br><br></li> <li>モバイルアプリケーション、Webアプリケーション、および／またはAPIにおける自動テストケースの設計・実行・保守に関する実務経験3年以上</li> <li>以下のいずれかの自動化フレームワーク／ツールを用いた実務経験：Appium（モバイル向け）、Selenium（Web向け）、Rest-Assured（API向け）</li> <li>Cucumberを用いたテストケースの定義および実行に関する知識・経験</li> <li>Jenkins、BitriseなどのCI/CDツール、または同等のプラットフォームに関する十分な理解</li> <li>マイクロサービスアーキテクチャの基礎知識およびそれに伴うテスト上の課題への理解</li> <li>技術要件を分析し、包括的なテスト戦略を設計し、詳細かつ効果的なテストケースを作成する高い能力</li> <li>優れた分析力および問題解決能力、ならびに細部にまで注意を払う姿勢</li> <li>高いコミュニケーション能力とチーム志向を持ち、独立しても協働でも効果的に業務を遂行できる能力</li> <li>AI系生産性向上ツール（NotebookLM、Gemini、Cursor AI、GitHub Copilotなど）の実務使用経験</li> <li>OpenAI APIの利用、キー管理、Embedding、およびLLM統合ワークフローに関する知識</li> <li>MCPサーバーの概念およびテスト自動化パイプラインへの統合に関する理解</li> <li>バイアス、ハルシネーション、ドリフト、ロバストネス検証など、AIシステムのバリデーション手法に関する理解</li> <li>ビジネスレベルの英語力</li> </ul> <p>&nbsp;</p> <h3>Preferred Qualifications/Skills・あると望ましい経験/スキル</h3> <ul> <li>ISTQB or an equivalent QA certification</li> <li>Experience working in Agile or other fast-paced development environments</li> <li>Familiarity with the financial or payments domain is highly desirable</li> <li>Experience in proposing and standardizing QA processes, with a proven ability to collaborate effectively with cross-functional teams</li> <li>Experience in designing and executing performance tests using tools such as Gatling, wrk, or JMeter</li> <li>Familiarity with Docker and Kubernetes for containerization and orchestration</li> <li>Experience with bash or other command-line interface (CLI) scripting</li> <li>Coding experience in building web or mobile-based applications</li> <li>A strong sense of curiosity and a passion for continuously learning new technologies are definite plusses</li> <li>Ability to conduct business in Japanese (native-level proficiency or equivalent to JLPT N1/N2)</li> <li>Proven track record of integrating AI-assisted development into system design and delivery</li> <li>Contributions to AI-related open-source projects or automation of workflows with AI is a plus<br><br></li> <li>ISTQBまたは同等のQA関連資格</li> <li>アジャイル開発、またはその他のスピード感のある開発環境での業務経験</li> <li>金融または決済分野に関する知識・経験があれば尚可</li> <li>QAプロセスの提案および標準化の経験があり、クロスファンクショナルなチームと効果的に連携できる実績</li> <li>Gatling、wrk、JMeterなどのツールを用いたパフォーマンステストの設計および実行経験</li> <li>DockerやKubernetesを用いたコンテナ化およびオーケストレーションに関する知識・経験</li> <li>bash、またはその他のCLI（コマンドラインインターフェース）スクリプトの使用経験</li> <li>Webアプリケーションまたはモバイルアプリケーションの開発におけるコーディング経験</li> <li>新しい技術を継続的に学ぶことへの強い好奇心と情熱をお持ちの方は特に歓迎します</li> <li>日本語での業務遂行が可能な方（母国語、または日本語能力試験N1／N2相当）</li> <li>AI支援開発をシステム設計およびデリバリーに統合した実績</li> <li>AI関連のオープンソースプロジェクトへの貢献、またはAIを活用したワークフロー自動化の経験があれば尚可</li> </ul> <p>&nbsp;</p> <h3>Desired Candidate Profile・求める人物像</h3> <ul> <li>Individuals who can logically structure their thoughts and communicate effectively</li> <li>Individuals who can approach everything with a strong sense of ownership<br><br></li> <li>ものごとを論理的に組み立ててコミュニケーションが取れる方</li> <li>当事者意識をもって何事も取り組むことができる方</li> </ul> <h3>&nbsp;</h3> <h3>PayPay 5 senses</h3> <ul> <li>Please refer&nbsp;<a href=\"https://about.paypay.ne.jp/career/en/work-style/\" target=\"_blank\">PayPay 5 senses&nbsp;</a>to learn what we value at work</li> </ul> <p>&nbsp;</p> <h3>Related position in PayPay Group</h3> <ul> <li>PayPay Card: <a href=\"https://grnh.se/d9ffa0e58us\">Backend Engineer</a></li> <li><a href=\"https://speakerdeck.com/paypaycorporation/backend-engineer-comparison\">What is differences with PayPay</a>&nbsp; (Please choose the position that best aligns with your career goals, as we do not allow simultaneous applications for two positions）</li> </ul> <p>&nbsp;</p> <h2><span style=\"text-decoration: underline;\"><strong>Working Conditions&nbsp;</strong></span></h2> <h4 id=\"id-求人票テンプレート一覧-EmploymentStatus\">Employment Status</h4> <ul> <li>Full Time</li> </ul> <h4 id=\"id-求人票テンプレート一覧-OfficeLocation\">Office Location</h4> <ul> <li>Hybrid Workstyle<br>※ You will be expected to work in the office, in alignment with organizational guidelines and team objectives.</li> </ul> <h4 id=\"id-求人票テンプレート一覧-WorkHours\">Work Hours</h4> <ul> <li>Super Flex Time (No Core Time)</li> <li>In principle, 9:00am-5:45pm + 1h break (actual working hours: 7h45m + 1h break)</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Holidays\">Holidays</h4> <ul> <li> <p>Every Sat/Sun/National holidays (In Japan)/New Year's break/Company-designated Special days</p> </li> </ul> <p><strong>Paid leave</strong></p> <ul> <li>Annual leave (up to 14 days in the first year, granted proportionally according to the month of employment. Can be used from the date of hire)</li> <li>Personal leave (5 days each year, granted proportionally according to the month of employment）<br>＊PayPay's own special paid leave system, which can be used to attend to illnesses, injuries, hospital visits, etc., of the employee, family members, pets, etc.</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Salary\">Salary</h4> <ul> <li>Annual salary paid in 12 installments (monthly)</li> <li>Based on skills, experience, and abilities</li> <li>Reviewed once a year</li> <li>Late overtime allowance<br><br>※Payroll payment can be changed to digital salary payment “PayPay Paycheck” for an amount set by you</li> </ul> <h4 id=\"id-求人票テンプレート一覧-Benefits\">Benefits</h4> <ul> <li>Social Insurance (health insurance, employee pension, employment insurance and compensation insurance)</li> <li>401K</li> <li>Translation/Interpretation support</li> <li>VISA sponsor + Relocation support</li> </ul> <p>&nbsp;</p> <h2><strong>待遇・条件</strong></h2> <h4 id=\"id-待遇・条件の記載方法-雇用形態\">雇用形態</h4> <ul> <li>正社員</li> </ul> <h4 id=\"id-待遇・条件の記載方法-勤務地\">勤務地</h4> <ul> <li>Hybrid Workstyle<br>※所属組織のルールおよび業務指示に応じて出社/リモート対応頂きます。</li> </ul> <h4 id=\"id-待遇・条件の記載方法-勤務時間\">勤務時間</h4> <ul> <li>スーパーフレックス制（コアタイム無し）</li> <li>原則：午前9時～午後5時45分（実働7時間45分＋休憩時間 1時間）</li> </ul> <h4 id=\"id-待遇・条件の記載方法-休日・休暇\">休日</h4> <ul> <li> <p>土日祝日、年末年始および会社指定日</p> </li> </ul> <p><strong>休暇（法定</strong><strong>休暇</strong><strong>および会社</strong><strong>福利厚生）</strong></p> <ul> <li>年次有給休暇(初年度14日間、入社月に応じて按分付与。入社日から使用可）</li> <li>パーソナル休暇（毎年度５日間付与/初年度入社月により3日間もしくは5日間付与）<br>※PayPay独自の特別有給休暇制度で、本人/家族/ペットなどの病気/ケガ/通院付き添い等にご使用頂けます。</li> </ul> <h4 id=\"id-待遇・条件の記載方法-給与\">給与</h4> <ul> <li>年俸制（一部固定残業代含む）</li> <li>経験、スキル、業績、貢献度に応じ当社規定により決定</li> <li>毎年1回見直し</li> <li>時間外勤務手当、深夜勤務手当有<br><br>※給与支給について、一部をPayPayアカウントで受け取ることが可能です（給与デジタル支払いに対応）</li> </ul> <h4 id=\"id-待遇・条件の記載方法-ベネフィット\">ベネフィット</h4> <ul> <li>社会保険（健康保険、厚生年金、雇用保険、労災保険）</li> <li>企業型確定拠出年金制度</li> <li>語学学習のサポート</li> </ul><div class=\"content-conclusion\"><hr> <p><strong>Other Information:</strong></p> <ul> <li><a href=\"https://insideout.paypay.ne.jp/\" target=\"_blank\">PayPay Inside-Out (Corporate Blog) /JP</a></li> <li><a href=\"https://insideout.paypay.ne.jp/en/\" target=\"_blank\">PayPay Inside-out (Corporate Blog) /ENG</a></li> <li><a href=\"https://blog.paypay.ne.jp/\" target=\"_blank\">PayPay Product Blog&nbsp;/JP</a></li> <li><a href=\"https://blog.paypay.ne.jp/en/\" target=\"_blank\">PayPay Product Blog /ENG</a></li> <li><a href=\"https://www.youtube.com/watch?v=IU0zLh1Qnuk\">PIVOT動画：【PayPayが仕掛ける金融革命】</a></li> </ul></div>",
       "url": "https://job-boards.greenhouse.io/paypay/jobs/5839071004",
       "verified": true,
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Stockbit"
       ],
@@ -721,7 +721,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "idataraya"
       ],
@@ -779,7 +779,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -805,7 +805,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Wise"
       ],
@@ -833,7 +833,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Wise"
       ],
@@ -892,7 +892,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Wise"
       ],
@@ -920,7 +920,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Wise"
       ],
@@ -1190,7 +1190,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1257,7 +1257,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1318,7 +1318,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1347,7 +1347,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1410,7 +1410,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1442,7 +1442,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2058,7 +2058,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Cermati"
       ],
@@ -2092,7 +2092,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Wise"
       ],
@@ -2667,7 +2667,7 @@
       "source": "bidgely-inc",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-21T18:54:52.336Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "web-search",
         "bidgely-inc"
@@ -2733,7 +2733,7 @@
       "source": "hims-and-hers",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "web-search",
         "hims-and-hers"
@@ -3135,7 +3135,7 @@
       "datePosted": "2026-11-04T10:04:01.243+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-21T18:54:52.336Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "bidgely-inc"
       ],
@@ -3170,7 +3170,7 @@
       "datePosted": "2026-09-02T12:05:06.175+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Certa"
       ],
@@ -3205,7 +3205,7 @@
       "datePosted": "2026-11-18T20:58:05.988+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3261,7 +3261,7 @@
       "datePosted": "2026-10-30T14:45:35.163+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -4146,7 +4146,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "GitLab"
       ],
@@ -4344,7 +4344,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4372,7 +4372,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Cermati"
       ],
@@ -4407,7 +4407,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4647,7 +4647,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Grab"
       ],
@@ -4678,7 +4678,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T12:16:39.800Z",
       "sources": [
         "Grab"
       ],
@@ -6147,64 +6147,24 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "error",
-      "message": "HTTP 404"
-    },
-    {
-      "source": "cerebras",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "surveymonkey",
+      "source": "blooming-health",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "standardbots",
+      "source": "bidgely-inc",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
-      "source": "certifyos",
+      "source": "Certa",
       "status": "ok",
       "count": 1
+    },
+    {
+      "source": "hims-and-hers",
+      "status": "ok",
+      "count": 3
     },
     {
       "source": "Cermati",
@@ -6304,7 +6264,7 @@
     {
       "source": "HiringCafe",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "source": "Remotejobify",
@@ -6312,62 +6272,62 @@
       "count": 7
     },
     {
-      "source": "Search: Japan|QA Engineer",
+      "source": "Search: Germany|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|QA Automation Engineer",
+      "source": "Search: Germany|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|SDET",
+      "source": "Search: Germany|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Software Tester",
+      "source": "Search: Germany|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Test Engineer",
+      "source": "Search: Germany|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Software Engineer in Test",
+      "source": "Search: Germany|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|QA Engineer",
+      "source": "Search: Netherlands|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|QA Automation Engineer",
+      "source": "Search: Netherlands|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|SDET",
+      "source": "Search: Netherlands|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|Software Tester",
+      "source": "Search: Netherlands|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|Test Engineer",
+      "source": "Search: Netherlands|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|Software Engineer in Test",
+      "source": "Search: Netherlands|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6468,11 +6428,6 @@
     },
     {
       "source": "Search: Worldwide remote|direct boards",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Detail: hitmarker.net",
       "status": "ok",
       "count": 0
     },
