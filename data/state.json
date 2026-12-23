@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T19:54:32.001Z",
-  "searchCursor": 36,
-  "hiringCafeCursor": 9,
-  "employerCursor": 10,
+  "updatedAt": "2026-12-23T01:22:42.051Z",
+  "searchCursor": 48,
+  "hiringCafeCursor": 10,
+  "employerCursor": 22,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Stockbit"
       ],
@@ -721,7 +721,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "idataraya"
       ],
@@ -779,7 +779,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -805,7 +805,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Wise"
       ],
@@ -833,7 +833,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Wise"
       ],
@@ -892,7 +892,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Wise"
       ],
@@ -920,7 +920,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Wise"
       ],
@@ -1190,7 +1190,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1257,7 +1257,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1318,7 +1318,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1347,7 +1347,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1410,7 +1410,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1442,7 +1442,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1479,7 +1479,7 @@
       "description": "Hungry, Humble, Honest, with Heart. The Opportunity The NDB team operates like a startup — fast-moving, passionate, and collaborative. We are solving complex problems in database management and automation. If you enjoy working on challenging problems, owning quality, and collaborating in an engineering-driven culture, this is the team for you. About the Team Known for strong collaboration, innovation, and continuous learning. Solving challenging problems in the data management and automation space. Hybrid work environment: 3 day/week in the office Uses modern tools and technologies for efficient collaboration across geographies. Your Role Collaborate with developers and product managers to understand feature requirements and customer use cases. Design and execute test plans to ensure functional, integration, and regression coverage. Develop and maintain automated test scripts using Python within existing frameworks. Contribute to enhancing automation frameworks for scalability and maintainability. Perform manual and exploratory testing for complex scenarios when needed. Debug issues, analyze logs, and work closely with engineering teams to resolve defects. Participate in Agile ceremonies and own quality for assigned features end-to-end. What You Will Bring 2–4 years of experience in QA and test automation for enterprise-grade software. Strong programming skills in Python for writing automation scripts. Good understanding of QA methodologies, test design techniques, and SDLC. Hands-on experience in at least one of the following is a big plus: Databases (Postgres, MongoDB, MySQL, Oracle, SQL Server) Storage systems or Virtualization technologies Familiarity with Linux environments and basic troubleshooting skills. Exposure to cloud platforms (AWS/Azure) is a plus. Ability to work in a fast-paced Agile environment with strong collaboration skills. Bachelor's degree in computer science or related field. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. Cambridge, San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1514,7 +1514,7 @@
       "description": "Hungry, Humble, Honest, with Heart. The Opportunity Nutanix is a global leader in cloud software and a pioneer in hyperconverged infrastructure solutions, making computing invisible anywhere. Companies around the world use Nutanix software to leverage a single platform to manage any app, at any location, at any scale for their private, hybrid and multi-cloud environments. About the Team Microservices Platform (MSP) Functional Test team is tasked with test planning, test scenario design, test case development and test automation suite development, to assess and improve the overall quality of our Kubernetes-based platform products. The role encompasses influencing product design by leveraging the wide knowledge of the product portfolio, continuous improvement using a keen eye for system performance, scalability aspects and ensuring that a quality-first mindset is instituted within our development practices. Also, automation of complex tests that mimic customer environments and workloads to ensure performance and scalability baselines. Your Role Develop comprehensive test plans, convert them into high-quality test cases, automate and execute the tests to validate the functionality and performance of products and services. Build and enhance automation framework(s) both from functional and non-functional perspectives. Collaborate closely with developers and other customer-facing stakeholders to comprehend design and implementations, ensuring thorough testing of all features. Perform both manual and automated testing both from an API and UI perspective to ensure the high quality of the feature(s) under development. Support the regression teams by keeping the Quality Index of released features intact and ensuring the stability of existing automation test suites. Identify, document, and track defects until resolution, upholding software quality and integrity. Measure product quality in terms of functionality, scalability, high availability and usability of the product features What You Will Bring Bachelors or Masters in Computer Science or related field. 5+ years of Enterprise software QA and test automation experience. Experience in Software Development or Test Automation in one of the following programming languages:Python/Java/C++/Go (Python preferred) - (Must Have). Strong fundamentals in Linux Operating systems, Object-Oriented Programming, Algorithms, Data Structures, and Problem-Solving (Must Have). Solid understanding and working knowledge of virtualization concepts — Compute/storage/network virtualization and Docker, Kubernetes (Must Have). Excellent skills in debugging complex distributed applications. Background in API and UI test automation. Experience in using AI-assisted tools for coding, analysis and debugging, Prompt engineering for enhanced productivity. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-22T02:39:56.356Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2058,7 +2058,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Cermati"
       ],
@@ -2092,7 +2092,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Wise"
       ],
@@ -2252,7 +2252,7 @@
       "description": "Hungry, Humble, Honest, with Heart. The Opportunity Nutanix is a global leader in cloud software and a pioneer in hyperconverged infrastructure solutions, making computing invisible anywhere. Companies around the world use Nutanix software to leverage a single platform to manage any app, at any location, at any scale for their private, hybrid and multi-cloud environments. About the Team Catalog Functional Test team is tasked with test planning, test scenario design, test case development and test automation suite development, to assess and improve the overall quality of our products. The role encompasses influencing product design by leveraging the wide knowledge of the product portfolio, continuous improvement using a keen eye for system performance, scalability aspects and ensuring that a quality-first mindset is instituted within our development practices. Your Role Develop comprehensive test plans, convert them into high-quality test cases, automate and execute the tests to validate the functionality and performance of products and services. Build and enhance automation framework(s) both from functional and non-functional perspectives. Collaborate closely with developers and other customer-facing stakeholders to comprehend design and implementations, ensuring thorough testing of all features. Perform both manual and automated testing both from an API and UI perspective to ensure the high quality of the feature(s) under development. Support the regression teams by keeping the Quality Index of released features intact and ensuring the stability of existing automation test suites. Identify, document, and track defects until resolution, upholding software quality and integrity. Measure product quality in terms of functionality, scalability, high availability and usability of the product features What You Will Bring Bachelors or Masters in Computer Science or related field. 2+ years of Enterprise software QA and test automation experience. Experience in Software Development or Test Automation in one of the following programming languages:Python/Go (Python preferred) - (Must Have). Strong fundamentals in Linux Operating systems, Object-Oriented Programming, Algorithms, Data Structures, and Problem-Solving (Must Have). Solid understanding and working knowledge of virtualization concepts — Compute/storage/network virtualization and Docker, Kubernetes (Must Have). Excellent skills in debugging complex distributed applications. Background in API and UI test automation. Experience in using AI-assisted tools for coding, analysis and debugging, Prompt engineering for enhanced productivity. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
       "source": "HiringCafe",
       "firstSeen": "2026-12-04T14:00:36.888Z",
-      "lastSeen": "2026-12-05T17:56:38.697Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2483,7 +2483,7 @@
       "source": "cerebras",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-21T18:54:52.336Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "web-search",
         "cerebras"
@@ -2598,7 +2598,7 @@
       "source": "certifyos",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-21T18:54:52.336Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "web-search",
         "certifyos"
@@ -2934,7 +2934,7 @@
       "description": "*At Virtual Vaults, we're always interested in connecting with talented people who are excited about what we do. Even if there isn't a role that perfectly matches your background today, we'd love to hear from you. If you believe you can help us shape the future of secure collaboration and dealmaking, don't hesitate to reach out. About Virtual Vaults Virtual Vaults is the leading data room provider in the Benelux and expanding rapidly across Europe. Founded to simplify and accelerate dealmaking for the mid-market, it has become the trusted partner for advisors and deal teams who value clarity, control, and speed. The platform brings preparation, diligence, and closing together in one connected environment, supported by transparent pricing and a customer success team that stays engaged at every stage. By reducing friction and cost while improving quality, Virtual Vaults helps dealmakers move faster and close with confidence. Your mission as a QA Engineer As a QA Engineer, you are the gatekeeper of quality. You will design, execute, and automate tests that ensure our platform is fast, secure, and reliable, supporting seamless M&A deals globally. You will be the technical and functional QA expert in a close-knit team, actively involved from concept to release. You’ll have the freedom to shape your work, refine our test frameworks, and turn test scenarios into automated tests. We believe in ownership, and your work will directly contribute to the confidence with which we ship. What you will do: Analyse and troubleshoot automated test results. Write, automate, and maintain functional test scenarios. Improve our test frameworks in collaboration with developers. Join feature development from idea to deployment. Take shared ownership of quality within the team. Your profile: Bachelor’s or Master’s in Computer Science, Software Engineering, or related field. 3+ years of QA experience (test automation, performance testing, or security testing). Experience with TypeScript and/or C#. Experience with Playwright or a comparable Test Automation frameworks Github and Microsoft Azure (or similar cloud solutions). Familiar with Postman, DevTools, and ideally BurpSuite. TMap or ISTQB certification is a plus. Strong analytical mindset and eye for detail. Proactive, curious, and enjoy sharing testing knowledge. Fluent in English, Dutch is a plus. What we offer you A hands-on role with room to influence both the product and how it's built. You'll work in an open, flat, collaborative team where sharing knowledge, asking questions, and improving the way we work are part of the job. Salary: €4.000 – €6.000 depending on skills and experience 32-40 hours per week with flexible working hours Hybrid work = Minimum of 3 days in the office and 2 days from home (based on 40 hours per week) 27 vacation days. 100% pension contribution paid by Virtual Vaults. NS Business Card for commute, or a allowance of 25ct per kilometer (based on living a minimum of 10km from the office) Training budget for personal and professional development A professional, ambitious and informal work environment Fun company events and team outings Daily fresh lunch and fruit provided at the office Our recruitment process: Round 1: 30 min informal video call with our recruiter. Round 2: 60–90 min in-office interview with members of the team. Offer! 🎉 Why join us? At Virtual Vaults, your ideas are valued, and your work will directly impact thousands of professionals worldwide. We are a place where quality leads the way, growth and learning are prioritized, and your curiosity is encouraged. Disclaimer for Recruitment Agencies: Virtual Vaults does not accept unsolicited CVs or candidate profiles. Without a prior written agreement, any submissions become the property of Virtual Vaults and no compensation will be owed.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-17T11:39:33.478Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2964,7 +2964,7 @@
       "datePosted": "2026-07-15T10:44:57.830+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-21T18:54:52.336Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "cerebras"
       ],
@@ -2993,7 +2993,7 @@
       "datePosted": "2026-09-09T22:33:33.947+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-21T18:54:52.336Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "cerebras"
       ],
@@ -3052,7 +3052,7 @@
       "datePosted": "2026-11-20T21:50:46.517+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-21T18:54:52.336Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "cerebras"
       ],
@@ -3078,7 +3078,7 @@
       "datePosted": "2026-09-22T22:10:37.248+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-21T18:54:52.336Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "standardbots"
       ],
@@ -3949,7 +3949,7 @@
       "datePosted": "2026-12-07T16:47:07.609+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-08T02:58:38.378Z",
-      "lastSeen": "2026-12-21T18:54:52.336Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "standardbots"
       ],
@@ -4146,7 +4146,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "GitLab"
       ],
@@ -4344,7 +4344,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4372,7 +4372,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Cermati"
       ],
@@ -4407,7 +4407,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4647,7 +4647,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Grab"
       ],
@@ -4678,7 +4678,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "Grab"
       ],
@@ -4946,7 +4946,7 @@
       "datePosted": "2026-12-16T18:13:43.603+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-16T19:26:30.421Z",
-      "lastSeen": "2026-12-21T18:54:52.336Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "cerebras"
       ],
@@ -4977,7 +4977,7 @@
       "datePosted": "2026-12-15T16:43:08.571+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-16T19:26:30.421Z",
-      "lastSeen": "2026-12-21T18:54:52.336Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "standardbots"
       ],
@@ -5105,14 +5105,14 @@
     "c67d5fc2405d9bb7b254": {
       "title": "Sr. QA Tester",
       "url": "https://hitmarker.net/jobs/electronic-arts-sr-qa-tester-5496122",
-      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → This job is closed · E Electronic Arts · 248 open roles Sr. QA Tester 🇺🇸Orlando, FL, USA Senior (5+ years) Full Time Salary not listed Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing E Electronic Arts Privately Held Electronic Arts (EA) is one of the largest video game publishers globally, and is the parent company of many studios. Headquarters Redwood City, CA, USA Headcount 5,001+ people Founded 1982 ea.com Electronic Arts on LinkedIn Electronic Arts on X Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. American Football is looking for a Sr. QA Tester role on the Quality Verification Team who will work on an embedded Game Team, working together with producers, engineers, artists, and designers to test and analyze the game product. You will define and execute the test strategy for the team and champion quality for the product. This is a hybrid role, working at least 3 days a week in our Orlando office.Temporary Position, 12 month contractResponsibilities:You will build working relationships with members of the development, production, and design teams to find bugs & identify opportunities to improve overall quality.Consider the game from a player's perspective to identify ways to improve the player experienceGood English Language skills (written and verbal) are necessary to effectively communicate testing progress and status through verbal or written communication with appropriate managers and other team members.Use a Player First approach while thinking about the Quality our players receive. Be the voice of quality.Required Qualifications:Associate’s degree or equivalent industry experience in an embedded environment, preferably in Quality AssuranceExperience with testing and defect tracking software, preferably JiraExperience writing test documentation including test cases, test plans, etc.Experience with different gaming platformsUnderstanding of white/gray/black box testing practicesKnowledge of software development methodology and stages (milestones/sprints, Alpha, Beta)Strong knowledge of American FootballDesired Qualifications:Experience with collaboration tools, preferably Confluence, Miro, Slack, etc.Experience working with off site teamsExperience working LLMs (Gemini, Chat GPT etc.)A desire to use innovative testing means such as automation and data About Electronic ArtsWe’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth.We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do.Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Quality Assurance (QA) Game Development Jira Confluence Miro Slack +3 more+1 more categories and skills E Electronic Arts · Sr. QA Tester Enable JavaScript to use Hitmarker",
+      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → This job is closed · E Electronic Arts · 247 open roles Sr. QA Tester 🇺🇸Orlando, FL, USA Senior (5+ years) Full Time Salary not listed Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing E Electronic Arts Privately Held Electronic Arts (EA) is one of the largest video game publishers globally, and is the parent company of many studios. Headquarters Redwood City, CA, USA Headcount 5,001+ people Founded 1982 ea.com Electronic Arts on LinkedIn Electronic Arts on X Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. American Football is looking for a Sr. QA Tester role on the Quality Verification Team who will work on an embedded Game Team, working together with producers, engineers, artists, and designers to test and analyze the game product. You will define and execute the test strategy for the team and champion quality for the product. This is a hybrid role, working at least 3 days a week in our Orlando office.Temporary Position, 12 month contractResponsibilities:You will build working relationships with members of the development, production, and design teams to find bugs & identify opportunities to improve overall quality.Consider the game from a player's perspective to identify ways to improve the player experienceGood English Language skills (written and verbal) are necessary to effectively communicate testing progress and status through verbal or written communication with appropriate managers and other team members.Use a Player First approach while thinking about the Quality our players receive. Be the voice of quality.Required Qualifications:Associate’s degree or equivalent industry experience in an embedded environment, preferably in Quality AssuranceExperience with testing and defect tracking software, preferably JiraExperience writing test documentation including test cases, test plans, etc.Experience with different gaming platformsUnderstanding of white/gray/black box testing practicesKnowledge of software development methodology and stages (milestones/sprints, Alpha, Beta)Strong knowledge of American FootballDesired Qualifications:Experience with collaboration tools, preferably Confluence, Miro, Slack, etc.Experience working with off site teamsExperience working LLMs (Gemini, Chat GPT etc.)A desire to use innovative testing means such as automation and data About Electronic ArtsWe’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth.We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do.Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Quality Assurance (QA) Game Development Jira Confluence Miro Slack +3 more+1 more categories and skills E Electronic Arts · Sr. QA Tester Enable JavaScript to use Hitmarker",
       "company": "hitmarker.net",
       "location": "",
       "verified": true,
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-21T07:14:56.378Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5143,7 +5143,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-21T07:14:56.378Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5176,7 +5176,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-21T07:14:56.378Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5208,7 +5208,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-21T07:14:56.378Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5244,7 +5244,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-21T07:14:56.378Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5277,7 +5277,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-21T07:14:56.378Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5308,7 +5308,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-21T07:14:56.378Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -6107,6 +6107,37 @@
         ],
         "rejections": []
       }
+    },
+    "1fb158f9e23a396801a9": {
+      "title": "QA Automation Engineer",
+      "company": "TBAuctions",
+      "url": "https://hiringcafe.com/job/qa-automation-engineer-tbauctions-amsterdam-north-holland-nduwui5e8xc59re6",
+      "verified": false,
+      "location": "Amsterdam, North Holland, Netherlands",
+      "employment": "Full Time",
+      "datePosted": "2026-12-15T12:22:07.000Z",
+      "description": "We're looking for a QA Automation Engineer to help us strengthen our test automation. It's a hands-on role: you'll build and maintain end-to-end tests in Playwright, working closely with developers, product managers and the rest of the QA team. AI isn't a side experiment here. We expect you to work agentically every day: building and running AI agents that write, run and maintain tests, triage failures and report results, and owning the quality of what they produce. What you will do Design, develop, and maintain automated test scripts using Playwright. Work agentically day to day: build, run and improve AI agents and agentic workflows across test creation, execution, failure analysis and reporting. Analyse test results, investigate failures and find root causes. Integrate automated tests into CI/CD pipelines and support automated quality gates. Keep improving test coverage, our automation framework and our QA practices. Work with developers and product teams so quality is considered from the start, and share automation best practices with the other QA engineers. What you bring 3–5 years of experience in software testing, with a strong focus on test automation. Hands-on experience with Playwright and TypeScript or JavaScript, including designing and maintaining end-to-end test suites. Hands-on experience working agentically, e.g. using coding agents like Claude Code or Cursor in your daily work, or building agent-driven test workflows. Trying out AI tools now and then isn't enough. A solid grasp of testing principles, test design techniques and the software development lifecycle. Experience testing web applications and REST APIs. Experience with Git, CI/CD pipelines and working in Agile/Scrum teams. A quality mindset, strong debugging and analytical skills, and clear communication with cross-functional teams. What we offer you Independent and varied role within an entrepreneurial and innovative organization Gross yearly salary of € 55.000 - € 60.000 (including holiday allowance), depending on experience Bonus scheme Pension scheme 25 vacation days Laptop and iPhone Training opportunities Working in a team of professionals, where hard work is well combined with humor Ready to join us? Apply via the green button. We'd love to hear from you. To better understand your strengths and what drives you, an online questionnaire might be part of this hiring process.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 50,
+        "reasons": [
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -6116,47 +6147,37 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 9
-    },
-    {
-      "source": "jobs.lever.co",
+      "source": "hitmarker.net",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "jobs.lever.co",
+      "source": "hitmarker.net",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "jobs.lever.co",
+      "source": "hitmarker.net",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "jobs.lever.co",
+      "source": "hitmarker.net",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "jobs.lever.co",
+      "source": "hitmarker.net",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "jobs.lever.co",
+      "source": "hitmarker.net",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "jobs.lever.co",
+      "source": "hitmarker.net",
       "status": "ok",
       "count": 1
     },
@@ -6166,12 +6187,22 @@
       "message": "HTTP 404"
     },
     {
-      "source": "careers.unitedhealthgroup.com",
-      "status": "error",
-      "message": "HTTP 404"
+      "source": "cerebras",
+      "status": "ok",
+      "count": 5
     },
     {
-      "source": "www.techtarget.com",
+      "source": "surveymonkey",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "standardbots",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "source": "certifyos",
       "status": "ok",
       "count": 1
     },
@@ -6271,62 +6302,72 @@
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|QA Engineer",
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "source": "Search: Japan|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|QA Automation Engineer",
+      "source": "Search: Japan|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|SDET",
+      "source": "Search: Japan|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Software Tester",
+      "source": "Search: Japan|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Test Engineer",
+      "source": "Search: Japan|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Software Engineer in Test",
+      "source": "Search: Japan|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|QA Engineer",
+      "source": "Search: United Kingdom|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|QA Automation Engineer",
+      "source": "Search: United Kingdom|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|SDET",
+      "source": "Search: United Kingdom|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|Software Tester",
+      "source": "Search: United Kingdom|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|Test Engineer",
+      "source": "Search: United Kingdom|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|Software Engineer in Test",
+      "source": "Search: United Kingdom|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6431,49 +6472,9 @@
       "count": 0
     },
     {
-      "source": "Detail: Rwazi, Inc.",
+      "source": "Detail: hitmarker.net",
       "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Trust Wallet",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Welo Global",
-      "status": "error",
-      "message": "HTTP 404"
-    },
-    {
-      "source": "Detail: BTSE",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YallaPlay",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Fuelerate",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Alpaca",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: EULER",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "source": "Detail: Cermati",
@@ -6552,6 +6553,41 @@
     },
     {
       "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Rwazi, Inc.",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Trust Wallet",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: BTSE",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YallaPlay",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Fuelerate",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: EULER",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Binance",
       "status": "ok",
       "count": 1
     }
