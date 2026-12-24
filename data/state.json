@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T01:27:05.993Z",
-  "searchCursor": 84,
-  "hiringCafeCursor": 13,
-  "employerCursor": 11,
+  "updatedAt": "2026-12-24T12:24:44.439Z",
+  "searchCursor": 96,
+  "hiringCafeCursor": 14,
+  "employerCursor": 23,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Stockbit"
       ],
@@ -723,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "idataraya"
       ],
@@ -781,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Wise"
       ],
@@ -894,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Wise"
       ],
@@ -922,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Wise"
       ],
@@ -1192,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1259,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1320,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1349,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1412,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1444,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2060,7 +2060,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Cermati"
       ],
@@ -2094,7 +2094,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Wise"
       ],
@@ -2485,7 +2485,7 @@
       "source": "cerebras",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "web-search",
         "cerebras"
@@ -2600,7 +2600,7 @@
       "source": "certifyos",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "web-search",
         "certifyos"
@@ -2966,7 +2966,7 @@
       "datePosted": "2026-07-15T10:44:57.830+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "cerebras"
       ],
@@ -2995,7 +2995,7 @@
       "datePosted": "2026-09-09T22:33:33.947+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "cerebras"
       ],
@@ -3054,7 +3054,7 @@
       "datePosted": "2026-11-20T21:50:46.517+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "cerebras"
       ],
@@ -3080,7 +3080,7 @@
       "datePosted": "2026-09-22T22:10:37.248+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "standardbots"
       ],
@@ -3634,7 +3634,7 @@
       "description": "Axos Business Center, Corp About This Job As a member of the Quality Engineering team, the Software Development Engineer in Test (SDET) designs, develops, and maintains scalable test software and automation frameworks that validate Axos core banking capabilities across Web UI, APIs, databases, mobile applications, and integrated services. The SDET applies software engineering practices to improve testability, reliability, and delivery speed throughout the software development lifecycle. This role partners closely with Product, Development, DevOps, Project, and Production Support teams to define quality strategies, prevent defects, and deliver secure, resilient, and maintainable solutions. Responsibilities Works as part of an Agile cross-functional team to define the test strategy, acceptance criteria, and automation approach for new features and enhancements. Designs, develops, reviews, and maintains reliable automated tests and reusable test components using sound software engineering principles. Builds and evolves automation frameworks, test utilities, data-management solutions, and service mocks that support Web UI, API, database, integration, and mobile testing. Integrates automated tests into CI/CD pipelines and establishes fast, actionable quality feedback at appropriate stages of delivery. Reviews requirements, architecture, technical designs, and code changes to identify risks, improve testability, and prevent defects early. Develops effective functional, integration, contract, regression, and end-to-end tests based on product and technical risk. Investigates test failures and production defects using logs, queries, traces, and other diagnostic data; documents findings and partners with engineers through resolution. Improves automation reliability, execution time, maintainability, observability, and coverage while reducing flaky tests and redundant manual validation. Contributes to coding standards, peer reviews, technical documentation, and engineering practices for quality-related code and tooling. Uses quality metrics and defect trends to identify systemic risks and recommend improvements to product design, development, testing, and release processes. Minimum Qualifications Bachelor’s degree in Computer Science, Software Engineering, Information Technology, or a related field, or equivalent practical experience. 3+ years of experience in software development, quality engineering, or test automation, including ownership of production-grade automated test solutions. Strong programming skills in JavaScript or TypeScript; experience with an additional language such as Java, C#, or Python is preferred. Experience designing or extending test automation frameworks using tools such as Playwright, Cypress, Selenium WebDriver, Appium, or equivalent technologies. Experience testing REST APIs and distributed integrations, including authentication, data validation, error handling, and service contracts. Proficiency in writing and troubleshooting SQL queries in Oracle and/or Microsoft SQL Server. Experience integrating automated tests with source control, build systems, and CI/CD pipelines. Working knowledge of software design, object-oriented or modular programming, data structures, debugging, and code-review practices. Strong understanding of Agile delivery, the software development lifecycle, test levels, risk-based testing, and defect-prevention practices. Strong analytical, written, and verbal communication skills, with the ability to explain technical risks and influence quality decisions across teams. Additional Qualifications Financial services, fintech, or consumer banking experience, including familiarity with security, privacy, auditability, and regulatory expectations. Experience with cloud platforms, containerized environments, service virtualization, messaging systems, or microservice architectures. Experience with performance, accessibility, security, resilience, or reliability testing. Experience using observability and diagnostic tools for logs, metrics, traces, and production troubleshooting. Experience with low-code/no-code automation tools and the judgment to select code-based or low-code approaches appropriately. Demonstrated ability to mentor peers, champion engineering standards, and drive continuous improvement across teams. Key Knowledge, Skills, and Abilities Applies an engineering mindset to quality by building maintainable solutions, designing for testability, and addressing root causes rather than relying on repetitive manual validation. Demonstrates strong coding, debugging, systems-thinking, and problem-solving skills across user interfaces, services, databases, and integrated platforms. Balances test depth, execution speed, maintainability, and business risk when selecting automation approaches. Takes ownership of quality outcomes, proactively identifies risks, and constructively challenges requirements, designs, and release decisions when evidence warrants it. Collaborates effectively with engineers and non-technical stakeholders while communicating defects, risks, tradeoffs, and recommendations clearly. Plans, prioritizes, and delivers independently in a fast-paced environment with changing priorities. About Axos Born digital-first, Axos delivers financial tools and services that allow individuals, small businesses, and companies to access and manage their money how, when, and where they want. We’re a diverse team of dynamic, insightful, and independent innovators who are excited to provide technology-driven solutions that offer unbeatable value to our customers. Axos Financial is our holding company and is publicly traded on the New York Stock Exchange under the symbol \"AX\" (NYSE: AX). Learn More about working at Axos Business Center Pre-Employment Background Check, Medical, and Drug Test: All offers are contingent upon the candidate successfully passing a credit check, criminal background check, and pre-employment medical and drug screening. Equal Employment Opportunity: Axos is an Equal Opportunity employer. We are committed to providing equal employment opportunities to all employees and applicants without regard to race, religious creed, color, sex (including pregnancy, breast feeding and related medical conditions), gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship status, military and veteran status, marital status, age, protected medical condition, genetic information, physical disability, mental disability, or any other protected status in accordance with all applicable federal, state, and local laws. Job Functions and Work Environment: While performing the duties of this position, the employee is required to sit for extended periods of time. Manual dexterity and coordination are required while operating standard office equipment such as computer keyboard and mouse, calculator, telephone, copiers, etc. The work environment characteristics described here are representative of those an employee may encounter while performing the essential functions of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions of this position.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-07T09:49:15.459Z",
-      "lastSeen": "2026-12-18T15:45:03.393Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "HiringCafe"
       ],
@@ -3745,7 +3745,7 @@
       "description": "Description We're looking for a Software QA Engineer to help us ship reliable, secure, and thoroughly quality certify our cloud‑native applications. You'll work in cross-functional teams alongside developers, automation engineers and product managers, building automated test suites, shaping quality strategy, and using modern AI-assisted tooling to test smarter Key Responsibilities Design, write, and maintain test suites for both manual and automated tests (UI, API, integration, and end-to-end) that run reliably in CI/CD pipelines. Use AI-assisted tools to generate test cases, analyze failures, triage flaky tests, and speed up test maintenance, and review their output critically. Define test plans and strategies from requirements and user stories, and take part in refinement and design reviews (\"shift-left\" testing). Perform exploratory, regression, functional and performance testing on web, database and/or API-based products. Test AI/LLM-powered features where relevant: evaluating output quality, edge cases, safety, and regressions. Log clear, reproducible defects, and work with developers to find root causes. Monitor release health using dashboards and production telemetry, and contribute to post-release verification and incident reviews. Contribute to quality metrics (defect escape rate, test coverage, flakiness, mean time to detect) and drive continuous improvement. Include basic security, accessibility, and data-privacy checks in test coverage. Required Qualifications 4–7 years of experience in software QA and test automation. Hands-on experience with an automation framework such as Playwright, Cypress, Selenium, or Appium. Proficiency in at least one language: TypeScript/JavaScript, Python, Java, or C#. Experience in databases like SQL, Oracle or similar databases for data validation and manipulation. Experience testing REST/GraphQL APIs (Postman, REST Assured, or similar). Working knowledge of CI/CD tools (GitHub Actions, GitLab CI, Jenkins, or Azure DevOps). Solid understanding of SDLC, Agile/Scrum, and test design techniques (boundary analysis, equivalence partitioning, risk-based testing). Experience with defect and test management tools (Jira, Zephyr, TestRail, Xray, or similar). Strong written and verbal communication skills, with an analytical, detail-oriented mindset. Preferred Qualifications Experience in Enterprise Resource Planning (ERP) products. Exposure to AI-assisted testing tools, prompt-based test generation, or LLM evaluation frameworks. We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-07T09:49:15.459Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "HiringCafe"
       ],
@@ -3781,7 +3781,7 @@
       "description": "Sandman Software Systems Inc. is seeking a technically skilled and detail-oriented QA Automation Engineer to develop, maintain, and improve automated testing solutions across its software projects. The role focuses on building and maintaining end-to-end automated testing scripts, regression testing, and continuous improvement of testing frameworks. The successful candidate will work closely with the Quality Assurance (QA) and Information Technology (IT) teams to improve testing coverage, efficiency, and reliability. Key Responsibilities: Test Automation Development & Maintenance: Develop, execute, and maintain end-to-end automated test scripts for web applications and business workflows. Build and improve reusable automation components and existing testing frameworks. Troubleshoot failed scripts, investigate root causes, and improve automation reliability. Automate functional, regression, end-to-end, and applicable negative or edge-case scenarios. QA Testing & Continuous Improvement: Collaborate with Manual QA testers to capture end-to-end test case scenarios. Additionally, identify and prioritize suitable automation opportunities. Ensure automated tests align with business requirements and expected system behavior. Support API, backend, and data validation testing where applicable. Evaluate testing tools and recommend improvements to automation coverage, efficiency, and maintainability. Collaboration & Reporting: Work with Manual QA testers and IT on automation requirements, technical dependencies, and integrations. Maintain documentation of scripts, test results, and technical issues. Monitor and report automation performance, including coverage, execution time, and script reliability. Qualifications: Bachelor's degree in Computer Science, Information Technology, or a related field is preferred. At least 2 years of actual building and maintaining end-to-end test scripts as QA Automation Engineer or similar experience, preferably with a background in functional and regression testing. Proficiency in at least one automation framework, such as Robot Framework, Selenium, Playwright, or equivalent. Working knowledge of at least one programming or scripting language, such as Python, Java, JavaScript, or TypeScript. Experience writing, debugging, and maintaining automation scripts. Familiarity with API testing tools (e.g., Postman), Git, and software development lifecycle practices. Knowledge of SQL, CI/CD pipelines, or mobile automation tools is an advantage. Strong analytical, problem-solving, and communication skills. Ability to work independently and collaborate effectively with cross-functional teams. What We Offer: We offer a competitive compensation and benefits package, including: Base Salary: Competitive, commensurate with experience. Paid Time Off: 13 days of vacation leave. Healthcare: Comprehensive HMO coverage. Bonuses: Quarterly performance-based incentives. Growth : Annual merit-based salary increases and opportunities for technical development.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-07T09:49:15.459Z",
-      "lastSeen": "2026-12-07T09:49:15.459Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "HiringCafe"
       ],
@@ -3951,7 +3951,7 @@
       "datePosted": "2026-12-07T16:47:07.609+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-08T02:58:38.378Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "standardbots"
       ],
@@ -4148,7 +4148,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "GitLab"
       ],
@@ -4346,7 +4346,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4374,7 +4374,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Cermati"
       ],
@@ -4409,7 +4409,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4649,7 +4649,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Grab"
       ],
@@ -4680,7 +4680,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "Grab"
       ],
@@ -4948,7 +4948,7 @@
       "datePosted": "2026-12-16T18:13:43.603+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-16T19:26:30.421Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "cerebras"
       ],
@@ -4979,7 +4979,7 @@
       "datePosted": "2026-12-15T16:43:08.571+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-16T19:26:30.421Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "standardbots"
       ],
@@ -5145,7 +5145,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5178,7 +5178,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5203,26 +5203,28 @@
     "338a69a7757ec880716b": {
       "title": "QA Engineer",
       "url": "https://hitmarker.net/jobs/colonist-qa-engineer-4676522",
-      "description": "Wanted: Colonist QA EngineerWorking Hours: We work asynchronously and value outcomes over hours Location: Fully Remote Compensation: Paid in USD. Negotiable based on experience and locationAbout ColonistWe're building the biggest digital board game platform on the internet. Last year, our players spent 3,037 years playing 60 million games on our Settlers of Catan alternative. We're a fully remote, asynchronous team spread across multiple continents, focused on crafting extremely polished digital board games that people truly love.About The RoleYou'll own product quality for a game played by millions, and you'll do it by shipping fixes, not just filing tickets. Most QA roles stop at \"I found the problem.\" This one doesn't. Your job is to make sure the product experience feels right across web, mobile, and Discord, catching what's broken, what's confusing, and what shouldn't have shipped the way it did.You WillFix quality issues directly in the codebaseDrive fixes for larger issues end-to-endRun weekly QA sessions on dev and staging builds on a fixed release cycle, with post-release production checksTest PRs in a fast pace - happy path, edge cases, cross-platform - and approve or request changes with clear reasoningMonitor Discord bug channels, validate player reports, and convert confirmed issues into structured tickets Catch things that aren't bugs but are wrong: bad UX, illogical behavior, things that shouldn't have shipped the way they didEnsure every significant change is tested across web, mobile, and DiscordFind gaps in the QA process proactively - propose fixes, introduce tools, document and roll out improvements without waiting to be askedYou AreExperienced with full-cycle QA: test planning, execution, reporting, and follow-throughSharp on detail and strong on judgment, you know when something is a bug and when it's a product problemComfortable in the codebase, enough to open a PR for smaller fixes yourself without blocking on engineeringComfortable across platforms: web, mobile, Discord, and tools like GitHub, Linear, and BrowserStackA clear async communicator: your bug reports are structured, your feedback is direct, and nothing gets lostYou use AI tools constantly and you’ve learned where they go wrong. Nothing ships without judgmentSelf-directed: you find problems, figure out solutions, and ship without hand-holdingResponsive: you treat broken production like a fireBonus PointsYou've done QA on multiplayer or real-time gamesYou have automation skills (Selenium, Playwright, Cypress) or want to grow into automationYou play Colonist or board games in general Our Values at ColonistWe strongly adhere to these values in our team; if these resonate, then you'll love working here!Dependability We're self-driven players who deliver without needing supervision. When we commit to something, we make it happen.Ownership We take full responsibility and go beyond our roles to improve Colonist. Clear Communication In our remote environment, written communication is key. We're direct, structured, and always keep our team in the loop.Efficient Execution We move fast and focus on impact. Instead of getting stuck on perfect solutions, we find practical ways forward and get things done.Continuous Learning We're curious problem solvers who love a challenge. We constantly seek new ideas, embrace feedback, and aren't afraid to change our minds when we're wrong.Why ColonistYour work ships to 3,6M+ yearly active playersAsync culture; deep work, no performative meetingsUnlimited vacation, yearly team offsite, full work equipmentMonthly budget for AI toolsAccess to all company metrics and internal discussions",
-      "company": "Colonist",
-      "location": "Remote; DZ; AO; BJ; BW; BF; BI; CM; CV; CF; TD; KM; CG; CI; CD; DJ; EG; GQ; ER; ET; GA; GM; GH; GN; GW; KE; LS; LR; LY; MG; MW; ML; MR; MU; YT; MA; MZ; NA; NE; NG; RE; RW; SH; ST; SN; SC; SL; SO; ZA; SS; SD; SZ; TZ; TG; TN; UG; EH; ZM; ZW; AQ; BV; TF; HM; GS; AF; AM; AZ; BH; BD; BT; IO; BN; KH; CN; CX; CC; CY; TL; GE; HK; IN; ID; IR; IQ; IL; JP; JO; KZ; KW; KG; LA; LB; MO; MY; MV; MN; MM; NP; KP; OM; PK; PS; PH; QA; SA; SG; KR; LK; SY; TW; TJ; TH; TR; TM; AE; UZ; VN; YE; AX; AL; AD; AT; BY; BE; BA; BG; HR; CZ; DK; EE; FO; FI; FR; DE; GI; GR; GG; HU; IS; IE; IT; JE; XK; LV; LI; LT; LU; MK; MT; IM; MD; MC; ME; NL; NO; PL; PT; RO; RU; SM; RS; SK; SI; ES; SJ; SE; CH; UA; GB; VA; AI; AG; AW; BB; BZ; BM; BQ; CA; KY; CR; CU; CW; DM; DO; SV; GL; GD; GP; GT; HT; HN; JM; MQ; MX; MS; NI; PA; PR; KN; LC; PM; VC; BL; MF; SX; BS; TT; TC; US; VG; VI; AS; AU; FJ; PF; GU; KI; MH; FM; NR; NC; NZ; NU; NF; MP; PW; PG; PN; WS; SB; TK; TO; TV; UM; VU; WF; CK; AR; BO; BR; CL; CO; EC; FK; GF; GY; PY; PE; SR; UY; VE",
+      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → This job is closed · C Colonist · 1 open role QA Engineer 🌎Remote (Anywhere) Intermediate (2–5 years) Full Time Salary not listed Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing C Colonist Privately Held Colonist operates an online platform for playing multiplayer strategy board games in the browser, centered on social, turn-based play with friends or other players. The service is best known for Colonist.io, a web version of a Catan-style game experience. Headcount 11-50 people Workplace Remote Founded 2018 colonist.io Colonist on LinkedIn Colonist on X Wanted: Colonist QA EngineerWorking Hours: We work asynchronously and value outcomes over hours Location: Fully Remote Compensation: Paid in USD. Negotiable based on experience and locationAbout ColonistWe're building the biggest digital board game platform on the internet. Last year, our players spent 3,037 years playing 60 million games on our Settlers of Catan alternative. We're a fully remote, asynchronous team spread across multiple continents, focused on crafting extremely polished digital board games that people truly love.About The RoleYou'll own product quality for a game played by millions, and you'll do it by shipping fixes, not just filing tickets. Most QA roles stop at \"I found the problem.\" This one doesn't. Your job is to make sure the product experience feels right across web, mobile, and Discord, catching what's broken, what's confusing, and what shouldn't have shipped the way it did.You WillFix quality issues directly in the codebaseDrive fixes for larger issues end-to-endRun weekly QA sessions on dev and staging builds on a fixed release cycle, with post-release production checksTest PRs in a fast pace - happy path, edge cases, cross-platform - and approve or request changes with clear reasoningMonitor Discord bug channels, validate player reports, and convert confirmed issues into structured tickets Catch things that aren't bugs but are wrong: bad UX, illogical behavior, things that shouldn't have shipped the way they didEnsure every significant change is tested across web, mobile, and DiscordFind gaps in the QA process proactively - propose fixes, introduce tools, document and roll out improvements without waiting to be askedYou AreExperienced with full-cycle QA: test planning, execution, reporting, and follow-throughSharp on detail and strong on judgment, you know when something is a bug and when it's a product problemComfortable in the codebase, enough to open a PR for smaller fixes yourself without blocking on engineeringComfortable across platforms: web, mobile, Discord, and tools like GitHub, Linear, and BrowserStackA clear async communicator: your bug reports are structured, your feedback is direct, and nothing gets lostYou use AI tools constantly and you’ve learned where they go wrong. Nothing ships without judgmentSelf-directed: you find problems, figure out solutions, and ship without hand-holdingResponsive: you treat broken production like a fireBonus PointsYou've done QA on multiplayer or real-time gamesYou have automation skills (Selenium, Playwright, Cypress) or want to grow into automationYou play Colonist or board games in general Our Values at ColonistWe strongly adhere to these values in our team; if these resonate, then you'll love working here!Dependability We're self-driven players who deliver without needing supervision. When we commit to something, we make it happen.Ownership We take full responsibility and go beyond our roles to improve Colonist. Clear Communication In our remote environment, written communication is key. We're direct, structured, and always keep our team in the loop.Efficient Execution We move fast and focus on impact. Instead of getting stuck on perfect solutions, we find practical ways forward and get things done.Continuous Learning We're curious problem solvers who love a challenge. We constantly seek new ideas, embrace feedback, and aren't afraid to change our minds when we're wrong.Why ColonistYour work ships to 3,6M+ yearly active playersAsync culture; deep work, no performative meetingsUnlimited vacation, yearly team offsite, full work equipmentMonthly budget for AI toolsAccess to all company metrics and internal discussions Quality Assurance (QA) Software Engineering Frontend Development Game Development GitHub Selenium Playwright Cypress +5 more+3 more+1 more categories and skills C Colonist · QA Engineer Enable JavaScript to use Hitmarker",
+      "company": "hitmarker.net",
+      "location": "",
       "verified": true,
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "web-search",
         "hitmarker.net"
       ],
       "triage": {
         "status": "review",
-        "score": 53,
+        "score": 59,
         "reasons": [
           "Selenium",
+          "Fintech / commerce",
           "AI-assisted QA"
         ],
         "flags": [
+          "Location unverified",
           "Visa / relocation support unverified",
           "Remote country eligibility unverified",
           "Salary undisclosed",
@@ -5246,7 +5248,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5279,7 +5281,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5310,7 +5312,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -6236,6 +6238,103 @@
         ],
         "rejections": []
       }
+    },
+    "32e7d5c244e4bcad0c9e": {
+      "title": "Software Development Engineer in Test",
+      "company": "WTW",
+      "url": "https://hiringcafe.com/job/software-development-engineer-in-test-wtw-taguig-city-metro-manila-3u2t3l8jxccn0a87",
+      "verified": false,
+      "location": "Taguig City, Metro Manila, Philippines",
+      "employment": "Full Time",
+      "datePosted": "2026-12-09T06:42:26.000Z",
+      "description": "As a Software Development Engineer in Test, you lead and manage quality-focused engineering teams to drive the technical direction of test automation and ensure robust, reliable software systems. You oversee the integration of testing practices throughout the software development lifecycle, collaborating closely with cross-functional teams to define quality strategies and uphold high standards in code, automation, and overall software quality. Design, build, and maintain scalable test automation frameworks for modern web, API, and AI-enabled applications. Combine traditional quality engineering fundamentals with AI-assisted testing tools and evaluation practices to catch regressions, flaky behavior, and model or workflow failures early. The Role Leads and manages SDET and quality-focused engineering teams to drive technical direction, build robust automation frameworks, and foster a culture of quality and collaboration. Oversees the software development lifecycle for testable and reliable systems, ensuring testing is integrated into planning, design, implementation, deployment, and maintenance activities. Manages project planning and execution for quality initiatives, including test automation projects, framework upgrades, and quality gates, ensuring delivery within scope, timeline, and budget. Collaborates with product managers, development teams, and stakeholders to define and prioritize quality goals, test strategies, and technical roadmaps aligned with business objectives. Collaborates cross-functionally with product, design, engineering, and operations teams to embed quality practices and automated testing into feature delivery. Guides and influences architectural and design decisions to ensure systems are testable, observable, and aligned with long-term platform and quality strategies. Leads the development and execution of comprehensive test strategies, including unit, integration, system, performance, and automated testing, to ensure high-quality, reliable software products. Promotes and oversees security- and privacy-focused testing practices (e.g., security test automation, vulnerability scanning, negative testing) across the software development lifecycle. Ensures adherence to coding and test automation standards through code and test reviews, promoting best practices that improve maintainability, reliability, and testability. Defines and enforces software development and test standards, including coding, automation, quality, and coverage guidelines, to ensure scalable and sustainable solutions. Builds automated test frameworks that use AI capabilities (such as self-healing locators, AI test generation, and smart failure triage) and validates AI-powered features, APIs, and agent workflows for accuracy, reliability, and safety Technical Skills: Code Review — Examining software code for functionality, readability, and adherence to standards before integration. JavaScript — Writing, debugging, and maintaining scripts to enable interactive website and application functionality. Python — Developing software, scripts, or data analysis solutions using the Python programming language. Software Development — Designing, coding, testing, and maintaining computer software to meet functional business requirements. Software Engineering — Designing, developing, testing, and maintaining software systems or applications. Angular — Developing web applications using component-based frameworks and TypeScript for interactive user experiences. RESTful API — Designing, implementing, and managing web application interfaces using REST architectural principles and HTTP methods. TypeScript — Developing scalable web applications using the TypeScript programming language and its type system. Unit Testing — Developing and executing tests for individual software units to verify code functionality. Node.js — Developing server-side applications using event-driven JavaScript runtime environments. Application Programming Interface (API) Testing — Evaluating API functionality, performance, and security using testing frameworks and scenarios. Automation Testing — Developing and executing automated test scripts to validate software functionality. Continuous Integration — Automating build, test, and deployment processes for ongoing software development and delivery. Continuous Integration / Continuous Deployment (CI/CD) — Automating software build, testing, and release pipelines for faster, reliable delivery cycles. Postman — Testing, debugging, and automating API requests for software development and integration projects. Quality Engineering — Implementing engineering methodologies to assess, improve, and sustain product or process quality. Playwright — Focuses on testing user-visible behavior, isolating tests, using resilient locators, and scaling execution in CI Responsibilities - Qualifications The Requirements Bachelor's degree in computer science, Engineering, or related field, or equivalent work experience. Proven experience in software development and software test engineering, ideally with previous leadership or management of technical teams. Strong technical expertise in software development and engineering, with hands-on proficiency in programming languages such as JavaScript, Python, and TypeScript, as well as relevant frameworks like Angular and Node.js. Extensive experience designing, building, and maintaining automation frameworks and tools for end-to-end, integration, and unit testing. Proficiency with RESTful API development and testing, including the use of tools such as Postman, and hands-on experience with Application Programming Interface (API) Testing. Deep understanding of test automation strategies, quality engineering principles, and secure software development practices, including familiarity with tools like Playwright. Demonstrated ability to oversee comprehensive test strategies across CI/CD pipelines and ensure best practices in code reviews and test automation standards. Excellent leadership capabilities, with experience guiding and developing technical teams, fostering collaboration, and promoting a high standard of quality. Strong communication and stakeholder management skills, with the ability to work effectively across cross-functional teams and influence architectural and quality-related decisions. WTW is an Equal Opportunity Employer",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 62,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
+    },
+    "edd09dbdbc11e73a77d5": {
+      "title": "Quality Engineer",
+      "company": "UnitedHealth Group",
+      "url": "https://hiringcafe.com/job/quality-engineer-unitedhealth-group-muntinlupa-national-capital-region-0921gt4egwo9ybap",
+      "verified": false,
+      "location": "Muntinlupa, National Capital Region, Philippines",
+      "employment": "Full Time",
+      "datePosted": "2026-11-19T12:00:00.000Z",
+      "description": "Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, data and resources they need to feel their best. Here, you will find a culture guided by inclusion, talented peers, comprehensive benefits and career development opportunities. Come make an impact on the communities we serve as you help us advance health optimization on a global scale. Join us to start Caring. Connecting. Growing together. Primary Responsibilities: Develop, execute, and maintain automated test solutions to ensure application quality, reliability, and performance Leverage AI-powered testing tools and techniques to improve test coverage, defect detection, and testing efficiency Design and build smart test automation frameworks using modern testing and scripting technologies Integrate automated testing into CI/CD pipelines to enable continuous quality validation and faster releases Collaborate with developers, product owners, and stakeholders to define test strategies and quality requirements Utilize AI and analytics to identify testing gaps, predict risks, and optimize quality engineering processes Support cloud-based applications and ensure quality standards are maintained across all environments Contribute to continuous improvement initiatives through automation, innovation, and adoption of emerging AI capabilities Comply with all applicable Company policies, procedures, and business directives, including any changes relating to work location, team assignments, work schedules, and flexible work arrangements Required Qualifications: Bachelor's degree in any field, or Undergraduate with equivalent practical experience 3+ years of experience in Quality Engineering, Test Automation, or Software Testing Experience with CI/CD tools, GitHub, and automated testing pipelines Familiarity with Azure Public Cloud and cloud-native application testing Proficiency in automation technologies specifically in Playwright and others such as Selenium, Cypress, or similar frameworks Knowledge of AI-assisted testing, test automation accelerators, and modern quality engineering practices Proven solid programming and scripting skills in Python, Java, JavaScript, or related languages Proven solid analytical, troubleshooting, and problem-solving skills Proven excellent collaboration and communication skills with a passion for innovation and continuous learning At UnitedHealth Group, our mission is to help people live healthier lives and make the health system work better for everyone. We believe everyone-of every race, gender, sexuality, age, location and income-deserves the opportunity to live their healthiest life. Today, however, there are still far too many barriers to good health which are disproportionately experienced by people of color, historically marginalized groups and those with lower incomes. We are committed to mitigating our impact on the environment and enabling and delivering equitable care that addresses health disparities and improves health outcomes - an enterprise priority reflected in our mission. Optum is a drug-free workplace. © 2026 Optum Global Solutions (Philippines) Inc. All rights reserved.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 67,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
+    },
+    "4226c132e14587e2e171": {
+      "title": "Content Quality Assurance (CQA) Specialist (UK Shift - Remote)",
+      "company": "IBMC",
+      "url": "https://apply.workable.com/j/4932A06194/apply",
+      "location": "Remote · Indonesia",
+      "employment": "Contract",
+      "description": "",
+      "datePosted": null,
+      "verified": false,
+      "source": "Remotejobify",
+      "firstSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "sources": [
+        "Remotejobify"
+      ],
+      "triage": {
+        "status": "reject",
+        "score": 46,
+        "reasons": [
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Salary undisclosed"
+        ],
+        "rejections": [
+          "Indonesia role is not full-time"
+        ]
+      }
     }
   },
   "health": [
@@ -6245,57 +6344,7 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 7
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "error",
-      "message": "HTTP 404"
-    },
-    {
-      "source": "careers.unitedhealthgroup.com",
-      "status": "error",
-      "message": "HTTP 404"
-    },
-    {
-      "source": "www.techtarget.com",
+      "source": "hitmarker.net",
       "status": "ok",
       "count": 1
     },
@@ -6303,6 +6352,56 @@
       "source": "hitmarker.net",
       "status": "ok",
       "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "error",
+      "message": "HTTP 404"
+    },
+    {
+      "source": "cerebras",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "surveymonkey",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "standardbots",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "source": "certifyos",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "blooming-health",
+      "status": "ok",
+      "count": 0
     },
     {
       "source": "Cermati",
@@ -6405,62 +6504,67 @@
       "count": 5
     },
     {
-      "source": "Search: Vietnam|QA Engineer",
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "Search: Taiwan|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|QA Automation Engineer",
+      "source": "Search: Taiwan|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|SDET",
+      "source": "Search: Taiwan|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|Software Tester",
+      "source": "Search: Taiwan|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|Test Engineer",
+      "source": "Search: Taiwan|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|Software Engineer in Test",
+      "source": "Search: Taiwan|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|QA Engineer",
+      "source": "Search: Hong Kong|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|QA Automation Engineer",
+      "source": "Search: Hong Kong|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|SDET",
+      "source": "Search: Hong Kong|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|Software Tester",
+      "source": "Search: Hong Kong|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|Test Engineer",
+      "source": "Search: Hong Kong|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|Software Engineer in Test",
+      "source": "Search: Hong Kong|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6565,44 +6669,9 @@
       "count": 0
     },
     {
-      "source": "Detail: Rwazi, Inc.",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Trust Wallet",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: BTSE",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YallaPlay",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Fuelerate",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: EULER",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "Detail: hitmarker.net",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "source": "Detail: Cermati",
@@ -6681,6 +6750,46 @@
     },
     {
       "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: IBMC",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "Detail: Rwazi, Inc.",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Trust Wallet",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: BTSE",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YallaPlay",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Fuelerate",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: EULER",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Binance",
       "status": "ok",
       "count": 1
     }
