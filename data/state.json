@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T12:24:44.439Z",
-  "searchCursor": 96,
-  "hiringCafeCursor": 14,
-  "employerCursor": 23,
+  "updatedAt": "2026-12-24T19:30:25.400Z",
+  "searchCursor": 108,
+  "hiringCafeCursor": 15,
+  "employerCursor": 35,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Stockbit"
       ],
@@ -723,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "idataraya"
       ],
@@ -781,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Wise"
       ],
@@ -894,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Wise"
       ],
@@ -922,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Wise"
       ],
@@ -1192,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1259,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1320,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1349,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1412,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1444,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1822,7 +1822,7 @@
       "description": "What You’ll Do Collaboration: Work closely with Engineering and Product teams to develop comprehensive test strategies for new features and releases across WEB, API, and MOBILE (iOS, Android) platforms Test Management: Create and update automated tests when feature changes. Incrementally expand automation coverage based on the backlog, continuously reducing the scope of manual regression Test Execution: Actively contribute to increasing automated test coverage for end-to-end, smoke, and regression tests across UI, BE and MOBILE components. Develop ad-hoc testing scripts as necessary. Test Optimization: Address flaky tests by prioritizing their fixes and cover manually caught or customer-reported bugs with automated tests What We’re Looking For (Core Requirements) Trading Workflow Familiarity: Understanding of trading workflows, including order matching, order lifecycle, market data, trade data, and risk Protocol Familiarity: Experience testing REST API, Web-Sockets, GraphQL, and JSON-RPC protocols, especially in the context of trading systems Tool Proficiency: Familiarity with some of the following: UI Automation: Selenium WebDriver, Playwright, Cypress, BDD Cucumber BE Automation: Rest-Assured, Karate, PyTest, Postman, SOAPUI Mobile Automation: Appium, Detox, Katalon Test Management: Testrail, Jira Xray, Zephyr, Allure CI/CD: Github Actions, Jenkins, AWS Codebuild Log Analysis: Grafana, Splunk, Datadog, ELK stack Others: Firebase, AWS Device Farm, Browserstack, Lambdatest Programming Proficiency: Proficient in Python/Golang and Typescript. Preferred Qualifications Domain Experience: Prior experience with cryptocurrency exchanges, trading platforms, or fintech Blockchain/DeFi Exposure: Familiarity with Blockchain or DeFi applications, including interactions with Web-3 wallets like Metamask Performance and Load Testing: Experience with tools like K6, JMeter, Locust Security Testing: Experience with tools like OWASP ZAP, BurpSuite",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T23:50:28.708Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2060,7 +2060,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Cermati"
       ],
@@ -2094,7 +2094,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Wise"
       ],
@@ -2669,7 +2669,7 @@
       "source": "bidgely-inc",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-23T12:16:39.800Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "web-search",
         "bidgely-inc"
@@ -2735,7 +2735,7 @@
       "source": "hims-and-hers",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-23T12:16:39.800Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "web-search",
         "hims-and-hers"
@@ -3137,7 +3137,7 @@
       "datePosted": "2026-11-04T10:04:01.243+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-23T12:16:39.800Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "bidgely-inc"
       ],
@@ -3172,7 +3172,7 @@
       "datePosted": "2026-09-02T12:05:06.175+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-23T12:16:39.800Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Certa"
       ],
@@ -3207,7 +3207,7 @@
       "datePosted": "2026-11-18T20:58:05.988+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-23T12:16:39.800Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3263,7 +3263,7 @@
       "datePosted": "2026-10-30T14:45:35.163+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-23T12:16:39.800Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3815,7 +3815,7 @@
       "description": "About us Gogolook is a leading TrustTech company founded in 2012 and listed on the Taiwan Stock Exchange in 2025 under the stock code 6902. With \"Build for Trust\" as its core value, the company has expanded its business from Asia to Europe and America. Gogolook’s AI technology is built on the world's largest database of digital scam data, encompassing phone numbers, websites, virtual currency wallet addresses, and other factors. The company provides diverse anti-scam and fintech services for both consumers and businesses. Its anti-scam offerings include the digital anti-scam app \"Whoscall\" and a range of enterprise scam prevention solutions in combination with \"ScamAdviser.\" The Fintech BU empowers consumers through data-driven financial services and inclusive lending: Roo.Cash（袋鼠金融）offers transparent matchmaking for financial products like credit cards, while JUJI（招財麻吉）provides an innovative microloan service for rapid, convenient funding during urgent financial needs. A foundation member of the Global Anti-Scam Alliance (GASA), Gogolook has also teamed up with a number of institutes such as the Taiwan National Police Agency Criminal Investigation Bureau, the Financial Supervisory Service of South Korea, Thai Royal Police, the Fukuoka city and Shibuya City government, the Philippines Cybercrime Investigation and Coordinating Center, and the Royal Malaysia Police and state government to fight scam, dedicated to creating a \"scam-free environment.\" Why you should join Gogolook Influential products: What we make are meaningful products that create values for society and defend against frauds. Emphasize self-growth: We encourage technical community activities, subsidize tickets for conferences and workshops so that learning is continuously supported by the company. Unleash your talent: We respect the professional opinions of everyone, encourage team members to discuss with each other, and make awesome products together. Transparent culture: We publicly share the company's information to all, every member can read and feedback, and become a part of participating in the proposal. About the Role We're looking for a Senior SDET to join the Free & AD iOS Squad in our Anti-Scam BU. You'll own quality for our iOS app and support Android test automation, helping us build strong mobile testing on both platforms. You'll work closely with PMs, Designers, and Engineers (Mobile and Backend), from ideation and spec refinement through test planning to launch. You'll do more than find bugs: you'll help the team spot risks early and build quality into every stage of development. Your Missions Be part of the full product lifecycle : Build a deep understanding of product goals, user scenarios, and business value. Work with your squad on test strategies and test plans, and write test cases. Early in the requirements and spec phase, raise risks, edge cases, and testing concerns from a user and product perspective. Own iOS test automation : Build and maintain a stable, maintainable UI/E2E test framework with Swift + XCUITest. Support Android test automation : Help maintain and extend our Python + Appium framework, and design reusable test modules and data structures. Integrate with CI/CD : Run automated tests in CI/CD pipelines (e.g., GitHub Actions, GitLab CI, CircleCI) at the PR, nightly, and pre-release stages, as part of our release health gate. Raise the bar on test code : Write maintainable test code in Swift and Python, and help QA and engineers make their automated tests easier to read and maintain. Improve testability : Work with QA and engineering on test-friendly design, including test environment strategy, feature flag and config design, and process improvements. Ad testing : Own in-app ad testing. This covers ad SDK integration, rendering across ad formats (banner, interstitial, native, rewarded, etc.), mediation and ad request flows, and the accuracy of impression and click tracking. You'll also assess how ads affect app performance and stability, such as launch time, memory, and crashes. What You'll Bring 3–5+ years of experience in test automation or as an SDET, with solid hands-on mobile app testing and automation. Strong product sense. You understand product goals, user needs, and business context, and you set testing focus and priorities based on how much a feature matters to users and the business, rather than only checking against the spec. Hands-on experience building or maintaining iOS test automation with Swift + XCUITest. Proficiency in Swift, with the ability to write clean, maintainable test code. Strong grasp of testing fundamentals and the test pyramid: you can design the right test strategy and coverage, and judge what should and shouldn't be automated. Ability to turn test frameworks into well-documented internal products that QA and engineering can easily adopt and extend. Nice to Have Hands-on test automation experience on both iOS and Android, especially with Python + Appium. Familiarity with the iOS development ecosystem (e.g., Xcode, TestFlight, Fastlane). Hands-on experience testing mobile app ads, such as: Ad SDK integrations, e.g., Google AdMob, Google Ad Manager Mediation and waterfall/bidding validation Ad event tracking and data reconciliation Privacy compliance testing, e.g., ATT and GDPR/CMP consent flows Experience integrating automated tests into CI/CD pipelines and using them for release decisions (e.g., release gates, smoke checks). Proficiency with network debugging and API testing tools: Use proxy tools such as Charles or Proxyman to inspect requests and responses between the app and backend. Use interception, rewriting, and mocking to simulate edge cases such as error responses, poor network conditions, and timeouts. Use Postman to test and validate APIs, including building collections, managing environments, and writing basic test scripts. Experience with device cloud platforms (e.g., Firebase), or with snapshot or performance testing. Interest or experience in anti-fraud, security, or privacy products. Why Join Gogolook Meaningful work : Our Anti-Scam products help users spot scams every day. The quality you protect directly affects their safety and trust. Broad impact : Your work shapes the reliability, testing efficiency, and delivery quality of our whole mobile platform, not just one app. Cross-functional collaboration : You'll work closely with PMs, Designers, Engineers, and QA to help build a more trustworthy society.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-08T02:58:38.378Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "HiringCafe"
       ],
@@ -3849,7 +3849,7 @@
       "description": "Join the Future of Security at Netskope Netskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero Trust Engine, and the powerful NewEdge network to gain full visibility and control without performance trade-offs. At Netskope, our technology is driven by our greatest strength: our people. We believe that belonging powers innovation, and success is both personal and organizational. We embrace differences in gender, ethnicity, beliefs, ability, and identity, creating an environment where every voice is heard and respected. We empower our employees to bring their authentic selves to work, grow their careers through continuous education and mentorship, and lead with transparency and curiosity. Join a team where you belong, where you are encouraged to be an entrepreneur, and where together, we continue to redefine the landscape of security. Visit Careers at Netskope to learn more. Follow us on LinkedIn and Instagram. Please note, this team is hiring across all levels and candidates are individually assessed and appropriately leveled based upon their skills and experience. About the Role Netskope AI Gateway helps global enterprises securely adopt and scale Generative AI. We are looking for a Staff Software Development Engineer in Test (SDET) to own quality for significant areas of the AI Gateway product, its supporting services, and its APIs, across SaaS and on-prem/hybrid customer environments. This is a hands-on individual-contributor role with real ownership. The areas assigned to you are yours: you set the testing direction and build what is needed to execute it, bringing hard calls to the QE lead as a peer rather than waiting for a specification or a checklist before you act. Depth matters more than volume in this role. We are looking for someone who can get a long way into an ambiguous problem before needing help, go deep when a failure crosses service, infrastructure, and network boundaries, and work directly with developers and product managers to get the underlying problem fixed rather than routed around. What You Will Be Doing Own Quality for Your Areas: For the features and services assigned to you, own the outcome: reliability, correctness, performance, security-related behaviors, and user experience expectations. Decide what needs testing and at which layer, set the bar for shipping that area, and be accountable for what gets through. Turn Ambiguity into a Plan: Start from partial requirements, an architecture diagram, and a conversation with the developer, and produce a concrete test approach. Surface the risks nobody has written down yet, decide which ones matter, and state clearly what you are choosing not to cover and why. Build the Automation: Design and implement the automated suites and the frameworks, harnesses, and fixtures behind them. Write them as real software: readable, maintainable, and quick to triage when they fail. Keep flakiness low through deterministic test design, environment isolation, and disciplined use of mocking and service virtualization. Use AI Where It Earns Its Place: Bring AI and agent-based tooling into the testing workflow: generating scaffolding and test data, navigating unfamiliar code, summarizing logs and failures, and shortening the path from symptom to hypothesis. Be equally clear about the limits. AI-generated tests can look thorough while asserting nothing that matters, so you check what the assertions actually prove. The tool can draft the work, but the coverage decision and the verdict stay yours. Validate the Gateway Data Path: Verify that AI Gateway stays compatible with the provider APIs it fronts, that policy matches exactly the requests it should, and that the resulting action and logging are correct. Debug Deep and Across Boundaries: Be the person who gets to the bottom of hard failures. Trace problems across microservices, asynchronous workflows, Kubernetes networking, TLS and proxy behavior, and CI infrastructure, and come back with a root cause rather than a reassignment. Keep CI/CD Trustworthy: Integrate your tests into CI/CD with attention to signal-to-noise, parallelization, execution time, and reporting that points at the actual failure. Diagnose pipeline and environment problems instead of retrying around them. Share Production Ownership: Own the production service alongside the rest of the AIG engineering team. Take part in the shared on-call rotation, monitor production health, and troubleshoot and resolve critical production issues. Push Problems Upstream: Work directly with developers and product managers. Raise testability and instrumentation needs while designs are still open, argue for the fixes that prevent whole classes of defects, and make sure recurring failure patterns change how the next feature is built. Write bug reports a developer can act on immediately: reproduction steps, logs, traces, and a clear statement of impact. What Success Looks Like The areas you own ship with high confidence, and the defects that do escape are rare and understood. A vague problem handed to you comes back as a clear plan, a working suite, and an explicit list of the risks you accepted. Hard cross-boundary failures land with you and leave with a root cause. Your automation is trusted: when it fails, people believe something is actually broken. AI makes the work faster, and the coverage still holds up when someone reviews it. Developers change designs because of risks you raised early, and the same defect does not come back twice. Required Skills and Experience Experience: 8+ years in software quality engineering / SDET / test automation, including 5+ years on distributed systems, cloud services, or security/networking products. You have owned quality for a substantial product area with little supervision. Autonomy: Track record of taking an under-specified problem and driving it to a working solution, including deciding what not to do. Comfortable being the only person working on something. Programming: Strong software engineering skills in Python (preferred) or Golang. You write automation, libraries, and tooling that hold up as production software rather than as scripts. AI-Assisted Engineering: Practical experience using LLM-based tools or coding agents in real engineering work, and a clear view of where they help and where they mislead. You can point to a case where you caught what the AI missed. Debugging Depth: Demonstrated ability to isolate root cause in complex failures spanning services, infrastructure, and the network layer, rather than escalating them onward. API and Distributed Systems Testing: Extensive hands-on experience testing REST APIs, microservices, and asynchronous workflows. Test Design: Deep command of test strategy, risk-based testing, and layered test design; able to make and defend explicit trade-offs on coverage, cost, execution time, and confidence. CI/CD: Proven ability to build and troubleshoot CI/CD pipelines and the infrastructure that keeps large test suites reliable. Containers and Kubernetes: Strong experience running and testing services on Docker/Kubernetes, and debugging failures involving networking, service discovery, and configuration. Networking: Solid working knowledge of HTTP/S, TLS, proxy/gateway concepts, DNS, and the failure modes that affect AI Gateway deployments. Defect Management: Excellent defect isolation, triage, and tracking discipline (e.g., Jira), with follow-through until the systemic fix lands. Working with Engineering and Product: Able to hold a technical discussion with developers as a peer and to explain risk and trade-offs to product managers clearly. Exceptional verbal and written English for complex technical collaboration. Nice to Have GenAI Ecosystem: Familiarity with the request and response schemas of major LLM provider APIs, such as OpenAI, Anthropic, Google, or Bedrock, including their streaming formats and how these APIs change over time. Cloud Platforms: Experience with AWS, Azure, or GCP, and validating hybrid/on-prem customer deployments. Cybersecurity: Knowledge of secure web development, ZTNA, DLP, and proxy/gateway product concepts. Performance and Scale: Experience designing load and performance tests and analyzing latency/throughput for high-traffic APIs and gateways. Resilience Testing: Fault injection, chaos, or failure-mode testing of distributed services. Observability: Hands-on use of metrics/logging/tracing tooling (e.g., Prometheus, Grafana, OpenTelemetry) for faster test and defect triage. Education BS in Computer Science or equivalent degree required ; MS in Computer Science or equivalent is strongly preferred. Netskope is committed to implementing equal employment opportunities for all employees and applicants for employment. Netskope does not discriminate in employment opportunities or practices based on religion, race, color, sex, marital or veteran statues, age, national origin, ancestry, physical or mental disability, medical condition, sexual orientation, gender identity/expression, genetic information, pregnancy (including childbirth, lactation and related medical conditions), or any other characteristic protected by the laws or regulations of any jurisdiction in which we operate. Netskope respects your privacy and is committed to protecting the personal information you share with us, please refer to Netskope's Privacy Policy for more details. The application window for this position is expected to close within 50 days. You may apply by filling out the below information, or visiting our Netskope Careers site.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-08T02:58:38.378Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4148,7 +4148,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "GitLab"
       ],
@@ -4346,7 +4346,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4374,7 +4374,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Cermati"
       ],
@@ -4409,7 +4409,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4649,7 +4649,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Grab"
       ],
@@ -4680,7 +4680,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Grab"
       ],
@@ -5452,7 +5452,7 @@
       "description": "Description 1. 規劃並建置 Web/APP/API 自動化測試架構，制定自動化測試策略與涵蓋範圍。 2. 依據產品規格與既有測試案例，評估自動化可行性，開發並維護自動化測試腳本。 3. 將自動化測試整合至 CI/CD 流程，建立回歸測試機制，縮短發版驗證時程。 4. 分析自動化測試結果，回報並追蹤缺陷，協助 PM 與 RD 定位問題root cause。 5. 持續優化測試腳本的穩定性與執行效率，降低維護成本，並產出測試報告與覆蓋率指標。 6. 協助團隊導入自動化測試實務，提供技術指導與文件化。 Requirement Tools：Python,JavaScript 1. 軟體測試經驗：具 2 年以上 Web 或 APP 自動化測試開發經驗，能獨立撰寫並維護測試腳本。 2. 程式語言：熟悉至少一種程式語言，如 Python、JavaScript/TypeScript。 3. 自動化框架：具備以下至少一項實務經驗，熟悉 Playwright 者尤佳。 Web：Playwright、Selenium APP：Appium 4. API 測試：具 RESTful API 測試經驗，熟悉 Postman 等 API 測試工具。 5. 開發協作工具：熟悉 Git 版本控制，具 CI/CD 工具整合經驗。 6. 測試設計能力：熟悉測試計畫與測試案例設計，能判斷哪些情境適合自動化。 7. 具獨立解決問題能力，能與 PM、RD 跨部門溝通協作。 加分項目: 1. 熟悉 JIRA 等問題追蹤系統。 2. 具電商平台測試經驗，熟悉 Magento 者尤佳。 3. 具自動化框架從零建置經驗。 4. 具 AI 輔助測試工具導入或應用經驗。",
       "source": "HiringCafe",
       "firstSeen": "2026-12-18T21:08:23.457Z",
-      "lastSeen": "2026-12-18T21:08:23.457Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "HiringCafe"
       ],
@@ -6317,7 +6317,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
       "sources": [
         "Remotejobify"
       ],
@@ -6335,6 +6335,37 @@
           "Indonesia role is not full-time"
         ]
       }
+    },
+    "fe86552d4acf9aaf2bbe": {
+      "title": "Software Development Engineer in Test",
+      "company": "Ubiquiti",
+      "url": "https://hiringcafe.com/job/software-development-engineer-in-test-ubiquiti-taipei-taipei-8goyzxf37ix1pgim",
+      "verified": false,
+      "location": "Taipei, Taipei, Taiwan",
+      "employment": "Full Time",
+      "datePosted": "2026-11-03T07:18:22.000Z",
+      "description": "About Ubiquiti At Ubiquiti Inc., we create technology platforms for Businesses, Smart Homes, and Internet Service Providers, driven by our goal to connect everyone, everywhere. To date, Ubiquiti has shipped over 100 million devices worldwide, from ISP networking products to next generation of IT solutions. Our growth is made possible by the dedicated team of hundreds behind the scenes. From software developers and product managers to designers and strategists, Team UI is driven to achieve our common goal: Rethinking IT. At Ubiquiti, you’ll heighten your potential and broaden your horizons - all while shaping the future of connectivity. Responsibilities (What he/she will do after join UI): - Develop and maintain automated UI and API tests, covering functional, regression, and integration scenarios. - Create test reports, define test case and test plan for now features along with defect management, tracking and triage. - Maintain and improve Node.js-based automation frameworks and Jenkins pipelines to support reliable and efficient test execution. - Configure, maintain, and troubleshoot Linux-based test environments and UniFi test setups. - Design test plans and test cases based on real user perspective and decrease release risks. - Organized and capable to work on multiple tasks efficiently. - Investigate test failures, distinguish product defects from automation or environment issues, and provide clear reproduction steps and technical findings. - Collaborate with international developers, product managers, and QA teams to communicate quality risks, track issues, and verify fixes. - Contribute to large-scale test environments and automated latency and performance measurements. - Take strong ownership of project quality, proactively identify coverage gaps, and adapt to changing priorities. Minimum Qualifications - A bachelor’s degree or higher in Computer Science, Engineering, or a related technical field. - Working knowledge of Jenkins and Node.js for test automation and continuous integration. - At least 3 years of experience in UI and/or API testing. - Strong ownership and accountability, with the ability to work independently and adapt to changing requirements and priorities. - Solid knowledge of Linux systems, including command-line operations, process management, permissions, log analysis, and basic troubleshooting. - Good written and verbal English communication skills, with the ability to discuss technical issues and collaborate effectively with international teams.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-24T19:30:25.400Z",
+      "lastSeen": "2026-12-24T19:30:25.400Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 58,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -6344,64 +6375,19 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "hitmarker.net",
+      "source": "bidgely-inc",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Certa",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "error",
-      "message": "HTTP 404"
-    },
-    {
-      "source": "cerebras",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "surveymonkey",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "standardbots",
+      "source": "hims-and-hers",
       "status": "ok",
       "count": 3
-    },
-    {
-      "source": "certifyos",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "blooming-health",
-      "status": "ok",
-      "count": 0
     },
     {
       "source": "Cermati",
@@ -6509,62 +6495,62 @@
       "count": 8
     },
     {
-      "source": "Search: Taiwan|QA Engineer",
+      "source": "Search: France|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|QA Automation Engineer",
+      "source": "Search: France|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|SDET",
+      "source": "Search: France|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|Software Tester",
+      "source": "Search: France|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|Test Engineer",
+      "source": "Search: France|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Taiwan|Software Engineer in Test",
+      "source": "Search: France|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|QA Engineer",
+      "source": "Search: Ireland|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|QA Automation Engineer",
+      "source": "Search: Ireland|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|SDET",
+      "source": "Search: Ireland|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|Software Tester",
+      "source": "Search: Ireland|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|Test Engineer",
+      "source": "Search: Ireland|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Hong Kong|Software Engineer in Test",
+      "source": "Search: Ireland|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6665,11 +6651,6 @@
     },
     {
       "source": "Search: Worldwide remote|direct boards",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Detail: hitmarker.net",
       "status": "ok",
       "count": 0
     },
