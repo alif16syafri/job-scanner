@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T19:35:14.053Z",
-  "searchCursor": 72,
-  "hiringCafeCursor": 12,
-  "employerCursor": 46,
+  "updatedAt": "2026-12-24T01:27:05.993Z",
+  "searchCursor": 84,
+  "hiringCafeCursor": 13,
+  "employerCursor": 11,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Stockbit"
       ],
@@ -615,7 +615,7 @@
         "Justlife"
       ],
       "triage": {
-        "status": "review",
+        "status": "reject",
         "score": 58,
         "reasons": [
           "Selenium",
@@ -628,7 +628,9 @@
           "Check experience: playwright",
           "Check experience: appium"
         ],
-        "rejections": []
+        "rejections": [
+          "Application deadline passed"
+        ]
       }
     },
     "6def8685231b388a7628": {
@@ -721,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "idataraya"
       ],
@@ -779,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -805,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Wise"
       ],
@@ -833,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Wise"
       ],
@@ -892,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Wise"
       ],
@@ -920,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Wise"
       ],
@@ -1190,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1257,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1318,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1347,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1410,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1442,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1644,14 +1646,14 @@
     "5c97a065b2072703c7a1": {
       "title": "What are an SDET’s roles and responsibilities?",
       "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
-      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search Searching our publications… People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Congress passes sweeping expansion of AI chip export controls Lowe’s website hack shows Magecart still alive and skimming Microsoft offers some buyers E7 at E5 prices as renewal costs rise HashiCorp’s sparse crisis comms erode customer trust Webinars On-demand 60 min Infrastructure Threat Update: Firewalls, AI, & The Edge On-demand 46 min Agentic AI for Leaner Banking, Deeper Data Insights On-demand 46 min From AI Pilot to Clinical Scale: Governing Every Agent That Touches ePHI On-demand 34 min How to Serve Data Center Growth Without Shifting the Burden to Communities View all What We're Reading Utility Dive This could be the most consequential part of BAAJA LinkedIn Specialization, Diversity and Risk in the AI Economy CBS News State Dept. cable revealed “systemic, industrial-scale diversion” of Nvidia chips to China View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure Intel reportedly lands up to $22B in China AI chip commitments By Shane Snider AI complicates holiday IT change freezes for CIOs By Tim Murphy Admin lockouts expose a blind spot in cloud recovery plans By Liz Hughes This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
+      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search Searching our publications… People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Ivanti Cloud ITSM outage continues following security incident Congress passes sweeping expansion of AI chip export controls Intel reportedly lands up to $22B in China AI chip commitments AI complicates holiday IT change freezes for CIOs Webinars On-demand 49 min Embedded Finance That Works? Vertical Strategies for Real ROI On-demand 54 min Building a Scalable Foundation for Growth with Cloud ERP On-demand 60 min Infrastructure Threat Update: Firewalls, AI, & The Edge On-demand 46 min Managing & Securing Identities in the Cloud View all What We're Reading Computer Weekly Top 10 software development stories of 2026 Utility Dive US could face shortfall of grid equipment by 2030: Johns Hopkins report WIRED Why People Hate Data Centers This Time Around View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure 10 questions devs must answer to deliver AI agent ROI in 2027: Part 2 By Torsten Volk Texas saddles data centers with 15 years of grid charges By Shane Snider 10 questions devs must answer to deliver AI agent ROI in 2027: Part 1 By Torsten Volk This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
       "company": "www.techtarget.com",
       "location": "",
       "verified": true,
       "source": "www.techtarget.com",
       "searchMarket": "Netherlands",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "web-search",
         "www.techtarget.com"
@@ -1820,7 +1822,7 @@
       "description": "What You’ll Do Collaboration: Work closely with Engineering and Product teams to develop comprehensive test strategies for new features and releases across WEB, API, and MOBILE (iOS, Android) platforms Test Management: Create and update automated tests when feature changes. Incrementally expand automation coverage based on the backlog, continuously reducing the scope of manual regression Test Execution: Actively contribute to increasing automated test coverage for end-to-end, smoke, and regression tests across UI, BE and MOBILE components. Develop ad-hoc testing scripts as necessary. Test Optimization: Address flaky tests by prioritizing their fixes and cover manually caught or customer-reported bugs with automated tests What We’re Looking For (Core Requirements) Trading Workflow Familiarity: Understanding of trading workflows, including order matching, order lifecycle, market data, trade data, and risk Protocol Familiarity: Experience testing REST API, Web-Sockets, GraphQL, and JSON-RPC protocols, especially in the context of trading systems Tool Proficiency: Familiarity with some of the following: UI Automation: Selenium WebDriver, Playwright, Cypress, BDD Cucumber BE Automation: Rest-Assured, Karate, PyTest, Postman, SOAPUI Mobile Automation: Appium, Detox, Katalon Test Management: Testrail, Jira Xray, Zephyr, Allure CI/CD: Github Actions, Jenkins, AWS Codebuild Log Analysis: Grafana, Splunk, Datadog, ELK stack Others: Firebase, AWS Device Farm, Browserstack, Lambdatest Programming Proficiency: Proficient in Python/Golang and Typescript. Preferred Qualifications Domain Experience: Prior experience with cryptocurrency exchanges, trading platforms, or fintech Blockchain/DeFi Exposure: Familiarity with Blockchain or DeFi applications, including interactions with Web-3 wallets like Metamask Performance and Load Testing: Experience with tools like K6, JMeter, Locust Security Testing: Experience with tools like OWASP ZAP, BurpSuite",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T23:50:28.708Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2058,7 +2060,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Cermati"
       ],
@@ -2092,7 +2094,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Wise"
       ],
@@ -3459,7 +3461,7 @@
       "description": "The Job In Short As a Senior SDET, you don't just find bugs; you prevent them. You act as a quality architect for a complex business domain, partnering with Product and Engineering to \"shift left\" and bake quality into the design. You combine deep technical expertise with mentorship, driving test automation, AI adoption, and a culture of quality ownership across your team. Meet the Job Drive Strategy: Champion the \"Shift Left\" approach, utilizing the V-Model to map acceptance criteria to unit, integration, and regression levels. Automate Everything: Build and own the test infrastructure, coding robust automation for all acceptance suites within our CI/CD pipelines. Innovate: Implement AI-driven testing tools to accelerate test case generation and visual regression checks. Coach & Mentor: Guide engineers on TDD/BDD practices, ensuring the entire team writes high-quality, testable code. Quality Gatekeeper: Challenge requirements early to ensure they are unambiguous, complete, and fully testable before a single line of code is written. How About You Tech Stack: .Senior-level proficiency in Java is mandatory, along with proficiency in at least one other language (Python or JavaScript), with the ability to code complex automation. Tooling Expert: Hands-on mastery of frameworks (Selenium, Playwright, Cypress) and CI/CD configuration (Jenkins, GitHub Actions). Methodology: Deep understanding of the SDLC, the V-Model, and how to define provable acceptance criteria. Forward-Thinking: Experience with or a strong desire to apply AI testing techniques to modern quality challenges. Mindset: A proactive collaborator who takes full ownership of domain quality and thrives on solving impediments independently.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-06T23:20:16.244Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "HiringCafe"
       ],
@@ -3528,7 +3530,7 @@
       "description": "What You’ll Do Collaboration: Work closely with Engineering and Product teams to develop comprehensive test strategies for new features and releases across WEB, API, and MOBILE (iOS, Android) platforms Test Management: Create and update automated tests when feature changes. Incrementally expand automation coverage based on the backlog, continuously reducing the scope of manual regression Test Execution: Actively contribute to increasing automated test coverage for end-to-end, smoke, and regression tests across UI, BE and MOBILE components. Develop ad-hoc testing scripts as necessary. Test Optimization: Address flaky tests by prioritizing their fixes and cover manually caught or customer-reported bugs with automated tests What We’re Looking For (Core Requirements) Trading Workflow Familiarity: Understanding of trading workflows, including order matching, order lifecycle, market data, trade data, and risk Protocol Familiarity: Experience testing REST API, Web-Sockets, GraphQL, and JSON-RPC protocols, especially in the context of trading systems Tool Proficiency: Familiarity with some of the following: UI Automation: Selenium WebDriver, Playwright, Cypress, BDD Cucumber BE Automation: Rest-Assured, Karate, PyTest, Postman, SOAPUI Mobile Automation: Appium, Detox, Katalon Test Management: Testrail, Jira Xray, Zephyr, Allure CI/CD: Github Actions, Jenkins, AWS Codebuild Log Analysis: Grafana, Splunk, Datadog, ELK stack Others: Firebase, AWS Device Farm, Browserstack, Lambdatest Programming Proficiency: Proficient in Python/Golang and Typescript. Preferred Qualifications Domain Experience: Prior experience with cryptocurrency exchanges, trading platforms, or fintech Blockchain/DeFi Exposure: Familiarity with Blockchain or DeFi applications, including interactions with Web-3 wallets like Metamask Performance and Load Testing: Experience with tools like K6, JMeter, Locust Security Testing: Experience with tools like OWASP ZAP, BurpSuite",
       "source": "HiringCafe",
       "firstSeen": "2026-12-06T23:20:16.244Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4146,7 +4148,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "GitLab"
       ],
@@ -4344,7 +4346,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4372,7 +4374,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Cermati"
       ],
@@ -4407,7 +4409,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4647,7 +4649,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Grab"
       ],
@@ -4678,7 +4680,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "Grab"
       ],
@@ -4741,7 +4743,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4775,7 +4777,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4814,7 +4816,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4849,7 +4851,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4910,7 +4912,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -5105,14 +5107,14 @@
     "c67d5fc2405d9bb7b254": {
       "title": "Sr. QA Tester",
       "url": "https://hitmarker.net/jobs/electronic-arts-sr-qa-tester-5496122",
-      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → This job is closed · E Electronic Arts · 247 open roles Sr. QA Tester 🇺🇸Orlando, FL, USA Senior (5+ years) Full Time Salary not listed Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing E Electronic Arts Privately Held Electronic Arts (EA) is one of the largest video game publishers globally, and is the parent company of many studios. Headquarters Redwood City, CA, USA Headcount 5,001+ people Founded 1982 ea.com Electronic Arts on LinkedIn Electronic Arts on X Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. American Football is looking for a Sr. QA Tester role on the Quality Verification Team who will work on an embedded Game Team, working together with producers, engineers, artists, and designers to test and analyze the game product. You will define and execute the test strategy for the team and champion quality for the product. This is a hybrid role, working at least 3 days a week in our Orlando office.Temporary Position, 12 month contractResponsibilities:You will build working relationships with members of the development, production, and design teams to find bugs & identify opportunities to improve overall quality.Consider the game from a player's perspective to identify ways to improve the player experienceGood English Language skills (written and verbal) are necessary to effectively communicate testing progress and status through verbal or written communication with appropriate managers and other team members.Use a Player First approach while thinking about the Quality our players receive. Be the voice of quality.Required Qualifications:Associate’s degree or equivalent industry experience in an embedded environment, preferably in Quality AssuranceExperience with testing and defect tracking software, preferably JiraExperience writing test documentation including test cases, test plans, etc.Experience with different gaming platformsUnderstanding of white/gray/black box testing practicesKnowledge of software development methodology and stages (milestones/sprints, Alpha, Beta)Strong knowledge of American FootballDesired Qualifications:Experience with collaboration tools, preferably Confluence, Miro, Slack, etc.Experience working with off site teamsExperience working LLMs (Gemini, Chat GPT etc.)A desire to use innovative testing means such as automation and data About Electronic ArtsWe’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth.We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do.Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Quality Assurance (QA) Game Development Jira Confluence Miro Slack +3 more+1 more categories and skills E Electronic Arts · Sr. QA Tester Enable JavaScript to use Hitmarker",
+      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → This job is closed · E Electronic Arts · 242 open roles Sr. QA Tester 🇺🇸Orlando, FL, USA Senior (5+ years) Full Time Salary not listed Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing E Electronic Arts Privately Held Electronic Arts (EA) is one of the largest video game publishers globally, and is the parent company of many studios. Headquarters Redwood City, CA, USA Headcount 5,001+ people Founded 1982 ea.com Electronic Arts on LinkedIn Electronic Arts on X Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. American Football is looking for a Sr. QA Tester role on the Quality Verification Team who will work on an embedded Game Team, working together with producers, engineers, artists, and designers to test and analyze the game product. You will define and execute the test strategy for the team and champion quality for the product. This is a hybrid role, working at least 3 days a week in our Orlando office.Temporary Position, 12 month contractResponsibilities:You will build working relationships with members of the development, production, and design teams to find bugs & identify opportunities to improve overall quality.Consider the game from a player's perspective to identify ways to improve the player experienceGood English Language skills (written and verbal) are necessary to effectively communicate testing progress and status through verbal or written communication with appropriate managers and other team members.Use a Player First approach while thinking about the Quality our players receive. Be the voice of quality.Required Qualifications:Associate’s degree or equivalent industry experience in an embedded environment, preferably in Quality AssuranceExperience with testing and defect tracking software, preferably JiraExperience writing test documentation including test cases, test plans, etc.Experience with different gaming platformsUnderstanding of white/gray/black box testing practicesKnowledge of software development methodology and stages (milestones/sprints, Alpha, Beta)Strong knowledge of American FootballDesired Qualifications:Experience with collaboration tools, preferably Confluence, Miro, Slack, etc.Experience working with off site teamsExperience working LLMs (Gemini, Chat GPT etc.)A desire to use innovative testing means such as automation and data About Electronic ArtsWe’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth.We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do.Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Quality Assurance (QA) Game Development Jira Confluence Miro Slack +3 more+1 more categories and skills E Electronic Arts · Sr. QA Tester Enable JavaScript to use Hitmarker",
       "company": "hitmarker.net",
       "location": "",
       "verified": true,
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5957,7 +5959,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-22T02:39:56.356Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -5995,7 +5997,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-22T02:39:56.356Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -6138,6 +6140,102 @@
         ],
         "rejections": []
       }
+    },
+    "553a6bb44a22a628c6e9": {
+      "title": "QA Automation Lead",
+      "company": "Nexus FrontierTech",
+      "url": "https://hiringcafe.com/job/qa-automation-lead-nexus-frontiertech-hanoi-hanoi-y0s3sunk4rl182bl",
+      "verified": false,
+      "location": "Hanoi, Hanoi, Vietnam",
+      "employment": "Full Time",
+      "datePosted": "2026-11-26T08:14:03.000Z",
+      "description": "About the company Nexus FrontierTech empowers institutions with financial data processing products through its proprietary generative AI platform that automates data-driven processes, extract valuable insights from unstructured data, and improve decision-making processes. Recognized by Deloitte as one of the Top 50 fastest-growing companies in the UK, Nexus offers financial data processing products through its proprietary generative AI platform that powers modular AI components to automate data-driven processes, extract valuable insights from unstructured data, and improve decision-making processes. With a global team of more than 50 AI researchers, analysts and business leaders, Nexus envisages a digital world transformation that maximises human potential and sustainable value creation. LinkedIn: https://www.linkedin.com/company/nexusfrontiertech Facebook: https://www.facebook.com/NexusFrontierTech/ X: https://x.com/NexusFrontier Company introduction Founded in 2016, Nexus FrontierTech envisions being at the forefront of the wave to introduce intelligent data management into the business, transforming the workplace to become smarter and more productive, enabling employees to use their talents in more creative work. Our Intelligent Automation solutions have been helping renowned institutions and companies across industries to digitize their data, either structured or unstructured, leading to a significant reduction of manual data workload. Having been profitable in delivering real client AI solutions, we are now poised to further our R&D and growth activities to expand our product offerings beyond document processing. With new projects coming, we’re looking for 01 QA Automation Engineer to set quality strategy, judge what automation and agents produce, and build the testing foundation shared across all our products. The role starts as an individual contributor, with scope to grow a QA team. 3 reasons to join us: Aggressive growth with performance review every 6 months and frequent progress check-ins. A dynamic and talented team with business consultants and technical experts from prestigious and renowned organizations in the world. Outstanding offer package based on the impact and contribution the member creates. Tasks & Responsibilities: You’ll be entrusted to: We are looking for 01 experienced QA Automation Lead for our Hanoi office. Perform automation and AI-assisted testing Write and maintain automated tests (UI, API, integration) using Playwright with Python, or TypeScript; Use AI tools (Claude or similar) to generate, extend and maintain test suites; Run manual and exploratory testing where automation can't reach; Integrate tests into CI/CD pipelines. Develop, execute, and own quality strategy and standards Define test scope, strategy and risk-based priorities for each release across products; Own quality gates from prototype handoff through production release; Review and approve test cases, whether written by people, generated by AI tools, or executed by agents; Set exit criteria and report quality status to engineering and product leads; Standardise test practices, defect workflow and documentation across teams. AI and LLM evaluation (with training provided) Design evaluation sets and metrics for Large Language Model (LLM) output quality, such as accuracy, groundedness, hallucination and consistency; Build regression checks for prompt, model and pipeline changes; Work with AI engineers to turn evaluation findings into fixes. Requirements: Background experience & hard skills: Must Have 5+ years QA experience on web apps, including manual, API and system-level testing 2+ years writing automated tests (Playwright, Python or TypeScript) or equivalent modern web automation frameworks Proven test planning, test design and risk-based scoping, including edge cases Hands-on use of AI tools in testing work, plus the judgement to review AI-generated output critically CI/CD experience (GitHub Actions, GitLab CI or similar) Ability to translate business requirements into testable technical requirements Good written English and workable spoken English to engage international clients Nice to have: Experience leading testers: estimation and task assignment Experience building a test framework from scratch that was used in multiple projects Experience testing LLM features Data pipeline or data quality testing BA background or ISTQB certification Willing to work during UK morning time zone hours Soft skills: Communication skill: smooth in Vietnamese and intermediate in English Independent learning and research skill Problem-solving skills Personal qualities: Self-motivated; Excited to deal with ambiguity and overcome difficulties; Interested in new technologies, especially AI; Committed to delivering the best possible result and to the project timelines; Benefits: Being one of the Best IT Companies in Vietnam in ITViec ranking, Nexus FrontierTech takes pride in its commitment to offering a great experience to every team member professionally and personally. At Nexus, you’ll work and grow with a global team full of dynamic, talented, and fun-loving people. Just in case you want more reasons to join us, here are our offering: Attractive compensation package: USD 1,600 or negotiable, based on the impact and contribution you can bring. ; Company-sponsored Claude Pro account to support AI-assisted testing and daily workflows; Flexible work time & remote work policy; 13th-month salary and business performance bonus; Unique Growth & Performance evaluation twice a year; Team bonding activities and trips; Personal healthcare insurance package; Annual medical checkup; Other company support for hospitalization, wedding, funeral, and offspring delivery. Working time and location Working time: From Monday – Friday, from 9.00 a.m. to 6.00 p.m. Work location: Tầng 4, Tòa nhà Charmvit, số 117 Trần Duy Hưng Yên Hòa, Hà Nội Application: Send your CV and cover letter to email: career@nexusfrontier.tech or contact us via https://nexusfrontier.tech/contact-us/ to apply for this position. Please be noted that only interested candidates shall be contacted. By submitting this application, I agree that my personal data will be collected, processed, and retained by the company solely for the purposes of managing and assessing my candidacy.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 57,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
+    },
+    "cad00e1559d506fcc708": {
+      "title": "QA Automation Lead",
+      "company": "Nexus FrontierTech",
+      "url": "https://hiringcafe.com/job/qa-automation-lead-nexus-frontiertech-hanoi-hanoi-xz6pfwuwzj4wdpve",
+      "verified": false,
+      "location": "Hanoi, Hanoi, Vietnam",
+      "employment": "Full Time",
+      "datePosted": "2026-11-26T08:14:03.000Z",
+      "description": "About the company Nexus FrontierTech empowers institutions with financial data processing products through its proprietary generative AI platform that automates data-driven processes, extract valuable insights from unstructured data, and improve decision-making processes. Recognized by Deloitte as one of the Top 50 fastest-growing companies in the UK, Nexus offers financial data processing products through its proprietary generative AI platform that powers modular AI components to automate data-driven processes, extract valuable insights from unstructured data, and improve decision-making processes. With a global team of more than 50 AI researchers, analysts and business leaders, Nexus envisages a digital world transformation that maximises human potential and sustainable value creation. LinkedIn: https://www.linkedin.com/company/nexusfrontiertech Facebook: https://www.facebook.com/NexusFrontierTech/ X: https://x.com/NexusFrontier Company introduction Founded in 2016, Nexus FrontierTech envisions being at the forefront of the wave to introduce intelligent data management into the business, transforming the workplace to become smarter and more productive, enabling employees to use their talents in more creative work. Our Intelligent Automation solutions have been helping renowned institutions and companies across industries to digitize their data, either structured or unstructured, leading to a significant reduction of manual data workload. Having been profitable in delivering real client AI solutions, we are now poised to further our R&D and growth activities to expand our product offerings beyond document processing. With new projects coming, we’re looking for 01 QA Automation Engineer to set quality strategy, judge what automation and agents produce, and build the testing foundation shared across all our products. The role starts as an individual contributor, with scope to grow a QA team. 3 reasons to join us: Aggressive growth with performance review every 6 months and frequent progress check-ins. A dynamic and talented team with business consultants and technical experts from prestigious and renowned organizations in the world. Outstanding offer package based on the impact and contribution the member creates. Tasks & Responsibilities: You’ll be entrusted to: We are looking for 01 experienced QA Automation Lead for our Hanoi office. Perform automation and AI-assisted testing Write and maintain automated tests (UI, API, integration) using Playwright with Python, or TypeScript; Use AI tools (Claude or similar) to generate, extend and maintain test suites; Run manual and exploratory testing where automation can't reach; Integrate tests into CI/CD pipelines. Develop, execute, and own quality strategy and standards Define test scope, strategy and risk-based priorities for each release across products; Own quality gates from prototype handoff through production release; Review and approve test cases, whether written by people, generated by AI tools, or executed by agents; Set exit criteria and report quality status to engineering and product leads; Standardise test practices, defect workflow and documentation across teams. AI and LLM evaluation (with training provided) Design evaluation sets and metrics for Large Language Model (LLM) output quality, such as accuracy, groundedness, hallucination and consistency; Build regression checks for prompt, model and pipeline changes; Work with AI engineers to turn evaluation findings into fixes. Requirements: Background experience & hard skills: Must Have 5+ years QA experience on web apps, including manual, API and system-level testing 2+ years writing automated tests (Playwright, Python or TypeScript) or equivalent modern web automation frameworks Proven test planning, test design and risk-based scoping, including edge cases Hands-on use of AI tools in testing work, plus the judgement to review AI-generated output critically CI/CD experience (GitHub Actions, GitLab CI or similar) Ability to translate business requirements into testable technical requirements Good written English and workable spoken English to engage international clients Nice to have: Experience leading testers: estimation and task assignment Experience building a test framework from scratch that was used in multiple projects Experience testing LLM features Data pipeline or data quality testing BA background or ISTQB certification Willing to work during UK morning time zone hours Soft skills: Communication skill: smooth in Vietnamese and intermediate in English Independent learning and research skill Problem-solving skills Personal qualities: Self-motivated; Excited to deal with ambiguity and overcome difficulties; Interested in new technologies, especially AI; Committed to delivering the best possible result and to the project timelines; Benefits: Being one of the Best IT Companies in Vietnam in ITViec ranking, Nexus FrontierTech takes pride in its commitment to offering a great experience to every team member professionally and personally. At Nexus, you’ll work and grow with a global team full of dynamic, talented, and fun-loving people. Just in case you want more reasons to join us, here are our offering: Attractive compensation package: USD 1,600 or negotiable, based on the impact and contribution you can bring. ; Company-sponsored Claude Pro account to support AI-assisted testing and daily workflows; Flexible work time & remote work policy; 13th-month salary and business performance bonus; Unique Growth & Performance evaluation twice a year; Team bonding activities and trips; Personal healthcare insurance package; Annual medical checkup; Other company support for hospitalization, wedding, funeral, and offspring delivery. Working time and location Working time: From Monday – Friday, from 9.00 a.m. to 6.00 p.m. Work location: Tầng 4, Tòa nhà Charmvit, số 117 Trần Duy Hưng Yên Hòa, Hà Nội Application: Send your CV and cover letter to email: career@nexusfrontier.tech or contact us via https://nexusfrontier.tech/contact-us/ to apply for this position. Please be noted that only interested candidates shall be contacted. By submitting this application, I agree that my personal data will be collected, processed, and retained by the company solely for the purposes of managing and assessing my candidacy.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 57,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
+    },
+    "a8e287effa1d7455addb": {
+      "title": "Principal QA Engineer - Wordscapes - Peoplefun",
+      "company": "hitmarker.net",
+      "location": "",
+      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all Gaming, esports and content jobs W WarForge Studio LLC Marketing Artist – Videos 🌎Remote (Anywhere) · Video Editing Contract Promoted W WarForge Studio LLC User Acquisition Manager 🌎Remote (Anywhere) · Marketing Contract Promoted L Logitech Project Manager, Flagship Keynote Event - Logitech G 🇺🇸Las Vegas, NV, USA · Project Management Contract Promoted P PlayStation Senior Network Systems Engineer - Network Automation & DevOps 🇮🇪Dublin, Ireland · DevOps Full Time · USD $87,800 to $131,800 / year 2 2K Senior Materials Artist 🇺🇸San Mateo, CA, USA · 3D Full Time · USD $103,700 to $153,500 / year T The Pokémon Company International Corporate Counsel, Privacy 🇺🇸Bellevue, WA, USA · Legal Full Time · USD $117,485 to $156,318 / year U Ubisoft VFX Artist 🇨🇦Montréal, QC, Canada · Game Development Full Time U Ubisoft UI Artist - March of Giants 🇨🇦Montréal, QC, Canada · UI Design Full Time T Tripledot Studios Principal QA Engineer - Wordscapes - Peoplefun 🇺🇸Dallas, TX, USA · Quality Assurance (QA) Full Time · USD $170,000 to $230,000 / year P People Can Fly Junior HR Specialist 🇵🇱Warsaw, Poland · Human Resources (HR) Full Time S Scopely Principal Environment Artist - Unannounced Project 🌎Remote (USA) +1 locationRemote (USA)Culver City, CA, USA · 3D Full Time · USD $144,200 to $215,000 / year O Overwolf Staff Backend Engineer (Node.js and TypeScript) 🌎Remote (UK) · Software Engineering Full Time P Product Madness Senior Associate Product Manager 🇬🇧London, UK · Product Management Full Time A Aristocrat Gaming Lead Customer Data Steward 🇺🇸Las Vegas, NV, USA · Sales Full Time · USD $98,000 to $182,000 / year A Aristocrat Gaming Lead Product Data Steward 🇺🇸Las Vegas, NV, USA · Manufacturing Full Time · USD $98,000 to $182,000 / year S Sharkmob Outsourcing Manager 🇸🇪Malmö, Sweden · Game Production Full Time J Jagex Marketing Director - RuneScape 🇬🇧Cambridge, UK · Marketing Full Time R Rebellion Licensing and Retail Manager 🇬🇧Oxford, UK · Business Development Contract R Rebellion Principal DevOps Engineer 🇬🇧Oxford, UK · DevOps Full Time R Rebellion Senior DevOps Engineer 🇬🇧Oxford, UK · DevOps Full Time R Rebellion Senior Character Artist 🇬🇧Warwick, UK +1 locationWarwick, UKOxford, UK · Model Art Full Time R Rebellion Senior Character Artist 🇬🇧Oxford, UK +1 locationOxford, UKWarwick, UK · Model Art Full Time R Rebellion Environment Artist 🇬🇧Oxford, UK +2 locationsOxford, UKWarwick, UKRuncorn, UK · 3D Full Time R Rebellion Environment Artist 🇬🇧Warwick, UK · 3D Full Time R Rebellion Environment Artist 🇬🇧Runcorn, UK · 3D Full Time Enable JavaScript to use Hitmarker",
+      "url": "https://hitmarker.net/jobs?tag=122707",
+      "verified": true,
+      "source": "hitmarker.net",
+      "firstSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "sources": [
+        "hitmarker.net"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 51,
+        "reasons": [
+          "Fintech / commerce",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employment type unverified",
+          "Location unverified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -6145,6 +6243,106 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "error",
+      "message": "HTTP 404"
+    },
+    {
+      "source": "careers.unitedhealthgroup.com",
+      "status": "error",
+      "message": "HTTP 404"
+    },
+    {
+      "source": "www.techtarget.com",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Marex",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "idataraya",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Brankas",
+      "status": "ok",
+      "count": 1
     },
     {
       "source": "Xendit",
@@ -6204,110 +6402,65 @@
     {
       "source": "HiringCafe",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
+      "source": "Search: Vietnam|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Marex",
+      "source": "Search: Vietnam|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "idataraya",
+      "source": "Search: Vietnam|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Brankas",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 7
-    },
-    {
-      "source": "Search: APAC remote|QA Engineer",
+      "source": "Search: Vietnam|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|QA Automation Engineer",
+      "source": "Search: Vietnam|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|SDET",
+      "source": "Search: Vietnam|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|Software Tester",
+      "source": "Search: Philippines|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|Test Engineer",
+      "source": "Search: Philippines|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|Software Engineer in Test",
+      "source": "Search: Philippines|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|QA Engineer",
+      "source": "Search: Philippines|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|QA Automation Engineer",
+      "source": "Search: Philippines|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Thailand|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Thailand|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Thailand|Software Engineer in Test",
+      "source": "Search: Philippines|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6412,47 +6565,42 @@
       "count": 0
     },
     {
-      "source": "Detail: Grab",
+      "source": "Detail: Rwazi, Inc.",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: Grab",
+      "source": "Detail: Trust Wallet",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: Delivery Hero",
+      "source": "Detail: BTSE",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: Delivery Hero",
+      "source": "Detail: YallaPlay",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: Wise",
+      "source": "Detail: Fuelerate",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: Wise",
+      "source": "Detail: EULER",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: Wise",
+      "source": "Detail: Binance",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: Wise",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Wise",
+      "source": "Detail: hitmarker.net",
       "status": "ok",
       "count": 1
     },
@@ -6492,37 +6640,47 @@
       "count": 1
     },
     {
-      "source": "Detail: Rwazi, Inc.",
+      "source": "Detail: Grab",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: Trust Wallet",
+      "source": "Detail: Grab",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: BTSE",
+      "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: YallaPlay",
+      "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: Fuelerate",
+      "source": "Detail: Wise",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: EULER",
+      "source": "Detail: Wise",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: Binance",
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Wise",
       "status": "ok",
       "count": 1
     }
