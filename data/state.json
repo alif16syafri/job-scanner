@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T01:18:24.991Z",
-  "searchCursor": 0,
-  "hiringCafeCursor": 16,
-  "employerCursor": 0,
+  "updatedAt": "2026-12-25T12:10:45.132Z",
+  "searchCursor": 12,
+  "hiringCafeCursor": 17,
+  "employerCursor": 12,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Stockbit"
       ],
@@ -723,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "idataraya"
       ],
@@ -781,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Wise"
       ],
@@ -894,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Wise"
       ],
@@ -922,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Wise"
       ],
@@ -1192,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1259,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1320,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1349,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1412,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1444,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1646,24 +1646,23 @@
     "5c97a065b2072703c7a1": {
       "title": "What are an SDET’s roles and responsibilities?",
       "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
-      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search Searching our publications… People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Ivanti Cloud ITSM outage continues following security incident Congress passes sweeping expansion of AI chip export controls Intel reportedly lands up to $22B in China AI chip commitments AI complicates holiday IT change freezes for CIOs Webinars On-demand 49 min Embedded Finance That Works? Vertical Strategies for Real ROI On-demand 54 min Building a Scalable Foundation for Growth with Cloud ERP On-demand 60 min Infrastructure Threat Update: Firewalls, AI, & The Edge On-demand 46 min Managing & Securing Identities in the Cloud View all What We're Reading Computer Weekly Top 10 software development stories of 2026 Utility Dive US could face shortfall of grid equipment by 2030: Johns Hopkins report WIRED Why People Hate Data Centers This Time Around View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure 10 questions devs must answer to deliver AI agent ROI in 2027: Part 2 By Torsten Volk Texas saddles data centers with 15 years of grid charges By Shane Snider 10 questions devs must answer to deliver AI agent ROI in 2027: Part 1 By Torsten Volk This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
+      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search Searching our publications… People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget Docusign upgrades AI-fueled contract management platform Docusign moves further into electronic signature- adjacent tech territory, taking on the likes of Salesforce, Oracle, ServiceNow, Adobe and a host of smaller competitors. By Don Fluckinger • May 21, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Ivanti Cloud ITSM outage continues following security incident Lowe’s website hack shows Magecart still alive and skimming Congress passes sweeping expansion of AI chip export controls OpenAI, Anthropic pump out new models despite rising dangers of AI Webinars December 29, 2026, 11:00 AM ET Building Sovereign, On-Prem AI That Scales On-demand 49 min Embedded Finance That Works? Vertical Strategies for Real ROI On-demand 54 min Building a Scalable Foundation for Growth with Cloud ERP On-demand 60 min Infrastructure Threat Update: Firewalls, AI, & The Edge View all What We're Reading Computer Weekly Top 10 software development stories of 2026 Utility Dive US could face shortfall of grid equipment by 2030: Johns Hopkins report WIRED Why People Hate Data Centers This Time Around View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget Docusign upgrades AI-fueled contract management platform Docusign moves further into electronic signature- adjacent tech territory, taking on the likes of Salesforce, Oracle, ServiceNow, Adobe and a host of smaller competitors. By Don Fluckinger • May 21, 2026 Latest in Infrastructure 10 questions devs must answer to deliver AI agent ROI in 2027: Part 2 By Torsten Volk Texas saddles data centers with 15 years of grid charges By Shane Snider 10 questions devs must answer to deliver AI agent ROI in 2027: Part 1 By Torsten Volk This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
       "company": "www.techtarget.com",
       "location": "",
       "verified": true,
       "source": "www.techtarget.com",
       "searchMarket": "Netherlands",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "web-search",
         "www.techtarget.com"
       ],
       "triage": {
         "status": "review",
-        "score": 51,
+        "score": 46,
         "reasons": [
-          "CI/CD",
-          "Mobile testing"
+          "CI/CD"
         ],
         "flags": [
           "Employment type unverified",
@@ -2060,7 +2059,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Cermati"
       ],
@@ -2094,7 +2093,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Wise"
       ],
@@ -4015,7 +4014,7 @@
       "description": "We currently have a vacancy for a Test Automation Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that will closely cooperate with a major client’s IT team. Tasks: Define test automation approaches and patterns fit for products in scope (UI, backend and data driven); Create test automation frameworks, patterns which support are reliable, provide fast feedback and easy to maintain test suites; Create and review test cases and test automation suites to efficiently increase test coverage; Mentor test engineers in understanding and applying test automation frameworks, patterns when creating automated tests; Drive proof of concepts and adoption of test automation frameworks and patterns. Requirements University degree in IT combined with relevant IT professional experience of at least 5 years; Minimum 5 years of experience in testing automation patterns and frameworks (UI, backend and data driven); Experience (Java, Java/TypeScript, python preferred) and common automation tools like Tosca, Playwright, Selenium and Appium; Experience in test automation framework creation and maintenance; Experience in test automation suite creation and maintenance; Experience in embedding automated test suites as part of CI/CD pipelines and leveraging the results as quality and promotion gates; Experience in integration of test automation suite results into test management tools; Experience in complex, enterprise system integration; Experience in agile software development and testing methodologies; Excellent command of the English language. Benefits If you are seeking a career in an exciting and dynamic company, where you will offer your services as part of a team of a major European Institution, operating in an international, multilingual and multicultural environment where you can expect real chances to make a difference, please send us your detailed CV in English, quoting reference: (ST/TAE/12/2026). We offer a competitive remuneration (either on contract basis or remuneration with full benefits package), based on qualifications and experience. All applications will be treated as confidential. You may also consider all our other open vacancies by visiting the career section of our web site (www.eurodyn.com) and follow us on Twitter (@EURODYN_Careers) and LinkedIn. EUROPEAN DYNAMICS ( www.eurodyn.com ) is a leading Software, Information and Communication Technologies company, operating internationally (Athens, Brussels, Luxembourg, Copenhagen, Stockholm, London, Nicosia, Hong-Kong, Valetta, etc). The company employs over 1000 engineers, IT experts and consultants (around 3% PhD, 36% MSc and 53% BSc or equivalent). We design and develop software applications using state-of-the-art technology. The group generates annual revenues in the range of EURO 40 million, with an EBITDA in the range of 20%. The value of our contract portfolio exceeds EURO 300 million. EUROPEAN DYNAMICS is a renowned supplier of IT services to government institutions, multinational corporations, public administrations and multinational companies, research and academic institutes. As part of our dedication to the diversity of our workforce, we are committed to Equal Employment Opportunity without regard for race, color, national origin, ethnicity, gender, disability, sexual orientation, gender identity, or religion EUROPEAN DYNAMICS (ED) adheres to the General Data Protection Regulation principles by applying its Privacy Policy as published in www.eurodyn.com/privacy. By submitting an application to this position and by sharing your personal data with ED, you acknowledge and accept its Policy and authorize ED to process your personal data for the purposes of the company's recruitment opportunities, in line to the Policy.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-09T02:35:55.627Z",
-      "lastSeen": "2026-12-19T06:10:45.716Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4049,7 +4048,7 @@
       "description": "Who we are CryptoNext Security is a deeptech startup specializing in post-quantum cryptography. Our solutions help businesses and institutions prepare for a future where quantum computers will challenge traditional data security. We work with leading clients in finance, defense, and telecommunications. On a daily basis, you will • Design and run integration, end-to-end and regression tests. • Use AI throughout your work: test design, generation, maintenance, log analysis. Review its output like a colleague's, and help us push its use further. • Prioritise by risk: what to test first, how deep, and what not to test. • Contract-test our third-party integrations and internal APIs. • Explore new features and risky areas, and automate what is worth it. • Turn user stories and acceptance criteria into test cases and test data, before merge. • Automate in TypeScript and Python with Playwright, gating merges and releases in GitLab CI. • Test upgrade paths, including data and configuration migration. • Reproduce client environments (on-premise, air-gapped) and maintain the compatibility matrix. • Qualify defects, track them to closure, and give developers actionable feedback. • Contribute to performance and load testing. • Run release acceptance. How we work You will form a two-person QA team with our QA Lead, within our 15-person R&D department. A single monorepo holds all our code, and the test suites that cover it, with shared tooling and one CI. Three days a week in our Paris office, the rest remote. Short feedback loops, high standards. Developers write unit tests. Integration tests and everything above them are QA's, along with test automation and release acceptance. Our products ship on-premise, sometimes into air-gapped environments, and integrate with many third-party systems. What we test has to match what clients actually run, and every release has to be reproducible. We build software our clients rely on for security: tested code, reviewed dependencies and secure defaults are part of shipping, not a later phase. We care more about a test you can justify than a coverage number. Requirements The skills you'll need • Test design: test cases, test data, entry/exit criteria, risk-based prioritisation. • Integration, end-to-end and regression testing. • Contract testing: third-party and internal APIs, OpenAPI. • Exploratory testing. • Test automation: TypeScript, Python, Playwright. • CI/CD: GitLab CI, flaky test management. • Linux, Docker, reproducible test environments. • SQL, PostgreSQL basics. • Defect qualification, test reporting, quality metrics. • AI-assisted testing, with critical review of what it produces. • Problem solver: you dig until you understand. • Proactive: you raise risks and gaps before someone asks. • Clear communicator: you say what you know and what you don't, and go get the help you need. Bonus skills • Performance, load and stress testing. • Release engineering: packaging, versioning, branching. • On-premise, air-gapped or regulated-sector products (finance, defense, telecom). • Cryptography and cybersecurity basics. • Startup or deeptech experience. Benefits The team you'll be joining You will form a two-person QA team with our QA Lead, to whom you report, inside our 15-person R&D department, working closely with developers and Product. Our recruitment process 1. Initial discussion with our HR team to explore your background and motivations. 2. Technical interview with our QA Lead and a developer: a 1 to 1.5-hour live session where you design the tests for a feature and automate part of them. AI tools are required, not merely allowed. We are interested in how you direct and review them. No take-home assignment. 3. Meeting with a manager to ensure alignment with our company culture. 4. If successful, you'll receive a final offer! What's in it for you at CryptoNext • A stimulating work environment with cutting-edge technological challenges. • A competitive salary, aligned with our compensation philosophy. • A deep dive into the exciting world of post-quantum cryptography and cybersecurity. Ready to join the adventure? Apply now!",
       "source": "HiringCafe",
       "firstSeen": "2026-12-09T02:35:55.627Z",
-      "lastSeen": "2026-12-19T06:10:45.716Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4081,7 +4080,7 @@
       "description": "Job Summary TEAM: Mesh Unified Management (MUM) CONTRACT: CDI LOCATION: Lyon REMOTE WORK: 3 days per week Automation QA Engineer: at a glance Stormshield, the leading French publisher and a reference European player in cybersecurity, is a subsidiary of Airbus Defence and Space Cyber Programmes and offers innovative, certified and European‑level qualified security products for protecting networks and data. To support our growth, we are looking for an Automation QA Engineer with solid technical knowledge, autonomy, team spirit and passion. The ideal candidate has a strong interest in IT security, a sense of responsibility and several years of experience in software quality—especially test automation—and is motivated to contribute to the excellence of our products. What are the responsibilities of the Automation QA Engineer? Participate in defining the product test strategy; Design test scenarios and automate them; Analyse test results; Characterise, prioritise and report all anomalies encountered during testing phases; Propose improvements to the testing process; Act as the go‑to person for test automation and help other QAs ramp up their skills in this area. What is the technical environment? Repositories: Jira, XRay, Confluence Automated tests: Python, Cucumber, Playwright, Typescript Continuous integration: GitLab CI, Git Methodology: Agile, Scrum, BDD Which team? You will join the MUM team, managed by Nina. The team consists of more than 30 people (Developers, QAs, Technical Leaders, Scrum Masters, Product Owners, Product Quality Manager and Support Leads), split into four sub‑teams and organised in two‑week sprints. Which product? MUM, a unified SaaS cybersecurity solution, provides an integrated, cloud‑based platform designed to deliver comprehensive protection against digital threats. It enables organisations to manage and control the security of their digital assets, whichever the access point—on‑premises, in the cloud or on mobile devices. The + Stormshield Innovation Time Off Holiday bonuses, profit‑sharing & incentive participation Airbus ESOP Sick child leave Positive Company‑labelled enterprise with two stars Discover our social policy Recruitment Process 1 A first conversation with William, the recruiter, to get to know you and discuss your background. 2 A phone interview with Nina, accompanied by the architect, to present the team’s way of working and the vision for the role. 3 A technical interview with Nina and part of your future team, including development exercises. 4 A final HR interview with Marie. Stormshield's commitments Stormshield is committed to creating an inclusive work environment. We welcome all applications , regardless of social or cultural background, age, gender, disability, sexual orientation or religious beliefs of the candidates.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-09T02:35:55.627Z",
-      "lastSeen": "2026-12-19T06:10:45.716Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4148,7 +4147,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "GitLab"
       ],
@@ -4346,7 +4345,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4374,7 +4373,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Cermati"
       ],
@@ -4409,7 +4408,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4649,7 +4648,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Grab"
       ],
@@ -4680,7 +4679,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Grab"
       ],
@@ -4743,7 +4742,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4777,7 +4776,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4816,7 +4815,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4851,7 +4850,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4912,7 +4911,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -5107,14 +5106,14 @@
     "c67d5fc2405d9bb7b254": {
       "title": "Sr. QA Tester",
       "url": "https://hitmarker.net/jobs/electronic-arts-sr-qa-tester-5496122",
-      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → This job is closed · E Electronic Arts · 242 open roles Sr. QA Tester 🇺🇸Orlando, FL, USA Senior (5+ years) Full Time Salary not listed Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing E Electronic Arts Privately Held Electronic Arts (EA) is one of the largest video game publishers globally, and is the parent company of many studios. Headquarters Redwood City, CA, USA Headcount 5,001+ people Founded 1982 ea.com Electronic Arts on LinkedIn Electronic Arts on X Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. American Football is looking for a Sr. QA Tester role on the Quality Verification Team who will work on an embedded Game Team, working together with producers, engineers, artists, and designers to test and analyze the game product. You will define and execute the test strategy for the team and champion quality for the product. This is a hybrid role, working at least 3 days a week in our Orlando office.Temporary Position, 12 month contractResponsibilities:You will build working relationships with members of the development, production, and design teams to find bugs & identify opportunities to improve overall quality.Consider the game from a player's perspective to identify ways to improve the player experienceGood English Language skills (written and verbal) are necessary to effectively communicate testing progress and status through verbal or written communication with appropriate managers and other team members.Use a Player First approach while thinking about the Quality our players receive. Be the voice of quality.Required Qualifications:Associate’s degree or equivalent industry experience in an embedded environment, preferably in Quality AssuranceExperience with testing and defect tracking software, preferably JiraExperience writing test documentation including test cases, test plans, etc.Experience with different gaming platformsUnderstanding of white/gray/black box testing practicesKnowledge of software development methodology and stages (milestones/sprints, Alpha, Beta)Strong knowledge of American FootballDesired Qualifications:Experience with collaboration tools, preferably Confluence, Miro, Slack, etc.Experience working with off site teamsExperience working LLMs (Gemini, Chat GPT etc.)A desire to use innovative testing means such as automation and data About Electronic ArtsWe’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth.We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do.Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Quality Assurance (QA) Game Development Jira Confluence Miro Slack +3 more+1 more categories and skills E Electronic Arts · Sr. QA Tester Enable JavaScript to use Hitmarker",
+      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → This job is closed · E Electronic Arts · 245 open roles Sr. QA Tester 🇺🇸Orlando, FL, USA Senior (5+ years) Full Time Salary not listed Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing E Electronic Arts Privately Held Electronic Arts (EA) is one of the largest video game publishers globally, and is the parent company of many studios. Headquarters Redwood City, CA, USA Headcount 5,001+ people Founded 1982 ea.com Electronic Arts on LinkedIn Electronic Arts on X Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. American Football is looking for a Sr. QA Tester role on the Quality Verification Team who will work on an embedded Game Team, working together with producers, engineers, artists, and designers to test and analyze the game product. You will define and execute the test strategy for the team and champion quality for the product. This is a hybrid role, working at least 3 days a week in our Orlando office.Temporary Position, 12 month contractResponsibilities:You will build working relationships with members of the development, production, and design teams to find bugs & identify opportunities to improve overall quality.Consider the game from a player's perspective to identify ways to improve the player experienceGood English Language skills (written and verbal) are necessary to effectively communicate testing progress and status through verbal or written communication with appropriate managers and other team members.Use a Player First approach while thinking about the Quality our players receive. Be the voice of quality.Required Qualifications:Associate’s degree or equivalent industry experience in an embedded environment, preferably in Quality AssuranceExperience with testing and defect tracking software, preferably JiraExperience writing test documentation including test cases, test plans, etc.Experience with different gaming platformsUnderstanding of white/gray/black box testing practicesKnowledge of software development methodology and stages (milestones/sprints, Alpha, Beta)Strong knowledge of American FootballDesired Qualifications:Experience with collaboration tools, preferably Confluence, Miro, Slack, etc.Experience working with off site teamsExperience working LLMs (Gemini, Chat GPT etc.)A desire to use innovative testing means such as automation and data About Electronic ArtsWe’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth.We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do.Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Quality Assurance (QA) Game Development Jira Confluence Miro Slack +3 more+1 more categories and skills E Electronic Arts · Sr. QA Tester Enable JavaScript to use Hitmarker",
       "company": "hitmarker.net",
       "location": "",
       "verified": true,
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5145,7 +5144,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-24T12:24:44.439Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5961,7 +5960,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-22T02:39:56.356Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -5999,7 +5998,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-22T02:39:56.356Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -6317,7 +6316,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2026-12-25T01:18:24.991Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
       "sources": [
         "Remotejobify"
       ],
@@ -6366,6 +6365,73 @@
         ],
         "rejections": []
       }
+    },
+    "bfaebbcfe1e8b3d681af": {
+      "title": "Quality Engineer",
+      "company": "Odaseva",
+      "url": "https://hiringcafe.com/job/quality-engineer-odaseva-paris-ile-de-france-8i6cjzhv3xpmr7ym",
+      "verified": false,
+      "location": "Paris, Île-de-France, France",
+      "employment": "Full Time",
+      "datePosted": "2026-10-06T17:17:04.660Z",
+      "description": "Odaseva provides enterprise data management and security solutions that help organizations exercise sovereignty over their critical data. Companies representing 10% of global market capitalization trust Odaseva, including Schneider Electric, Volkswagen and Robert Half. Its Excalibur Data Platform enables customers to protect, secure, move, and use data and code independently of application vendors. The platform supports complex and high-volume use cases, including backup, archiving, zero-copy, BCDR & High Availability, data federation, and semantic AI orchestration. Customer-controlled end-to-end encryption raises the bar for enterprise security. With 11 patents, Odaseva manages 50 trillion records and supports 100 million users. About The Role Due to significant growth and to address the evolving needs of our QA team, we are seeking a Quality Engineer . You will join a structured QA community of about half a dozen engineers based across France and the United States, allowing you to share best practices and grow technically with your international peers. On a daily basis, you will be fully integrated into an Agile Product squad, working hand-in-hand with developers and product managers. You will report directly to the Manager of the Quality Engineering team. About The Role Due to significant growth and to address the evolving needs of our QA team, we are seeking a Quality Engineer. You will join a structured QA community of about half a dozen engineers based across France and the United States, allowing you to share best practices and grow technically with your international peers. On a daily basis, you will be fully integrated into an Agile Product squad, working hand-in-hand with developers and product managers. You will report directly to the Manager of the Quality Engineering team. Key Responsibilities Test Case Design & Execution: Design comprehensive and efficient test cases based on product requirements and user stories. Execute tests (both manual and automated) to ensure product quality and functionality meet our high defined standards. Test Automation: Develop, maintain, and execute automated test scripts to ensure long-term efficiency and scalability in our testing processes. Collaboration & Leadership: Act as a leadership driving force within your squad. You will actively lead the collaboration between the Product Manager (PM) and Developers to define, clarify, and prioritize quality and testability requirements from the very start. Bug Tracking & Analysis : Identify, document, and track defects in Jira, and work with the engineering team to prioritize and resolve them. CI/CD Integration : Integrate automated tests into our CI/CD pipelines (e.g., GitHub Actions, GitLab CI) to streamline the release process. Quality Culture : Act as an internal advocate for QA best practices, helping the whole team maintain high standards. Participation in Agile Ceremonies: Actively contribute to all agile ceremonies such as sprint planning, daily stand-ups, sprint reviews, and retrospectives, ensuring a strong quality mindset throughout the development cycle. Required Qualifications Education & Experience: Engineering degree or Master’s degree with 7 years of experience in a technical QA or development field. Testing Frameworks & Tools: Strong hands-on experience with tools like Playwright, PactumJS, Jest, Postman, or Cucumber . Familiarity with other frameworks like Cypress or RestAssured is also highly valued. Methodology & Test Management: Solid knowledge of BDD (Behavior-Driven Development) and familiarity with test management tools like Xray (or similar). CI/CD & Innovation: Good knowledge of CI/CD workflows using GitLab CI (or similar tools). A strong interest and familiarity with leveraging AI tools to optimize testing efficiency is a plus. Nice to Have: Prior experience with Salesforce testing is a significant advantage. Soft Skills: A true team player with strong communication skills, a proactive mindset, and a genuine interest in evolving technologies. Languages: Fully fluent in both English and French (essential for daily collaboration with both your local squad and US-based QA peers). Where You'll Be Based in Paris (75002), France. Hybrid: 3 days in the office / 2 days remote work. Full time permanent contract position. Who We Are At Odaseva , we believe in fostering an inclusive, supportive work environment where talented people can innovate and grow. Our culture is built on being smart, humble, hardworking, and above all—collaborative . Our core values define who we are: Trust, Customer Centricity, Engagement, Excellence, Continuous Innovation, and Teamwork . Inclusive & Diverse – We champion equality and embrace diversity. Supportive & Collaborative – A team of smart, kind professionals who uplift each other through teamwork, not competition. Excellence with a Casual Touch – High professional standards in a relaxed, approachable work culture. Impact-Driven – A place where you can truly make a difference and advance your career. Innovators in Data & Cloud – Leading the way in cutting-edge technology and solutions. Competitive & Rewarding – Offering industry-leading compensation and benefits. Truly Global – With offices in Paris, San Francisco, Sydney, and London , and a worldwide presence. Flexible Work Environment – We support a hybrid, flexible office culture. At Odaseva, we are an Equal Employment Opportunity (EEO) employer . We consider all applicants for employment regardless of race, color, religion, sex, sexual orientation, gender identity, national origin, veteran status, or disability status .",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-25T12:10:45.132Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 59,
+        "reasons": [
+          "BDD / Cucumber",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
+    },
+    "961186383acd5829e096": {
+      "title": "Ingénieur QA Senior / Senior QA Engineer",
+      "company": "Energy One",
+      "url": "https://hiringcafe.com/job/ingenieur-qa-senior-senior-qa-engineer-energy-one-paris-ile-de-france-gx264w1fflgrunps",
+      "verified": false,
+      "location": "Paris, Île-de-France, France",
+      "employment": "Full Time",
+      "datePosted": "2026-11-18T23:12:25.509Z",
+      "description": "Job description Présentation du poste L’Ingénieur QA Senior est responsable de garantir la qualité, la fiabilité et les performances des produits logiciels développés dans un environnement SaaS et cloud au sein du département Global Technology. Le poste s’inscrit dans le contexte de systèmes complexes et exigeants, pouvant notamment inclure des systèmes de trading à haute performance, avec de fortes exigences en matière de fiabilité, de précision, de capacité à monter en charge et de robustesse. En collaboration étroite avec les équipes Produit, Développement et DevOps, la personne veille à intégrer la qualité à l’ensemble du cycle de développement et de livraison des logiciels. Il s’agit d’un poste en CDI à temps plein (100 %), basé à Paris, avec une organisation hybride comprenant 3 jours par semaine sur site et 2 jours en télétravail. Job requirements Qualifications et compétences requises Minimum 5 ans d’expérience en assurance qualité logicielle, incluant les tests manuels et automatisés. Solide expérience dans la conception, la mise en place et la maintenance de tests automatisés, avec des outils tels que Playwright, Selenium, Cypress, Postman ou équivalents. Bonne maîtrise des méthodologies Agile, des pratiques CI/CD et des tests d’applications web, d’API et de solutions SaaS. Excellentes capacités d’analyse et de résolution de problèmes, avec une forte attention portée à la qualité, à la fiabilité et à l’amélioration continue. Capacité à collaborer efficacement avec les équipes Produit, Développement et DevOps et à faire évoluer les pratiques qualité. Une expérience des environnements cloud, des tests de performance ou des systèmes de trading d’énergie constitue un atout. Maîtrise courante du français et de l’anglais, à l’écrit comme à l’oral. Job responsibilities Principales responsabilités Définir et mettre en œuvre les stratégies de test des produits logiciels et des plateformes. Concevoir, mettre en place et maintenir les suites de tests automatisés et les frameworks d’automatisation des tests. Valider les exigences fonctionnelles et non fonctionnelles afin de contribuer à la fiabilité, à la précision, à la capacité à monter en charge et à la robustesse des systèmes complexes. Collaborer étroitement avec les équipes Produit, Développement et DevOps afin d’intégrer la qualité à l’ensemble du cycle de développement et de livraison des logiciels. Contribuer aux standards de qualité, aux processus de validation des versions et à l’amélioration continue des pratiques de test sur les différents produits et plateformes. Utiliser des outils d’ingénierie qualité assistée par l’IA pour améliorer la conception et l’automatisation des tests, l’analyse des anomalies, l’évaluation de la couverture des tests et le reporting qualité. Selon les besoins, accompagner d’autres ingénieurs QA, promouvoir les bonnes pratiques en matière de qualité et contribuer à renforcer le niveau global de maturité qualité de l’organisation. Job benefits Pourquoi rejoindre Energy One ? Un environnement de travail hybride et flexible. Des bureaux modernes à Paris. La possibilité de travailler au sein d’équipes diversifiées et inclusives. Un environnement favorisant l’évolution de carrière et le développement professionnel. L’opportunité de rejoindre une entreprise internationale en croissance, offrant des perspectives stimulantes. Envie de nous rejoindre ? Envoyez-nous votre CV ainsi qu’une lettre de motivation personnalisée et participez à construire avec nous l’avenir de l’énergie. Energy One valorise la diversité, l’inclusion et l’égalité des chances et encourage les candidatures de personnes de tous horizons. Nous n’acceptons pas les candidatures non sollicitées provenant d’agences de recrutement. Les candidats non retenus ne seront pas contactés individuellement. Recommandez quelqu’un Les collaborateurs Energy One peuvent recommander une personne de leur réseau et recevoir une prime de 2 000 € après 6 mois d’emploi de la personne recrutée.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-25T12:10:45.132Z",
+      "lastSeen": "2026-12-25T12:10:45.132Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 62,
+        "reasons": [
+          "Selenium",
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -6373,6 +6439,111 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "error",
+      "message": "HTTP 404"
+    },
+    {
+      "source": "careers.unitedhealthgroup.com",
+      "status": "error",
+      "message": "HTTP 404"
+    },
+    {
+      "source": "www.techtarget.com",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Marex",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "idataraya",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Brankas",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Xendit",
+      "status": "ok",
+      "count": 0
     },
     {
       "source": "Grab",
@@ -6427,7 +6598,7 @@
     {
       "source": "HiringCafe",
       "status": "ok",
-      "count": 2
+      "count": 5
     },
     {
       "source": "Remotejobify",
@@ -6435,107 +6606,62 @@
       "count": 8
     },
     {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
+      "source": "Search: Jakarta|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Marex",
+      "source": "Search: Jakarta|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "idataraya",
+      "source": "Search: Jakarta|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Brankas",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Xendit",
+      "source": "Search: Jakarta|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|QA Engineer",
+      "source": "Search: Jakarta|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|QA Automation Engineer",
+      "source": "Search: Jakarta|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|SDET",
+      "source": "Search: Indonesia remote|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|Software Tester",
+      "source": "Search: Indonesia remote|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|Test Engineer",
+      "source": "Search: Indonesia remote|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|Software Engineer in Test",
+      "source": "Search: Indonesia remote|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|QA Engineer",
+      "source": "Search: Indonesia remote|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|QA Automation Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Worldwide remote|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Worldwide remote|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Worldwide remote|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Worldwide remote|Software Engineer in Test",
+      "source": "Search: Indonesia remote|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6640,6 +6766,46 @@
       "count": 0
     },
     {
+      "source": "Detail: hitmarker.net",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: Grab",
       "status": "ok",
       "count": 1
@@ -6721,41 +6887,6 @@
     },
     {
       "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
       "status": "ok",
       "count": 1
     }
