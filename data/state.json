@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T19:18:29.390Z",
-  "searchCursor": 24,
-  "hiringCafeCursor": 18,
-  "employerCursor": 24,
+  "updatedAt": "2026-12-26T01:09:10.630Z",
+  "searchCursor": 36,
+  "hiringCafeCursor": 19,
+  "employerCursor": 36,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Stockbit"
       ],
@@ -723,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "idataraya"
       ],
@@ -781,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Wise"
       ],
@@ -894,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Wise"
       ],
@@ -922,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Wise"
       ],
@@ -1192,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1259,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1320,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1349,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1412,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1444,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2059,7 +2059,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Cermati"
       ],
@@ -2093,7 +2093,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Wise"
       ],
@@ -2734,7 +2734,7 @@
       "source": "hims-and-hers",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-24T19:30:25.400Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "web-search",
         "hims-and-hers"
@@ -3171,7 +3171,7 @@
       "datePosted": "2026-09-02T12:05:06.175+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-24T19:30:25.400Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Certa"
       ],
@@ -3206,7 +3206,7 @@
       "datePosted": "2026-11-18T20:58:05.988+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-24T19:30:25.400Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3262,7 +3262,7 @@
       "datePosted": "2026-10-30T14:45:35.163+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-24T19:30:25.400Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -4147,7 +4147,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "GitLab"
       ],
@@ -4345,7 +4345,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4373,7 +4373,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Cermati"
       ],
@@ -4408,7 +4408,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4648,7 +4648,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Grab"
       ],
@@ -4679,7 +4679,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Grab"
       ],
@@ -6316,7 +6316,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
       "sources": [
         "Remotejobify"
       ],
@@ -6467,6 +6467,166 @@
         ],
         "rejections": []
       }
+    },
+    "46c9af1477b657beedc0": {
+      "title": "QA Engineer / Tester",
+      "company": "Mantle",
+      "url": "https://hiringcafe.com/job/qa-engineer-tester-mantle-united-kingdom-suwm9hn54xtsj7t7",
+      "verified": false,
+      "location": "United Kingdom · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-12-15T14:55:16.597Z",
+      "description": "We are looking for an experienced QA Engineer to join a small, collaborative development team working on an innovative pensions platform. This role will be the first dedicated QA position within the team and will play a critical role in improving the reliability, testability, and overall quality of our product. You will take ownership of reshaping how quality is approached across the team, helping to reduce change-based risks, improve confidence in new releases, and ensure that core user journeys remain stable and reliable. Working closely with developers and subject matter experts, you will build a deep understanding of the system, capture and formalise existing knowledge and testing processes, and introduce new pragmatic, scalable testing practices that fit our ways of working. This is a hands-on role suited to someone who is comfortable working in a complex, evolving environment and who can balance immediate needs with longer-term improvements to quality and testing maturity. Responsibilities & Criteria Quality & Testing Develop a deep understanding of the platform and its core user workflows Design and execute test strategies focused on high-risk and business-critical areas Create and maintain clear, reusable regression test scenarios Perform exploratory testing to identify edge cases and unexpected behaviours Process Improvement Introduce lightweight, effective QA processes suited to a small, fast-moving team Reduce reliance on manual SME testing by capturing and formalising knowledge Improve defect reporting, triage, and communication across the team Collaborate with developers to ensure testability and quality are considered early Automation Identify opportunities for test automation with a focus on high-value areas Build and maintain a pragmatic, maintainable automated test suite Support integration of automated tests into the development workflow where appropriate Collaboration Work closely with developers, product stakeholders, and SMEs Act as an advocate for quality while balancing delivery timelines Share knowledge and help embed QA practices across the team Skills and experience Proven experience in a QA or SDET role within a software development team Experience testing complex or legacy systems with limited existing test coverage Strong understanding of manual testing, exploratory testing, and regression strategies Experience introducing or improving QA processes in a growing or evolving team Technical Skills Experience with test automation tools and frameworks (language/stack flexible) Ability to read and understand code (comfortable working with developers) Familiarity with APIs, databases, and debugging tools Soft Skills Strong analytical and problem-solving skills Excellent communication and collaboration abilities Pragmatic mindset with a focus on delivering value Comfortable working with ambiguity and evolving processes Desirable Experience in small teams or being an early QA hire Experience building automation from scratch Familiarity with CI/CD pipelines and integrating automated tests Experience working closely with non-technical stakeholders or SMEs What Success Looks Like (First 6–12 Months) Core user journeys are clearly documented and consistently tested Regression risk is reduced through repeatable test coverage QA processes are embedded into the team without slowing delivery Initial automated tests are in place for high-value areas Reduced reliance on ad-hoc SME testing Circumstances Working hours: Monday to Friday, 37.5 hours per week with additional hours as and when required. The role holder may be at times required to travel to other UK locations. All roles are subject to a six-month probationary period and all prospective employees are required to complete background screening to cover all locations. As part of the pre-hire process the successful candidate will be subject to reference checking and background security vetting. Applying with a disability or long-term health condition? As part of our belief that we benefit from the differences among us we are committed to increasing the representation of disabled colleagues and want to remove any barriers or challenges that get in the way of candidates with a disability or long-term health condition from applying to work with us. As part of this commitment, we guarantee to automatically interview anyone with a disability who meets the minimum criteria. If there is support or an adjustment that we can provide to enable you to be at your best during the recruitment and selection process, we encourage you to advise us in good time so that we may make suitable arrangements. We understand that being open with us may feel uncomfortable so please only share with us the information that you are comfortable to share, and rest assured that we will use this only to provide you with the right support. Any information you give us will be treated completely confidentially. To discuss this further please call 028 9041 2000 and ask to speak to a member of the People & Culture team.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 51,
+        "reasons": [
+          "CI/CD",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "34865161c189c5accc19": {
+      "title": "Senior Software Engineer, Quality",
+      "company": "Rush Street Interactive",
+      "url": "https://hiringcafe.com/job/senior-software-engineer-quality-rush-street-interactive-estonia-uoldxx8lpsfwip85",
+      "verified": false,
+      "location": "Estonia or Serbia · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-11-25T16:00:41.000Z",
+      "description": "At Rush Street Interactive (NYSE: RSI), we’re reimagining play, together. Through BetRivers.com, PlaySugarHouse.com and RushBet.co, we create digital entertainment experiences that are rewarding, responsible and built with players in mind. While fun and games are our product, you’ll join a group of industry leaders dedicated to driving a differentiated, sophisticated iGaming experience. Interested? Game on. Where You Come In: We’re looking for a Senior Software Engineer, Quality to Estonia/Serbia. You’ll be trusted to take initiative, solve real problems, and see how your work connects to what we’re building. This is a role for someone who is driven, comfortable in fast-paced environments, and energized by doing great work with ambitious, collaborative, low-ego people who care about each other’s success. About The Role: The Senior Software Engineer, Quality is an experienced individual contributor who provides specialist quality engineering expertise within a team and takes ownership of outcomes beyond individual tasks. They independently solves complex technical and quality problems, influence how software is designed for testability, and help teams establish confidence in the quality of their changes. They apply risk-based testing, automation and engineering practices throughout delivery, working with software engineers to ensure quality is considered from design through to production. They improve quality engineering practices, tools, and technical capability within the team and support the development of others through mentoring, review, and knowledge sharing. What You’ll Own: Independently plan and execute quality engineering activities for complex changes, balancing quality, speed, delivery risk and business value Identify product, technical, customer, regulatory and production risks and use them to determine proportionate testing and assurance Engage early in delivery to influence requirements, acceptance criteria, testability, automation and quality considerations Design and maintain effective automated test coverage using tools including WebdriverIO, Selenium, and Playwright, with platforms like Sauce Labs for appropriate browser, device and platform coverage Perform focused functional, exploratory, integration, regression and non-functional testing where additional assurance is required Review testing evidence produced by engineers to determine where additional QA verification provides value Diagnose and solve complex technical and quality problems using structured analysis and available evidence. Identifies intermittent failures and flaky automated tests, using evidence to identify root cause and appropriate actions. Identify and drive appropriately scoped improvements to testability, automation frameworks, tooling and quality engineering practices within the team Participate constructively in code, test and design reviews, providing constructive technical feedback and recommendations. Ensure appropriate quality evidence, risks, limitations and testing outcomes are visible and associated with delivered wor Consider production readiness, including performance, security, observability, monitoring and rollout risks where relevant Collaborate with engineers, Product and other disciplines to manage dependencies, quality risks and delivery decisions Influence quality and engineering decisions through evidence and technical credibility. Mentor and support other engineers, sharing quality engineering knowledge and developing capability within the team What You’ll Bring: Strong experience in software quality engineering and independently testing complex software systems Strong practical experience with test automation using WebDriverIO, Selenium and/or Playwright Experience using Sauce Labs or comparable platforms for cross-browser, cross-platform and device testing Strong understanding of automated testing approaches, maintainable test architecture and appropriate selection of testing at different levels Ability to design risk-based test approaches covering functional, exploratory, integration, regression and relevant non-functional concerns Strong understanding of software development practices, CI/CD and integrating automation quality checks into delivery pipelines Ability to investigate complex failures using logs, observability data, developer tooling and other technical evidence Understanding of testability, mocking test data, environments and dependencies required to create reliable automated testing Ability to evaluate trade-offs and determine testing appropriate to the risk, complexity and impact of change Understanding production quality considerations, including reliability, performance, security, monitoring, and observability Ability to independently solve complex technical problems and make pragmatic decisions based on evidence and appropriate trade-offs Strong communication and collaboration skills, with the ability to influence technical decisions through evidence and technical credibility Ability to provide constructive technical feedback through test, code and design reviews Ability to mentor others and share technical knowledge while continuing to develop their own technical capability #LI-REMOTE This role is intended to be filled within our Estonia hiring hubs, and the ranges below apply to those locations. In limited cases where a qualified candidate cannot be identified within these hubs, we may consider other European locations. Where this occurs, compensation will reflect factors such as local market conditions, the candidate's skills and experience, and the scope and level of the role, and we will provide the applicable pay range for that location before proceeding to interview. Estonia Pay Range €33.433 — €501.150 EUR This role is intended to be filled within our Estonia, Serbia, or Malta hiring hubs, and the ranges below apply to those locations. In limited cases where a qualified candidate cannot be identified within these hubs, we may consider other European locations. Where this occurs, compensation will reflect factors such as local market conditions, the candidate's skills and experience, and the scope and level of the role, and we will provide the applicable pay range for that location before proceeding to interview. Serbia Pay Range €41.767 — €62.651 EUR What You Can Expect From Us Trust, support and room to make an impact. You’ll have the autonomy to make good decisions, supported by people who care about the work we’re building together. Cross-functional collaboration: Own and shape meaningful work + outcomes with teammates across multiple time zones and jurisdictions. Growth through new challenges. We believe people grow by solving new problems, stretching their thinking and having the opportunity to contribute beyond the boundaries of a job description. Flexibility with accountability. We respect life outside of work and offer flexible ways of working, while staying accountable to one another and the outcomes that matter. Competitive compensation and benefits. You’ll receive a comprehensive package designed to support you at work and beyond. Rush Street Interactive is an equal opportunity employer and committed to a diverse and inclusive workplace. All qualified applicants will be considered for employment without regard to race, national origin, ancestry, sex, sexual orientation, sexual identity, and expression, marital status, family status, lifestyle, age, culture, religion, military, and veteran status, citizenship, or disability. If this sounds like the kind of place where you’d do your best work, we’d like to hear from you. Rush Street Interactive uses AI-assisted tools at select stages of the hiring process to enhance efficiency, consistency, and communication. AI does not make hiring decisions - final decisions are made exclusively by our recruiting and hiring teams. Rush Street Interactive participates in E-Verify for U.S.-based positions. As required by federal law, we provide the following notices to all prospective U.S. employees: E-Verify Participation Notice (English/Spanish) Right to Work Notice (English/Spanish) Protect yourself against recruitment scams . RSI only contacts candidates from @rushstreetinteractive.com or Greenhouse (greenhouse-mail.io) emails and never asks for payment, banking details, or ID numbers. We don’t recruit via WhatsApp, Telegram, or Signal. Verify roles at rushstreetinteractive.com/careers.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 59,
+        "reasons": [
+          "Selenium",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
+    },
+    "37ff82e4597d77209ead": {
+      "title": "IT Software Development Engineer in Test (SDET) - Remote Romania",
+      "company": "Nelnet",
+      "url": "https://hiringcafe.com/job/it-software-development-engineer-in-test-sdet-remote-romania-nelnet-kuquzywajsjs0kq6",
+      "verified": false,
+      "location": "Romania · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-10-19T00:00:00.000Z",
+      "description": "Nelnet is a diversified and innovative company committed to enriching lives through the power of service as a student loan servicer, professional services company, consumer loan originator and servicer, payments processor, renewable energy solutions, and K-12 and higher education expert. For over 40 years, Nelnet has been serving its customers, associates, and communities. The perks of working at Nelnet go beyond our benefits package. When you join the Nelnet team, you're part of a community invested in the success of each individual. That support comes through in our work, as we are united by our mission of creating opportunities for people where they live, learn, and work. As a Software Development Engineer in Test (SDET) at Nelnet, you will work closely with our QA Architect to develop and maintain automated testing frameworks, ensuring the highest quality of our cloud-based solutions. You will be instrumental in our goal to automate and streamline our testing processes, reducing time-to-market for delivering product features to improve overall product reliability. This is a full time remote role in Bucharest. Compensation for this role starts at 245,000 ROM JOB RESPONSIBILITIES: Collaborate with QA Architect to understand QA strategy and implement testing frameworks and automated tests. Develop and maintain high-quality automation code for various types of testing (performance, security, integration, regression). Create, execute, and maintain automated test scripts to validate the functional integrity and performance of software products. Contribute to continuous integration (CI) and continuous deployment (CD) pipelines, ensuring that automated tests are seamlessly integrated. Work alongside the development teams to build testable and high-quality code, participating in code reviews and design sessions. Diagnose issues and bugs, providing detailed input to development teams to ensure timely resolutions. Advocate for testability during the software design and implementation phases, driving best practices in SDET and QA methodologies. Utilize cloud platforms for testing and leverage cloud-specific tools to enhance testing processes. Participate in the creation and maintenance of test data and environments. Provide input for system performance, scalability, and reliability from a testing perspective. Stay updated with the latest trends in software testing and engineering and share insights with the team for continuous improvement. QUALIFICATIONS: Minimum of 3 years’ experience in quality assurance with a strong understanding of software QA methodologies, tools, and processes. Demonstrated experience testing large-scale software systems. Expertise in automated testing tools and scripting languages. Proficiency in automated testing frameworks and tools suitable for cloud applications. Knowledge of cloud security best practices and familiarity with compliance frameworks. Familiarity with Continuous Integration and Continuous Deployment (CI/CD) practices. Exceptional analytical and problem-solving skills. Strong interpersonal and communication skills with the ability to clearly articulate quality strategies to team members. Experience in performance and/or security testing is a plus. This position is for an existing vacancy within our organization. Our benefits package includes medical, dental, vision, HSA and FSA, generous earned time off, 401K/student loan repayment, life insurance & AD&D insurance, employee assistance program, employee stock purchase program, tuition reimbursement, performance-based incentive pay, short- and long-term disability, and a robust wellness program. Click here to learn more about our benefits: Benefits & Perks - Nelnet Inc. Nelnet is committed to providing a welcoming and respectful workplace where all associates have the opportunity to succeed. As an Equal Opportunity Employer, we ensure that all qualified applicants are considered for employment. Employment decisions are made without regard to race, color, religion/creed, national origin, gender, sex, marital status, age, disability, use of a guide dog or service animal, sexual orientation, military/veteran status, or any other status protected by federal, state, or local law. We value the unique contributions of every team member and believe that a positive work environment benefits everyone. Qualified individuals with disabilities who require reasonable accommodations in order to apply or compete for positions at Nelnet may request such accommodations by contacting Talent Acquisition at 402-486-5725 or TalentAcquisition@nelnet.net. Nelnet is a Drug Free and Tobacco Free Workplace. Use of Artificial Intelligence in Hiring We may use automated or artificial intelligence enabled tools to assist with the initial review of applications, such as identifying relevant skills or experience. These tools are used to support human review and do not make hiring decisions. A recruiter reviews applications and determines which candidates move forward in the hiring process. For more information, see our Privacy Policy and Pre-Use Notice: Automated Tools in Hiring",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 52,
+        "reasons": [
+          "CI/CD",
+          "Fintech / commerce"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "22f560428eeb0974957e": {
+      "title": "Automation QA Engineer",
+      "company": "Lodgify",
+      "url": "https://hiringcafe.com/job/automation-qa-engineer-lodgify-spain-d0e3z2edawl4c6tv",
+      "verified": false,
+      "location": "Spain · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-12-23T16:50:46.679Z",
+      "description": "⭐ Who we are Lodgify is a fast-growing scale-up company leading the vacation rental industry. Backed by $30M in funding, our platform empowers property owners and managers worldwide to efficiently manage and grow their business through technology. Headquartered in sunny Barcelona, we're now a team of 380+ people representing over 60 nationalities, united by a passion for transforming the future of short-term rentals. ⭐ Role Overview We are looking for a QA Automation Engineer who combines strong technical expertise with a strategic mindset. You will be working hand-in-hand with developers to embed quality throughout the software development lifecycle. With an automation-first approach , you will design scalable test frameworks, integrate AI-powered solutions, and drive initiatives that help us achieve fully continuous delivery across multiple products . You thrive in fast-paced, agile environments, are passionate about raising the quality bar, and constantly seek opportunities to optimise, innovate, and deliver impact. ⭐ Role Overview We are looking for a QA Automation Engineer who combines strong technical expertise with a strategic mindset. You will be working hand-in-hand with developers to embed quality throughout the software development lifecycle. With an automation-first approach, you will design scalable test frameworks, integrate AI-powered solutions, and drive initiatives that help us achieve fully continuous delivery across multiple products. You thrive in fast-paced, agile environments, are passionate about raising the quality bar, and constantly seek opportunities to optimise, innovate, and deliver impact. ⭐ How will you make an impact? Design, implement, and maintain automated test frameworks at every layer of the application stack (API, contract, and end-to-end), ensuring tests are reliable, scalable, and maintainable Create automated functional tests using Cypress, Playwright, WebdriverIO + Appium for web and mobile applications Collaborate with developers to ensure testability and establish healthy automated test coverage across the software development lifecycle (SDLC) Evaluate and integrate AI-powered tools for test generation, log analysis, self-healing test scripts, and visual regression testing into QA workflows Set up and manage test environments , automation pipelines, and CI/CD job configurations to support continuous testing and delivery Develop and maintain test scripts and test data for automated tests, following proper design principles, documentation standards, and code quality practices Act as an automation advocate across sprint planning, code reviews, and release cycles, ensuring quality is integrated from the start Monitor production systems and user behavior to identify testing gaps and opportunities for continuous improvement Mentor junior and mid-level QA engineers, raising the bar for coding, design principles, and best practices Integrate and optimise test suites in CI/CD pipelines , ensuring fast feedback cycles and smooth deployments ⭐ What makes you a great fit? 3-4 years of hands-on experience as an SDET or Quality Engineer building automation frameworks at scale for large web applications Strong experience with Cypress and JavaScript/TypeScript , including end-to-end (E2E) testing for critical user journeys and regression testing Proven experience with Playwright, WebdriverIO, and Appium Proven experience in automating tests for Web, Mobile, APIs, and contract testing Deep understanding of test automation best practices , including the Page Object Model, data-driven testing, and framework design patterns Experience working with DevOps and continuous deployment infrastructures , including CI/CD pipeline integration (Jenkins, GitHub Actions, Bamboo, or similar) Fluent in written and spoken English, with strong communication skills to collaborate across teams Understanding of shift-left and shift-right testing methodologies Familiarity with synthetic monitoring and observability (Datadog, New Relic, Sentry or similar) ⭐ How can you earn extra bonus points? ISTQB certification or equivalent Familiarity with AI-assisted testing tools(self-healing automation, test case generation, intelligent defect detection) Experience with visual regression testing tools (Percy, Applitools, or similar) Why you’ll love us: You’ll be part of a growing, dynamic company with a truly international team. At Lodgify, we are full of contagious energy, hard work, and passion for what we do. We celebrate diversity and are proud to acknowledge a variety of backgrounds, perspectives and skills in our team; committed to creating a workplace where everyone is heard and feels a sense of belonging. What's in it for you? * 🏠 Remote Flexibility : The freedom to work from home any day that works for you. 🌴 Time to Recharge: 25 working days of paid vacation and Jornada Intensiva in August. . 💊 Alan Health Insurance : Premium health, dental, and mental health support via Alan. Pre-existing conditions are covered. 😋 Meal Perk: €150/month allowance on your Alan card + 50% off Ametller Origen prepared dishes at the office. 💸 Tax-Free Savings : Increase your take-home pay by using Flexible Remuneration for extra meal costs (up to €70/mo) and public transport (up to €136/mo). 🖥️ Home Office Gear: We provide a table, ergonomic chair, and monitor for your home setup. 🇪🇸 Language Learning : Free Spanish classes. 🤑 Referrals: Cash rewards for bringing in new talent. 🌟 Social Life: Daily office breakfast and monthly team events 🎯 Dynamic Hub: A high-energy, inclusive environment designed for collaboration and connection with a team that represents over 60 countries. *Benefits offered may differ based on the type of contract that is issued So, what are you waiting for? Apply now! All applications and CVs must be submitted in English 😉",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 57,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
+    },
+    "891e8b0318410b1f194b": {
+      "title": "Senior QA Automation Engineer",
+      "company": "MariaDB",
+      "url": "https://hiringcafe.com/job/senior-qa-automation-engineer-mariadb-bulgaria-z6ev1ln4iw1hdg4d",
+      "verified": false,
+      "location": "Bulgaria or Croatia or Estonia or Finland or Italy or Poland or Romania or Serbia or Spain · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-11-13T19:50:55.000Z",
+      "description": "About MariaDB MariaDB is making a big impact on the world. Whether you’re checking your bank account, buying a coffee, shopping online, making a phone call, listening to music, taking out a loan or ordering takeout – MariaDB is the backbone of applications used everyday. Companies small and large, including 75% of the Fortune 500, run MariaDB, touching the lives of billions of people. With massive reach through Linux distributions, enterprise deployments and public clouds, MariaDB is uniquely positioned as the leading database for modern application development. MariaDB now includes GridGain, a leader in in-memory computing, extending MariaDB to handle the extreme-velocity data requirements of autonomous AI agents. The Role We’re looking for an experienced Senior QA Automation Engineer / SDET to join the GridGain Core QA Team and help drive the quality, reliability, and performance of our distributed database platform. What You’ll Do Design, develop, and maintain automated tests and support frameworks for functional and performance testing; Participate in release testing activities and contribute to improving the release validation process; Validate new product features, bug fixes, and performance improvements; Investigate complex issues involving distributed transactions, replication, networking, storage, and cluster management; Design and implement automation solutions to reduce manual effort and improve team productivity. What You Bring 5+ years of experience in software quality assurance and test automation, or software engineering. Strong Java programming skills and knowledge of the Java ecosystem; Experience designing, developing, and maintaining automated tests and frameworks. Experience testing distributed or backend systems ; Solid understanding of at least three of: Multithreading; Concurrency; Networking; Distributed systems concepts; Transactions; Consistency models. Preferred Qualifications Experience with NoSQL and/or distributed databases, especially Apache Ignite or GridGain; Experience with Docker and Kubernetes; Experience with MariaDB or other relational databases; Experience with modern AI tools and applying them to improve engineering productivity; Experience with performance testing, profiling, and troubleshooting complex systems Location Hybrid / Remote – Bulgaria Remote – Croatia, Estonia, Finland, Italy, Poland, Romania, Serbia, Spain. Compensation Salary Range : 59,500 – 80,500 EUR per year (gross) Please note: The starting salary offered will be commensurate with the candidate's skills, qualifications, and relevant experience, in alignment with our gender-neutral compensation framework. Why You’ll Love It Here A globally distributed team where your is tangible, valuable and appreciated. Remote or Hybrid work options (location dependent) Projects that stretch your skills and make an impact at scale. Competitive pay, 25 days paid annual leave (plus holidays), and a culture that values creativity and clean engineering. How to Apply If you are interested in this position, please submit your application along with your CV/Resume through our ATS Greenhouse on our MariaDB Careers site. At MariaDB we celebrate the diverse experiences and perspectives of our employees because this drives innovation and success. MariaDB is an equal opportunity employer dedicated to creating a welcoming and inclusive workplace for everyone. MariaDB does not sponsor work visas or relocation. MariaDB is committed to providing accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter. MariaDB will not accept agency resumes without a prior contractual agreement with HR. Please do not forward resumes to any recruiting alias or employee directly. MariaDB is not responsible for paying any fees associated with any unsolicited submitted CV/Resumes.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 52,
+        "reasons": [
+          "Java",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -6476,64 +6636,14 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "hitmarker.net",
+      "source": "Certa",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "error",
-      "message": "HTTP 404"
-    },
-    {
-      "source": "cerebras",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "surveymonkey",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "standardbots",
+      "source": "hims-and-hers",
       "status": "ok",
       "count": 3
-    },
-    {
-      "source": "certifyos",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "blooming-health",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "bidgely-inc",
-      "status": "ok",
-      "count": 2
     },
     {
       "source": "Cermati",
@@ -6641,62 +6751,62 @@
       "count": 8
     },
     {
-      "source": "Search: Singapore|QA Engineer",
+      "source": "Search: United Arab Emirates|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|QA Automation Engineer",
+      "source": "Search: United Arab Emirates|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|SDET",
+      "source": "Search: United Arab Emirates|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Software Tester",
+      "source": "Search: United Arab Emirates|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Test Engineer",
+      "source": "Search: United Arab Emirates|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Software Engineer in Test",
+      "source": "Search: United Arab Emirates|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|QA Engineer",
+      "source": "Search: Australia|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|QA Automation Engineer",
+      "source": "Search: Australia|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|SDET",
+      "source": "Search: Australia|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|Software Tester",
+      "source": "Search: Australia|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|Test Engineer",
+      "source": "Search: Australia|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Malaysia|Software Engineer in Test",
+      "source": "Search: Australia|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6797,11 +6907,6 @@
     },
     {
       "source": "Search: Worldwide remote|direct boards",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Detail: hitmarker.net",
       "status": "ok",
       "count": 0
     },
