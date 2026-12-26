@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T01:09:10.630Z",
-  "searchCursor": 36,
-  "hiringCafeCursor": 19,
-  "employerCursor": 36,
+  "updatedAt": "2026-12-26T07:15:07.585Z",
+  "searchCursor": 48,
+  "hiringCafeCursor": 0,
+  "employerCursor": 1,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Stockbit"
       ],
@@ -723,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "idataraya"
       ],
@@ -781,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Wise"
       ],
@@ -894,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Wise"
       ],
@@ -922,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Wise"
       ],
@@ -1192,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1259,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1320,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1349,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1412,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1444,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2059,7 +2059,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Cermati"
       ],
@@ -2093,7 +2093,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Wise"
       ],
@@ -4147,7 +4147,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "GitLab"
       ],
@@ -4345,7 +4345,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4373,7 +4373,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Cermati"
       ],
@@ -4408,7 +4408,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4648,7 +4648,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Grab"
       ],
@@ -4679,7 +4679,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Grab"
       ],
@@ -4742,7 +4742,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-25T12:10:45.132Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -6316,7 +6316,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2026-12-26T01:09:10.630Z",
+      "lastSeen": "2026-12-26T07:15:07.585Z",
       "sources": [
         "Remotejobify"
       ],
@@ -6636,14 +6636,64 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "Certa",
+      "source": "Agoda",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Airwallex",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Careem",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Delivery Hero",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Canva",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Wise",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Monzo",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "GitLab",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "hims-and-hers",
+      "source": "Remote",
       "status": "ok",
-      "count": 3
+      "count": 0
+    },
+    {
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
     },
     {
       "source": "Cermati",
@@ -6696,117 +6746,62 @@
       "count": 2
     },
     {
-      "source": "Agoda",
+      "source": "Search: Japan|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Airwallex",
+      "source": "Search: Japan|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Careem",
+      "source": "Search: Japan|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Delivery Hero",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Canva",
+      "source": "Search: Japan|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Wise",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Monzo",
+      "source": "Search: Japan|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "GitLab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Remote",
+      "source": "Search: Japan|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 8
-    },
-    {
-      "source": "Search: United Arab Emirates|QA Engineer",
+      "source": "Search: United Kingdom|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|QA Automation Engineer",
+      "source": "Search: United Kingdom|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|SDET",
+      "source": "Search: United Kingdom|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Software Tester",
+      "source": "Search: United Kingdom|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Test Engineer",
+      "source": "Search: United Kingdom|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Software Engineer in Test",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|QA Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|QA Automation Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Australia|Software Engineer in Test",
+      "source": "Search: United Kingdom|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6911,51 +6906,6 @@
       "count": 0
     },
     {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
@@ -7027,6 +6977,51 @@
     },
     {
       "source": "Detail: Binance",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
       "status": "ok",
       "count": 1
     }
