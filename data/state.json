@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:43:27.338Z",
-  "searchCursor": 84,
-  "hiringCafeCursor": 3,
-  "employerCursor": 37,
+  "updatedAt": "2026-12-27T07:10:20.042Z",
+  "searchCursor": 96,
+  "hiringCafeCursor": 4,
+  "employerCursor": 2,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Stockbit"
       ],
@@ -723,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "idataraya"
       ],
@@ -781,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Wise"
       ],
@@ -894,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Wise"
       ],
@@ -922,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Wise"
       ],
@@ -1192,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1259,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1320,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1349,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1412,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1444,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1685,7 +1685,7 @@
       "description": "Job Description As an Software Engineer in Test, you will help shape and drive QA processes from the ground up. You will be working cross-functionally with engineers, product managers, and business stakeholders to define and measure quality at every level of our stack. This is a great opportunity for someone who thrives in a collaborative environment and is eager to grow their technical and testing skills. -Design, develop, and maintain automated test frameworks and tools to improve test coverage and reliability. -Execute and manage manual, exploratory, and regression testing for new features and releases. -Analyze system specifications and technical requirements to provide feedback and ensure testability. -Identify, document, and track bugs through resolution, contributing to improved product quality. -Support the team by building and maintaining CI/CD test pipelines and integrating automated tests into release workflows. -Collaborate with developers to ensure proper testing is done throughout the development lifecycle. -Participate in code reviews and test plan reviews. -Help establish quality processes and best practices across the engineering team. -Investigate and recommend tools or practices that help scale QA and improve team productivity. Job Requirements -2–5 years of experience in software testing, automation, or software development. -Proficient in at least one programming language (e.g., TypeScript, JavaScript, Python, or Ruby). -Hands-on experience with automated testing tools such as Playwright, Selenium, Capybara, or RSpec. -Strong understanding of testing methodologies including unit, integration, and E2E testing. -Experience writing and executing test plans and test cases, both automated and manual. -Familiarity with CI/CD pipelines and test automation integration. -Ability to work independently in ambiguous environments with a strong bias toward action. -Excellent communication and debugging skills. Good to Have -Experience testing multilingual or mobile applications. -Familiarity with AWS, monitoring tools like Datadog, or performance testing. -Exposure to backend systems, APIs, or infrastructure. -Experience working with agile teams or in fast-paced startup environments. -Open-source contributions.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T23:50:28.708Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1718,7 +1718,7 @@
       "description": "About the Role We are looking for a highly driven Senior Software Development Engineer in Test to establish and elevate quality engineering practices across our software delivery lifecycle. This role will be responsible for driving end-to-end testing governance, test automation, test data management, and DevTestOps practices to ensure high-quality, reliable, and scalable software releases. As a key member of our Agile delivery team, you will work closely with Product Owners, Developers, DevOps Engineers, and business stakeholders to embed quality throughout the development process while championing testing best practices across Scrum teams. What You Will Be Doing Establish and govern Software Integration Testing (SIT) processes to ensure predictable and high-quality releases prior to User Acceptance Testing (UAT). Design and implement an end-to-end test data strategy, ensuring efficient and proactive test data preparation aligned with business requirements and application design. Drive the adoption of DevTestOps practices by integrating testing activities into CI/CD pipelines. Develop and maintain automated testing frameworks and scripts using industry-standard tools such as Selenium, Cucumber, Jenkins, CircleCI, and similar technologies. Collaborate with development teams to promote testable code and quality engineering principles, leveraging Agile practices such as TDD, ATDD, XP, and FDD. Work closely with DevOps teams to integrate automated tests into deployment pipelines and streamline quality gates. Define testing methodologies, frameworks, and test architectures that support scalable software delivery. Lead or manage external development vendors and SIT testing teams to ensure timely and quality deliverables. Identify test requirements, create comprehensive test strategies, and ensure adequate test coverage across functional and non-functional requirements. Perform exploratory, functional, regression, integration, and manual testing where automation is not feasible. Develop, maintain, and execute test cases, test scripts, test data, validation mechanisms, and supporting test artefacts. Monitor test execution progress and implement dashboard-driven reporting to improve visibility and reduce manual effort. Investigate, troubleshoot, and resolve defects, working closely with cross-functional teams to ensure successful product releases. Track, manage, and report software defects and quality metrics to both internal and external stakeholders. Act as a quality advocate and champion testing best practices across Agile Scrum teams. What We're Looking For Bachelor's Degree in Computer Science, Information Technology, Software Engineering, or a related discipline. Minimum 5–8 years of experience in Software Quality Assurance, Test Automation, or Quality Engineering roles. Strong experience in test automation frameworks and tools such as Selenium, Cucumber, Cypress, Playwright, Jenkins, CircleCI, or equivalent technologies. Hands-on experience implementing testing practices within CI/CD pipelines and DevOps environments. Solid understanding of Agile methodologies, Scrum practices, and quality engineering principles. Experience with Agile testing approaches including TDD, ATDD, BDD, XP, and related software engineering practices. Strong knowledge of software testing lifecycle, test strategy development, test governance, and defect management. Experience in test data management and environment coordination across multiple applications and teams. Proven ability to lead testing initiatives and manage third-party vendors or development partners. Strong analytical, troubleshooting, and problem-solving capabilities. Excellent stakeholder management, communication, and collaboration skills. Experience in banking, financial services, telecommunications, or large-scale digital transformation projects is an added advantage. What We Offer Opportunity to shape and lead quality engineering transformation initiatives. Exposure to modern DevOps, DevTestOps, and cloud-native delivery practices. Collaborative Agile working environment with cross-functional teams. Continuous learning and professional development opportunities. Access to industry-leading tools, technologies, and automation platforms. Career growth opportunities within a dynamic and innovative organization. Competitive compensation and comprehensive employee benefits package. *Only shortlisted candidates will be notified",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T23:50:28.708Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1752,7 +1752,7 @@
       "description": "Job Description As an Software Engineer in Test, you will help shape and drive QA processes from the ground up. You will be working cross-functionally with engineers, product managers, and business stakeholders to define and measure quality at every level of our stack. This is a great opportunity for someone who thrives in a collaborative environment and is eager to grow their technical and testing skills. -Design, develop, and maintain automated test frameworks and tools to improve test coverage and reliability. -Execute and manage manual, exploratory, and regression testing for new features and releases. -Analyze system specifications and technical requirements to provide feedback and ensure testability. -Identify, document, and track bugs through resolution, contributing to improved product quality. -Support the team by building and maintaining CI/CD test pipelines and integrating automated tests into release workflows. -Collaborate with developers to ensure proper testing is done throughout the development lifecycle. -Participate in code reviews and test plan reviews. -Help establish quality processes and best practices across the engineering team. -Investigate and recommend tools or practices that help scale QA and improve team productivity. Job Requirements -2–5 years of experience in software testing, automation, or software development. -Proficient in at least one programming language (e.g., TypeScript, JavaScript, Python, or Ruby). -Hands-on experience with automated testing tools such as Playwright, Selenium, Capybara, or RSpec. -Strong understanding of testing methodologies including unit, integration, and E2E testing. -Experience writing and executing test plans and test cases, both automated and manual. -Familiarity with CI/CD pipelines and test automation integration. -Ability to work independently in ambiguous environments with a strong bias toward action. -Excellent communication and debugging skills. Good to Have -Experience testing multilingual or mobile applications. -Familiarity with AWS, monitoring tools like Datadog, or performance testing. -Exposure to backend systems, APIs, or infrastructure. -Experience working with agile teams or in fast-paced startup environments. -Open-source contributions.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T23:50:28.708Z",
-      "lastSeen": "2026-12-21T00:23:28.897Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2059,7 +2059,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Cermati"
       ],
@@ -2093,7 +2093,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Wise"
       ],
@@ -4147,7 +4147,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "GitLab"
       ],
@@ -4345,7 +4345,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4373,7 +4373,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Cermati"
       ],
@@ -4408,7 +4408,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4648,7 +4648,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Grab"
       ],
@@ -4679,7 +4679,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Grab"
       ],
@@ -4742,7 +4742,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-26T07:15:07.585Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4776,7 +4776,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-26T15:40:52.364Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -6316,7 +6316,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
       "sources": [
         "Remotejobify"
       ],
@@ -6627,6 +6627,74 @@
         ],
         "rejections": []
       }
+    },
+    "640a3bcea0267e4bad23": {
+      "title": "Quality Assurance (DICE MyStar App (MB App))",
+      "company": "Mercedes-Benz Group AG",
+      "url": "https://hiringcafe.com/job/quality-assurance-dice-mystar-app-mb-app-mercedes-benz-group-ag-il88565q0ml9oxpa",
+      "verified": false,
+      "location": "Puchong, Selangor, Malaysia",
+      "employment": "Full Time",
+      "datePosted": "2026-09-04T00:00:00.000Z",
+      "description": "Aufgaben About Us About Us Mercedes-Benz Tech Malaysia (MBTMY), established in 2003, is a global technology hub within the Mercedes-Benz Group. We play a key role in the company’s digital transformation by delivering innovative digital solutions across the entire value chain. With over 300 technology professionals, MBTMY contributes to a wide range of areas including software engineering, data and analytics, cybersecurity, cloud infrastructure, DevOps and artificial intelligence. From enhancing in-car digital experiences to improving global vehicle sales platforms and advancing AI and security initiatives, our teams help drive high-impact technology solutions for Mercedes-Benz worldwide. Our culture is built on agility, collaboration and continuous learning. We provide an environment where innovation can flourish, supported by strong technical leadership, cross-functional teamwork and a shared commitment to quality and excellence. We also offer flexible hybrid work arrangements, allowing team members to balance remote work with in-person collaboration at our vibrant Wisma Mercedes-Benz office in Puchong. A space designed to inspire creativity, innovation and meaningful connection. Job Description Implementation, maintenance, and continuous improvement of automated testing solutions for enterprise software systems based on one or more technologies or products. Collaboration with product owners, developers, and stakeholders to understand product requirements and define comprehensive test strategies. Conception, design, and development of scalable test automation frameworks, reusable test components, and reliable quality engineering solutions. Independent and self-responsible implementation and quality assurance of product increments, including test automation, CI/CD integration, security and compliance testing, and defect management. Development and execution of automated UI, API, integration, regression, and end-to-end test suites. Root cause analysis, defect tracking, quality risk assessment, and continuous improvement of testing processes. Creation and maintenance of test strategies, test cases, quality metrics, and technical documentation as part of a software development project. You build it – you test it – you run it. Qualifikationen Qualifications Minimum of 6 years’ working experience in software testing, quality assurance, test automation, or a related field is required. Education minimium Degree in IT, Computer Science, Software Engineering, or a related discipline. Experience Experience with Agile methodologies and working in cross-functional product teams. Strong hands-on experience in UI and API test automation. Experience with free and open-source technologies and enterprise tools such as Jira and Confluence. Experience integrating automated tests into CI/CD pipelines. IT, software testing, or programming-related certification is an advantage. Specific Knowledge / Skills Excellent communication skills in English. Good customer service orientation. Analytical, passionate, and committed to technology and product quality. Result-oriented thinking and action. Product-oriented and quality-first mindset. Knowledge and Skills Develops highly complex test automation components, frameworks, and systems and is responsible for their quality and maintainability. Masters and implements test solution and implementation alternatives across technologies, tools, and programming languages. Is responsible for overarching test automation architecture, design, and quality strategy. Abstracts complex technical and quality relationships and translates them into practical testing approaches. Creates complex technical documentation, test strategies, quality reports, and automation guidelines. Designs and develops reliable, scalable, and maintainable enterprise test automation solutions. Advises product teams and customers on testability, quality risks, automation strategy, and quality engineering best practices. Leads automation initiatives and supports or mentors medium and large quality engineering teams. Presents test strategies, quality insights, risks, and automation solutions at customer and expert level. Responsibility and Scope for Decision-Making Designs the quality engineering environment for the implementation of highly complex topics, projects, and products. Evaluates and applies alternative test solutions, automation tools, and courses of action. Establishes automation standards and proactively organizes a collaborative and high-performing quality culture. Integrates relevant experts independently and proactively across business units. Acts with strategic and entrepreneurial vision to improve product quality, delivery speed, and test efficiency. Technical Test Automation: Playwright, Selenium WebDriver, Cucumber / BDD Programming Languages: TypeScript, Java, JavaScript, Python Test Frameworks: JUnit, TestNG, Pytest API Testing: REST API, Rest Assured, Postman CI/CD: GitLab CI/CD, Jenkins, ArgoCD Cloud: GCP Container and Microservices: Kubernetes and Docker Database Testing: PostgreSQL, MongoDB Performance Testing: JMeter or k6 Test Management: Jira, Confluence, Xray or Zephyr Monitoring and Observability: Datadog Version Control: Git and GitLab",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-27T07:10:20.042Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 85,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "BDD / Cucumber",
+          "API testing",
+          "CI/CD",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
+    },
+    "af8bf0468ce38dd1dc7a": {
+      "title": "Automation Tester",
+      "company": "Tata Consultancy Services",
+      "url": "https://hiringcafe.com/job/automation-tester-tata-consultancy-services-kuala-lumpur-kuala-lumpur-jeg3vjczl7gowau0",
+      "verified": false,
+      "location": "Kuala Lumpur, Kuala Lumpur, Malaysia",
+      "employment": "Full Time",
+      "datePosted": "2026-12-18T09:29:56.308Z",
+      "description": "Role: Automation Testing Work Location: Kuala Lumpur, Malaysia. Required Technical Skill Set: Playwright, Selenium, Java/.Net, Selenium, Python Roles and responsibilities: Bachelor’s degree in computer science, Electronics, Industrial Engineering or a related discipline; or an MBA with an Information Systems background. Minimum 5 years of hands-on experience in Playwright, Selenium, Java/.Net Should have knowledge of SQL queries Should have experience with automation testing Should have worked on Legacy systems testing. Thank you for your interest in applying for this position with TCS. We will review your application and will get back to you if we are considering your interest in this opportunity. Location: Kuala Lumpur Function: IT INFRASTRUCTURE SERVICES Role: Engineer ID: 442506 Skills: Automation Testing Desired Candidate Profile Qualifications: Undergraduate",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-27T07:10:20.042Z",
+      "lastSeen": "2026-12-27T07:10:20.042Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 63,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -6636,9 +6704,64 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "hims-and-hers",
+      "source": "Airwallex",
       "status": "ok",
-      "count": 3
+      "count": 0
+    },
+    {
+      "source": "Careem",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Delivery Hero",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Canva",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Wise",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Monzo",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "GitLab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Remote",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
     },
     {
       "source": "Cermati",
@@ -6696,112 +6819,62 @@
       "count": 0
     },
     {
-      "source": "Airwallex",
+      "source": "Search: Taiwan|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Careem",
+      "source": "Search: Taiwan|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Delivery Hero",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Canva",
+      "source": "Search: Taiwan|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Wise",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Monzo",
+      "source": "Search: Taiwan|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "GitLab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Remote",
+      "source": "Search: Taiwan|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 8
-    },
-    {
-      "source": "Search: Vietnam|QA Engineer",
+      "source": "Search: Taiwan|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|QA Automation Engineer",
+      "source": "Search: Hong Kong|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|SDET",
+      "source": "Search: Hong Kong|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|Software Tester",
+      "source": "Search: Hong Kong|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|Test Engineer",
+      "source": "Search: Hong Kong|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Vietnam|Software Engineer in Test",
+      "source": "Search: Hong Kong|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Philippines|QA Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Philippines|QA Automation Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Philippines|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Philippines|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Philippines|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Philippines|Software Engineer in Test",
+      "source": "Search: Hong Kong|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -6906,51 +6979,6 @@
       "count": 0
     },
     {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
@@ -7022,6 +7050,51 @@
     },
     {
       "source": "Detail: Binance",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
       "status": "ok",
       "count": 1
     }
