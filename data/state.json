@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:26:32.756Z",
-  "searchCursor": 0,
-  "hiringCafeCursor": 6,
-  "employerCursor": 26,
+  "updatedAt": "2026-12-28T08:04:24.592Z",
+  "searchCursor": 12,
+  "hiringCafeCursor": 7,
+  "employerCursor": 38,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Stockbit"
       ],
@@ -723,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "idataraya"
       ],
@@ -781,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Wise"
       ],
@@ -894,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Wise"
       ],
@@ -922,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Wise"
       ],
@@ -1192,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1259,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1320,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1349,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1412,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1444,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1516,7 +1516,7 @@
       "description": "Hungry, Humble, Honest, with Heart. The Opportunity Nutanix is a global leader in cloud software and a pioneer in hyperconverged infrastructure solutions, making computing invisible anywhere. Companies around the world use Nutanix software to leverage a single platform to manage any app, at any location, at any scale for their private, hybrid and multi-cloud environments. About the Team Microservices Platform (MSP) Functional Test team is tasked with test planning, test scenario design, test case development and test automation suite development, to assess and improve the overall quality of our Kubernetes-based platform products. The role encompasses influencing product design by leveraging the wide knowledge of the product portfolio, continuous improvement using a keen eye for system performance, scalability aspects and ensuring that a quality-first mindset is instituted within our development practices. Also, automation of complex tests that mimic customer environments and workloads to ensure performance and scalability baselines. Your Role Develop comprehensive test plans, convert them into high-quality test cases, automate and execute the tests to validate the functionality and performance of products and services. Build and enhance automation framework(s) both from functional and non-functional perspectives. Collaborate closely with developers and other customer-facing stakeholders to comprehend design and implementations, ensuring thorough testing of all features. Perform both manual and automated testing both from an API and UI perspective to ensure the high quality of the feature(s) under development. Support the regression teams by keeping the Quality Index of released features intact and ensuring the stability of existing automation test suites. Identify, document, and track defects until resolution, upholding software quality and integrity. Measure product quality in terms of functionality, scalability, high availability and usability of the product features What You Will Bring Bachelors or Masters in Computer Science or related field. 5+ years of Enterprise software QA and test automation experience. Experience in Software Development or Test Automation in one of the following programming languages:Python/Java/C++/Go (Python preferred) - (Must Have). Strong fundamentals in Linux Operating systems, Object-Oriented Programming, Algorithms, Data Structures, and Problem-Solving (Must Have). Solid understanding and working knowledge of virtualization concepts — Compute/storage/network virtualization and Docker, Kubernetes (Must Have). Excellent skills in debugging complex distributed applications. Background in API and UI test automation. Experience in using AI-assisted tools for coding, analysis and debugging, Prompt engineering for enhanced productivity. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2059,7 +2059,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Cermati"
       ],
@@ -2093,7 +2093,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Wise"
       ],
@@ -4147,7 +4147,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "GitLab"
       ],
@@ -4345,7 +4345,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4373,7 +4373,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Cermati"
       ],
@@ -4408,7 +4408,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4648,7 +4648,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Grab"
       ],
@@ -4679,7 +4679,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Grab"
       ],
@@ -6316,7 +6316,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
       "sources": [
         "Remotejobify"
       ],
@@ -6695,6 +6695,74 @@
         ],
         "rejections": []
       }
+    },
+    "fcef79a111684a9a33cb": {
+      "title": "QA Automation Engineer (CPaaS) -QA Office Department (RS Product Delivery & Innovation Div)",
+      "company": "Rakuten Symphony",
+      "url": "https://hiringcafe.com/job/qa-automation-engineer-cpaas-qa-office-department-rs-product-delivery-piy8hg1obn57ydkt",
+      "verified": false,
+      "location": "Tokyo, Tokyo, Japan",
+      "employment": "Full Time",
+      "datePosted": "2026-10-20T12:16:54.119Z",
+      "description": "Job Description: About Organization Within Rakuten Symphony, the Quality Assurance Office serves as a central organization within the Internet Service Business Unit (ISBU). We collaborate with diverse product development teams to ensure that CPaaS, Rakuten Maritime, NEO, and SendAnywhere applications meet customer needs and expectations while effectively managing quality risks. We are looking for a motivated and talented QA Engineer to join the Rakuten CPaaS team. CPaaS (Communication Platform as a Service) is a cloud-based application that allows businesses to maintain and enhance communication with their customers through customizable features. Our mission is to execute quality assurance by monitoring development cycles, pursuing process efficiency through standardization and automation, promoting a customer-focused mindset, and leveraging AI technologies to enhance testing strategies and drive data-informed quality improvements. Job Duties Quality Strategy & Execution: Execute and monitor the development cycle and product deliveries while promoting a constant \"Customer Focus\" mindset. Test Design & Validation: Design comprehensive test cases to ensure robust product validation and align testing strategies with developers and cross-functional teams. Automation Development: Design, develop, and maintain manual and automated test suites for frontend and backend components across diverse product features. Pipeline Optimization: Monitor, manage, and optimize automated test pipelines for efficiency and reliability, leveraging CI/CD best practices. Issue Analysis: Investigate issues, analyze functional specifications in detail, and perform effective debugging via detailed log review to recommend improvements for the overall customer experience. AI-Driven Innovation: Leverage AI technologies to enhance testing strategies, automate tasks, identify defects earlier, and develop AI-driven frameworks to improve test efficiency and STLC (Software Test Life Cycle) maturity. Technical Growth: Demonstrate a strong desire to continuously improve technical skills in both frontend and backend test automation and adopt AI-powered enhancements. Minimum Qualifications Bachelor’s degree in Computer Science, Software Engineering, Information Technology, or a related technical field. 3–5 years of strong hands-on experience as a QA Engineer with both automation and manual expertise. Working knowledge of AI-assisted software test lifecycle, including effective use of Generative AI / LLM tools (e.g., GitHub Copilot, ChatGPT, Claude) for test generation, analysis, debugging, and productivity improvement. Expertise in one or more programming languages, preferably Java, Python, or Kotlin. Experience in Web automation using any industry-standard framework. Experience in API automation using any industry-standard framework. Experience in pipeline maintenance and a solid understanding of CI/CD processes and tools (e.g., Argo, Jenkins, CircleCI). Experience using Version Control Systems (VCS) such as GitHub, GitLab, or Bitbucket. English proficiency (written and verbal communication).[ Preferred Qualifications Hands-on experience with Python and pytest. Knowledge of backend technologies, including backend/contract testing and automation. Exposure to performance and resiliency testing is a plus. Work Environment Team Composition: The Rakuten CPaaS Section is a global team with members located in Tokyo, the UK, and India. You will be based in the Tokyo office, working in a diverse, multicultural environment. Tech Stack: Kotlin, Java, Python, Git, and AI-assisted development tools (Claude, Copilot, etc.). Languages: English (Overall - 3 - Advanced)",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-28T08:04:24.592Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 65,
+        "reasons": [
+          "Java",
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "9e7f50973ce36a7e63c7": {
+      "title": "test consultant AI SDET",
+      "company": "MetLife",
+      "url": "https://hiringcafe.com/job/test-consultant-ai-sdet-metlife-tokyo-tokyo-kkxupd57nrrrdilh",
+      "verified": false,
+      "location": "Tokyo, Tokyo, Japan",
+      "employment": "Full Time",
+      "datePosted": "2026-11-12T11:54:44.290Z",
+      "description": "Description and Requirements Summary of Position Responsibilities: An AI Testing Engineer / SDET will be responsible for strengthening software quality across Agile, cloud-native, and AI-enabled delivery teams. The role requires strong programming fundamentals, test automation expertise, and the ability to validate traditional applications as well as emerging Generative AI, RAG, and Agentic AI solutions. The engineer will work closely with software developers, system analysts, and DevOps teams to improve release quality, automate validation, reduce manual effort, and support AI-driven SDLC initiatives. Key Responsibilities Quality Engineering and Testing Understand application architecture, APIs, databases, source code, authentication flows, cloud integrations, and business workflows. Design, execute, and maintain test plans, test cases, and validation strategies across unit, functional, integration, system, API, end-to-end, and regression testing. Identify, document, track, and verify defects while ensuring the new functionality does not impact existing features. Automation and Reliability Engineering Develop and maintain reusable automation frameworks, test suites, validation scripts, and regression capabilities for UI, API, backend, and integration testing. Improve test coverage, release confidence, and engineering productivity by promoting automation-first quality practices. AI Evaluation & Agentic Validation Creating and implementing AI agents to support end-to-end automation across software engineering processes, including task management, user story authoring, development, testing, and delivery-related activities. Design and execute evaluation strategies for Generative AI, LLM, RAG, and Agentic AI systems, including benchmark datasets and automated evaluation pipelines. Validate AI quality metrics such as accuracy, relevance, groundedness, faithfulness, hallucination detection, response quality, and latency. Test RAG workflows including ingestion, chunking, indexing, retrieval, ranking, response generation, prompt quality, agents, tools, workflows, and orchestration frameworks. Candidate Qualifications 4 to 8 years of experience in software testing, quality engineering, test automation, reliability engineering, or similar roles. Bachelor’s degree in computer science, Information Technology, Engineering, or a related field. Strong programming skills in Java, TypeScript, JavaScript, or Python with good understanding of OOP, data structures, algorithms, and design patterns. Hands-on experience with automation tools such as Selenium, Playwright, Cypress, TestNG, Cucumber, RestAssured , PyTest , Postman/Newman, or similar frameworks. Practical experience in Agile and DevOps environments with Azure DevOps, Docker, Jenkins, Selenium Grid, TDD/BDD, and CI/CD practices. Exposure to frontend, backend, REST API, microservices, cloud-native applications, and database validation. Experience with Azure services such as App Services, Azure SQL Database, Azure Storage, Azure OpenAI, and Entra ID/OAuth is preferred. Knowledge of AI/LLM applications, RAG systems, LangChain , LangGraph , Semantic Kernel, Agentic AI frameworks, AI coding assistants, ML concepts, AI observability, vector databases, and performance tools such as JMeter or BlazeMeter will be a strong advantage. Preferable: - Language skills ( Japanese/English bilingual ) - Insurance business knowledge - Transformation project experience 福利厚生 メットライフ生命では、ワークライフバランスと社員の心身の健康を促進する福利厚生を提供しています。社員はフレックスタイム制度、年次有給休暇、特別連続休暇、リフレッシュ休暇等の休暇を利用できます。また、社会保険や団体保険の他、旅行や英会話教室で使える割引も提供しています。柔軟に働けるよう、オフィス勤務と在宅勤務を組み合わせた勤務形態の導入や、短時間勤務制度、また柔軟性のあるドレスコードなども設けています。 Benefits We Offer MetLife Japan offers a comprehensive benefits package that promotes work-life balance and employee wellbeing. Employees can take advantage of flex time policy and a generous time-off policy, national holidays, annual paid leave, special consecutive leave, and refreshment leave. We also provide full social insurance coverage, a commuting expense reimbursement, group insurance, and discounts on travel and English language lessons. To support work flexibility, employees also have hybrid work options, shortened working hours for parents with children in third grade or below, and a casual dress code. メットライフについて メットライフは、グローバルで展開する金融サービス企業です。個人および法人のお客さまがより確かな未来を築けるよう、保険、年金、社員福利厚生給付、資産管理のサポートを提供しています。1868年に創業したメットライフは、世界40以上の市場で事業を展開し、米国、アジア、中南米、ヨーロッパ、中東において業界をリードしています。 メットライフは、New Frontier戦略の一環として、AIを活用し、人を中心に据えた未来を築いています。私たちは、AIを活用して顧客へのサービス向上、地域社会への支援、そして働き方の変革を推進していく中で、好奇心、適応力、そして成長意欲を持つ人材を求めています。メットライフにおいて、AIは、人間の判断力、創造性、継続的な改善を支える責任あるパートナーであり、信頼、インクルージョン、そして長期的な価値の構築に貢献しています。 メットライフ生命は、日本初の外資系生命保険会社として、1973年2月に国内での営業を開始しました。当社のPurpose「ともに歩んでゆく。よりたしかな未来に向けて。」は、メットライフが誇るグローバルネットワークと世界中のベストプラクティスを活かし、お客さまのニーズに応え、地域社会との信頼関係を築くという信念を表しています。 About MetLife MetLife Inc., through its subsidiaries and affiliates (MetLife), is one of the world’s leading financial services companies, providing insurance, annuities, employee benefits and asset management to help individual and institutional customers build a more confident future. Founded in 1868, MetLife has operations in more than 40 markets globally and holds leading positions in the United States, Asia, Latin America, Europe and the Middle East. As part of our New Frontier strategy, MetLife is building an AI-enabled, people-centered future. We’re looking for people who bring curiosity, adaptability, and a growth mindset as we use AI to enhance how we serve customers, support communities, and evolve the way work gets done. At MetLife, AI is a responsible partner that supports human judgment, creativity, and continuous improvement while helping us build trust, inclusion, and long-term value. MetLife Japan began operations in February 1973 as Japan’s first foreign-owned life insurance company. Our purpose, “Always with you, building a more confident future,” encapsulates our strong commitment to leveraging our global network and best practices worldwide to stand with our customers and build trust with our communities.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-28T08:04:24.592Z",
+      "lastSeen": "2026-12-28T08:04:24.592Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 84,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "BDD / Cucumber",
+          "API testing",
+          "CI/CD",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -6702,66 +6770,6 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "error",
-      "message": "HTTP 404"
-    },
-    {
-      "source": "cerebras",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "surveymonkey",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "standardbots",
-      "status": "ok",
-      "count": 3
-    },
-    {
-      "source": "certifyos",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "blooming-health",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "bidgely-inc",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Certa",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hims-and-hers",
-      "status": "ok",
-      "count": 3
     },
     {
       "source": "Cermati",
@@ -6869,62 +6877,62 @@
       "count": 8
     },
     {
-      "source": "Search: Europe remote|QA Engineer",
+      "source": "Search: Jakarta|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|QA Automation Engineer",
+      "source": "Search: Jakarta|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|SDET",
+      "source": "Search: Jakarta|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|Software Tester",
+      "source": "Search: Jakarta|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|Test Engineer",
+      "source": "Search: Jakarta|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Europe remote|Software Engineer in Test",
+      "source": "Search: Jakarta|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|QA Engineer",
+      "source": "Search: Indonesia remote|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|QA Automation Engineer",
+      "source": "Search: Indonesia remote|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|SDET",
+      "source": "Search: Indonesia remote|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|Software Tester",
+      "source": "Search: Indonesia remote|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|Test Engineer",
+      "source": "Search: Indonesia remote|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Worldwide remote|Software Engineer in Test",
+      "source": "Search: Indonesia remote|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -7025,11 +7033,6 @@
     },
     {
       "source": "Search: Worldwide remote|direct boards",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Detail: hitmarker.net",
       "status": "ok",
       "count": 0
     },
