@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T03:41:28.641Z",
-  "searchCursor": 36,
-  "hiringCafeCursor": 9,
-  "employerCursor": 15,
+  "updatedAt": "2026-12-29T13:29:38.063Z",
+  "searchCursor": 48,
+  "hiringCafeCursor": 10,
+  "employerCursor": 27,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Stockbit"
       ],
@@ -723,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "idataraya"
       ],
@@ -781,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Wise"
       ],
@@ -894,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Wise"
       ],
@@ -922,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Wise"
       ],
@@ -1192,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1259,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1320,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1349,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1412,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1444,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1481,7 +1481,7 @@
       "description": "Hungry, Humble, Honest, with Heart. The Opportunity The NDB team operates like a startup — fast-moving, passionate, and collaborative. We are solving complex problems in database management and automation. If you enjoy working on challenging problems, owning quality, and collaborating in an engineering-driven culture, this is the team for you. About the Team Known for strong collaboration, innovation, and continuous learning. Solving challenging problems in the data management and automation space. Hybrid work environment: 3 day/week in the office Uses modern tools and technologies for efficient collaboration across geographies. Your Role Collaborate with developers and product managers to understand feature requirements and customer use cases. Design and execute test plans to ensure functional, integration, and regression coverage. Develop and maintain automated test scripts using Python within existing frameworks. Contribute to enhancing automation frameworks for scalability and maintainability. Perform manual and exploratory testing for complex scenarios when needed. Debug issues, analyze logs, and work closely with engineering teams to resolve defects. Participate in Agile ceremonies and own quality for assigned features end-to-end. What You Will Bring 2–4 years of experience in QA and test automation for enterprise-grade software. Strong programming skills in Python for writing automation scripts. Good understanding of QA methodologies, test design techniques, and SDLC. Hands-on experience in at least one of the following is a big plus: Databases (Postgres, MongoDB, MySQL, Oracle, SQL Server) Storage systems or Virtualization technologies Familiarity with Linux environments and basic troubleshooting skills. Exposure to cloud platforms (AWS/Azure) is a plus. Ability to work in a fast-paced Agile environment with strong collaboration skills. Bachelor's degree in computer science or related field. Work Arrangement Hybrid: This role operates in a hybrid capacity, blending the benefits of remote work with the advantages of in-person collaboration. In locations where our workplace policy applies (i.e. Cambridge, San Jose, Durham, Mexico City, Bangalore, Pune, Hoofddorp, Belgrade, Barcelona, Singapore, Sydney and Tokyo), employees are expected to work onsite a minimum of 3 days per week to foster collaboration, team alignment, and access to in-office resources. Workplace type may vary based on location and team requirements. Please speak with your recruiter for details. Additional team-specific guidance and norms will be provided by your manager. --",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2059,7 +2059,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Cermati"
       ],
@@ -2093,7 +2093,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Wise"
       ],
@@ -2484,7 +2484,7 @@
       "source": "cerebras",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "web-search",
         "cerebras"
@@ -2599,7 +2599,7 @@
       "source": "certifyos",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "web-search",
         "certifyos"
@@ -2668,7 +2668,7 @@
       "source": "bidgely-inc",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "web-search",
         "bidgely-inc"
@@ -2734,7 +2734,7 @@
       "source": "hims-and-hers",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "web-search",
         "hims-and-hers"
@@ -2935,7 +2935,7 @@
       "description": "*At Virtual Vaults, we're always interested in connecting with talented people who are excited about what we do. Even if there isn't a role that perfectly matches your background today, we'd love to hear from you. If you believe you can help us shape the future of secure collaboration and dealmaking, don't hesitate to reach out. About Virtual Vaults Virtual Vaults is the leading data room provider in the Benelux and expanding rapidly across Europe. Founded to simplify and accelerate dealmaking for the mid-market, it has become the trusted partner for advisors and deal teams who value clarity, control, and speed. The platform brings preparation, diligence, and closing together in one connected environment, supported by transparent pricing and a customer success team that stays engaged at every stage. By reducing friction and cost while improving quality, Virtual Vaults helps dealmakers move faster and close with confidence. Your mission as a QA Engineer As a QA Engineer, you are the gatekeeper of quality. You will design, execute, and automate tests that ensure our platform is fast, secure, and reliable, supporting seamless M&A deals globally. You will be the technical and functional QA expert in a close-knit team, actively involved from concept to release. You’ll have the freedom to shape your work, refine our test frameworks, and turn test scenarios into automated tests. We believe in ownership, and your work will directly contribute to the confidence with which we ship. What you will do: Analyse and troubleshoot automated test results. Write, automate, and maintain functional test scenarios. Improve our test frameworks in collaboration with developers. Join feature development from idea to deployment. Take shared ownership of quality within the team. Your profile: Bachelor’s or Master’s in Computer Science, Software Engineering, or related field. 3+ years of QA experience (test automation, performance testing, or security testing). Experience with TypeScript and/or C#. Experience with Playwright or a comparable Test Automation frameworks Github and Microsoft Azure (or similar cloud solutions). Familiar with Postman, DevTools, and ideally BurpSuite. TMap or ISTQB certification is a plus. Strong analytical mindset and eye for detail. Proactive, curious, and enjoy sharing testing knowledge. Fluent in English, Dutch is a plus. What we offer you A hands-on role with room to influence both the product and how it's built. You'll work in an open, flat, collaborative team where sharing knowledge, asking questions, and improving the way we work are part of the job. Salary: €4.000 – €6.000 depending on skills and experience 32-40 hours per week with flexible working hours Hybrid work = Minimum of 3 days in the office and 2 days from home (based on 40 hours per week) 27 vacation days. 100% pension contribution paid by Virtual Vaults. NS Business Card for commute, or a allowance of 25ct per kilometer (based on living a minimum of 10km from the office) Training budget for personal and professional development A professional, ambitious and informal work environment Fun company events and team outings Daily fresh lunch and fruit provided at the office Our recruitment process: Round 1: 30 min informal video call with our recruiter. Round 2: 60–90 min in-office interview with members of the team. Offer! 🎉 Why join us? At Virtual Vaults, your ideas are valued, and your work will directly impact thousands of professionals worldwide. We are a place where quality leads the way, growth and learning are prioritized, and your curiosity is encouraged. Disclaimer for Recruitment Agencies: Virtual Vaults does not accept unsolicited CVs or candidate profiles. Without a prior written agreement, any submissions become the property of Virtual Vaults and no compensation will be owed.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-23T01:22:42.051Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2965,7 +2965,7 @@
       "datePosted": "2026-07-15T10:44:57.830+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "cerebras"
       ],
@@ -2994,7 +2994,7 @@
       "datePosted": "2026-09-09T22:33:33.947+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "cerebras"
       ],
@@ -3053,7 +3053,7 @@
       "datePosted": "2026-11-20T21:50:46.517+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "cerebras"
       ],
@@ -3079,7 +3079,7 @@
       "datePosted": "2026-09-22T22:10:37.248+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "standardbots"
       ],
@@ -3136,7 +3136,7 @@
       "datePosted": "2026-11-04T10:04:01.243+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "bidgely-inc"
       ],
@@ -3171,7 +3171,7 @@
       "datePosted": "2026-09-02T12:05:06.175+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Certa"
       ],
@@ -3206,7 +3206,7 @@
       "datePosted": "2026-11-18T20:58:05.988+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3262,7 +3262,7 @@
       "datePosted": "2026-10-30T14:45:35.163+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3950,7 +3950,7 @@
       "datePosted": "2026-12-07T16:47:07.609+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-08T02:58:38.378Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "standardbots"
       ],
@@ -4147,7 +4147,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "GitLab"
       ],
@@ -4345,7 +4345,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4373,7 +4373,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Cermati"
       ],
@@ -4408,7 +4408,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4648,7 +4648,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Grab"
       ],
@@ -4679,7 +4679,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Grab"
       ],
@@ -4947,7 +4947,7 @@
       "datePosted": "2026-12-16T18:13:43.603+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-16T19:26:30.421Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "cerebras"
       ],
@@ -4978,7 +4978,7 @@
       "datePosted": "2026-12-15T16:43:08.571+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-16T19:26:30.421Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "standardbots"
       ],
@@ -5280,7 +5280,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5311,7 +5311,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -6209,24 +6209,23 @@
       }
     },
     "a8e287effa1d7455addb": {
-      "title": "Principal QA Engineer - Wordscapes - Peoplefun",
+      "title": "Cell and Battery Test Engineer",
       "company": "hitmarker.net",
       "location": "",
-      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all Gaming, esports and content jobs W WarForge Studio LLC Marketing Artist – Videos 🌎Remote (Anywhere) · Video Editing Contract Promoted W WarForge Studio LLC User Acquisition Manager 🌎Remote (Anywhere) · Marketing Contract Promoted L Logitech Project Manager, Flagship Keynote Event - Logitech G 🇺🇸Las Vegas, NV, USA · Project Management Contract Promoted P PlayStation Senior Network Systems Engineer - Network Automation & DevOps 🇮🇪Dublin, Ireland · DevOps Full Time · USD $87,800 to $131,800 / year 2 2K Senior Materials Artist 🇺🇸San Mateo, CA, USA · 3D Full Time · USD $103,700 to $153,500 / year T The Pokémon Company International Corporate Counsel, Privacy 🇺🇸Bellevue, WA, USA · Legal Full Time · USD $117,485 to $156,318 / year U Ubisoft VFX Artist 🇨🇦Montréal, QC, Canada · Game Development Full Time U Ubisoft UI Artist - March of Giants 🇨🇦Montréal, QC, Canada · UI Design Full Time T Tripledot Studios Principal QA Engineer - Wordscapes - Peoplefun 🇺🇸Dallas, TX, USA · Quality Assurance (QA) Full Time · USD $170,000 to $230,000 / year P People Can Fly Junior HR Specialist 🇵🇱Warsaw, Poland · Human Resources (HR) Full Time S Scopely Principal Environment Artist - Unannounced Project 🌎Remote (USA) +1 locationRemote (USA)Culver City, CA, USA · 3D Full Time · USD $144,200 to $215,000 / year O Overwolf Staff Backend Engineer (Node.js and TypeScript) 🌎Remote (UK) · Software Engineering Full Time P Product Madness Senior Associate Product Manager 🇬🇧London, UK · Product Management Full Time A Aristocrat Gaming Lead Customer Data Steward 🇺🇸Las Vegas, NV, USA · Sales Full Time · USD $98,000 to $182,000 / year A Aristocrat Gaming Lead Product Data Steward 🇺🇸Las Vegas, NV, USA · Manufacturing Full Time · USD $98,000 to $182,000 / year S Sharkmob Outsourcing Manager 🇸🇪Malmö, Sweden · Game Production Full Time J Jagex Marketing Director - RuneScape 🇬🇧Cambridge, UK · Marketing Full Time R Rebellion Licensing and Retail Manager 🇬🇧Oxford, UK · Business Development Contract R Rebellion Principal DevOps Engineer 🇬🇧Oxford, UK · DevOps Full Time R Rebellion Senior DevOps Engineer 🇬🇧Oxford, UK · DevOps Full Time R Rebellion Senior Character Artist 🇬🇧Warwick, UK +1 locationWarwick, UKOxford, UK · Model Art Full Time R Rebellion Senior Character Artist 🇬🇧Oxford, UK +1 locationOxford, UKWarwick, UK · Model Art Full Time R Rebellion Environment Artist 🇬🇧Oxford, UK +2 locationsOxford, UKWarwick, UKRuncorn, UK · 3D Full Time R Rebellion Environment Artist 🇬🇧Warwick, UK · 3D Full Time R Rebellion Environment Artist 🇬🇧Runcorn, UK · 3D Full Time Enable JavaScript to use Hitmarker",
+      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all Gaming, esports and content jobs K Kangy Roo Creative Visual Novel Illustrator: Character, Environment & UI Art [part-time / long term] 🌎Remote (North America) · 2D Full Time +2 Promoted W WarForge Studio LLC Marketing Artist – Videos 🌎Remote (Anywhere) · Video Editing Contract Promoted W WarForge Studio LLC User Acquisition Manager 🌎Remote (Anywhere) · Marketing Contract Promoted V Values Value Game Director/ Creative Director 🇵🇱Warsaw, Poland · Game Development Full Time T Team Liquid Business Development Manager 🇮🇩Jakarta, Indonesia · Sales Full Time P PlayMakers Game Developer Intern 🌎Remote (Europe) Internship · EUR €680 / month A AERKAI Head of Community (Discord Operations) 🌎Remote (North America) Full Time +1 · USD $300 to $1,000 / month S SuperPlay Unity Developer 🇷🇴Bucharest, Romania · Unity Full Time G Garena Intern, General Marketing (Roblox) 🇸🇬Singapore, Singapore · Marketing Internship G Garena Video & Graphic Design Editor (Roblox) (Contract) 🇸🇬Singapore, Singapore · Video Editing Full Time G GMS Digital Level Artist Intern – Unreal Engine 5 🌎Remote (France) +1 locationRemote (France)Remote (Dubai) · 3D Internship G GMS Digital 3D Character Artist Intern – Stylised Anime 🌎Remote (France) +1 locationRemote (France)Remote (Dubai) · 3D Internship G GMS Digital Game Designer Intern – RPG & Combat Systems 🌎Remote (France) +1 locationRemote (France)Remote (Dubai) · Combat Design Internship N Nex (Playground) Senior Software Engineer (Connected Play - Unity App & Gameplay) 🇭🇰Kowloon, Hong Kong · Unity Full Time N Nex (Playground) Senior Software Engineer (Connected Play - Game Development) 🇭🇰Kowloon, Hong Kong · Unity Full Time N Nex (Playground) Senior Product Compliance Manager 🇭🇰Kowloon, Hong Kong · Technical Engineering Full Time C Corsair Manufacturing Engineer 🇨🇳China · Manufacturing Full Time N NVIDIA DFT ATPG Engineer 🇮🇱Israel · Technical Engineering Full Time U Unity Technical Project/Program Manager 🇮🇱Israel · Project Management Full Time N NVIDIA Critical Component Product Engineer 🇮🇱Israel · Manufacturing Full Time N NVIDIA Principal AI Factory Infrastructure Lead 🌎Remote (Germany) · Cloud Engineering Full Time · EUR €165,825 to €287,430 / year W Waymo Staff Systems Engineer, Vehicle Security 🇺🇸Mountain View, CA, USA · Software Engineering Full Time · USD $230,000 to $284,000 / year F Funbloom Art Director 🌎Remote (North America) +1 locationRemote (North America)Canada Full Time +1 · CAD $75,000 to $120,000 / year 1 1X Cell and Battery Test Engineer 🇺🇸San Carlos, CA, USA Full Time · USD $150,000 to $200,000 / year 1 1X Senior Manager- Supply Chain Planning and Operations 🇺🇸San Carlos, CA, USA · Manufacturing Full Time Hitmarker Mobile Live gaming jobs & instant alerts Get the App Enable JavaScript to use Hitmarker",
       "url": "https://hitmarker.net/jobs?tag=122707",
       "verified": true,
       "source": "hitmarker.net",
       "firstSeen": "2026-12-24T01:27:05.993Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "hitmarker.net"
       ],
       "triage": {
         "status": "review",
-        "score": 51,
+        "score": 46,
         "reasons": [
-          "Fintech / commerce",
-          "Mobile testing"
+          "Fintech / commerce"
         ],
         "flags": [
           "Employment type unverified",
@@ -6316,7 +6315,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
       "sources": [
         "Remotejobify"
       ],
@@ -7029,6 +7028,102 @@
         ],
         "rejections": []
       }
+    },
+    "bcffee66b47a4a5e3386": {
+      "title": "Quality Assurance Operations Team Leader",
+      "company": "Cermati",
+      "location": "Jakarta, id",
+      "employment": "Full-time",
+      "description": "As part of Operation Team to minimize risk, detect and prevent fraud/complain and improving quality of all agentsMonitoring and responsible for the overall Quality Assurance ProcessLiaise with QA Ops Manager regarding operation dailyReview quality assurance policies and proceduresDevelop, recommend and monitor corrective and preventive actionsUpdate internal policy & SOP based on new regulations from regulatorPrepare reports to communicate outcomes of quality activitiesIdentify and organize training needs to meet quality standardsCoordinate collaborations with other departments.Conduct Internal and External calibrationMonitoring and developing team performance and coaching team if needed Male/FemaleAge max. 35 years oldBachelor degree any majorMinimum experience 1 year as Supervisor/TeamLeader/Officer quality assurance, internal audit in bank/multifinance/fintechHave honest attitude, good interpersonal skill, conscientious, good leadership, good communication skill, good excel skill",
+      "url": "https://jobs.smartrecruiters.com/cermaticom/744000169187389",
+      "datePosted": "2026-12-29T04:01:57.511Z",
+      "verified": true,
+      "source": "Cermati",
+      "firstSeen": "2026-12-29T13:29:38.063Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
+      "sources": [
+        "Cermati"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 52,
+        "reasons": [
+          "Fintech / commerce",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "5a570f96fd7aed4d7b55": {
+      "title": "QA Engineer",
+      "company": "Brand New Day",
+      "url": "https://hiringcafe.com/job/qa-engineer-brand-new-day-amsterdam-noord-holland-cn48srukusb2d929",
+      "verified": false,
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "employment": "Full Time, Contract",
+      "datePosted": "2026-12-23T08:26:49.000Z",
+      "description": "Job description At Brand New Day, we do things our own way. We build products that help clients save and invest for the long term, and we are looking for a QA Engineer to help make those products reliable across web and mobile. If you enjoy coding, solving problems and building automated tests that teams can trust, you will have room to make a real difference here. What will you do as a QA Engineer? You will work with client-facing application teams to improve the quality and testability of our web applications, iOS and Android apps, and the services behind them. Together with developers, product owners and designers, you will bring a quality perspective from the first discussion of a requirement through to release. Automation is central to this role. You will build and maintain tests that give teams fast, reliable feedback, while using exploratory and manual testing where it adds value. You will investigate issues, communicate risks and help improve the way we build and test our products. Your key activities and responsibilities Champion quality throughout the product lifecycle : apply a risk-based approach and use your understanding of business requirements, customer journeys and technical complexity to identify risks early, improve testability and prevent defects. Drive test automation : build and maintain reliable, reusable UI, API and integration tests in CI/CD pipelines to provide fast, measurable feedback and greater confidence in releases. Help shape our testing strategy : identify gaps in test coverage and help the QA chapter select appropriate testing approaches. Strengthen engineering quality : work with Development, DevOps and Security to improve performance, reliability, security and observability. Improve release reliability : support the release process through risk assessment and regression testing. Drive continuous improvement : analyse production incidents, recurring defects and quality trends to identify areas for improvement and determine where testing efforts should be focused. What you’ll receive from us A competitive salary between € XX and € XX plus pension contributions 25 days of annual leave + one extra day off for a celebration of your choice The option to work from home two days a week and remotely for one week a year (two weeks for expats) An annual training budget of € 1,000 to keep your skills sharp and relevant A monthly benefits budget of € 25 to spend on 1,001 fun or useful things via Epassi A fully catered team lunch every week, on us The opportunity to meet our team in Thailand and collaborate across cultures Job requirements Who are you? You are curious, analytical and proactive, with an eye for detail and a practical approach to quality. You enjoy writing code, investigating problems and working with people from different disciplines. You communicate clearly, share what you learn and look for ways to improve how we test our products as they evolve. You also have: At least five years of relevant QA experience, including hands-on test automation for client-facing applications Experience testing web and mobile applications, including iOS and Android, and the backend services they rely on Strong coding skills and experience designing, building and maintaining automated tests and frameworks using languages like TypeScript and/or .NET technologies; familiarity with tools such as Playwright and Maestro is useful Experience with functional, integration, regression and UI testing, and an understanding of non-functional testing such as performance, load or security testing Familiarity with software development practices, including unit testing, test-driven or behaviour-driven development, and CI/CD tools such as Azure DevOps or GitHub Actions Experience investigating and debugging issues, and working with requirements, user stories and acceptance criteria Fluency in English and a willingness to pick up some Dutch Experience with contract testing using Pact or BDD, performance testing with k6, or programming languages such as C#, Kotlin or Swift is a plus. One more thing: research shows that women and members of underrepresented groups often only apply if they meet 100% of the requirements. Does this sound familiar? If so, we encourage you to apply anyway. We look forward to meeting you! Check out our diversity policy here .",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-29T13:29:38.063Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 67,
+        "reasons": [
+          "BDD / Cucumber",
+          "API testing",
+          "CI/CD",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: swift"
+        ],
+        "rejections": []
+      }
+    },
+    "d0068157f5a9b1e2b440": {
+      "title": "QA Engineer",
+      "company": "S4D",
+      "url": "https://hiringcafe.com/job/qa-engineer-s4d-amsterdam-noord-holland-jl5j1ua0aihvy2uc",
+      "verified": false,
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "employment": "Full Time, Contract",
+      "datePosted": "2026-12-01T15:38:15.000Z",
+      "description": "We’re seeking a self-driven QA Engineer to own end-to-end software quality, working independently across manual testing, automation, APIs, databases, and AI-assisted workflows. Job description About the Company S4D is a Software as Service (SaaS) company that provides Quick Service Restaurants (QSRs) with the omnichannel operating system to run their business in the most effective and efficient way. In other words, we help restaurants to get more orders. Our team builds and services innovative products based on the newest technologies, consisting of a wide variety of functionalities and innovative modules while offering our employees flexible working conditions. Our key values are teamwork and ownership. S4D is part of the Deloitte Technology Fast 50 and Saas100 company (selected by MT/Sprout). About the role As a Medior QA Engineer, you will join a team responsible for ensuring the quality of software used by international Quick Service Restaurant (QSR) brands to manage their day-to-day operations. Our platform includes eCommerce applications, a browser-based POS system, Android and iOS mobile applications, backend services, APIs and external integrations. You will work across different parts of a complex business system and take ownership of quality from requirements analysis through release verification. In this role, you will work across functional testing, API and database verification, test automation and release validation. We expect you to independently plan testing, investigate issues, contribute to our Cypress-based automation suite and support deployments to both test and customer environments. We are currently evolving our QA processes towards a more technical, automation-focused and AI-assisted approach. You will be expected not only to use modern AI tools in everyday QA work, but also to actively look for ways to improve testing, automation and engineering workflows with their support. You will work closely with Developers, Product Owners and other QA Engineers, and actively contribute to improving test coverage, automation and overall QA processes. No unsolicited services from recruitment agencies. Job requirements Responsibilities Planning test scope and identifying risks for new features and changes Functional, integration and regression testing of our applications Creating and maintaining automated tests in Cypress Analysing automated test results and investigating failures API and database verification as part of feature testing and issue investigation Testing eCommerce, browser-based POS and mobile applications on Android and iOS Analysing requirements and user stories from a testing perspective Preparing and maintaining test cases and test documentation Identifying, investigating and clearly reporting defects Performing deployments to test and customer environments, followed by smoke testing and post-deployment verification Using AI-assisted tools to support testing, automation, analysis and everyday QA work Working closely with Developers and Product Owners to resolve quality issues Contributing to improvements in QA processes, tools, automation and test coverage What You Bring (Mandatory) Commercial experience in software testing Good knowledge of software testing principles and methodologies Experience in functional, integration and regression testing Good understanding of web applications, client-server architecture and HTTP Good knowledge of SQL and relational databases Experience with REST API testing Practical experience with Cypress or a similar automation framework Ability to independently analyse requirements, define test scope and identify risks Experience with defect investigation and root cause analysis Experience with bug tracking and test management tools such as Jira and Xray Understanding of CI/CD processes Practical experience using AI-assisted tools in software testing, test automation or development Good command of English, allowing daily communication in an international environment Nice-to-Haves Experience testing mobile applications Experience with performance testing Experience working with distributed systems, microservices or cloud-based applications Experience with CI/CD pipelines and automated test execution Experience improving QA processes, test coverage or automation strategy Experience introducing or evaluating AI-assisted workflows within QA or software development Experience working in an Agile/Scrum environment This is a Hybrid working model meaning you need to be at our office in Amsterdam 2-3 times a week.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-29T13:29:38.063Z",
+      "lastSeen": "2026-12-29T13:29:38.063Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 62,
+        "reasons": [
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -7038,22 +7133,12 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "jobs.lever.co",
+      "source": "hitmarker.net",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
+      "source": "hitmarker.net",
       "status": "ok",
       "count": 1
     },
@@ -7063,44 +7148,49 @@
       "message": "HTTP 404"
     },
     {
-      "source": "careers.unitedhealthgroup.com",
-      "status": "error",
-      "message": "HTTP 404"
+      "source": "cerebras",
+      "status": "ok",
+      "count": 5
     },
     {
-      "source": "www.techtarget.com",
+      "source": "surveymonkey",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "standardbots",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "source": "certifyos",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "hitmarker.net",
+      "source": "blooming-health",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "bidgely-inc",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Certa",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "hitmarker.net",
+      "source": "hims-and-hers",
       "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
+      "count": 3
     },
     {
       "source": "Cermati",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "source": "Stockbit",
@@ -7195,7 +7285,7 @@
     {
       "source": "HiringCafe",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "source": "Remotejobify",
@@ -7203,62 +7293,62 @@
       "count": 8
     },
     {
-      "source": "Search: United Arab Emirates|QA Engineer",
+      "source": "Search: Japan|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|QA Automation Engineer",
+      "source": "Search: Japan|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|SDET",
+      "source": "Search: Japan|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Software Tester",
+      "source": "Search: Japan|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Test Engineer",
+      "source": "Search: Japan|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Software Engineer in Test",
+      "source": "Search: Japan|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|QA Engineer",
+      "source": "Search: United Kingdom|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|QA Automation Engineer",
+      "source": "Search: United Kingdom|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|SDET",
+      "source": "Search: United Kingdom|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|Software Tester",
+      "source": "Search: United Kingdom|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|Test Engineer",
+      "source": "Search: United Kingdom|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|Software Engineer in Test",
+      "source": "Search: United Kingdom|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -7365,7 +7455,12 @@
     {
       "source": "Detail: hitmarker.net",
       "status": "ok",
-      "count": 0
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
     },
     {
       "source": "Detail: Cermati",
