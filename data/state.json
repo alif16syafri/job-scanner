@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T19:59:46.101Z",
-  "searchCursor": 24,
-  "hiringCafeCursor": 8,
-  "employerCursor": 3,
+  "updatedAt": "2026-12-29T03:41:28.641Z",
+  "searchCursor": 36,
+  "hiringCafeCursor": 9,
+  "employerCursor": 15,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-28T08:04:24.592Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Stockbit"
       ],
@@ -723,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "idataraya"
       ],
@@ -781,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Wise"
       ],
@@ -894,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Wise"
       ],
@@ -922,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Wise"
       ],
@@ -1192,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1259,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1320,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1349,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1412,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1444,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1646,14 +1646,14 @@
     "5c97a065b2072703c7a1": {
       "title": "What are an SDET’s roles and responsibilities?",
       "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
-      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search Searching our publications… People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Lowe’s website hack shows Magecart still alive and skimming OpenAI, Anthropic pump out new models despite rising dangers of AI Texas saddles data centers with 15 years of grid charges Congress passes sweeping expansion of AI chip export controls Webinars January 12, 2027, 5:00 AM ET Réduisez vos coûts IT en optimisant votre infrastructure de stockage December 29, 2026, 12:00 PM ET Not Every Prompt Needs Opus: Building Our Local LLM Strategy December 29, 2026, 11:00 AM ET Building Sovereign, On-Prem AI That Scales On-demand 60 min Infrastructure Threat Update: Firewalls, AI, & The Edge View all What We're Reading Computer Weekly Top 10 software development stories of 2026 Utility Dive US could face shortfall of grid equipment by 2030: Johns Hopkins report WIRED Why People Hate Data Centers This Time Around View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget How CISOs can balance AI innovation and security risk AI represents a powerful new tool for cybersecurity professionals, but the technology is not without risk. Discover what CISOs need to know when deciding how to use AI. By Damon Garn • Feb. 12, 2026 Latest in Infrastructure 10 questions devs must answer to deliver AI agent ROI in 2027: Part 2 By Torsten Volk Texas saddles data centers with 15 years of grid charges By Shane Snider 10 questions devs must answer to deliver AI agent ROI in 2027: Part 1 By Torsten Volk This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
+      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search Searching our publications… People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget Docusign upgrades AI-fueled contract management platform Docusign moves further into electronic signature- adjacent tech territory, taking on the likes of Salesforce, Oracle, ServiceNow, Adobe and a host of smaller competitors. By Don Fluckinger • May 21, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Lowe’s website hack shows Magecart still alive and skimming Texas saddles data centers with 15 years of grid charges Congress passes sweeping expansion of AI chip export controls Quest breach highlights healthcare cyber-risks heading into 2027 Webinars December 29, 2026, 12:00 PM ET Not Every Prompt Needs Opus: Building Our Local LLM Strategy December 29, 2026, 11:00 AM ET Building Sovereign, On-Prem AI That Scales December 29, 2026, 12:00 AM ET Kaspersky Scan Engine Built to integrate, engineered to protect On-demand 28 min Connected Cloud Resilience: Turning Signals into Protection and Recovery View all What We're Reading Computer Weekly Top 10 software development stories of 2026 Utility Dive US could face shortfall of grid equipment by 2030: Johns Hopkins report WIRED Why People Hate Data Centers This Time Around View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget Docusign upgrades AI-fueled contract management platform Docusign moves further into electronic signature- adjacent tech territory, taking on the likes of Salesforce, Oracle, ServiceNow, Adobe and a host of smaller competitors. By Don Fluckinger • May 21, 2026 Latest in Infrastructure 10 questions devs must answer to deliver AI agent ROI in 2027: Part 2 By Torsten Volk Texas saddles data centers with 15 years of grid charges By Shane Snider 10 questions devs must answer to deliver AI agent ROI in 2027: Part 1 By Torsten Volk This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
       "company": "www.techtarget.com",
       "location": "",
       "verified": true,
       "source": "www.techtarget.com",
       "searchMarket": "Netherlands",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-27T16:08:15.799Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "web-search",
         "www.techtarget.com"
@@ -2059,7 +2059,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Cermati"
       ],
@@ -2093,7 +2093,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Wise"
       ],
@@ -4147,7 +4147,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "GitLab"
       ],
@@ -4345,7 +4345,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4373,7 +4373,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Cermati"
       ],
@@ -4408,7 +4408,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4648,7 +4648,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Grab"
       ],
@@ -4679,7 +4679,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Grab"
       ],
@@ -4815,7 +4815,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-27T16:08:15.799Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4850,7 +4850,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-27T16:08:15.799Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -5006,7 +5006,7 @@
       "description": "Requisition ID 3628 - Posted - Full-Time Join TeamViewer, the leader in remote connectivity software. We harness the potential of cutting-edge technologies such as Augmented Reality and Artificial Intelligence to push the boundaries of innovation and shape the future of digitalization. Our team of more than 1,500 employees spans different continents, cultures and disciplines. With our inclusive values, we celebrate the unique perspectives and talents each individual brings to the table and foster a dynamic work environment where new ideas thrive. Become part of our winning team and help us create a world that works better. Responsibilities Managed devices is one of the most impactful and technically demanding parts of our product. It touches many other features and runs across a huge variety of devices, operating systems and environments, so making sure it works reliably takes more than writing tests. It takes someone who can break down complex problems, understand how the whole system fits together, and lead several teams toward a shared standard of quality. As a Staff Test Automation Engineer, you’ll be the technical leader for quality in managed devices. You’ll design and own our test automation strategy and frameworks, built mainly in Java and Python with Selenium, covering a product built with C++/C# backend services, device agents and TypeScript/React interfaces. You’ll also lead how we use AI in quality engineering, and make test artifacts a core part of our artifact-driven development process. You’ll report to the Team Lead Software Development and work closely with software engineers, product owners, QA, DevOps and UX. Own the test automation strategy and architecture for our managed devices solution, covering UI, API, integration, end-to-end and device-level testing Design and build scalable, maintainable test frameworks in Java and Python, using Selenium WebDriver for web UI automation Set up and run large-scale, parallel test execution with Selenium Grid or cloud-based browser and device platforms Analyze complex, cross-cutting areas such as device state, policies, permissions and scale, and turn them into clear test strategies with the right balance of test levels and coverage Lead cross-team quality initiatives: align feature teams on shared test approaches, environments and quality gates, and make sure the work lands Build and improve automated testing in our CI/CD pipelines so teams get fast, reliable feedback on every change Design test environments that reflect real-world conditions, including many operating systems, browsers, device types, network conditions and a very large install base (more than 2.5 billion installations) Drive performance, load, reliability and resilience testing for features that must work at scale Investigate flaky tests, production issues and quality trends, find root causes, and drive lasting fixes Use AI tools and agents to speed up test automation, for example generating and maintaining tests, analyzing failures, finding flaky tests and choosing which tests to run Define test artifacts, such as test strategies, test plans, acceptance criteria and quality gates, that are clear enough for both engineers and AI agents to build and verify against Propose and drive improvements to the AI-enabled development process from a quality point of view, including how AI-generated code is tested and reviewed Advise product owners and engineering teams on testability, quality risks and test effort early in the design process Mentor QA and software engineers, and help build a culture where quality is shared by the whole team Requirements 10+ years of professional experience in test automation or software development, including significant work on complex, distributed or large-scale systems Deep experience designing and building test automation frameworks from the ground up, not only writing tests Expert-level programming skills in Java and/or Python, with strong experience in both Extensive hands-on experience with Selenium WebDriver and Selenium Grid, including design patterns such as the Page Object Model and strategies for stable, maintainable UI tests Experience with test frameworks and libraries such as JUnit or TestNG, pytest, and API testing tools such as REST Assured or Python requests Solid experience integrating automated tests into CI/CD pipelines and managing test environments, including virtualization or containers Experience with performance, load or reliability testing for systems at scale Hands-on experience using AI tools in test automation or quality engineering Experience defining quality standards and review practices for code written with AI assistance, or a strong interest in building that expertise A strongly analytical mindset: you dig into root causes, reason from data, and know where testing adds the most value A proven track record of leading quality initiatives across several teams or stakeholders Clear communication skills, including explaining quality risks and trade-offs to both engineers and non-technical stakeholders Experience mentoring other engineers and improving how teams approach quality Fluency in English A degree in computer science, software engineering or a related field, or equivalent practical experience Nice to have: the ability to read C#, C++ or TypeScript code; experience with Playwright or Appium; experience testing device management, endpoint management or remote connectivity products; and testing across Windows, macOS, Linux and mobile platforms TeamViewer is an equal opportunities employer and is committed to building an inclusive culture where everyone feels welcome and supported. We C-A-R-E and understand that our diverse, values-driven culture makes us stronger. As we continue to grow as a company, we also focus on enabling our employees to grow both personally and professionally. We are proud to have an open and embracing workplace environment that will empower you to be your best no matter your gender, civil or family status, sexual orientation, religion, age, disability, education level, or race.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-17T01:46:59.292Z",
-      "lastSeen": "2026-12-22T19:54:32.001Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "HiringCafe"
       ],
@@ -5113,7 +5113,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-27T16:08:15.799Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5144,7 +5144,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-27T16:08:15.799Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5177,7 +5177,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-27T16:08:15.799Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5209,7 +5209,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-27T16:08:15.799Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5247,7 +5247,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-27T21:26:32.756Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5960,7 +5960,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-22T02:39:56.356Z",
-      "lastSeen": "2026-12-27T16:08:15.799Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -5998,7 +5998,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-22T02:39:56.356Z",
-      "lastSeen": "2026-12-27T16:08:15.799Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -6316,7 +6316,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
       "sources": [
         "Remotejobify"
       ],
@@ -6896,6 +6896,139 @@
         ],
         "rejections": []
       }
+    },
+    "a0db6137adaf0ec0c87d": {
+      "title": "Senior Automation QA Engineer",
+      "company": "Lucanet",
+      "url": "https://hiringcafe.com/job/senior-automation-qa-engineer-lucanet-germany-d1rb3jm0buyv4m17",
+      "verified": false,
+      "location": "Germany · Remote",
+      "employment": "Full Time",
+      "datePosted": "2026-12-26T23:00:00.000Z",
+      "description": "The Role As a Senior Automation Quality Engineer (all genders), you help our engineering teams build quality into Lucanet's finance software from the first design conversation. You combine hands-on test automation in Playwright and TypeScript with coaching, so developers test with confidence and quality belongs to the whole team. This is a remote role in Germany. You'll join our Quality Assurance team and work closely with developers and product managers in one product area. That's either consolidation and financial planning, or the core platform behind all our solutions, including our data platform. Your work supports finance teams who rely on accurate numbers every day. We look for people who keep growing, take real ownership, and lift the people around them. What you'll do Build quality into our products from design onwards, side by side with developers and product managers. Own the risk-based test strategy for your area: what to test, at which layer, and what to skip. Design and build automated tests with Playwright and TypeScript across unit, integration, API, and end-to-end layers. Coach and pair with developers so they own testing with confidence. Run exploratory testing on high-risk features where human judgement matters most. Shape how AI agents run and improve automated tests in our development process. Define useful quality metrics and raise risks early with engineers, product teams, and senior stakeholders. What you bring to the table You have Built automated test suites with Playwright or Cypress, using TypeScript or a comparable language such as Java, Python, or C#. Decided what to automate, what to explore manually, and what to leave alone, based on risk. Spotted quality problems, proposed solutions, and seen them through with your team. Improved how developers test through coaching, pairing, and influence without formal authority. Explained quality risks clearly in English to both engineers and senior stakeholders. It's a plus if you also have Worked with AWS. Used AI tools or agents in testing, at work or in your own projects. Tested software in finance, fintech, or another regulated or complex domain. Perks at work Flexible and hybrid working – our Lucaflex model lets you plan your working hours and location according to your needs and professional responsibilities. Remote work from another country – Work up to 90 days a year outside your home country, supported by our partner Workflex. Professional development budget – Get dedicated time, resources and budget to build the skills for your career path. Structured development process – quarterly catch-ups with your manager, built on clear expectations for impact, competence and influence. Paid volunteer days – Take the time to volunteer, alone or with your team, for causes you care about. Health and wellbeing support – Access company wellbeing programs, sport subsidies and mental health support through external partners. Paid vacation days – Take 30 days a year to rest, travel and recharge. Health and sports support benefit – Get extra support for your health and sports activities. Pension support – Build your retirement savings with employer pension contributions. Corporate discounts platform – Get exclusive discounts across travel, retail, technology, and more. #LI-Remote #LI-SP1 About Lucanet Lucanet is the CFO solution platform for modern finance and tax teams, automating processes from consolidation and financial planning to tax compliance, ESG reporting, and cash management. More than 6,000 companies worldwide rely on our easy-to-use, out-of-the-box SaaS platform. We're PE-backed and growing across global markets. Behind the platform is a global team of 900+ people who care about doing the work well. We challenge each other to move fast without cutting corners and build solutions that change how finance and tax leaders operate. If you want your work to have real reach, and your growth is important to you, Lucanet is the right place for you. Discover more about Lucanet as an employer. Powered by uniqueness Everybody is different here and we like it that way. We welcome people of every gender identity, sexual orientation, ethnicity, national origin, religion, age, and disability, exactly as they are. What you bring is what matters. If you need an adjustment to take part in our hiring process, let us know. See yourself in this role? We want to hear from you. Please keep your CV focused on your experience and skills, rather than including your photo, age or marital status. Learn more about our DE&I journey. Data protection Your personal data will be processed in accordance with GDPR requirements. Find out how we keep your data safe: Lucanet data protection policy .",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 65,
+        "reasons": [
+          "Java",
+          "API testing",
+          "Fintech / commerce",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "397dff346633cc4134b1": {
+      "title": "Test Engineer / Test Automation Engineer (m/w/d) Schwerpunkt API-Testing",
+      "company": "Nelta",
+      "url": "https://hiringcafe.com/job/test-engineer-test-automation-engineer-m-w-d-schwerpunkt-api-testing-s0r85wixiidwqx1k",
+      "verified": false,
+      "location": "Frankfurt am Main, Hesse, Germany",
+      "employment": "Full Time",
+      "datePosted": "2026-12-26T00:00:00.000Z",
+      "description": "Du findest Fehler nicht nur – du sorgst dafür, dass sie gar nicht erst entstehen. Softwarequalität bedeutet für dich mehr, als Testfälle abzuarbeiten und Bugs zu dokumentieren? Du möchtest verstehen, wie Software funktioniert, automatisierte Tests entwickeln und gemeinsam mit Entwicklungsteams dafür sorgen, dass Anwendungen zuverlässig laufen? Dann werde Teil von NELTA! Als Test Engineer / Test Automation Engineer übernimmst du Verantwortung für die Qualitätssicherung moderner Softwarelösungen. Du entwickelst und optimierst automatisierte Tests, planst Integrations- und Regressionstests und sorgst dafür, dass Fehler frühzeitig erkannt und nachhaltig behoben werden. Dabei arbeitest du eng mit Entwicklungsteams und Kunden zusammen, bringst deine technische Expertise ein und nutzt moderne Technologien – darunter auch KI-gestützte Tools wie Claude Code –, um Testprozesse effizienter und Softwarequalität messbar besser zu machen. Deine Aufgaben Du erstellst, dokumentierst und führst manuelle sowie automatisierte Softwaretests durch. Du planst und realisierst Integrations- und Regressionstests für unterschiedliche Softwarelösungen. Du analysierst Fehler in automatisierten Tests, identifizierst Ursachen und optimierst bestehende Testskripte. Du entwickelst Testfälle und Testszenarien und dokumentierst diese strukturiert, beispielsweise mit Gherkin. Du baust Testdokumentationen auf, strukturierst bestehende Inhalte und entwickelst diese kontinuierlich weiter. Du arbeitest mit Tools wie Jira, Confluence und Xray, um Testaktivitäten transparent zu dokumentieren und zu steuern. Du unterstützt Entwicklungsteams dabei, die Testbarkeit, Stabilität und Qualität ihrer Software zu verbessern. Du setzt KI-gestützte Tools wie Claude Code ein, um die Erstellung und Optimierung von Testfällen und Testdokumentationen zu unterstützen. Du kommunizierst Testergebnisse, Fehlerbilder und Verbesserungspotenziale verständlich an Entwicklungsteams und weitere Stakeholder. Das bringst du mit Du bringst fundierte praktische Erfahrung im Softwaretesting mit, insbesondere in der Testautomatisierung . Für dich sind Selenium & Playwright kein Fremdwort. Du weist wie du eine Testautomatisierung in einer CI/CD-Pipeline aufsetzt. Du hast bereits automatisierte Testfälle erstellt, ausgeführt und eigenständig weiterentwickelt. Du kennst dich mit Integrations- und Regressionstests aus und verstehst die Zusammenhänge komplexer Softwarelösungen. Du hast Erfahrung im Umgang mit Jira, Confluence und Xray . Du kannst Testszenarien mit der Gherkin-Notation strukturiert beschreiben. Du bist in der Lage, Fehler in automatisierten Tests zu analysieren, Ursachen zu identifizieren und passende Lösungen umzusetzen. Du bringst ein gutes technisches Verständnis mit und arbeitest gerne eng mit Softwareentwicklern zusammen. Du arbeitest selbstständig, analytisch und lösungsorientiert. Du kannst dich sicher in englischsprachiger Projektdokumentation bewegen und verfügst über gute Englischkenntnisse. Damit punktest du zusätzlich: Du hast Erfahrung in der Softwareentwicklung und Kenntnisse relevanter Programmiersprachen. Du hast bereits eigenständig Testprozesse aufgebaut oder verbessert. Du bringst Erfahrung mit KI-gestützten Entwicklungs- oder Testing-Tools mit. Du verfügst über eine ISTQB-Zertifizierung. Wichtig: Bei uns zählt deine praktische Erfahrung mehr als die Anzahl deiner Zertifikate. Wir suchen jemanden, der Testautomatisierung technisch versteht, eigenständig Lösungen entwickelt und Softwarequalität aktiv mitgestaltet. Das erwartet dich bei NELTA Bei uns arbeitest du nicht einfach vorgegebene Testfälle ab. Wir möchten, dass du mitdenkst, bestehende Vorgehensweisen hinterfragst und deine Ideen einbringst, um Softwarequalität nachhaltig zu verbessern. Dich erwarten unterschiedliche technische Herausforderungen, moderne Technologien und ein Team aus erfahrenen IT-Spezialisten, in dem fachlicher Austausch und gegenseitige Unterstützung selbstverständlich sind. Dazu kommen unter anderem flexible Arbeitszeitmodelle, Mentoring, Coaching und Weiterbildung, Wellpass, Job-Ticket, Corporate Benefits sowie unsere NELTA Bibliothek. Klingt nach dir? Dann möchten wir dich kennenlernen! Für deine Bewerbung brauchen wir kein Anschreiben. Schick uns einfach deinen Lebenslauf sowie dein frühestmögliches Startdatum und deine Gehaltsvorstellung. Bewirb dich jetzt als Test Engineer / Test Automation Engineer bei NELTA und gestalte mit uns moderne Softwarequalität! Standort: Frankfurt am Main / Vor Ort Anstellung: Unbefristete Festanstellung Arbeitszeit: Vollzeit",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 66,
+        "reasons": [
+          "Selenium",
+          "API testing",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
+    },
+    "6347b354a8a0ecab91fd": {
+      "title": "Test Engineer / Test Automation Engineer (m/w/d) Schwerpunkt API-Testing",
+      "company": "Nelta",
+      "url": "https://hiringcafe.com/job/test-engineer-test-automation-engineer-m-w-d-schwerpunkt-api-testing-8lsv8a214o3pvq84",
+      "verified": false,
+      "location": "Hamburg, Hamburg, Germany",
+      "employment": "Full Time",
+      "datePosted": "2026-12-22T00:00:00.000Z",
+      "description": "Du findest Fehler nicht nur – du sorgst dafür, dass sie gar nicht erst entstehen. Softwarequalität bedeutet für dich mehr, als Testfälle abzuarbeiten und Bugs zu dokumentieren? Du möchtest verstehen, wie Software funktioniert, automatisierte Tests entwickeln und gemeinsam mit Entwicklungsteams dafür sorgen, dass Anwendungen zuverlässig laufen? Dann werde Teil von NELTA! Als Test Engineer / Test Automation Engineer übernimmst du Verantwortung für die Qualitätssicherung moderner Softwarelösungen. Du entwickelst und optimierst automatisierte Tests, planst Integrations- und Regressionstests und sorgst dafür, dass Fehler frühzeitig erkannt und nachhaltig behoben werden. Dabei arbeitest du eng mit Entwicklungsteams und Kunden zusammen, bringst deine technische Expertise ein und nutzt moderne Technologien – darunter auch KI-gestützte Tools wie Claude Code –, um Testprozesse effizienter und Softwarequalität messbar besser zu machen. Deine Aufgaben Du erstellst, dokumentierst und führst manuelle sowie automatisierte Softwaretests durch. Du planst und realisierst Integrations- und Regressionstests für unterschiedliche Softwarelösungen. Du analysierst Fehler in automatisierten Tests, identifizierst Ursachen und optimierst bestehende Testskripte. Du entwickelst Testfälle und Testszenarien und dokumentierst diese strukturiert, beispielsweise mit Gherkin. Du baust Testdokumentationen auf, strukturierst bestehende Inhalte und entwickelst diese kontinuierlich weiter. Du arbeitest mit Tools wie Jira, Confluence und Xray, um Testaktivitäten transparent zu dokumentieren und zu steuern. Du unterstützt Entwicklungsteams dabei, die Testbarkeit, Stabilität und Qualität ihrer Software zu verbessern. Du setzt KI-gestützte Tools wie Claude Code ein, um die Erstellung und Optimierung von Testfällen und Testdokumentationen zu unterstützen. Du kommunizierst Testergebnisse, Fehlerbilder und Verbesserungspotenziale verständlich an Entwicklungsteams und weitere Stakeholder. Das bringst du mit Du bringst fundierte praktische Erfahrung im Softwaretesting mit, insbesondere in der Testautomatisierung . Du hast bereits automatisierte Testfälle erstellt, ausgeführt und eigenständig weiterentwickelt. Du kennst dich mit Integrations- und Regressionstests aus und verstehst die Zusammenhänge komplexer Softwarelösungen. Du hast Erfahrung im Umgang mit Jira, Confluence und Xray . Du kannst Testszenarien mit der Gherkin-Notation strukturiert beschreiben. Du bist in der Lage, Fehler in automatisierten Tests zu analysieren, Ursachen zu identifizieren und passende Lösungen umzusetzen. Du bringst ein gutes technisches Verständnis mit und arbeitest gerne eng mit Softwareentwicklern zusammen. Du arbeitest selbstständig, analytisch und lösungsorientiert. Du kannst dich sicher in englischsprachiger Projektdokumentation bewegen und verfügst über gute Englischkenntnisse. Damit punktest du zusätzlich: Du hast Erfahrung in der Softwareentwicklung und Kenntnisse relevanter Programmiersprachen. Du hast bereits eigenständig Testprozesse aufgebaut oder verbessert. Du bringst Erfahrung mit KI-gestützten Entwicklungs- oder Testing-Tools mit. Du verfügst über eine ISTQB-Zertifizierung. Wichtig: Bei uns zählt deine praktische Erfahrung mehr als die Anzahl deiner Zertifikate. Wir suchen jemanden, der Testautomatisierung technisch versteht, eigenständig Lösungen entwickelt und Softwarequalität aktiv mitgestaltet. Das erwartet dich bei NELTA Bei uns arbeitest du nicht einfach vorgegebene Testfälle ab. Wir möchten, dass du mitdenkst, bestehende Vorgehensweisen hinterfragst und deine Ideen einbringst, um Softwarequalität nachhaltig zu verbessern. Dich erwarten unterschiedliche technische Herausforderungen, moderne Technologien und ein Team aus erfahrenen IT-Spezialisten, in dem fachlicher Austausch und gegenseitige Unterstützung selbstverständlich sind. Dazu kommen unter anderem flexible Arbeitszeitmodelle, Mentoring, Coaching und Weiterbildung, Wellpass, Job-Ticket, Corporate Benefits sowie unsere NELTA Bibliothek. Klingt nach dir? Dann möchten wir dich kennenlernen! Für deine Bewerbung brauchen wir kein Anschreiben. Schick uns einfach deinen Lebenslauf sowie dein frühestmögliches Startdatum und deine Gehaltsvorstellung. Bewirb dich jetzt als Test Engineer / Test Automation Engineer bei NELTA und gestalte mit uns moderne Softwarequalität! Standort: Hamburg / Hybrid Anstellung: Unbefristete Festanstellung Arbeitszeit: Vollzeit Arbeitsmodell: Hybrid | Remote-Arbeit abhängig vom Kundeneinsatz",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 51,
+        "reasons": [
+          "API testing",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "1fb57e179d325f8c2873": {
+      "title": "QA Developer – Testautomatisierung & Agentic Testing (m/w/d)",
+      "company": "StayFriends",
+      "url": "https://hiringcafe.com/job/qa-developer-testautomatisierung-and-agentic-testing-m-w-d-njd5b8wydgf1sf0t",
+      "verified": false,
+      "location": "Berlin, Berlin, Germany",
+      "employment": "Full Time",
+      "datePosted": "2026-12-22T11:02:35.886Z",
+      "description": "Company Description: Ströer Connections – Mit unseren Ideen finden Menschen zueinander. Seit 2002 ist StayFriends die führende Website zum Wiederfinden von Schulfreunden in Europa. Als Service der Ströer Connections GmbH bietet das Portal Lebensfreunde der Generation 50+ seit 2018 einfach und sicher die passende Begleitung für alle Lebenslagen. Die Ströer Connections GmbH ist ein Unternehmen der Ströer Content Group. Wir entwickeln erfolgreiche Online-Consumer-Produkte und bieten Dir eine einzigartige Möglichkeit, in diesem Bereich gemeinsam Neues zu schaffen. In unserem Büro im Herzen Berlins tragen rund 80 Mitarbeitende Verantwortung für die Zufriedenheit von mehr als 20 Millionen Mitgliedern. Wir schlagen ein neues Kapitel auf! Unsere Qualitätssicherung läuft auf einem eigenen, Open-Source-basierten End-to-End-Test-Framework in Java, das StayFriends, Lebensfreunde und Wonda jede Nacht in Chrome – Desktop wie Mobile – durchtestet. Dieses Framework entwickeln wir konsequent mit Agentic Coding weiter: Claude-Code-Agenten erkunden die laufende Anwendung, schreiben Page Objects und Tests, heilen gebrochene Selektoren zur Laufzeit und triagieren die Nachtläufe. Da wir in diesem Bereich selbst noch dabei sind, die besten Arbeitsweisen zu finden, suchen wir keine reinen Skript-Abarbeiter, sondern einen pragmatischen QA Developer (m/w/d) mit echtem Produkt-Mindset, der Lust hat, diesen Weg gemeinsam mit uns zu erkunden und die Zukunft unserer Qualitätssicherung aktiv mitzugestalten. Für unser Team in Berlin suchen wir ab sofort einen QA Developer – Testautomatisierung & Agentic Testing (m/w/d). Job Description: Du entwickelst und pflegst automatisierte End-to-End-Browsertests für StayFriends, Lebensfreunde und Wonda mit Java, JUnit Jupiter und Playwright – auf Basis des Page-Object-Patterns für Desktop und Mobile Du analysierst die nächtlichen Testläufe in Jenkins und Allure, unterscheidest Produktfehler von Test- und Umgebungsproblemen und dokumentierst Deine Ergebnisse in Jira Gemeinsam mit dem Team entwickelst Du unseren Einsatz von Claude Code und KI-Agenten weiter, testest agentengestützte Workflows und optimierst die automatisierte Erstellung, Wartung und Auswertung von Tests Du leitest aus User Stories, Jira-Tickets und Bugs geeignete Testfälle ab, prüfst KI-generierte Testentwürfe und entscheidest, welche Szenarien automatisiert werden Du entwickelst unser Test-Framework und die Jenkins-Pipelines weiter und sicherst die Codequalität durch Git, Code-Reviews und SonarQube Du begleitest Releases und Hotfixes durch Tests auf unseren Staging-Umgebungen, unterstützt bei Freigabeentscheidungen und stimmst Dich mit den Produktteams ab Qualifications: Du bringst praktische Erfahrung in der Testautomatisierung von Webanwendungen mit Java, JUnit oder TestNG sowie Maven mit und hast bereits mit Playwright oder Selenium gearbeitet Du kennst das Page-Object-Pattern, stabile Selektoren und wartbare Testarchitekturen und kannst automatisierte Tests strukturiert entwickeln Du analysierst Testergebnisse und kannst Fehlerursachen wie Produktfehler, instabile Tests und Umgebungsprobleme eingrenzen und nachvollziehbar in Jira dokumentieren Du hast Erfahrung mit Git, Branches, Pull Requests und Code-Reviews sowie Kenntnisse in HTML, CSS, DOM-Selektoren und HTTP/REST Du bringst Interesse an KI-gestützter Softwareentwicklung mit und hast idealerweise bereits Tools wie Claude Code, ChatGPT oder GitHub Copilot eingesetzt Du kannst Dich auf Deutsch und Englisch fachlich austauschen und bist bereit, vier Tage pro Woche in unserem Berliner Büro zu arbeiten Nice-to-have-Kenntnisse: Erfahrung mit mobilen Viewports und Cross-Browser-Tests, mit Accessibility-Prüfungen (axe), mit Job-DSL-basierten Jenkins-Pipelines, mit SonarQube oder mit dem Schreiben von Anweisungen für Coding-Agenten. Additional Information: Mach mehr aus Deinem Job. Wir setzen auf das Potenzial jedes Einzelnen und bieten Dir eine Umgebung, in der Du Dich weiterentwickeln, Verantwortung übernehmen und im Team innovative Lösungen schaffen kannst. Nutze die Chance und entdecke unsere Benefits, die Dich auf Deinem Weg bei uns unterstützen: Echte Mitgestaltung: Hier ist nichts in Stein gemeißelt. Du nimmst direkten Einfluss darauf, wie wir Qualität sichern, und prägst maßgeblich, wie unser QA-Team in Zukunft mit Agenten arbeitet. Top-Arbeitsplatz in Berlin-Mitte: Ein modern und exzellent ausgestattetes Büro im Herzen der Stadt mit kurzen Kommunikationswegen, Hardware nach Wunsch und Zugriff auf die neuesten KI-Modelle. Sicherer Rahmen zum Lernen: Fehler und Fehlversuche gehören am Anfang dazu – bei uns zählt der Lerneffekt, das Vorankommen des Produkts und der gemeinsame Fortschritt. Ein eigenes Test-Lab: Jenkins-Agenten für macOS, Windows und Linux, echte Testgeräte und alle vier Browser – Du testest nicht in der Theorie. Mach Deinen nächsten Karriereschritt in einem spannenden Umfeld – wir freuen uns darauf, Dich kennenzulernen!",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 67,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "CI/CD",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -6903,6 +7036,126 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "error",
+      "message": "HTTP 404"
+    },
+    {
+      "source": "careers.unitedhealthgroup.com",
+      "status": "error",
+      "message": "HTTP 404"
+    },
+    {
+      "source": "www.techtarget.com",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Marex",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "idataraya",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Brankas",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Xendit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Grab",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Agoda",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Airwallex",
+      "status": "ok",
+      "count": 0
     },
     {
       "source": "Careem",
@@ -6950,137 +7203,62 @@
       "count": 8
     },
     {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Stockbit",
+      "source": "Search: United Arab Emirates|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "YouTrip",
-      "status": "error",
-      "message": "Workable HTTP 429"
-    },
-    {
-      "source": "Marex",
+      "source": "Search: United Arab Emirates|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "idataraya",
+      "source": "Search: United Arab Emirates|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Brankas",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Xendit",
+      "source": "Search: United Arab Emirates|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Grab",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Agoda",
+      "source": "Search: United Arab Emirates|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Airwallex",
+      "source": "Search: United Arab Emirates|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|QA Engineer",
+      "source": "Search: Australia|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|QA Automation Engineer",
+      "source": "Search: Australia|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|SDET",
+      "source": "Search: Australia|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Software Tester",
+      "source": "Search: Australia|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Test Engineer",
+      "source": "Search: Australia|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Singapore|Software Engineer in Test",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Malaysia|QA Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Malaysia|QA Automation Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Malaysia|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Malaysia|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Malaysia|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Malaysia|Software Engineer in Test",
+      "source": "Search: Australia|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -7185,6 +7363,56 @@
       "count": 0
     },
     {
+      "source": "Detail: hitmarker.net",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
@@ -7256,46 +7484,6 @@
     },
     {
       "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
       "status": "ok",
       "count": 1
     }
