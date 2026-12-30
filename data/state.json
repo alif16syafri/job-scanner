@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T22:42:04.326Z",
-  "searchCursor": 60,
-  "hiringCafeCursor": 11,
-  "employerCursor": 39,
+  "updatedAt": "2026-12-30T07:54:08.879Z",
+  "searchCursor": 72,
+  "hiringCafeCursor": 12,
+  "employerCursor": 4,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Stockbit"
       ],
@@ -723,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "idataraya"
       ],
@@ -781,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Wise"
       ],
@@ -894,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Wise"
       ],
@@ -922,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Wise"
       ],
@@ -1192,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1259,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1320,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1349,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1412,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1444,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1821,7 +1821,7 @@
       "description": "What You’ll Do Collaboration: Work closely with Engineering and Product teams to develop comprehensive test strategies for new features and releases across WEB, API, and MOBILE (iOS, Android) platforms Test Management: Create and update automated tests when feature changes. Incrementally expand automation coverage based on the backlog, continuously reducing the scope of manual regression Test Execution: Actively contribute to increasing automated test coverage for end-to-end, smoke, and regression tests across UI, BE and MOBILE components. Develop ad-hoc testing scripts as necessary. Test Optimization: Address flaky tests by prioritizing their fixes and cover manually caught or customer-reported bugs with automated tests What We’re Looking For (Core Requirements) Trading Workflow Familiarity: Understanding of trading workflows, including order matching, order lifecycle, market data, trade data, and risk Protocol Familiarity: Experience testing REST API, Web-Sockets, GraphQL, and JSON-RPC protocols, especially in the context of trading systems Tool Proficiency: Familiarity with some of the following: UI Automation: Selenium WebDriver, Playwright, Cypress, BDD Cucumber BE Automation: Rest-Assured, Karate, PyTest, Postman, SOAPUI Mobile Automation: Appium, Detox, Katalon Test Management: Testrail, Jira Xray, Zephyr, Allure CI/CD: Github Actions, Jenkins, AWS Codebuild Log Analysis: Grafana, Splunk, Datadog, ELK stack Others: Firebase, AWS Device Farm, Browserstack, Lambdatest Programming Proficiency: Proficient in Python/Golang and Typescript. Preferred Qualifications Domain Experience: Prior experience with cryptocurrency exchanges, trading platforms, or fintech Blockchain/DeFi Exposure: Familiarity with Blockchain or DeFi applications, including interactions with Web-3 wallets like Metamask Performance and Load Testing: Experience with tools like K6, JMeter, Locust Security Testing: Experience with tools like OWASP ZAP, BurpSuite",
       "source": "HiringCafe",
       "firstSeen": "2026-12-01T23:50:28.708Z",
-      "lastSeen": "2026-12-27T00:43:27.338Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "HiringCafe"
       ],
@@ -2059,7 +2059,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Cermati"
       ],
@@ -2093,7 +2093,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Wise"
       ],
@@ -3322,7 +3322,7 @@
       "description": "Key Responsibilities: Design, develop, and maintain automated tests using tools (Playwright/Selenium, REST Assured,Java). Integrate test suites into the CI/CD pipeline (e.g., Jenkins, GitHub Actions) and maintain pipelines. Participate in defining and evolving the testing strategy: coverage, prioritization, test data, mocking/stubbing. Document, organize, and execute test cases in Jira/Xray, including traceability, execution, and reporting. Handle a portion of exploratory manual testing for non-automated scenarios. Participate in code reviews, impact analysis, and validation in collaboration with developers. Participate in capacity and performance testing (CPR). Analyze and diagnose defects (via logs, Datadog/Splunk as needed). Collaborate closely with Product Owners, developers, business analysts. Promote best practices in automated testing, continuous improvement, and DevOps principles (rapid feedback). Use and contribute to the evolution of AI agents dedicated to QA activities. Demonstrate an agentic mindset by taking ownership, proactively identifying opportunities for improvement, driving automation innovation, and solving problems independently. Qualifications: Bachelor's Degree in Computer Science, Computer Engineering, Information Technology, or related field. Minimum of 6 years of demonstrated experience in Software Quality Assurance and Test Automation. Strong knowledge of test automation processes using recognized tools (Playwright/Selenium, REST Assured,Java). Experience with Git, GitHub, and GitHub Actions. Ability to create, modify, troubleshoot, and optimize CI/CD pipelines and GitHub workflow configurations. Hands-on experience in REST API Testing using Rest Assured, Postman, or Swagger/OpenAPI Ability to structure and document work rigorously and manage multiple initiatives simultaneously. Excellent analytical skills and critical thinking. Clear and effective communication with both technical and business teams. Experience with both Frontend and Backend testing. Ability to work independently and demonstrate ownership with an agentic and continuous improvement mindset in volatile and collaborative environment. Good command of written and spoken English. What you will get from ATA IT: 14 days’ vacation in first year Health insurance for staff & families Life insurance Dental fee for staff & families Provident fund Monetary Assistance (Childbirth, Funeral, Basket Visit) Annual Party Monthly Activities- Staff Birthday & Company Activities Annual Health Check Multi-national company with flexible working hours, but professional company culture Hybrid Work from Home Policy",
       "source": "HiringCafe",
       "firstSeen": "2026-12-06T14:23:18.978Z",
-      "lastSeen": "2026-12-23T19:35:14.053Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4147,7 +4147,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "GitLab"
       ],
@@ -4345,7 +4345,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4373,7 +4373,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Cermati"
       ],
@@ -4408,7 +4408,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4648,7 +4648,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Grab"
       ],
@@ -4679,7 +4679,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Grab"
       ],
@@ -4742,7 +4742,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4776,7 +4776,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4850,7 +4850,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4911,7 +4911,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-28T19:59:46.101Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -5076,7 +5076,7 @@
       "description": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings. To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries. Role Overview As a Lead QA / Senior QA Engineer II at Ajaib, Indonesia's leading fintech platform empowering millions of retail investors, you will play a key role in driving quality excellence across our engineering teams. You will own end-to-end testing strategies across multiple squads and product areas, ensuring product quality across backend, frontend, and mobile applications. You will lead manual and exploratory testing, identify potential risks across our microservices architecture, and drive continuous improvements in testing practices. Working closely with product managers, engineers, SDETs, designers, and data teams, you will ensure quality is embedded throughout the software development lifecycle. Own the end-to-end quality and automation strategy across multiple squads (backend, web, mobile), using risk-based test plans, the test pyramid and clear quality gates. Design, build and maintain scalable automation frameworks for API, web and mobile (e.g. REST Assured, Playwright/Cypress, Appium), with parallel execution, reporting and CI/CD integration. Drive P0 regression automation as a release gate, and lead release readiness and sign-offs for complex features. Integrate automated suites into CI/CD (Jenkins, GitHub Actions, GitLab CI) with smoke and regression stages, and fix flaky tests at the root cause instead of retrying until green. Design and build AI agents and agentic workflows for QA, such as generating test cases from PRDs, Jira tickets and Figma designs, finding coverage gaps, triaging failures and drafting bug reports. Use AI tools (Claude, Copilot, LLM assistants) across the lifecycle for test design, test code and data generation, requirement gap analysis, impact analysis and failure analysis. Review all generated output, and keep confidential or production data out of public tools. Validate API behavior and cross-service data consistency using Postman, Swagger, REST Assured and SQL queries across the microservices architecture. Run targeted exploratory testing on complex workflows, edge cases and user journeys to find what automation misses. Lead RCA for critical production issues and drive preventive actions, including an automated regression test for every escaped defect. Build dashboards and metrics (coverage, pass rate, flakiness, escaped defects) to guide quality decisions and continuously improve testing practices. Collaborate with product managers, engineers, SDETs, designers and data teams to align on requirements and quality risks, and champion shift-left testing and better acceptance criteria. Coach squads and SDETs on automation best practices, test code reviews and responsible AI use in QA. Requirements Bachelor's degree in Computer Science, Software Engineering, Information Systems, or a related field, or equivalent practical experience. Minimum 6 years of experience in software testing, QA engineering, or quality analysis, preferably in high-scale technology environments. Strong hands-on experience in manual, exploratory, and integration testing for complex applications and distributed systems. Proven ability to define testing strategies, develop risk-based test plans, and design complex test scenarios involving multi-step workflows, API interactions, and backend validations. API & Database Testing: Solid experience in API testing using tools such as Postman and Swagger, with working knowledge of SQL queries, database validation, and application log debugging. Test Automation: 4+ years of hands-on automation experience, with strong coding skills in Java, Python or TypeScript. Experience building API, web or mobile frameworks and running them in CI/CD. AI in QA: Practical experience using AI in testing, such as AI-assisted test generation or building AI agents and workflows for QA tasks. Ability to review AI output critically, with awareness of data privacy and hallucination risks. Distributed Systems: Strong understanding of microservices architectures, system dependencies, and cross-service interactions. Ability to lead quality initiatives across multiple squads, drive testing best practices, and influence engineering teams toward a quality-first culture. Agile & SDLC: Experience working with agile teams and participating in backlog grooming, requirement refinement, and release cycles. Defect Management & RCA: Ability to investigate complex defects, lead root-cause analysis, identify recurring issues, and drive preventive improvements. Cross-functional Collaboration: Excellent communication and collaboration skills, with the ability to work effectively with product, design, engineering, and SDET teams. Analytical Mindset: Strong analytical and problem-solving skills, with the ability to challenge requirements, uncover hidden edge cases, and anticipate systemic risks. Additional Skills: Familiarity with automation concepts, performance testing fundamentals, or AI-assisted QA tools is a plus. Benefits Performance Bonus - Get rewarded for the impact you make Private Insurance - Comprehensive health coverage for you Paid Time Off - Take the time you need to recharge and come back stronger Learning & Development - Company-sponsored training, courses, and professional certifications Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office Career Growth - Work closely with experienced leaders and take on meaningful ownership as we scale Employee Perks - Enjoy exclusive discounts, partnerships, and lifestyle perks Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-18T00:31:46.163Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "HiringCafe"
       ],
@@ -6315,7 +6315,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Remotejobify"
       ],
@@ -7040,7 +7040,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-29T13:29:38.063Z",
-      "lastSeen": "2026-12-29T22:42:04.326Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
       "sources": [
         "Cermati"
       ],
@@ -7124,6 +7124,44 @@
         ],
         "rejections": []
       }
+    },
+    "3d3ad8ece17ea3abcda8": {
+      "title": "Sr. Software Development Engineer in Test II",
+      "company": "Ajaib",
+      "url": "https://hiringcafe.com/job/sr-software-development-engineer-in-test-ii-ajaib-bangkok-bangkok-dhjz7qil6g0b867y",
+      "verified": false,
+      "location": "Bangkok, Bangkok, Thailand",
+      "employment": "Full Time",
+      "datePosted": "2026-10-06T01:44:05.202Z",
+      "description": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings. To build world-class products, we assemble world-class talent. Supported by our fully hybrid work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. Role Overview As a Sr. SDET II at Ajaib, Indonesia's leading fintech platform, you drive quality engineering across our rapidly scaling microservices platform. As the technical leader of our QA/SDET function, you shape test strategy, build cutting-edge automation frameworks and mentor SDETs to deliver zero-defect releases at scale. This is a senior individual contributor role with technical leadership responsibilities, ideal for someone passionate about test architecture, advanced automation and quality culture, without full-time people management duties. The impact of the role: you set the quality engineering vision for your squads, ensuring faster releases with minimal regressions; you increase automation coverage and reliability across Ajaib's fintech platform; you establish a strong quality culture through mentorship, reviews and training; and you integrate non-functional testing practices seamlessly into the software development lifecycle. Own test strategy and automation architecture for multiple squads or product areas spanning backend, frontend and mobile. Design, build and scale test automation frameworks for API, UI, contract, integration and performance testing. Partner with engineering leads and architects to embed testability and quality gates into designs and CI/CD pipelines. Mentor and upskill SDET engineers, review their test designs and drive best practices across squads. Lead cross-functional initiatives on non-functional testing: performance, reliability, security and chaos engineering. Collaborate with DevOps to optimize test pipelines for speed, scalability and reliability. Diagnose complex production issues, perform root-cause analysis and drive systemic fixes. Innovate and introduce tools, test data solutions, mocks and dashboards that improve developer productivity and release confidence. Requirements Education: Bachelor's degree in Computer Science, Software Engineering, or a related field (or equivalent experience). Experience: 6+ years of experience in QA, SDET or software engineering, with at least 2+ years designing frameworks and leading quality initiatives. Languages: Strong programming skills in Python, Java, or JavaScript/TypeScript, able to design and extend frameworks. Automation Tools: Expertise in modern automation tools (WebdriverIO, Cypress, Appium, Selenium, Playwright, REST Assured, etc.). Distributed Systems Testing: Proven experience testing distributed systems and microservices architectures, including API contract testing and service mocking. Non-functional Testing: Solid understanding of performance, load and security testing (JMeter, Gatling, k6, OWASP). CI/CD: Hands-on experience with CI/CD pipelines (GitHub Actions, GitLab CI, Jenkins, etc.). Mindset: Exceptional debugging, analytical and problem-solving skills; strong communicator with experience influencing engineers and stakeholders at multiple levels. AI-assisted Testing: Experience with AI-assisted automation tools, or integrating AI to optimize test coverage and efficiency. Benefits Performance Bonus - Get rewarded for the impact you make Private Insurance - Comprehensive health coverage for you Paid Time Off - Take the time you need to recharge and come back stronger Learning & Development - Company-sponsored training, courses, and professional certifications Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office Career Growth - Work closely with experienced leaders and take on meaningful ownership as we scale Employee Perks - Enjoy exclusive discounts, partnerships, and lifestyle perks Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 80,
+        "reasons": [
+          "Selenium",
+          "Java",
+          "API testing",
+          "CI/CD",
+          "Fintech / commerce",
+          "AI-assisted QA"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress",
+          "Check experience: appium"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -7131,6 +7169,71 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
+    },
+    {
+      "source": "Delivery Hero",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Canva",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Wise",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Monzo",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "GitLab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Remote",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 5
     },
     {
       "source": "Stockbit",
@@ -7193,107 +7296,62 @@
       "count": 0
     },
     {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Delivery Hero",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Canva",
+      "source": "Search: APAC remote|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Wise",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Monzo",
+      "source": "Search: APAC remote|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "GitLab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Remote",
+      "source": "Search: APAC remote|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "HiringCafe",
+      "source": "Search: APAC remote|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 8
-    },
-    {
-      "source": "Search: Germany|QA Engineer",
+      "source": "Search: APAC remote|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Germany|QA Automation Engineer",
+      "source": "Search: APAC remote|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Germany|SDET",
+      "source": "Search: Thailand|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Germany|Software Tester",
+      "source": "Search: Thailand|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Germany|Test Engineer",
+      "source": "Search: Thailand|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Germany|Software Engineer in Test",
+      "source": "Search: Thailand|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Netherlands|QA Engineer",
+      "source": "Search: Thailand|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Netherlands|QA Automation Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Netherlands|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Netherlands|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Netherlands|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: Netherlands|Software Engineer in Test",
+      "source": "Search: Thailand|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -7398,56 +7456,6 @@
       "count": 0
     },
     {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
@@ -7519,6 +7527,56 @@
     },
     {
       "source": "Detail: Binance",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
       "status": "ok",
       "count": 1
     }
