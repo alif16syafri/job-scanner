@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T07:54:08.879Z",
-  "searchCursor": 72,
-  "hiringCafeCursor": 12,
-  "employerCursor": 4,
+  "updatedAt": "2026-12-30T16:58:41.661Z",
+  "searchCursor": 84,
+  "hiringCafeCursor": 13,
+  "employerCursor": 16,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Stockbit"
       ],
@@ -723,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "idataraya"
       ],
@@ -781,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Wise"
       ],
@@ -894,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Wise"
       ],
@@ -922,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Wise"
       ],
@@ -1192,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1259,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1320,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1349,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1412,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1444,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -1646,14 +1646,14 @@
     "5c97a065b2072703c7a1": {
       "title": "What are an SDET’s roles and responsibilities?",
       "url": "https://www.techtarget.com/searchsoftwarequality/tip/What-are-an-SDETs-roles-and-responsibilities",
-      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search Searching our publications… People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget Docusign upgrades AI-fueled contract management platform Docusign moves further into electronic signature- adjacent tech territory, taking on the likes of Salesforce, Oracle, ServiceNow, Adobe and a host of smaller competitors. By Don Fluckinger • May 21, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Lowe’s website hack shows Magecart still alive and skimming Texas saddles data centers with 15 years of grid charges Congress passes sweeping expansion of AI chip export controls Quest breach highlights healthcare cyber-risks heading into 2027 Webinars December 29, 2026, 12:00 PM ET Not Every Prompt Needs Opus: Building Our Local LLM Strategy December 29, 2026, 11:00 AM ET Building Sovereign, On-Prem AI That Scales December 29, 2026, 12:00 AM ET Kaspersky Scan Engine Built to integrate, engineered to protect On-demand 28 min Connected Cloud Resilience: Turning Signals into Protection and Recovery View all What We're Reading Computer Weekly Top 10 software development stories of 2026 Utility Dive US could face shortfall of grid equipment by 2030: Johns Hopkins report WIRED Why People Hate Data Centers This Time Around View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget Docusign upgrades AI-fueled contract management platform Docusign moves further into electronic signature- adjacent tech territory, taking on the likes of Salesforce, Oracle, ServiceNow, Adobe and a host of smaller competitors. By Don Fluckinger • May 21, 2026 Latest in Infrastructure 10 questions devs must answer to deliver AI agent ROI in 2027: Part 2 By Torsten Volk Texas saddles data centers with 15 years of grid charges By Shane Snider 10 questions devs must answer to deliver AI agent ROI in 2027: Part 1 By Torsten Volk This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
+      "description": "Skip to main content CONTINUE TO SITE ➞ Informa TechTarget | Channel Dive CIO Dive Computer Weekly Dark Reading InformationWeek Explore our brands An Informa TechTarget Publication Search Searching our publications… People also ask Loading questions... An article from Expert Advice // Where do SDETs and QA fit in software development? What are an SDET’s roles and responsibilities? A QA professional remains essential to the creation of quality software, while a software development engineer in test adds a different layer to the process. Published June 21, 2021 Matt Grasberger Industry Expert Share Copy link Email LinkedIn X/Twitter Facebook Print Add us on Google Software development engineer in test is an increasingly popular title for software testers, but one with substantive differences from a traditional QA role. SDETs have skills in programming and technical testing tasks, abilities and know-how that IT organizations can use to complement more conventional testers. QA professionals manually test applications with written testing plans and traceability matrices, whereas SDETs write code to test applications via automation. SDETs might create test automation frameworks with custom code designed to make testing specific applications easier and more reliable -- frameworks for other QA professionals to write detailed tests within. SDETs are technical IT professionals who have strong backgrounds in both programming and software testing. They thoroughly understand software testing patterns, best practices and the application under test. An SDET could be a sort-of tech lead for a QA team. The different roles and responsibilities of an SDET strengthen development efforts. On a balanced team, for example, SDETs handle more technical tasks so than typical QA professionals. This gives testers the freedom to focus on test design and development, ensuring an application is well tested from a coverage and completeness perspective. Both QA professionals and SDETs are familiar with basic testing concepts. However, SDETs tend to have more technical programming expertise, while QA professionals have more experience with traditional testing practices. Both can write code, but SDETs know how to design and write complex testing software. Specifically, an SDET will be able to: Generate test data programmatically. This is a complex task, but having this test data can make tests more reliable and provide better test coverage by testing more diverse inputs. Ideally, the SDET puts in the work to create a process to generate this data, while traditional QAs put the output into action. An SDET could be a sort-of tech lead for a QA team. Develop CI/CD pipelines. Continuous integration and continuous deployment pipelines tend to involve lots of testing, ideally with different test suites optimized to provide quick developer feedback while also balancing good test coverage. SDETs have the technical know-how to create these optimized testing stages. A skilled SDET should also be able to improve a CI/CD pipeline's reporting, an often-neglected consideration. When tests fail in a pipeline, those test failures should be concise, readable and actionable. Having tests and a CI/CD pipeline properly configured to report test failures to developers reduces time spent debugging failures and enables developers to self-resolve failures without pulling QA professionals from other tasks. Being comfortable working with CI/CD pipelines in general means SDETs will have the skills to configure tests to report in meaningful ways. Go beyond front-end testing. IT organizations that take testing seriously do more than front-end UI testing. Performance testing, load testing and security testing are all areas in which an SDET should at least have a working knowledge. Depending on the maturity of a CI/CD pipeline, a team may not be ready to introduce these kinds of tests running on a regular schedule. Still, running them is a good idea, and SDETs can choose tools and design tests that provide useful information to improve software quality. Add and improve automation. If an IT organization wants to automate more tests or improve existing automated tests, SDETs can be a good role to fill. The SDET role, which is in demand, can help a development team solve problems and make testers more effective. Add us on Google Share Copy link Email LinkedIn X/Twitter Facebook Print Filed Under: Infrastructure, Application Architecture Continue reading for free Sign up for our daily newsletter to access this article. YOU MUST AGREE TO OUR TERMS OF USE AND PRIVACY POLICY. Read now Already a subscriber? Sign in with your email above. By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. All set! You'll get a confirmation email from us shortly. TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Editors' pick Brand Experience Team/TechTarget Docusign upgrades AI-fueled contract management platform Docusign moves further into electronic signature- adjacent tech territory, taking on the likes of Salesforce, Oracle, ServiceNow, Adobe and a host of smaller competitors. By Don Fluckinger • May 21, 2026 Keep up with the story. Subscribe to the free TechTarget Infrastructure newsletter Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Get the free Infrastructure newsletter Subscribe to TechTarget for top news, trends & analysis Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Most Popular Texas saddles data centers with 15 years of grid charges Ivanti Cloud ITSM outage continues following security incident Congress passes sweeping expansion of AI chip export controls AI makes software easier to build than to maintain Webinars On-demand 49 min Beyond Connectivity: Powering Next-Gen AI with Managed Network Services On-demand 21 min 3 Ways 5G Connectivity Is Transforming Public Transit On-demand 40 min Modern Workstation Strategies for Product Design & Manufacturing On-demand 44 min Not Every Prompt Needs Opus: Building Our Local LLM Strategy View all What We're Reading Computer Weekly Top 10 software development stories of 2026 Utility Dive US could face shortfall of grid equipment by 2030: Johns Hopkins report WIRED Why People Hate Data Centers This Time Around View all Partner sites Leaders in Tech: Conversations from UAE sponsored by AWS GITEX Discover Your VMware Alternative sponsored by WindRiver Maximize your ROI on cloud spend with Red Hat sponsored by RedHat Accelerate Your Transformation With Lenovo & AMD sponsored by Lenovo + AMD View all TechTarget Communities AI Models, agentic systems & emerging tech CIO Strategy, leadership & enterprise architecture Cybersecurity Threat detection, incident response & SecOps Data Management, governance, resilience & analytics Infrastructure Data center, storage, network, cloud & app dev TechTarget Infrastructure news delivered to your inbox Get the free newsletter read by industry experts Email: Select user consent: By signing up to receive our newsletter, you agree to our Terms of Use and Privacy Policy. You can unsubscribe at anytime. Sign up A valid email address is required. Please select at least one newsletter. Read next Brand Experience Team/TechTarget Docusign upgrades AI-fueled contract management platform Docusign moves further into electronic signature- adjacent tech territory, taking on the likes of Salesforce, Oracle, ServiceNow, Adobe and a host of smaller competitors. By Don Fluckinger • May 21, 2026 Latest in Infrastructure 10 questions devs must answer to deliver AI agent ROI in 2027: Part 2 By Torsten Volk Texas saddles data centers with 15 years of grid charges By Shane Snider 10 questions devs must answer to deliver AI agent ROI in 2027: Part 1 By Torsten Volk This website is owned and operated by Informa TechTarget, a global network that informs, influences and connects the world's technology buyers and sellers. © 2026 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company. Privacy policy | Terms of use | Take down policy | Cookie Preferences / Do Not Sell",
       "company": "www.techtarget.com",
       "location": "",
       "verified": true,
       "source": "www.techtarget.com",
       "searchMarket": "Netherlands",
       "firstSeen": "2026-12-01T03:50:37.293Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "web-search",
         "www.techtarget.com"
@@ -2059,7 +2059,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Cermati"
       ],
@@ -2093,7 +2093,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Wise"
       ],
@@ -3460,7 +3460,7 @@
       "description": "The Job In Short As a Senior SDET, you don't just find bugs; you prevent them. You act as a quality architect for a complex business domain, partnering with Product and Engineering to \"shift left\" and bake quality into the design. You combine deep technical expertise with mentorship, driving test automation, AI adoption, and a culture of quality ownership across your team. Meet the Job Drive Strategy: Champion the \"Shift Left\" approach, utilizing the V-Model to map acceptance criteria to unit, integration, and regression levels. Automate Everything: Build and own the test infrastructure, coding robust automation for all acceptance suites within our CI/CD pipelines. Innovate: Implement AI-driven testing tools to accelerate test case generation and visual regression checks. Coach & Mentor: Guide engineers on TDD/BDD practices, ensuring the entire team writes high-quality, testable code. Quality Gatekeeper: Challenge requirements early to ensure they are unambiguous, complete, and fully testable before a single line of code is written. How About You Tech Stack: .Senior-level proficiency in Java is mandatory, along with proficiency in at least one other language (Python or JavaScript), with the ability to code complex automation. Tooling Expert: Hands-on mastery of frameworks (Selenium, Playwright, Cypress) and CI/CD configuration (Jenkins, GitHub Actions). Methodology: Deep understanding of the SDLC, the V-Model, and how to define provable acceptance criteria. Forward-Thinking: Experience with or a strong desire to apply AI testing techniques to modern quality challenges. Mindset: A proactive collaborator who takes full ownership of domain quality and thrives on solving impediments independently.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-06T23:20:16.244Z",
-      "lastSeen": "2026-12-24T01:27:05.993Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4147,7 +4147,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "GitLab"
       ],
@@ -4345,7 +4345,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4373,7 +4373,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Cermati"
       ],
@@ -4408,7 +4408,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4648,7 +4648,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Grab"
       ],
@@ -4679,7 +4679,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Grab"
       ],
@@ -4815,7 +4815,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -5113,7 +5113,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5144,7 +5144,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5177,7 +5177,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5209,7 +5209,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5247,7 +5247,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5280,7 +5280,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2026-12-29T13:29:38.063Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5346,7 +5346,7 @@
       "description": "Who Are We Hansen Technologies is a leading global provider of software and services that enable organisations to transform customer experiences and streamline critical business processes. With a rich history of innovation and a footprint that spans over 80 countries, Hansen empowers utilities, energy, and communications companies to thrive in an ever-evolving digital landscape. Our commitment to excellence, customer focus, and collaborative culture makes Hansen a place where passionate professionals can make a meaningful impact, drive real change, and help shape the future of industries worldwide. We are proud to be an equal opportunities employer. Hansen prides itself on celebrating diversity and is committed to creating an inclusive environment for all employees, even extending this to how we work with our customers, partners, and suppliers. We welcome applications from all qualified candidates, regardless of age, disability, gender identity or expression, marital status, race, ethnicity, religion or belief, sexual orientation, or any other protected characteristic. If you require any adjustments or accommodation during the recruitment process, please let us know. Why This Role Matters Lead automation, deliver quality and make impact. As a Senior Automation Test Engineer, you will play a key role in shaping how quality is engineered across our enterprise platforms. This is not just about writing tests—you’ll own automation frameworks, mentor engineers, and embed modern quality practices throughout the delivery lifecycle. Your work will directly impact the reliability and performance of mission ‑ critical systems used by utility providers worldwide. *Note: This is a 5-day office-based role in An Khanh (Thao Dien), HCMC What You’ll Do Own and evolve automation frameworks across UI, API, and integration layers Design and maintain scalable, reliable automated test suites Embed automation into CI/CD pipelines and drive shift ‑ left testing Provide technical leadership, mentoring, and code reviews for automation engineers Collaborate closely with Developers, DevOps, and Test Leads in Agile teams Drive continuous improvement, including AI ‑ assisted testing approaches What You Bring Strong experience in test automation using Java Hands ‑ on expertise with tools such as Selenium, Playwright, Cucumber, Rest Assured Solid understanding of API, integration, and database testing (SQL) Experience working in Agile/Scrum environments with CI/CD pipelines Proven ability to mentor engineers and lift team capability Excellent communication skills and a quality ‑ first mindset Nice to have: Ex posure to AI ‑ assisted testing, cloud platforms (AWS), or DevOps practices Experience with performance or non ‑ functional testing Benefits and Perks Join us for a rewarding career with competitive compensation, leave entitlements, health coverage, and financial security. Enjoy work-life balance, growth, and recognition for your exceptional performance. Our team will unveil the intricacies of our benefit package during the selection process.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-18T06:32:37.058Z",
-      "lastSeen": "2026-12-18T06:32:37.058Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "HiringCafe"
       ],
@@ -5960,7 +5960,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-22T02:39:56.356Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -5998,7 +5998,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-22T02:39:56.356Z",
-      "lastSeen": "2026-12-29T03:41:28.641Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -6209,15 +6209,15 @@
       }
     },
     "a8e287effa1d7455addb": {
-      "title": "Cell and Battery Test Engineer",
+      "title": "Middle QA Manual Engineer",
       "company": "hitmarker.net",
       "location": "",
-      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all Gaming, esports and content jobs K Kangy Roo Creative Visual Novel Illustrator: Character, Environment & UI Art [part-time / long term] 🌎Remote (North America) · 2D Full Time +2 Promoted W WarForge Studio LLC Marketing Artist – Videos 🌎Remote (Anywhere) · Video Editing Contract Promoted W WarForge Studio LLC User Acquisition Manager 🌎Remote (Anywhere) · Marketing Contract Promoted V Values Value Game Director/ Creative Director 🇵🇱Warsaw, Poland · Game Development Full Time T Team Liquid Business Development Manager 🇮🇩Jakarta, Indonesia · Sales Full Time P PlayMakers Game Developer Intern 🌎Remote (Europe) Internship · EUR €680 / month A AERKAI Head of Community (Discord Operations) 🌎Remote (North America) Full Time +1 · USD $300 to $1,000 / month S SuperPlay Unity Developer 🇷🇴Bucharest, Romania · Unity Full Time G Garena Intern, General Marketing (Roblox) 🇸🇬Singapore, Singapore · Marketing Internship G Garena Video & Graphic Design Editor (Roblox) (Contract) 🇸🇬Singapore, Singapore · Video Editing Full Time G GMS Digital Level Artist Intern – Unreal Engine 5 🌎Remote (France) +1 locationRemote (France)Remote (Dubai) · 3D Internship G GMS Digital 3D Character Artist Intern – Stylised Anime 🌎Remote (France) +1 locationRemote (France)Remote (Dubai) · 3D Internship G GMS Digital Game Designer Intern – RPG & Combat Systems 🌎Remote (France) +1 locationRemote (France)Remote (Dubai) · Combat Design Internship N Nex (Playground) Senior Software Engineer (Connected Play - Unity App & Gameplay) 🇭🇰Kowloon, Hong Kong · Unity Full Time N Nex (Playground) Senior Software Engineer (Connected Play - Game Development) 🇭🇰Kowloon, Hong Kong · Unity Full Time N Nex (Playground) Senior Product Compliance Manager 🇭🇰Kowloon, Hong Kong · Technical Engineering Full Time C Corsair Manufacturing Engineer 🇨🇳China · Manufacturing Full Time N NVIDIA DFT ATPG Engineer 🇮🇱Israel · Technical Engineering Full Time U Unity Technical Project/Program Manager 🇮🇱Israel · Project Management Full Time N NVIDIA Critical Component Product Engineer 🇮🇱Israel · Manufacturing Full Time N NVIDIA Principal AI Factory Infrastructure Lead 🌎Remote (Germany) · Cloud Engineering Full Time · EUR €165,825 to €287,430 / year W Waymo Staff Systems Engineer, Vehicle Security 🇺🇸Mountain View, CA, USA · Software Engineering Full Time · USD $230,000 to $284,000 / year F Funbloom Art Director 🌎Remote (North America) +1 locationRemote (North America)Canada Full Time +1 · CAD $75,000 to $120,000 / year 1 1X Cell and Battery Test Engineer 🇺🇸San Carlos, CA, USA Full Time · USD $150,000 to $200,000 / year 1 1X Senior Manager- Supply Chain Planning and Operations 🇺🇸San Carlos, CA, USA · Manufacturing Full Time Hitmarker Mobile Live gaming jobs & instant alerts Get the App Enable JavaScript to use Hitmarker",
+      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all Gaming, esports and content jobs K Kangy Roo Creative Visual Novel Illustrator: Character, Environment & UI Art [part-time / long term] 🌎Remote (North America) · 2D Full Time +2 Promoted W WarForge Studio LLC Marketing Artist – Videos 🌎Remote (Anywhere) · Video Editing Contract Promoted W WarForge Studio LLC User Acquisition Manager 🌎Remote (Anywhere) · Marketing Contract Promoted S SuperPlay Middle QA Manual Engineer 🌎Remote (Poland) · Quality Assurance (QA) Full Time +1 A AppLovin Business Development Associate 🇨🇳Shanghai, China · Business Development Full Time D Dell Analyst, Procurement 🇲🇾Bukit Mertajam, Penang, Malaysia Full Time N NVIDIA Manager, AI Software Acceleration 🇮🇱Israel · Software Engineering Full Time N NVIDIA Senior Mechanical Design Engineer 🇮🇱Israel · Manufacturing Full Time N NVIDIA Senior RDMA Research Architect 🇮🇱Israel · Network Engineering Full Time S SciPlay General Manager 🇮🇱Tel Aviv, Israel · Product Management Full Time D Dell Process Development Engineer 1 🇺🇸Franklin, MA, USA · Manufacturing Full Time D Dell Process Development Engineer 1 🇺🇸Franklin, MA, USA · Manufacturing Full Time R Razer Senior Cloud Systems Administrator 🇲🇾Shah Alam, Selangor, Malaysia · Information Technology (IT) Full Time N NVIDIA SOC Design Team Methodology Intern - 2027 🇹🇼Taiwan · Software Engineering Full Time +1 N NVIDIA ASIC Verification Intern - 2027 🇹🇼Taipei, Taiwan Full Time +1 N NVIDIA ASIC Design Engineer - Hardware (RDSS Intern) 🇹🇼Taiwan Full Time +1 N NVIDIA SOC Design Team Methodology Engineer (RDSS Intern) 🇹🇼Taiwan · Software Engineering Full Time +1 S Skydio Key Account Leader, Majors West 🌎Remote (USA) · Sales Full Time · USD $100,000 to $150,000 / year W Waymo Senior Mechanical Engineer, High Voltage Infrastructure Design 🇺🇸Mountain View, CA, USA · Manufacturing Full Time · USD $196,000 to $242,000 / year W Waymo Staff Hardware Engineer, Energy Controls & Site EMS 🇺🇸Mountain View, CA, USA Full Time · USD $230,000 to $284,000 / year Z Zipline Director of Field Operations | East 🇺🇸Florida, USA · Operations Full Time · USD $170,000 to $240,000 / year B Bellota Labs Senior Software Engineer — Training & Marketing 🇺🇸Redwood City, CA, USA · Software Engineering Full Time R Roblox Senior Software Engineer, Data Infrastructure 🇺🇸San Mateo, CA, USA · Software Engineering Full Time · USD $243,290 to $295,250 / year A Advanced Systems Group, LLC UX/UI Designer 🌎Remote (USA) · UI Design Temp D Dell Senior Engineer, Service Delivery 🇺🇸Round Rock, TX, USA · Technical Engineering Full Time Hitmarker Mobile Live gaming jobs & instant alerts Get the App Enable JavaScript to use Hitmarker",
       "url": "https://hitmarker.net/jobs?tag=122707",
       "verified": true,
       "source": "hitmarker.net",
       "firstSeen": "2026-12-24T01:27:05.993Z",
-      "lastSeen": "2026-12-29T13:29:38.063Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "hitmarker.net"
       ],
@@ -6315,7 +6315,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Remotejobify"
       ],
@@ -7040,7 +7040,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-29T13:29:38.063Z",
-      "lastSeen": "2026-12-30T07:54:08.879Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
       "sources": [
         "Cermati"
       ],
@@ -7162,6 +7162,105 @@
         ],
         "rejections": []
       }
+    },
+    "9376b51cfbe9d1403704": {
+      "title": "Senior Automation Test (ENG)",
+      "company": "SmartOSC",
+      "url": "https://hiringcafe.com/job/senior-automation-test-eng-smartosc-hanoi-hanoi-d3buv22vhfja3o9v",
+      "verified": false,
+      "location": "Hanoi, Hanoi, Vietnam",
+      "employment": "Full Time",
+      "datePosted": "2026-10-30T00:00:00.000Z",
+      "description": "- Be a software developer focusing on quality; - Work with the development team to advise on the testability of new features. - Design and develop automated functional and load tests; - Select tools to be used for validation and analysis of product features. - Follow the overall development process and methodology. - Communicate with business users and document key test scenarios; - Investigate test failures, identify design flaws, and suggest potential solutions; - Enable the company to deliver features quickly through automated testing. Requirements - Good English skills (Ability to communicate with clients directly) - 5 years of experience in automation and manual testing. - Experience with Playwright (TypeScript), Robot Framework, or Selenium WebDriver - Experience in building, customising, and maintaining performance test scripts with K6 - Nice to have experience in analysing test results and monitoring metrics (CPU, Memory, Network I/O, Database) using Prometheus, Grafana, and APM tools. - Experience in designing comprehensive performance test scenarios simulating peak usage and covering critical transactions. - Experience in CI/CD with Azure DevOps or Jenkins - Experience with source code management with GIT or similar. - Experience working in an Agile/ Scrum/Kanban working process. - Experience in using a Test Management tool. - Experience with JIRA (or other defect tracking tools). - Should be innovative and have great problem-solving and analytical skills - Being capable of communicating actively and efficiently with stakeholders to elaborate on requirements Benefits At SmartOSC, we offer you the best to help you grow: - Attractive salary package - Salary review twice a year - Flexible working hours - Premium health care - Working in one of the largest e-commerce agencies in Southeast Asia, in a Professional English environment - Free English, Japanese, and professional training packages - Firm’s Certified Qualifications Sponsorship for career development - Annual company trip inside or outside Vietnam - Other fun activities: happy hour, quarterly team building, football club, yoga club, swimming club, charity activities, etc. - Free entertainment parties: Birthday party, Anniversary party, Sum-up Party, Year-End Party, etc. Personal Data Consent Notice By submitting your resume for this position, you acknowledge and consent that the Company may collect, use, store, disclose (where necessary), and otherwise process your personal data for recruitment-related purposes, including evaluating your application, communicating with you, and making hiring decisions. Your personal data may be shared with relevant third parties involved in the recruitment process on a need-to-know basis. You acknowledge and consent that the Company shall retain your personal data for as long as necessary to fulfil the above purposes or to comply with applicable legal obligations. Where permitted by applicable law, you may submit a written request for the deletion of your personal data.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-30T16:58:41.661Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 66,
+        "reasons": [
+          "Selenium",
+          "CI/CD",
+          "Fintech / commerce",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: aws"
+        ],
+        "rejections": []
+      }
+    },
+    "e5ed7233bf37177d21c7": {
+      "title": "SDET Test Lead",
+      "company": "HCLTech",
+      "url": "https://hiringcafe.com/job/sdet-test-lead-hcltech-ho-chi-minh-city-ho-chi-minh-city-hcmc-gc7vao0wlc469xgv",
+      "verified": false,
+      "location": "Ho Chi Minh City, Ho Chi Minh City (HCMC), Vietnam",
+      "employment": "Full Time",
+      "datePosted": "2026-10-24T10:24:54.680Z",
+      "description": "Job Description SDET Test Lead Ho Chin Minh, Hồ Chí Minh, thành phố [Sài Gòn] Job Summary As a Test Lead specializing in API/Webservices Testing, SDET, and Selenium, you will be responsible for leading and managing a team of testers to ensure the quality of API/Webservices and applications developed. Your primary objective will be to create and execute testing strategies, automate test cases using Selenium, and provide technical guidance to the team. Key Responsibilities 1. Lead and oversee the api/webservices testing efforts within the project team 2. Develop and implement test strategies, test plans, and test cases for api/webservices 3. Automate test cases using selenium and other relevant tools 4. Collaborate with developers to ensure the quality of code and applications 5. Mentor and provide technical guidance to junior team members 6. Identify and troubleshoot issues in api/webservices functionality 7. Participate in agile ceremonies and provide testing status updates Skill Requirements 1. Strong experience in api/webservices testing methodologies and tools 2. Proficiency in automation testing using selenium 3. In-depth knowledge of software development life cycle (sdlc) and testing processes 4. Ability to lead and mentor a team of testers 5. Strong analytical and problem-solving skills 6. Excellent communication and collaboration abilities 7. Familiarity with tools like postman, soapui, jmeter for api testing 8. Experience with ci/cd pipelines and version control systems Other Requirements 1.Relevant certifications in API testing, Selenium, or SDET would be a plus Apply now Information at a Glance Why HCLTech? At HCLTech, you'll supercharge your potential. You'll find your career. And you'll find your spark. All at a place that knows that helping its customers stay on top starts by putting its people first. HCLTech is a global technology company, home to more than 223,000 people across 60 countries, delivering industry-leading capabilities centered around digital, engineering, cloud and AI, powered by a broad portfolio of technology services and products. We work with clients across all major verticals, providing industry solutions for Financial Services, Manufacturing, Life Sciences and Healthcare, Technology and Services, Telecom and Media, Retail and CPG, and Public Services. Consolidated revenues as of 12 months ending June 2026 totaled $14.8 billion.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-30T16:58:41.661Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 62,
+        "reasons": [
+          "Selenium",
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      }
+    },
+    "55ca7798d78a35fd7355": {
+      "title": "Software QA Engineer",
+      "company": "Corsair",
+      "url": "https://hiringcafe.com/job/software-qa-engineer-corsair-ho-chi-minh-city-ho-chi-minh-city-hcmc-uw2zuz5ock27hpxc",
+      "verified": false,
+      "location": "Ho Chi Minh City, Ho Chi Minh City (HCMC), Vietnam",
+      "employment": "Full Time",
+      "datePosted": "2026-10-07T17:08:20.000Z",
+      "description": "Position Summary, Responsibilities and Expectations: * Design, implement, and execute comprehensive test plans, test cases, and test scripts for web and software applications. * Perform functional, regression, integration, and exploratory testing across multiple platforms and environments. * Collaborate with developers, product managers, and designers to understand feature requirements and provide early feedback from a QA perspective. * Develop and maintain automated test scripts using modern testing frameworks (e.g., Selenium, Playwright, Cypress, Qt Squish, or similar). * Track and report software defects using tools like Jira, and verify fixes through retesting. * Participate in Agile ceremonies, including sprint planning, daily stand-ups, and retrospectives. * Contribute to CI/CD pipeline by integrating automated tests and ensuring smooth releases. * Provide input on software quality processes and continuously seek to improve QA practices. * Maintain clear and concise documentation of test cases, test results, and quality metrics. Essential Skills and Experience: * 3+ years of experience in software QA for desktop and web applications. * Strong understanding of QA principles, test planning, test case development, and defect management. * Proficiency in manual testing of desktop and web applications, including functional, regression, and exploratory testing. * Experience with automation tools such as Selenium, Playwright, Cypress, or Qt Squish, and ability to write test scripts in JavaScript, TypeScript, or Python would be welcome. * Familiarity with cross-browser testing and responsive design verification for modern web applications. * Experience testing installers, application updates, and configuration scenarios for desktop applications (Windows/macOS). * Experience testing RESTful APIs using tools like Postman or scripting automated API tests would be welcome. * Comfortable working with version control systems such as Git. * Knowledge of bug tracking and test management tools such as Jira. * Understanding of Agile development processes and experience participating in sprint-based development cycles. * Strong problem-solving skills and attention to detail. * Excellent written and verbal communication skills for reporting bugs and collaborating with developers and designers.",
+      "source": "HiringCafe",
+      "firstSeen": "2026-12-30T16:58:41.661Z",
+      "lastSeen": "2026-12-30T16:58:41.661Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 67,
+        "reasons": [
+          "Selenium",
+          "API testing",
+          "CI/CD",
+          "Mobile testing"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -7171,46 +7270,6 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "Delivery Hero",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Canva",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Wise",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Monzo",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "GitLab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Remote",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "HiringCafe",
-      "status": "ok",
-      "count": 4
-    },
-    {
-      "source": "Remotejobify",
-      "status": "ok",
-      "count": 8
-    },
-    {
       "source": "jobs.lever.co",
       "status": "ok",
       "count": 1
@@ -7227,6 +7286,46 @@
     },
     {
       "source": "jobs.lever.co",
+      "status": "error",
+      "message": "HTTP 404"
+    },
+    {
+      "source": "careers.unitedhealthgroup.com",
+      "status": "error",
+      "message": "HTTP 404"
+    },
+    {
+      "source": "www.techtarget.com",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
       "status": "ok",
       "count": 1
     },
@@ -7296,62 +7395,102 @@
       "count": 0
     },
     {
-      "source": "Search: APAC remote|QA Engineer",
+      "source": "Delivery Hero",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Canva",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|QA Automation Engineer",
+      "source": "Wise",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Monzo",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|SDET",
+      "source": "GitLab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Remote",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|Software Tester",
+      "source": "HiringCafe",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Remotejobify",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "Search: Vietnam|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|Test Engineer",
+      "source": "Search: Vietnam|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: APAC remote|Software Engineer in Test",
+      "source": "Search: Vietnam|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|QA Engineer",
+      "source": "Search: Vietnam|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|QA Automation Engineer",
+      "source": "Search: Vietnam|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|SDET",
+      "source": "Search: Vietnam|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|Software Tester",
+      "source": "Search: Philippines|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|Test Engineer",
+      "source": "Search: Philippines|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Thailand|Software Engineer in Test",
+      "source": "Search: Philippines|SDET",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Philippines|Software Tester",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Philippines|Test Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Philippines|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -7456,6 +7595,61 @@
       "count": 0
     },
     {
+      "source": "Detail: hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Grab",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: Delivery Hero",
       "status": "ok",
       "count": 1
@@ -7527,56 +7721,6 @@
     },
     {
       "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Grab",
       "status": "ok",
       "count": 1
     }
