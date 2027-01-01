@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T22:39:14.339Z",
-  "searchCursor": 12,
-  "hiringCafeCursor": 17,
-  "employerCursor": 17,
+  "updatedAt": "2027-01-01T08:13:54.563Z",
+  "searchCursor": 24,
+  "hiringCafeCursor": 18,
+  "employerCursor": 29,
   "sources": [
     {
       "name": "jobs.lever.co",
@@ -352,7 +352,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Cermati"
       ],
@@ -381,7 +381,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Cermati"
       ],
@@ -418,7 +418,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "PayPay"
       ],
@@ -453,7 +453,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "PayPay"
       ],
@@ -517,7 +517,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "YouTrip"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Brankas"
       ],
@@ -576,7 +576,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Stockbit"
       ],
@@ -723,7 +723,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "idataraya"
       ],
@@ -781,7 +781,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -807,7 +807,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Wise"
       ],
@@ -835,7 +835,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Wise"
       ],
@@ -894,7 +894,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Wise"
       ],
@@ -922,7 +922,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Wise"
       ],
@@ -1192,7 +1192,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1259,7 +1259,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1320,7 +1320,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1349,7 +1349,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1412,7 +1412,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1444,7 +1444,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2060,7 +2060,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Cermati"
       ],
@@ -2094,7 +2094,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Wise"
       ],
@@ -2485,7 +2485,7 @@
       "source": "cerebras",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "web-search",
         "cerebras"
@@ -2600,7 +2600,7 @@
       "source": "certifyos",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "web-search",
         "certifyos"
@@ -2669,7 +2669,7 @@
       "source": "bidgely-inc",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "web-search",
         "bidgely-inc"
@@ -2735,7 +2735,7 @@
       "source": "hims-and-hers",
       "searchMarket": "Malaysia",
       "firstSeen": "2026-12-04T23:55:03.486Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "web-search",
         "hims-and-hers"
@@ -2966,7 +2966,7 @@
       "datePosted": "2026-07-15T10:44:57.830+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "cerebras"
       ],
@@ -2995,7 +2995,7 @@
       "datePosted": "2026-09-09T22:33:33.947+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "cerebras"
       ],
@@ -3054,7 +3054,7 @@
       "datePosted": "2026-11-20T21:50:46.517+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "cerebras"
       ],
@@ -3080,7 +3080,7 @@
       "datePosted": "2026-09-22T22:10:37.248+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "standardbots"
       ],
@@ -3137,7 +3137,7 @@
       "datePosted": "2026-11-04T10:04:01.243+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "bidgely-inc"
       ],
@@ -3172,7 +3172,7 @@
       "datePosted": "2026-09-02T12:05:06.175+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-05T17:56:38.697Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Certa"
       ],
@@ -3207,7 +3207,7 @@
       "datePosted": "2026-11-18T20:58:05.988+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3263,7 +3263,7 @@
       "datePosted": "2026-10-30T14:45:35.163+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-06T02:19:51.488Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "hims-and-hers"
       ],
@@ -3951,7 +3951,7 @@
       "datePosted": "2026-12-07T16:47:07.609+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-08T02:58:38.378Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "standardbots"
       ],
@@ -4148,7 +4148,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "GitLab"
       ],
@@ -4346,7 +4346,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4374,7 +4374,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Cermati"
       ],
@@ -4409,7 +4409,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4649,7 +4649,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Grab"
       ],
@@ -4680,7 +4680,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Grab"
       ],
@@ -4948,7 +4948,7 @@
       "datePosted": "2026-12-16T18:13:43.603+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-16T19:26:30.421Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "cerebras"
       ],
@@ -4979,7 +4979,7 @@
       "datePosted": "2026-12-15T16:43:08.571+00:00",
       "employment": "Full-time",
       "firstSeen": "2026-12-16T19:26:30.421Z",
-      "lastSeen": "2026-12-30T22:46:12.843Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "standardbots"
       ],
@@ -5553,7 +5553,7 @@
       "description": "We are looking for an experienced Automation Test Engineer with strong Playwright expertise to join our delivery team. In this role, you will build and maintain robust automated test suites and frameworks covering functional, regression and end-to-end testing, and integrate them into CI/CD pipelines. Working closely with developers, business analysts and stakeholders within an Agile environment, you will play a key part in ensuring that the applications we deliver are high quality, reliable and performant Key Responsibilities Design, develop and maintain automated test scripts using Playwright . Develop and execute automated functional, regression and end-to-end tests. Build, enhance and maintain test automation frameworks. Identify, investigate and document software defects. Collaborate with development teams to ensure effective testing throughout the software development lifecycle. Integrate automated tests into CI/CD pipelines. Analyse test results, troubleshoot failures and report on testing progress. Participate in Agile ceremonies, including sprint planning, stand-ups and retrospectives. Contribute to continuous improvements in testing processes, tools and automation practices. Requirements Proven commercial experience as an Automation Test Engineer, QA Automation Engineer or SDET. Strong hands-on experience writing and maintaining Playwright automation scripts. Proficiency in JavaScript or TypeScript. Experience developing and maintaining automated testing frameworks. Strong understanding of functional, regression and end-to-end testing. Experience with API testing and testing tools. Familiarity with CI/CD pipelines and automated test execution. Experience working within Agile/Scrum delivery environments. Strong analytical, problem-solving and troubleshooting skills. Ability to work independently and collaborate effectively with technical teams. Desirable Skills Experience with Selenium, Cypress or other automation testing frameworks. Experience with Azure DevOps, GitHub Actions or Jenkins. Knowledge of performance and accessibility testing. Experience testing cloud-based applications, particularly Microsoft Azure environments. Familiarity with SQL and database testing. Experience working on customer-facing enterprise applications.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-19T14:58:44.528Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "HiringCafe"
       ],
@@ -6316,7 +6316,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Remotejobify"
       ],
@@ -6444,7 +6444,7 @@
       "description": "Our Story Unum Technology Centre in Carlow serves as a strategic software development and IT services centre supporting Unum, a leading provider of income protection in the US. Our team of IT professionals build solutions and critical business applications to digitally transform the way we do business. We are seeking an experienced Test Automation Engineer to develop and deliver automated testing solutions across Salesforce, Agent Assist, MuleSoft and integrated systems. You will help ensure application quality and reliability through test automation, API testing and end-to-end quality engineering practices. The Role Design, develop and maintain automated and manual tests across enterprise applications and integrated systems. Create and manage manual test cases using Azure DevOps or similar tools. Develop automated tests using Selenium, Playwright and other testing frameworks, leveraging Java and JavaScript/TypeScript. Perform functional, integration, API and end-to-end testing using tools such as Postman, REST Assured or SoapUI. Validate application functionality, workflows and data using SQL Server Management Studio (SSMS) and other relevant tools. Integrate automated testing into CI/CD pipelines to support regression testing and release quality. Leverage AI tools such as GitHub Copilot and Microsoft Copilot to support testing, documentation and productivity. Investigate defects, monitor test results and collaborate with development teams to resolve issues. Contribute to automation standards, continuous improvement and mentoring junior engineers. What You Offer 5+ years' experience in software testing, quality engineering or test automation. Strong experience developing automated tests using Selenium, Playwright or similar frameworks. Proficiency in Java, JavaScript/TypeScript or Python, with exposure to testing React-based applications. Experience with manual test case creation and management using Azure DevOps or equivalent. Experience with API, integration and end-to-end testing, ideally across Salesforce, MuleSoft or similar enterprise platforms. Familiarity with CI/CD pipelines, Git and Agile development practices. Basic SQL knowledge, including experience using SQL Server Management Studio (SSMS). Familiarity with AI tools such as GitHub Copilot or Microsoft Copilot. Strong troubleshooting, communication and collaboration skills. Relevant degree or equivalent professional experience. Desirable Experience Salesforce, Agent Assist or MuleSoft testing experience. Experience with Cucumber, TestNG, SOQL or additional automation frameworks. Knowledge of cloud integrations, performance testing and test reporting. #ijadv #LI-SF1 #LI-Hybrid #Hybrid What We Offer Our size and successful history in Carlow means we can offer you exceptional development and progression, supported by continual learning programs, IT Certifications & third level tuition reimbursement. We offer work-life-balance with flexible working arrangements (including hybrid) and initiatives in support of your well-being. Our attractive range of benefits and reward initiatives includes competitive compensation, 25 days annual leave, paid health insurance, pension scheme, annual performance-based bonus, paid maternity/paternity/adoptive leave, reward programs, and an opportunity to engage with charity and community activities. Company: Unum",
       "source": "HiringCafe",
       "firstSeen": "2026-12-25T19:18:29.390Z",
-      "lastSeen": "2026-12-25T19:18:29.390Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "HiringCafe"
       ],
@@ -7041,7 +7041,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-29T13:29:38.063Z",
-      "lastSeen": "2026-12-31T22:39:14.339Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
       "sources": [
         "Cermati"
       ],
@@ -7357,6 +7357,74 @@
         ],
         "rejections": []
       }
+    },
+    "ced89340e981eab753ce": {
+      "title": "Sr. Software QA Analyst",
+      "company": "McKesson Corporation",
+      "url": "https://hiringcafe.com/job/sr-software-qa-analyst-mckesson-corporation-cork-munster-opyr2m6tv6pnd9lo",
+      "verified": false,
+      "location": "Cork, Munster, Ireland",
+      "employment": "Full Time",
+      "datePosted": "2026-12-04T00:00:00.000Z",
+      "description": "McKesson is an impact-driven, Fortune 10 company that touches virtually every aspect of healthcare. We are known for delivering insights, products, and services that make quality care more accessible and affordable. Here, we focus on the health, happiness, and well-being of you and those we serve – we care. What you do at McKesson matters. We foster a culture where you can grow, make an impact, and are empowered to bring new ideas. Together, we thrive as we shape the future of health for patients, our communities, and our people. If you want to be part of tomorrow’s health today, we want to hear from you. Job Summary About the Role McKesson is seeking a Sr. Software QA Analyst to drive quality across modern healthcare technology solutions. This role is responsible for leading test strategy, designing scalable automation frameworks, validating enterprise applications and integrations, and ensuring production-ready releases. The ideal candidate combines strong technical expertise with a quality-first mindset and the ability to influence engineering teams through collaboration, continuous improvement, and operational excellence. What You'll Do Lead test strategy, planning, test design, execution, and quality governance across complex software initiatives. Develop and enhance automated testing solutions using Selenium, Cypress, Playwright, Postman, and REST Assured. Design and execute functional, regression, integration, system, API, and end-to-end testing activities. Validate REST APIs, microservices, data flows, database transactions, and system integrations. Partner with Product Owners, Architects, Developers, Business Analysts, and stakeholders to ensure quality requirements are defined early. Support CI/CD pipelines through automated testing, release validation, and continuous quality practices. Perform root cause analysis, defect troubleshooting, performance testing, and production readiness validation. Drive quality metrics, process improvements, peer reviews, knowledge sharing, and adoption of engineering best practices. Basic Requirements 7+ years of experience in software quality engineering, software testing, or quality assurance. Bachelor's degree in Computer Science, Information Technology, Engineering, or equivalent experience. Hands-on experience with test automation tools such as Selenium, Cypress, or Playwright. Experience with API testing and automation using Postman, REST Assured, or similar technologies. Strong SQL and database testing experience. Experience testing REST APIs, integrations, and microservices-based architectures. Working knowledge of Agile/Scrum methodologies and CI/CD pipelines. Experience using Azure DevOps, Jira, Confluence, Git, or GitHub. Preferred Skills/Experience Experience with Salesforce (SFDC) platform testing and integrations. Experience validating AI-enabled applications, agent testing, and intelligent automation workflows. Performance and load testing experience using JMeter, LoadRunner, or similar tools. Experience implementing enterprise-scale automation frameworks and quality engineering practices. Knowledge of monitoring, observability, and operational quality assurance processes. Experience supporting highly regulated environments, healthcare technology, or large-scale enterprise platforms. Demonstrated technical leadership, mentoring, and cross-functional influence. Experience driving continuous improvement and quality transformation initiatives. Travel / Work Environment / Physical Requirements Ability to work effectively in a hybrid or remote collaborative environment. Limited travel may be required based on business needs. Ability to use standard office and computer equipment for extended periods. Reasonable accommodations are available for qualified individuals. At McKesson, we care about the well-being of the patients and communities we serve, and that starts with caring for our people. That’s why we have a Total Rewards package that includes comprehensive benefits to support physical, mental, and financial well-being. Our Total Rewards offerings serve the different needs of our diverse employee population and ensure they are the healthiest versions of themselves. As part of Total Rewards, we are proud to offer a competitive compensation package at McKesson. This is determined by several factors, including performance, experience and skills, equity, regular job market evaluations, and geographical markets. The pay range shown below is aligned with McKesson's pay philosophy, and pay will always be compliant with any applicable regulations. In addition to base pay, other compensation, such as an annual bonus or long-term incentive opportunities may be offered. Our Base Pay Range for this position €70,600 - €117,600 Career Level: IC-Professional-P4 Online Recruiting-related Scams McKesson has become aware of online recruiting-related scams in which individuals who are not affiliated with or authorized by McKesson are using McKesson’s (or affiliated entities, like CoverMyMeds or RxCrossroads) name in fraudulent emails, job postings or social media messages. In light of these scams, please bear the following in mind: McKesson Talent Advisors will never solicit money or credit card information in connection with a McKesson job application. McKesson job postings are posted on our career site: careers.mckesson.com . AI Disclosure Candidates are not dispositioned based on AI-generated assessments or autonomous decision-making. Disposition outcomes are based on pre-defined, job-related eligibility criteria and screening requirements established by the organization. When an applicant does not meet mandatory role qualifications or fails required prescreening questions, the system applies the corresponding disposition in accordance with those human-defined criteria.",
+      "source": "HiringCafe",
+      "firstSeen": "2027-01-01T08:13:54.563Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 62,
+        "reasons": [
+          "Selenium",
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
+    },
+    "288f1e09e8715b1a55db": {
+      "title": "Sr. Software QA Analyst",
+      "company": "McKesson Corporation",
+      "url": "https://hiringcafe.com/job/sr-software-qa-analyst-mckesson-corporation-cork-munster-0evoj88vli99zv4n",
+      "verified": false,
+      "location": "Cork, Munster, Ireland",
+      "employment": "Full Time",
+      "datePosted": "2026-12-04T12:00:00.000Z",
+      "description": "McKesson is an impact-driven, Fortune 10 company that touches virtually every aspect of healthcare. We are known for delivering insights, products, and services that make quality care more accessible and affordable. Here, we focus on the health, happiness, and well-being of you and those we serve – we care. What you do at McKesson matters. We foster a culture where you can grow, make an impact, and are empowered to bring new ideas. Together, we thrive as we shape the future of health for patients, our communities, and our people. If you want to be part of tomorrow’s health today, we want to hear from you. Job Summary About the Role McKesson is seeking a Sr. Software QA Analyst to drive quality across modern healthcare technology solutions. This role is responsible for leading test strategy, designing scalable automation frameworks, validating enterprise applications and integrations, and ensuring production-ready releases. The ideal candidate combines strong technical expertise with a quality-first mindset and the ability to influence engineering teams through collaboration, continuous improvement, and operational excellence. What You'll Do Lead test strategy, planning, test design, execution, and quality governance across complex software initiatives. Develop and enhance automated testing solutions using Selenium, Cypress, Playwright, Postman, and REST Assured. Design and execute functional, regression, integration, system, API, and end-to-end testing activities. Validate REST APIs, microservices, data flows, database transactions, and system integrations. Partner with Product Owners, Architects, Developers, Business Analysts, and stakeholders to ensure quality requirements are defined early. Support CI/CD pipelines through automated testing, release validation, and continuous quality practices. Perform root cause analysis, defect troubleshooting, performance testing, and production readiness validation. Drive quality metrics, process improvements, peer reviews, knowledge sharing, and adoption of engineering best practices. Basic Requirements 7+ years of experience in software quality engineering, software testing, or quality assurance. Bachelor's degree in Computer Science, Information Technology, Engineering, or equivalent experience. Hands-on experience with test automation tools such as Selenium, Cypress, or Playwright. Experience with API testing and automation using Postman, REST Assured, or similar technologies. Strong SQL and database testing experience. Experience testing REST APIs, integrations, and microservices-based architectures. Working knowledge of Agile/Scrum methodologies and CI/CD pipelines. Experience using Azure DevOps, Jira, Confluence, Git, or GitHub. Preferred Skills/Experience Experience with Salesforce (SFDC) platform testing and integrations. Experience validating AI-enabled applications, agent testing, and intelligent automation workflows. Performance and load testing experience using JMeter, LoadRunner, or similar tools. Experience implementing enterprise-scale automation frameworks and quality engineering practices. Knowledge of monitoring, observability, and operational quality assurance processes. Experience supporting highly regulated environments, healthcare technology, or large-scale enterprise platforms. Demonstrated technical leadership, mentoring, and cross-functional influence. Experience driving continuous improvement and quality transformation initiatives. Travel / Work Environment / Physical Requirements Ability to work effectively in a hybrid or remote collaborative environment. Limited travel may be required based on business needs. Ability to use standard office and computer equipment for extended periods. Reasonable accommodations are available for qualified individuals. At McKesson, we care about the well-being of the patients and communities we serve, and that starts with caring for our people. That’s why we have a Total Rewards package that includes comprehensive benefits to support physical, mental, and financial well-being. Our Total Rewards offerings serve the different needs of our diverse employee population and ensure they are the healthiest versions of themselves. As part of Total Rewards, we are proud to offer a competitive compensation package at McKesson. This is determined by several factors, including performance, experience and skills, equity, regular job market evaluations, and geographical markets. The pay range shown below is aligned with McKesson's pay philosophy, and pay will always be compliant with any applicable regulations. In addition to base pay, other compensation, such as an annual bonus or long-term incentive opportunities may be offered. Our Base Pay Range for this position €70,600 - €117,600 Career Level: IC-Professional-P4 Online Recruiting-related Scams McKesson has become aware of online recruiting-related scams in which individuals who are not affiliated with or authorized by McKesson are using McKesson’s (or affiliated entities, like CoverMyMeds or RxCrossroads) name in fraudulent emails, job postings or social media messages. In light of these scams, please bear the following in mind: McKesson Talent Advisors will never solicit money or credit card information in connection with a McKesson job application. McKesson job postings are posted on our career site: careers.mckesson.com . AI Disclosure Candidates are not dispositioned based on AI-generated assessments or autonomous decision-making. Disposition outcomes are based on pre-defined, job-related eligibility criteria and screening requirements established by the organization. When an applicant does not meet mandatory role qualifications or fails required prescreening questions, the system applies the corresponding disposition in accordance with those human-defined criteria.",
+      "source": "HiringCafe",
+      "firstSeen": "2027-01-01T08:13:54.563Z",
+      "lastSeen": "2027-01-01T08:13:54.563Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 62,
+        "reasons": [
+          "Selenium",
+          "API testing",
+          "CI/CD"
+        ],
+        "flags": [
+          "Employer details not verified",
+          "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed",
+          "Check experience: playwright",
+          "Check experience: cypress"
+        ],
+        "rejections": []
+      }
     }
   },
   "health": [
@@ -7367,63 +7435,48 @@
     },
     {
       "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "jobs.lever.co",
       "status": "error",
       "message": "HTTP 404"
     },
     {
-      "source": "careers.unitedhealthgroup.com",
-      "status": "error",
-      "message": "HTTP 404"
+      "source": "cerebras",
+      "status": "ok",
+      "count": 5
     },
     {
-      "source": "www.techtarget.com",
+      "source": "surveymonkey",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "standardbots",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "source": "certifyos",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "hitmarker.net",
+      "source": "blooming-health",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "bidgely-inc",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Certa",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "hitmarker.net",
+      "source": "hims-and-hers",
       "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "hitmarker.net",
-      "status": "ok",
-      "count": 1
+      "count": 3
     },
     {
       "source": "Cermati",
@@ -7523,7 +7576,7 @@
     {
       "source": "HiringCafe",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "source": "Remotejobify",
@@ -7531,62 +7584,62 @@
       "count": 8
     },
     {
-      "source": "Search: Jakarta|QA Engineer",
+      "source": "Search: Singapore|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|QA Automation Engineer",
+      "source": "Search: Singapore|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|SDET",
+      "source": "Search: Singapore|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|Software Tester",
+      "source": "Search: Singapore|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|Test Engineer",
+      "source": "Search: Singapore|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Jakarta|Software Engineer in Test",
+      "source": "Search: Singapore|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|QA Engineer",
+      "source": "Search: Malaysia|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|QA Automation Engineer",
+      "source": "Search: Malaysia|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|SDET",
+      "source": "Search: Malaysia|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|Software Tester",
+      "source": "Search: Malaysia|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|Test Engineer",
+      "source": "Search: Malaysia|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Indonesia remote|Software Engineer in Test",
+      "source": "Search: Malaysia|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -7687,11 +7740,6 @@
     },
     {
       "source": "Search: Worldwide remote|direct boards",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Detail: hitmarker.net",
       "status": "ok",
       "count": 0
     },
