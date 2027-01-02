@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:58:17.065Z",
-  "searchCursor": 48,
-  "hiringCafeCursor": 0,
-  "employerCursor": 0,
+  "updatedAt": "2027-01-02T12:11:07.484Z",
+  "searchCursor": 60,
+  "hiringCafeCursor": 1,
+  "employerCursor": 12,
   "sources": [
     {
       "name": "hitmarker.net",
@@ -382,7 +382,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Cermati"
       ],
@@ -411,7 +411,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Cermati"
       ],
@@ -448,7 +448,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "PayPay"
       ],
@@ -483,7 +483,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "PayPay"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "YouTrip"
       ],
@@ -577,7 +577,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Brankas"
       ],
@@ -606,7 +606,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Stockbit"
       ],
@@ -753,7 +753,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "idataraya"
       ],
@@ -811,7 +811,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -837,7 +837,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Wise"
       ],
@@ -865,7 +865,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Wise"
       ],
@@ -924,7 +924,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Wise"
       ],
@@ -952,7 +952,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Wise"
       ],
@@ -1012,7 +1012,7 @@
       "description": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings. To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries. Role Overview As a Sr. SDET I at Ajaib, Indonesia's leading fintech platform empowering millions of retail investors, you help redefine how quality engineering is done at scale. You design automation systems, performance frameworks and shift-left quality practices for our high-growth microservices platform. Within your first 6 months, you will be driving test strategy for critical services that process millions of transactions daily and mentoring engineers on best-in-class automation practices, shaping the future of quality engineering at Ajaib. Own test strategy for assigned modules and services from requirements to deployment, ensuring zero-defect releases at scale. Design and develop robust, scalable automation frameworks for APIs, UI and end-to-end workflows supporting millions of transactions per day. Partner with backend and frontend teams to create integration, contract and resilience tests that guarantee seamless functionality across microservices. Temporarily lead frontend test automation, transitioning ownership to the frontend engineering team while maintaining high coverage. Drive shift-left quality practices: integrate automated checks into CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI) to reduce pipeline run time and flakiness. Mentor and coach junior engineers (SDET and manual QAs), upskilling them in automation, API testing and engineering productivity. Contribute to non-functional testing (performance, load, security, chaos) to harden Ajaib's platform against scale and fintech-specific risks. Champion continuous improvement by bringing new tools, metrics and methodologies to raise the bar for quality across the company. Requirements Education: Bachelor's degree in Computer Science, Software Engineering, or a related field. Experience: 4-6 years of experience in software development or test automation, owning test design and implementation for complex modules or services. Languages: Strong programming skills in Python, Java, or JavaScript/TypeScript, with a focus on maintainable test code. Automation Frameworks: Deep expertise in modern automation frameworks such as WebdriverIO, Selenium, Appium, Cypress, Playwright, or REST Assured. API & Microservices Testing: Proficiency in API and microservices testing tools and best practices (Postman/Newman, contract testing). CI/CD & Version Control: Experience with CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI, CircleCI) and Git. Database Testing: Solid database testing skills, including writing and executing complex SQL queries. Non-functional Testing: Exposure to performance or security testing (JMeter, Gatling, k6, OWASP) is a plus. Mindset: Exceptional analytical, debugging and problem-solving skills with a keen eye for detail; excellent communication and collaboration skills in a fast-paced, cross-functional environment. AI-assisted Testing: Experience with AI-assisted automation tools, or integrating AI to optimize test coverage and efficiency. Benefits Performance Bonus - Get rewarded for the impact you make Private Insurance - Comprehensive health coverage for you Paid Time Off - Take the time you need to recharge and come back stronger Learning & Development - Company-sponsored training, courses, and professional certifications Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office Career Growth - Work closely with experienced leaders and take on meaningful ownership as we scale Employee Perks - Enjoy exclusive discounts, partnerships, and lifestyle perks Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
       "source": "HiringCafe",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2026-12-26T15:40:52.364Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "HiringCafe"
       ],
@@ -1222,7 +1222,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1289,7 +1289,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1350,7 +1350,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1379,7 +1379,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1442,7 +1442,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1474,7 +1474,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2090,7 +2090,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Cermati"
       ],
@@ -2124,7 +2124,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Wise"
       ],
@@ -4178,7 +4178,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "GitLab"
       ],
@@ -4376,7 +4376,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4404,7 +4404,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Cermati"
       ],
@@ -4439,7 +4439,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4470,7 +4470,7 @@
       "description": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings. To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries. Role Overview As an SDET Engineer at Ajaib, Indonesia's leading fintech platform empowering millions of retail investors, you help keep our microservices platform safe for every release. You build and maintain automated tests for the features of your squad, working on well-defined tasks with guidance from senior SDETs. You write clean test code, learn how to design tests for systems that move money, and grow quickly toward owning test strategy for a module or service on your own. Design, write and maintain automated tests for APIs, user interfaces and end-to-end workflows for your squad's features. Create test cases from requirements and acceptance criteria, and take part in refinement sessions to ask questions early. Run and maintain integration tests with backend and frontend engineers, and learn contract testing with the team. Run automated tests in CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI), investigate failures and fix flaky tests. Verify data with SQL queries and keep test data clean and repeatable. Perform exploratory testing on new features and report defects with clear steps, evidence and severity. Take part in performance and security checks with guidance from senior engineers. Take part in code reviews of test code, give and receive feedback and learn from it. Suggest improvements to tests, tools and processes, and share what you learn with the team. Requirements Education: Bachelor's degree in Computer Science, Software Engineering, or a related field. Experience: 2-3 years of experience in software development or test automation, including writing automated tests that run in a pipeline. Languages: Solid programming skills in Python, Java, or JavaScript/TypeScript, with attention to readable and maintainable test code. Automation Frameworks: Hands-on experience with at least one modern automation framework such as Playwright, Cypress, Selenium, WebdriverIO, Appium, or REST Assured. API Testing: Good working knowledge of API testing tools (Postman/Newman) and an understanding of how microservices work together. CI/CD & Version Control: Experience running tests in CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI) and using Git. Database Testing: Ability to write and run SQL queries, including joins, to verify data. Mindset: Strong analytical and debugging skills with attention to detail, clear communication and a strong wish to learn. AI-assisted Testing: Familiarity with AI-assisted tools for writing or improving tests, and the judgment to check their output. Benefits Performance Bonus - Get rewarded for the impact you make Private Insurance - Comprehensive health coverage for you Paid Time Off - Take the time you need to recharge and come back stronger Learning & Development - Company-sponsored training, courses, and professional certifications Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office Career Growth - Work closely with experienced leaders and take on meaningful ownership as we scale Employee Perks - Enjoy exclusive discounts, partnerships, and lifestyle perks Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-12T02:27:06.485Z",
-      "lastSeen": "2026-12-26T15:40:52.364Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4507,7 +4507,7 @@
       "description": "Job Description: Create detailed, comprehensive and well-structured test plans and test cases Design, develop and execute automation scripts using open source tools that is fast, scalable, easy to monitor and maintain Create code that's easy to read Able to perform Test Automation and set up frameworks on multiple application platforms like Web, Mobile - Android and API Work with the team to maintain, improve and clean your code Review each other's code and learn the software engineering best practices Work with deployments teams and resolve issues for the system Build and manage automated build/test/deployment environments Qualifications: A formal degree in Computer Science is preferred, but junior candidates with demonstrable skills and experience are equally valued 3 - 5 years of overall experience in software testing for Mid to Senior level, with strong focus on automation. Hands-on experience in Web, Mobile, and API automation using tools like Selenium, Appium, and REST-based tools. Strong programming skills in at least one language (Java, Python, or JavaScript) with the ability to write clean and maintainable automation code. Experience working with automation frameworks such as WebdriverIO and BDD frameworks (e.g., Cucumber), including contributing to framework improvements. Good understanding of SDLC and STLC, with experience in Agile development environments. Experience in designing test strategies, writing test cases (positive, negative, edge cases), and identifying automation opportunities. Practical exposure to CI/CD pipelines (e.g., Jenkins, GitHub Actions), including integrating and maintaining automation suites. Experience in maintaining and scaling automation suites, ensuring stability and reliability of test execution. Ability to take ownership of features/modules and collaborate with cross-functional teams",
       "source": "HiringCafe",
       "firstSeen": "2026-12-12T02:27:06.485Z",
-      "lastSeen": "2026-12-26T15:40:52.364Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "HiringCafe"
       ],
@@ -4679,7 +4679,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Grab"
       ],
@@ -4710,7 +4710,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Grab"
       ],
@@ -4773,7 +4773,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-31T17:10:04.473Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4807,7 +4807,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-31T17:10:04.473Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4881,7 +4881,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-31T17:10:04.473Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -4942,7 +4942,7 @@
       "source": "jobs.lever.co",
       "searchMarket": "Indonesia remote",
       "firstSeen": "2026-12-16T08:03:10.822Z",
-      "lastSeen": "2026-12-31T17:10:04.473Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "web-search",
         "jobs.lever.co"
@@ -5175,7 +5175,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5308,10 +5308,10 @@
       "company": "hitmarker.net",
       "location": "",
       "verified": true,
-      "source": "web-search",
+      "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2026-12-18T00:31:46.163Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -5743,7 +5743,7 @@
       "description": "Company Description: About Grab and Our Workplace Grab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility. Job Description: Get to Know the Team Financial Services is Grab's financial services arm. It provides a suite of digital financial products across Southeast Asia, such as payments, lending, insurance, and digital goods. Aimed at making financial services simple and accessible for consumers and merchants on and off the Grab platform. Get to Know the Role You will lead test strategy and suite health for our backend services, combining hands-on automation engineering with close partnership across software engineering and product teams. You will help teams build quality into delivery, not treat testing as a final gate and improve the reliability and speed of feedback from our test systems. You will report to the Engineering Manager and deepen your technical leadership in automation architecture and backend. Shape test strategy for critical backend services and user journeys, including what to test and at which layer. You will be based onsite in our Jakarta Office. The Critical Tasks You Will Perform Develop maintainable automation frameworks and test utilities in Go or Java. Guide teams in balancing small, medium, and large tests to improve coverage, execution speed, and suite reliability. Use suite-health signals—including coverage, flakiness, and failure patterns—to prioritize improvements and remove obsolete tests. Work with software engineers and product partners early in the development lifecycle to improve testability and embed useful checks into CI/CD. Investigate complex test, staging, or pipeline failures; work with the relevant engineers to resolve causes and reduce recurrence. Review test changes and coach engineers on automation practices, helping teams share ownership of product quality systems. Qualifications: What Essential Skills You Will Need At least 4 years of software engineering or test-automation experience, or equivalent practical experience. Code proficiency in Go or Java and experience designing maintainable automation code. Experience shaping test strategy or improving automation suites for services, APIs, integrations, or end-to-end journeys. Experience selecting test layers, using test doubles or mocks, and balancing coverage against execution time. Debugging skills, including investigation of logs, CI/CD failures, and flaky tests. Experience to influence quality practices and collaborate across engineering and product teams without making testing a delivery gate. Experience engaging with AI tools and latest technologies to enhance productivity, improve workflows, and contribute new ideas. Additional Information: Life at Grab We care about your well-being at Grab, here are some of the global benefits we offer: We have your back with Term Life Insurance and comprehensive Medical Insurance. With GrabFlex, create a benefits package that suits your needs and aspirations. Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges. Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours What We Stand For At Grab We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
       "source": "HiringCafe",
       "firstSeen": "2026-12-20T06:16:08.221Z",
-      "lastSeen": "2026-12-26T15:40:52.364Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "HiringCafe"
       ],
@@ -6346,7 +6346,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Remotejobify"
       ],
@@ -7071,7 +7071,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-29T13:29:38.063Z",
-      "lastSeen": "2027-01-02T01:58:17.065Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "Cermati"
       ],
@@ -7502,7 +7502,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2027-01-01T17:21:47.788Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -7534,7 +7534,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2027-01-01T17:21:47.788Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -7565,7 +7565,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2027-01-01T17:21:47.788Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -7603,7 +7603,7 @@
       "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2027-01-01T17:21:47.788Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
         "web-search",
         "hitmarker.net"
@@ -7635,56 +7635,96 @@
       }
     },
     "38b11ea1111e3ac9fbb2": {
-      "title": "QA Lead - CD PROJEKT RED | Hitmarker",
+      "title": "QA Lead",
       "url": "https://hitmarker.net/jobs/cd-projekt-red-qa-lead-5631955",
-      "description": "CD PROJEKT RED is looking for a QA Lead to join the Cyberpunk 2 team in our Boston Hub. In this role, you will manage a gameplay QA team within the project, adapting the project QA strategy into clear team plans, priorities and measurable outcomes.",
-      "company": "Unverified",
+      "description": "Cookies on Hitmarker We'd like to use analytics and marketing cookies to improve Hitmarker, to measure and personalise our ads, and to show posts from X. Nothing optional runs until you choose. Cookie Policy Accept all Reject all Manage cookies Cookie Settings Choose which optional cookies Hitmarker can use. You can change this at any time from Cookie Settings at the foot of every page. Essential Always on Keep you signed in, protect forms and payments, and remember choices like your theme and this one. Analytics Show us how Hitmarker is used and which site or AI assistant sent you, through Google Analytics, Contentsquare session recordings and our own measurement of job recommendations. Marketing Let Google measure our ad campaigns and use what it learns to personalise the ads you see elsewhere. Also show posts from X in articles, which lets X set its own cookies, and Google's button for adding Hitmarker as a preferred source. Save choices Reject all Accept all Hitmarker est disponible en français. Voir en français New: Hitmarker Profiles. Turn your experience and skills into a profile you can send to any studio. Create profile → New: Hitmarker App. Browse gaming jobs and get instant alerts. Get on Google Play → This job is closed · C CD PROJEKT RED · 59 open roles QA Lead 🇺🇸Boston, MA, USA Senior (5+ years) Full Time $112,100 to $154,200 per year, USD Posted Closed A free Hitmarker profile: your gaming CV on one page Import your CV, then add the link to any application Save roles and get alerts for new ones Report listing C CD PROJEKT RED Public Company Polish video game development studio known for creating The Witcher series and Cyberpunk 2077. It develops AAA role-playing games and supports ongoing post-launch production and player support operations from offices in Poland and North America. Headcount 501-1,000 people Founded 2002 cdprojektred.com CD PROJEKT RED on LinkedIn CD PROJEKT RED on X Company DescriptionTo create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members!Job DescriptionCD PROJEKT RED is looking for a QA Lead to join the Cyberpunk 2 team in our Boston Hub. In this role, you will manage a gameplay QA team within the project, adapting the project QA strategy into clear team plans, priorities and measurable outcomes.You will be responsible for developing a high-performing QA team, ensuring reliable milestone verification, maintaining visibility on gameplay quality status and risks, and continuously improving QA workflows, tools, reporting, and gameplay testing practices within your area of ownership.You will collaborate closely with Production, Development, Tech, Shared Development Services, QA Experts, other QA Leads, and cross-functional teams to support gameplay integrity, engine and tools quality, performance, stability, gameplay consistency, and development pipeline reliability.ResponsibilitiesTeam Management & Development: Lead, mentor, and develop the gameplay QA team while fostering accountability, role clarity, and continuous skill growth.Strategic QA Implementation: Adapt & Implement the overarching Cyberpunk 2 QA strategy into practical testing approaches, measurable outcomes, and clear team priorities.Quality Execution & Delivery: Own testing execution and milestone verification, ensuring tasks are completed on time and meet gameplay quality standards.Data-Driven Risk Management: Monitor gameplay quality metrics, KPIs, and bug trends to identify risks early and build practical mitigation plans.Stakeholder Collaboration: Partner with development, production, and external QA vendors to coordinate dependencies, gameplay requests, and alignment.Transparent Quality Reporting: Maintain clear, data-informed reporting on quality status, blockers, and project readiness for all relevant stakeholders.Process & Tool Optimization: Drive continuous improvements in QA workflows, tools, testing frameworks, technical documentation, and overall team effectiveness.Hands-on Support: Provide direct assistance with complex investigations, issue analysis, and debugging workflows when required.Qualifications5+ years of experience leading QA teams, including performance management, mentoring, and career development.Strong knowledge of testing methodologies, bug workflows, defect management, test planning, test coverage, QA practices, and quality reporting.Experience with game engines and editors, preferably Unreal Engine.Experience developing and executing testing strategies across game development stages, including integration, performance, stability, engine, tools, and platform validation.Hands-on experience with technical QA investigations, such as performance profiling, Unreal insights, crash debugging, memory analysis, or console testing.Experience analyzing QA metrics, KPIs, and bug trends to identify quality risks and support data-driven decision-making.Strong communication and stakeholder management skills, with the ability to clearly present technical quality status, risks, blockers, priorities, and recommendations.Experience developing test documentation, reporting dashboards, and improving QA workflows, metrics, and test management processes.Experience working with external QA vendors, distributed QA teams, or cross-location development teams.Strong sense of ownership, accountability, and constructive communication, with the ability to navigate ambiguity and manage shifting priorities and deadlines.Strong alignment with RED values and the ability to act as a role model in communication, decision-making, collaboration, and leadership.Nice to haveExperience with User Experience Research (UXR), focus groups, usability testing, and gathering player feedback to inform product and design decisions Experience with automation frameworks, automated test authorship, build verification, CI/CD pipelines, or technical validation workflows.Experience with performance, stability, tools, engine, platform, and technical feature validation.Interest in the Cyberpunk universe and passion for delivering high-quality player experiences in large-scale RPGs.Additional InformationThis job requires working in Boston, US.Working mode: in-office in a hybrid or full-time capacity. As part of our pre-employment process, candidates selected for this position will be required to complete a background check in accordance with applicable laws and regulations.Health & Well-BeingCompany-paid medical healthcare (dental, vision, and mental).Free mental health support, including access to counseling, psychiatric care, and a variety of well-being webinars.Paid leave - 26 days of vacation, 10 sick days, & 12 calendar holidays per year.401K with employer matching.Lifestyle Spending Account (LSA) – $100 per month to use towards fitness, wellness, internet, home office equipment, learning, streaming services, and more.Menstrual leave — employees who menstruate can take one extra day off when experiencing period pain.RED Parents Network — support for working parents, including childcare benefits, and family-friendly events.Perks & Professional GrowthFlexible working hours.Trainings, lectures, and courses — internal workshops, knowledge-sharing initiatives, online tutorials, and e-learning classes are all available.A welcome pack filled with goodies — to help you feel right at home once you join the team.Life in the OfficeDog-friendly office — bring your pooch with you and look after them while working! There’s always a furry friend or two to meet.Truly international working environment — a chance to meet and work with a diverse selection of people from all around the world.No dress-code — we like to keep it casual.Estimated pay range for this position: $112,100 - $154,200 USD annually. This role may be eligible for a long term incentive program (option to purchase CDPR stock after the vesting period). Final offers are dependent on job-related factors like experience and qualifications.At CD PROJEKT RED compensation for our roles in North America are determined based on competitive market data, geographic location, and individual factors tied to business needs. The base pay range is subject to change and may be modified in the future. Final offers are dependent on job-related factors like experience, qualifications, and location.If you've observed any irregularities (i.e. legal or ethical violations) in our recruitment process, please click here to report them anonymously.#LI_OnsiteProject: Cyberpunk 2 Quality Assurance (QA) Game Development Game Production Unreal Engine Unreal Engine Unreal Insights +3 more+1 more categories and skills C CD PROJEKT RED · QA Lead Enable JavaScript to use Hitmarker",
+      "company": "hitmarker.net",
       "location": "",
-      "verified": false,
-      "source": "web-search",
+      "verified": true,
+      "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2027-01-01T17:21:47.788Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
-        "web-search"
+        "web-search",
+        "hitmarker.net"
       ],
       "triage": {
         "status": "review",
-        "score": 40,
-        "reasons": [],
+        "score": 52,
+        "reasons": [
+          "CI/CD",
+          "Fintech / commerce"
+        ],
         "flags": [
           "Employment type unverified",
-          "Employer details not verified",
           "Location unverified",
           "Visa / relocation support unverified",
-          "Salary undisclosed"
+          "Salary undisclosed",
+          "Check experience: aws"
         ],
         "rejections": []
       }
     },
     "ea51e670be7c6e13f354": {
-      "title": "Sr. Manager, QA - Unpublished R&D Product - Riot Games ...",
+      "title": "Sr. Manager, QA - Unpublished R&D Product",
       "url": "https://hitmarker.net/jobs/riot-games-sr-manager-qa-unpublished-r-d-product-5869897",
-      "description": "As a Sr. Manager, QA on an unpublished R&D product, you will serve as the QA lead for an unannounced game. You will own the quality strategy that helps the team understand risk, validate player value, make smart development tradeoffs, and ship with confidence across R&D, launch, and live operations.",
-      "company": "Unverified",
-      "location": "",
-      "verified": false,
-      "source": "web-search",
+      "description": "As a QA Engineer, you will work with numerous disciplines to drive quality ownership across the software development life cycle, as well as helping to establish and execute team wide quality goals. It will be important for you to aggressively protect the player experience and deliver results in a high pressure, agile development environment. You will also be accountable as the quality owner of an area or product in addition to identifying and implementing quality improvements to the team’s development process. Additionally, you may partner with and mentor remote QA teams to ensure features are delivered at a high quality bar. Lastly, you will identify and mitigate risks to feature delivery and product quality and craft data to report on the quality of the product and update partners. As a Sr. Manager, QA on an unpublished R&D product, you will serve as the QA lead for an unannounced game. You will own the quality strategy that helps the team understand risk, validate player value, make smart development tradeoffs, and ship with confidence across R&D, launch, and live operations. You will partner closely with game leadership and discipline leads to define quality goals, assess complexity and risk, and build the QA operating model for the game. That includes how the team plans testing, uses internal and external test resources, coordinates playtests, evaluates release readiness, and prepares for future stages of development. You will report directly to the Director of QA. Responsibilities: Own the game’s QA strategy through each phase of development, from R&D and feature validation through launch readiness and live operations. Define quality goals, quality bars, risk frameworks, and test strategies in partnership with game leadership and discipline leads. Lead QA across all development, internal testing, playtesting, vendor support, release readiness, and live product quality. Assess product quality, technical risk, testing gaps, and development complexity; communicate clear recommendations and tradeoffs to leadership. Partner with engineering, design, product, production, analytics, publishing, and other disciplines to identify quality problems and drive resolution. Build scalable QA workflows, feedback loops, metrics, and operating rhythms as the team grows. Manage QA relationships with external vendors, remote testing teams, and playtesting partners. Set expectations for QA activities, outcomes, and craft standards across the development lifecycle. Help the team apply automation, tooling, to improve QA effectiveness and efficiency. Operate hands-on when needed to unblock work, clarify risk, improve process, or help the team get to the right outcome. Required Qualifications: 8+ years of Quality Assurance experience. 2+ years leading QA on cross-disciplinary development teams. Hands-on familiarity with both R&D / early product development and live product environments. Ability to create test strategies for complex software or game products. History of managing QA professionals, external vendors, remote testing teams, or playtesting partners. Strong understanding of testing constraints, device coverage, release readiness, performance, stability, and live quality risks. Proven ability to lead through ambiguity, changing priorities, and complex quality tradeoffs. Strong cross-discipline fluency and preventative care approach across engineering, design, art, product, production, insights, QA, and publishing. Curiosity and practical judgment around modern QA practices, including, automation, tooling, telemetry. Desired Qualifications: Experience managing QA leads, senior QA professionals, or distributed QA teams. Shipped and supported, free-to-play, multiplayer, or live-service games. Built QA practices for a new game, new team, or ambiguous development environment as it scaled. Strength in playtesting, player feedback loops, usability validation, research testing, or player insights. Vendor leadership beyond execution management, including strategy, planning, performance improvement, relationship health, and delivery quality. Use of telemetry, analytics, automation to improve quality strategy and execution. Development exposure across multiple platforms, including mobile, PC, or console. Commitment to building enduring, player-first experiences. For this role, you'll find success through craft expertise and a collaborative spirit that prioritizes the delight of players. We will look at your past studies and experience, but for this role, we also look for dedicated people with a personal relationship with games. If you embody player empathy and care about players' experiences, this is the role for you! Our Perks: Riot focuses on work/life balance, shown by our open paid time off policy and other perks such as flexible work schedules. We offer medical, dental, and life insurance, parental leave for you, your spouse/domestic partner, and children, and a 401k with company match. Check out our benefits pages for more information. At Riot Games, we put players first. That mission drives every decision in our quest to create games and experiences that make it better to be a player. Whether you’re working directly on a new player-facing experience or you’re supporting the company as a whole, everyone at Riot is part of our mission. And just like in our games, we’re better when we work together. Our goal is to create collaborative teams where you are empowered to bring your unique perspective everyday. If that sounds like the kind of place you want to work, we’re looking forward to your application. It’s our policy to provide equal employment opportunity for all applicants and members of Riot Games, Inc. Riot Games makes reasonable accommodations for handicapped and disabled Rioters and does not unlawfully discriminate on the basis of race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, handicap, veteran status, marital status, criminal history, or any other category protected by applicable federal and state law. We consider for employment all qualified applicants, including those with criminal histories, in a manner consistent with applicable federal, state and local law, including the California Fair Chance Act, the City of Los Angeles Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, the San Francisco Fair Chance Ordinance, and the Washington Fair Chance Act. Per the Los Angeles County Fair Chance Ordinance, the following core duties may create a basis for disqualifying candidates with relevant criminal histories: Safeguarding confidential and sensitive Company data Communication with others, including Rioters and third parties such as vendors, and/or players, including minors Accessing Company assets, secure digital systems, and networks Ensuring a safe interactive environment for players and other Rioters These duties are directly related to essential operations, safety, trust, and compliance obligations within our organization. Please note that job duties may evolve based on business needs and additional responsibilities may be assigned as necessary to maintain operational efficiency and security.",
+      "company": "Riot Games",
+      "location": "Los Angeles, California, US; Mercer Island, Washington, US",
+      "verified": true,
+      "source": "hitmarker.net",
       "searchMarket": "Worldwide remote",
       "firstSeen": "2027-01-01T17:21:47.788Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
       "sources": [
-        "web-search"
+        "web-search",
+        "hitmarker.net"
       ],
       "triage": {
         "status": "review",
-        "score": 40,
-        "reasons": [],
+        "score": 45,
+        "reasons": [
+          "Mobile testing"
+        ],
         "flags": [
-          "Employment type unverified",
-          "Employer details not verified",
-          "Location unverified",
           "Visa / relocation support unverified",
+          "Remote country eligibility unverified",
+          "Salary undisclosed"
+        ],
+        "rejections": []
+      },
+      "employment": "FULL_TIME",
+      "datePosted": "2026-12-17T21:07:01+00:00",
+      "validThrough": null,
+      "salary": null
+    },
+    "86d2f3c395a564a64545": {
+      "title": "Software Engineer in Test",
+      "company": "Grab",
+      "url": "https://hiringcafe.com/job/software-engineer-in-test-grab-jakarta-jakarta-ple107unt411z816",
+      "verified": false,
+      "location": "Jakarta, Jakarta, Indonesia",
+      "employment": "Full Time",
+      "datePosted": "2026-12-14T08:15:35.839Z",
+      "description": "Company Description: About Grab and Our Workplace Grab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility. Job Description: Get to Know the Team Financial Services is Grab's financial services arm. It provides a suite of digital financial products across Southeast Asia, such as payments, lending, insurance, and digital goods. Aimed at making financial services simple and accessible for consumers and merchants on and off the Grab platform. Get to Know the Role You will develop automated tests for our services, working with software engineers and product partners throughout development. You will contribute to test strategy and suite health with support from senior engineers, helping teams catch issues earlier and ship with confidence. You will report to the Engineering Manager and grow your skills in test automation, backend systems and quality engineering. The Critical Tasks You Will Perform At least 2 years of software engineering or test-automation experience, or equivalent practical experience. Proficiency in Go or Python, with the ability to write clear, maintainable code. Experience creating automated tests for APIs, services, or integrated software systems. Understanding of testing layers, test doubles or mocks, and how to balance coverage and feedback speed. Experience debugging software or test failures using logs and CI/CD results. Experience engaging with AI tools and latest technologies to enhance productivity, improve workflows, and contribute new ideas. Qualifications: What Essential Skills You Will Need You have a degree in Computer Science, IT, Engineering, or a related field. You have 2+ years of software engineering experience in automation testing You are proficient in one or more programming languages (we mostly use Go) and fundamental CS concepts, such as data structures and algorithms. You have a working knowledge of backend systems with DBMS (SQL, NoSQL) and caches (Redis), including experience with Kafka or distributed systems. You have exposure to Agile and weekly sprint and release working models. Proficiency to communicate in English both verbally and written Additional Information: Life at Grab We care about your well-being at Grab, here are some of the global benefits we offer: We have your back with Term Life Insurance and comprehensive Medical Insurance. With GrabFlex, create a benefits package that suits your needs and aspirations. Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges. Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours What We Stand For At Grab We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+      "source": "HiringCafe",
+      "firstSeen": "2027-01-02T12:11:07.484Z",
+      "lastSeen": "2027-01-02T12:11:07.484Z",
+      "sources": [
+        "HiringCafe"
+      ],
+      "triage": {
+        "status": "review",
+        "score": 62,
+        "reasons": [
+          "CI/CD",
+          "Fintech / commerce",
+          "AI-assisted QA",
+          "Preferred geography"
+        ],
+        "flags": [
+          "Employer details not verified",
           "Salary undisclosed"
         ],
         "rejections": []
@@ -7696,6 +7736,111 @@
       "source": "Broad web search",
       "status": "limited",
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "hitmarker.net",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "jobs.lever.co",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Cermati",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "Stockbit",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Marex",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "idataraya",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Brankas",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Xendit",
+      "status": "ok",
+      "count": 0
     },
     {
       "source": "Grab",
@@ -7750,7 +7895,7 @@
     {
       "source": "HiringCafe",
       "status": "ok",
-      "count": 0
+      "count": 5
     },
     {
       "source": "Remotejobify",
@@ -7758,107 +7903,62 @@
       "count": 8
     },
     {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Stockbit",
+      "source": "Search: Germany|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
-      "source": "Justlife",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Marex",
+      "source": "Search: Germany|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "idataraya",
+      "source": "Search: Germany|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Brankas",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Xendit",
+      "source": "Search: Germany|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|QA Engineer",
+      "source": "Search: Germany|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|QA Automation Engineer",
+      "source": "Search: Germany|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|SDET",
+      "source": "Search: Netherlands|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Software Tester",
+      "source": "Search: Netherlands|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Test Engineer",
+      "source": "Search: Netherlands|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Japan|Software Engineer in Test",
+      "source": "Search: Netherlands|Software Tester",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|QA Engineer",
+      "source": "Search: Netherlands|Test Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Kingdom|QA Automation Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: United Kingdom|SDET",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: United Kingdom|Software Tester",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: United Kingdom|Test Engineer",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Search: United Kingdom|Software Engineer in Test",
+      "source": "Search: Netherlands|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
@@ -7963,6 +8063,51 @@
       "count": 0
     },
     {
+      "source": "Detail: hitmarker.net",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "source": "Detail: Grab",
       "status": "ok",
       "count": 1
@@ -8044,46 +8189,6 @@
     },
     {
       "source": "Detail: Binance",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
       "status": "ok",
       "count": 1
     }
