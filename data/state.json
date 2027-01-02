@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T17:21:47.788Z",
-  "searchCursor": 36,
-  "hiringCafeCursor": 19,
-  "employerCursor": 41,
+  "updatedAt": "2027-01-02T01:58:17.065Z",
+  "searchCursor": 48,
+  "hiringCafeCursor": 0,
+  "employerCursor": 0,
   "sources": [
     {
       "name": "hitmarker.net",
@@ -382,7 +382,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Cermati"
       ],
@@ -411,7 +411,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Cermati"
       ],
@@ -448,7 +448,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "PayPay"
       ],
@@ -483,7 +483,7 @@
       "source": "PayPay",
       "datePosted": null,
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "PayPay"
       ],
@@ -547,7 +547,7 @@
       "verified": true,
       "source": "YouTrip",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "YouTrip"
       ],
@@ -577,7 +577,7 @@
       "verified": true,
       "source": "Brankas",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Brankas"
       ],
@@ -606,7 +606,7 @@
       "verified": true,
       "source": "Stockbit",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Stockbit"
       ],
@@ -753,7 +753,7 @@
       },
       "source": "idataraya",
       "firstSeen": "2026-11-25T12:01:02.874Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "idataraya"
       ],
@@ -811,7 +811,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -837,7 +837,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Wise"
       ],
@@ -865,7 +865,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Wise"
       ],
@@ -924,7 +924,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Wise"
       ],
@@ -952,7 +952,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-11-25T14:38:05.373Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Wise"
       ],
@@ -1222,7 +1222,7 @@
       "verified": true,
       "source": "Trust Wallet",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Remotejobify",
         "Trust Wallet"
@@ -1289,7 +1289,7 @@
       "verified": true,
       "source": "BTSE",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Remotejobify",
         "BTSE"
@@ -1350,7 +1350,7 @@
       "verified": true,
       "source": "YallaPlay",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Remotejobify",
         "YallaPlay"
@@ -1379,7 +1379,7 @@
       "verified": true,
       "source": "Fuelerate",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Remotejobify",
         "Fuelerate"
@@ -1442,7 +1442,7 @@
       "verified": true,
       "source": "EULER",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Remotejobify",
         "EULER"
@@ -1474,7 +1474,7 @@
       "verified": true,
       "source": "Binance",
       "firstSeen": "2026-11-30T06:52:32.788Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Remotejobify",
         "Binance"
@@ -2090,7 +2090,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Cermati"
       ],
@@ -2124,7 +2124,7 @@
       "verified": true,
       "source": "Wise",
       "firstSeen": "2026-12-04T01:59:27.303Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Wise"
       ],
@@ -4178,7 +4178,7 @@
       "source": "GitLab",
       "datePosted": null,
       "firstSeen": "2026-12-09T18:56:36.745Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "GitLab"
       ],
@@ -4376,7 +4376,7 @@
       "verified": true,
       "source": "Delivery Hero",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Delivery Hero"
       ],
@@ -4404,7 +4404,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Cermati"
       ],
@@ -4439,7 +4439,7 @@
       "verified": true,
       "source": "Rwazi, Inc.",
       "firstSeen": "2026-12-10T09:32:43.662Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Remotejobify",
         "Rwazi, Inc."
@@ -4679,7 +4679,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Grab"
       ],
@@ -4710,7 +4710,7 @@
       "verified": true,
       "source": "Grab",
       "firstSeen": "2026-12-14T15:37:35.481Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Grab"
       ],
@@ -6346,7 +6346,7 @@
       "verified": false,
       "source": "Remotejobify",
       "firstSeen": "2026-12-24T12:24:44.439Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Remotejobify"
       ],
@@ -7071,7 +7071,7 @@
       "verified": true,
       "source": "Cermati",
       "firstSeen": "2026-12-29T13:29:38.063Z",
-      "lastSeen": "2027-01-01T17:21:47.788Z",
+      "lastSeen": "2027-01-02T01:58:17.065Z",
       "sources": [
         "Cermati"
       ],
@@ -7698,36 +7698,6 @@
       "message": "Bing RSS is best effort and live checks returned weak coverage. Configure BRAVE_SEARCH_API_KEY for a dedicated search provider."
     },
     {
-      "source": "Justlife",
-      "status": "error",
-      "message": "No readable job records or career links; source may require browser rendering"
-    },
-    {
-      "source": "YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Marex",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "idataraya",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "Brankas",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Xendit",
-      "status": "ok",
-      "count": 0
-    },
-    {
       "source": "Grab",
       "status": "ok",
       "count": 2
@@ -7758,21 +7728,6 @@
       "count": 0
     },
     {
-      "source": "Cermati",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "Stockbit",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "PayPay",
-      "status": "ok",
-      "count": 2
-    },
-    {
       "source": "Wise",
       "status": "ok",
       "count": 5
@@ -7795,7 +7750,7 @@
     {
       "source": "HiringCafe",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "source": "Remotejobify",
@@ -7803,174 +7758,209 @@
       "count": 8
     },
     {
-      "source": "Search: United Arab Emirates|QA Engineer",
+      "source": "Cermati",
       "status": "ok",
-      "count": 10
+      "count": 5
     },
     {
-      "source": "Search: United Arab Emirates|QA Automation Engineer",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "source": "Search: United Arab Emirates|SDET",
+      "source": "Stockbit",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Software Tester",
+      "source": "PayPay",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "Justlife",
+      "status": "error",
+      "message": "No readable job records or career links; source may require browser rendering"
+    },
+    {
+      "source": "YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Marex",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Test Engineer",
+      "source": "idataraya",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: United Arab Emirates|Software Engineer in Test",
+      "source": "Brankas",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Xendit",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|QA Engineer",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "source": "Search: Australia|QA Automation Engineer",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "source": "Search: Australia|SDET",
+      "source": "Search: Japan|QA Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|Software Tester",
+      "source": "Search: Japan|QA Automation Engineer",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|Test Engineer",
+      "source": "Search: Japan|SDET",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "Search: Australia|Software Engineer in Test",
+      "source": "Search: Japan|Software Tester",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Japan|Test Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: Japan|Software Engineer in Test",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: United Kingdom|QA Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: United Kingdom|QA Automation Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: United Kingdom|SDET",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: United Kingdom|Software Tester",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: United Kingdom|Test Engineer",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "Search: United Kingdom|Software Engineer in Test",
       "status": "ok",
       "count": 0
     },
     {
       "source": "Search: Jakarta|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Indonesia remote|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Singapore|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Malaysia|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: United Arab Emirates|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Australia|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Japan|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: United Kingdom|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Germany|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Netherlands|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: APAC remote|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Thailand|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Vietnam|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Philippines|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Taiwan|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Hong Kong|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: France|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Ireland|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Europe remote|direct boards",
       "status": "ok",
-      "count": 10
+      "count": 0
     },
     {
       "source": "Search: Worldwide remote|direct boards",
       "status": "ok",
-      "count": 10
-    },
-    {
-      "source": "Detail: YouTrip",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: idataraya",
-      "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "source": "Detail: Grab",
@@ -7989,36 +7979,6 @@
     },
     {
       "source": "Detail: Delivery Hero",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Cermati",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "Detail: Stockbit",
       "status": "ok",
       "count": 1
     },
@@ -8088,27 +8048,42 @@
       "count": 1
     },
     {
-      "source": "Detail: hitmarker.net",
+      "source": "Detail: Cermati",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: hitmarker.net",
+      "source": "Detail: Cermati",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: hitmarker.net",
+      "source": "Detail: Cermati",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: hitmarker.net",
+      "source": "Detail: Cermati",
       "status": "ok",
       "count": 1
     },
     {
-      "source": "Detail: hitmarker.net",
+      "source": "Detail: Cermati",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: Stockbit",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: YouTrip",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "Detail: idataraya",
       "status": "ok",
       "count": 1
     }
